@@ -1,0 +1,316 @@
+# Userstyle docs (WIP)
+
+## Table of Contents
+
+* [Installation](#installation)
+  * [Initial installation](#initial-installation)
+  * [Reinstallation](#reinstallation)
+* [Managing](#managing)
+* [Configuring](#configuring)
+* [Editing](#editing)
+* [Userstyle Metadata](#userstyle-metadata)
+  * [`@name`](#name)
+  * [`@version`](#version)
+  * [`@namespace`](#namespace)
+  * [`@description`](#description)
+  * [`@author`](#author)
+  * [`@homepageURL`](#homepageurl)
+  * [`@supportURL`](#supporturl)
+  * [`@license`](#license)
+  * [`@preprocessor`](#preprocessor)
+    * [`stylus`](#stylus)
+    * [`default`](#default)
+    * [`uso`](#uso)
+  * [`@var`](#var)
+    * [`type`](#type)
+    * [`name`](#name-1)
+    * [`label`](#label)
+    * [`default`](#default-1)
+* [xStyle compatibility](#xstyle-compatibility)
+
+## Installation
+
+### Initial installation
+
+* With the Stylus extension enabled in your browser, open any `{name}.user.css` file and it will automatically open a new browser tab with the userstyle ready for installation, along with a few options.
+* An "Install" button will be available in the top left corner. Click to install the userstyle.
+* A *checked* checkbox with "Install update from ..." will be shown.
+  * This indicates that when the extension checks for updates, it will use the URL provided to determine if an update is available.
+  * This checkbox will be unchecked if attempting to reinstall the same userstyle from a different source; also, an "Update" button will replace the install button.
+* A "Live reload" checkbox will be shown if installing a userstyle from a local source (`file:///...`).
+  * If checked, after installation the style within the editor will update automatically when the local file is altered.
+  * The live reload ability is lost when the editor page is closed or the page is switched.
+  * ** **Warning** ** Any changes within the Stylus editor will be lost if the local file is altered as the live reload ignores any changes.
+
+### Reinstallation
+
+* Opening a userstyle a second time will reveal a "Reinstall" button. Click to reinstall the userstyle.
+* A *disabled* checked checkbox with "Install update from ..." will be shown. This indicates that the installed style is from the same source.
+* A warning will be displayed if the userstyle is an older version of the one that is currently installed.
+
+## Managing
+
+The following userstyle management options are available on the Stylus extension Manage styles page
+
+Each userstyle entry will include one or more of the following icons:
+
+![](https://user-images.githubusercontent.com/136959/31188670-4f60de52-a8fb-11e7-955a-6dc2dca5e011.png)
+
+In order from left-to-right, they represent:
+
+* External link pointing to the source page.
+  * Derived from the `@homepageURL` setting.
+  * Hovering over the icon will show the URL in the tooltip.
+  * This icon will not be present if no `@homepageURL` was defined.
+* Delete style ("Delete" tooltip).
+* Update style ("Check for update" tooltip):
+  * This checks the url from where it was installed.
+  * If the "Install update from ..." checkbox was left unchecked during installation, this icon will not be present.
+* Userstyle configuration (see the next section).
+
+## Configuring
+
+To configure a userstyle, go to the manage page and click on the "Configure" icon (Gear icon seen in the screenshot above) to open the dialog.
+
+The contents of the configure dialog depend on the userstyle `@var` type settings:
+
+* text - A plain input is provided.
+* color - A color type input is shown along with a slider to set the opacity.
+* checkbox - A checkbox will be provided.
+* select - A select with preset options will be provided.
+
+Make the desired changes and click:
+
+* "Save" to save your current selections.
+* "Use default" to reset the configuration to the default settings.
+* "Cancel" to igore the current selection changes.
+
+## Editing
+
+**TO DO**
+
+## Userstyle Metadata
+
+### `@name`
+
+The name of the userstyle. **Mandatory**.
+
+The combination of `@name` and `@namespace` must be unique for each userstyle.
+
+Example:
+
+    @name my user style
+
+### `@version`
+
+The userstyle version. **Mandatory**.
+
+This is used for the update check.
+
+Follow [semver](http://semver.org/) versioning.
+
+Example:
+
+    @version 1.0.0
+
+### `@namespace`
+
+The namespace of the userstyle. **Mandatory**.
+
+The combination of `@name` and `@namespace` must be unique for each userstyle.
+
+Example:
+
+    @namespace https://github.com/octocat
+
+### `@description`
+
+A short significant description.
+
+Example:
+
+    @description A userstyle to make people happy
+
+### `@author`
+
+The userstyles author.
+
+Example:
+
+    @author me <my-email@my-site.com>
+
+### `@homepageURL`
+
+The authors homepage that is used in Stylus' manage and edit pages to link to userstyle source.
+
+Example:
+
+    @homepageURL https://github.com/octocat/Spoon-Knife
+
+### `@supportURL`
+
+The URL the user can report issues to the userstyle author.
+
+Example:
+
+    @supportURL https://github.com/octocat/Spoon-Knife/issues
+
+### `@license`
+
+Include a license based on the [SPDX license identifier](https://spdx.org/licenses/). **Essential**.
+
+Example:
+
+    @license CC-BY-SA-4.0
+
+If [no license](https://choosealicense.com/no-license/) is included, it will be assumed that no one can use, copy, distribute, or modify the work.
+
+### `@preprocessor`
+
+Include a preprocessor. There are currently 3 preprocessor modes:
+
+#### stylus
+
+This setting will use the [Stylus language](http://stylus-lang.com/) preprocessor on the userstyle.
+
+* Please refer to their documentation for more details about Stylus' selectors, variables, interpolation, operators, etc.
+* Also be aware that not all functionality may be available, such as `@import`, `@require` and `@font-face`.
+
+This compiles the CSS variable definition
+
+    @var text my-color "Select a color" #123456
+
+to
+
+    my-color = #123456
+
+then concatenates this setting to the source code, and compiles with Stylus-lang.
+
+#### default
+
+This is set if
+
+* Missing `@preprocessor` meta, and
+* No variable is defined by `@var` or `@advanced`.
+
+It uses the CSS variable to generate a variable list:
+
+    @var text my-color "Select a color" #123456
+
+is compiled to:
+
+    :root {
+      --my-color: #123456;
+    }
+
+then concatenates this setting to each section of style.
+
+#### uso
+
+This (userstyle.org) mode is used if:
+
+* `@preprocessor` is set to `uso`, or
+* `@preprocessor` is missing, and there are variables defined by `@var` or `@advanced`.
+
+This mode replaces userstyle.org placeholders (`/*[[variable-name]]*/`) with its value recursively.
+
+### `@var`
+
+Define a variable to be used by the Stylus language preprocessor or userstyle.org placeholder.
+
+This is interchangable with `@advanced` (used by xStyle).
+
+Example:
+
+		/* @var type name label default */
+		@var select nav-color 'Navbar color' {
+			"Red": "red",
+			"Gray": "grey"
+		}
+
+Within in the style, refer to the above variable as follows:
+
+* `nav-color` (When `@preprocessor stylus` is set)
+* `/*[[nav-color]]*/` (When `@preprocessor` is set to `uso` or is undefined).
+
+
+The `@var` includes the following properties in this order:
+
+    @var <type> <name> <label> <default>
+
+#### `type`
+
+Choose one of these types to be used within the configuration menu
+
+* text - Provides a plain input.
+* color - Provides color type input with alpha slider.
+* checkbox - Provides a checkbox
+* select - Provides a select element (Same as `dropdown` and `image` types provided by xStyle)
+
+#### `name`
+
+The name of the variable (must match regular expression `/[\w-]+/`).
+
+This name is used within the style as either a stylus language variable (`my-variable`), or userstyle.org placeholder (`/*[[my-variable]]*/`).
+
+#### `label`
+
+The label shown in the configuration popup.
+
+#### `default`
+
+The default value for the variable
+
+* text - Include a string value (with quotes)
+* color - Use a hex (3, 4, 6 or 8-digit hex codes), rgb or rgba color.
+* checkbox - Set as `1` for checked or `0` for unchecked.
+* select
+  * Use a JSON format for the values set in the option.
+  * The object's key:value pairs will have the key shown as a select option and have the value set when selected.
+
+#### Examples
+
+```
+@var text     font-size   'Font size'    1.1em
+@var color    font-color  'Font color'   #123456
+@var checkbox font-enable 'Font enabled' 1
+@var select   font-name   'Font name'    {
+  "Option 1 Label": "value 1",
+  "Option 2 label": "value 2"
+}
+```
+
+## xStyle compatibility
+
+The [xStyle extension](https://github.com/FirefoxBar/xStyle) also provides userstyle metadata which differs slightly from our specificiation.
+
+If writing a new style, make sure to set the `@preprocessor` appropriately. At the time of this writing, the Stylus language preprocessor is not supported by xStyle.
+
+Our implementation supports use of:
+
+* `@preprocessor` must be either undefined, or set to `uso` in the metadata.
+  * The userstyle placeholder (`/*[[my-variable]]*/`) must be used to reference `@advanced` variable names.
+* `@advanced` interchangable with our `@var` definition.
+* [`dropdown`](https://github.com/FirefoxBar/xStyle/wiki/Use-advanced-options-in-styles#dropdown) type - Supported but use of `<<<EOT` and `EOT;` is *required*.
+* [`image`](https://github.com/FirefoxBar/xStyle/wiki/Use-advanced-options-in-styles#image) types - supported
+
+Stylus extension allows `@var` and `@advanced` to be used interchangably.
+
+For more details, see the [xStyle options](https://github.com/FirefoxBar/xStyle/wiki/Use-advanced-options-in-styles) documentation.
+
+Example:
+
+```
+@advanced text a_text "A Text" "SomeWords"
+@advanced color a_color "A Color" #ffffff;
+@advanced dropdown browser "Your browser" {
+	fx "Firefox" <<<EOT
+color: red; EOT;
+	cr "Chrome" <<<EOT
+color: green; EOT;
+}
+@advanced image background "Page background" {
+	bg_1 "Background 1" "http://example.com/example.jpg"
+	bg_2 "Background 2" "http://example.com/photo.php?id=_A_IMAGE_ID_"
+}
+```
