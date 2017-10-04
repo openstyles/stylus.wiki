@@ -1,1 +1,1 @@
-Welcome to the stylus wiki!
+Welcome to the Stylus wiki!
