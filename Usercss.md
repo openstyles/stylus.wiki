@@ -261,12 +261,13 @@ The label shown in the configuration popup.
 
 The default value for the variable
 
-* text - Include a string value (with quotes)
-* color - Use a hex (3, 4, 6 or 8-digit hex codes), rgb or rgba color.
-* checkbox - Set as `1` for checked or `0` for unchecked.
-* select
-  * Use a JSON format for the values set in the option.
-  * The object's key:value pairs will have the key shown as a select option and have the value set when selected.
+* `text` - Include a string value (with quotes)
+* `color` - Use a hex (3, 4, 6 or 8-digit hex codes), rgb or rgba color.
+* `checkbox` - Set as `1` for checked or `0` for unchecked.
+* `select`
+  * Use a JSON format for the values set in the select's options.
+  * The object's key:value pairs will have the key shown as a `select` option label, and have the value set when selected.
+  * If set as an array, the key and value will be set in the `select` option.
 
 #### Examples
 
@@ -301,16 +302,34 @@ For more details, see the [xStyle options](https://github.com/FirefoxBar/xStyle/
 Example:
 
 ```
+/* ==UserStyle==
+@name test
+@namespace tester
+@version 0.1.0
+@license unlicense
+
 @advanced text a_text "A Text" "SomeWords"
 @advanced color a_color "A Color" #ffffff;
-@advanced dropdown browser "Your browser" {
+@advanced dropdown a_background "Your browser" {
 	fx "Firefox" <<<EOT
-color: red; EOT;
+background-color: red; EOT;
 	cr "Chrome" <<<EOT
-color: green; EOT;
+background-color: green; EOT;
 }
-@advanced image background "Page background" {
+@advanced image a_background "Page background" {
 	bg_1 "Background 1" "http://example.com/example.jpg"
 	bg_2 "Background 2" "http://example.com/photo.php?id=_A_IMAGE_ID_"
+}
+==/UserStyle== */
+
+@-moz-document domain("my-site.com") {
+  div.message:after {
+    content: /*[[a_text]]*/;
+  }
+  div.message {
+    color: /*[[a_color]]*/
+    /*[[a_background]]*/
+    background-image: url(/*[[a_background]]*/);
+  }
 }
 ```
