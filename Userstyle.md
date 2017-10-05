@@ -1,4 +1,4 @@
-# Userstyle docs (WIP)
+# Usercss docs (WIP)
 
 ## Table of Contents
 
@@ -8,7 +8,7 @@
 * [Managing](#managing)
 * [Configuring](#configuring)
 * [Editing](#editing)
-* [Userstyle Metadata](#userstyle-metadata)
+* [Usercss Metadata](#usercss-metadata)
   * [`@name`](#name)
   * [`@version`](#version)
   * [`@namespace`](#namespace)
@@ -32,27 +32,27 @@
 
 ### Initial installation
 
-* With the Stylus extension enabled in your browser, open any `{name}.user.css` file and it will automatically open a new browser tab with the userstyle ready for installation, along with a few options.
-* An "Install" button will be available in the top left corner. Click to install the userstyle.
+* With the Stylus extension enabled in your browser, open any `{name}.user.css` file and it will automatically open a new browser tab with the usercss ready for installation, along with a few options.
+* An "Install" button will be available in the top left corner. Click to install the usercss.
 * A *checked* checkbox with "Install update from ..." will be shown.
   * This indicates that when the extension checks for updates, it will use the URL provided to determine if an update is available.
-  * This checkbox will be unchecked if attempting to reinstall the same userstyle from a different source; also, an "Update" button will replace the install button.
-* A "Live reload" checkbox will be shown if installing a userstyle from a local source (`file:///...`).
+  * This checkbox will be unchecked if attempting to reinstall the same usercss from a different source; also, an "Update" button will replace the install button.
+* A "Live reload" checkbox will be shown if installing a usercss from a local source (`file:///...`).
   * If checked, after installation the style within the editor will update automatically when the local file is altered.
   * The live reload ability is lost when the editor page is closed or the page is switched.
   * ** **Warning** ** Any changes within the Stylus editor will be lost if the local file is altered as the live reload ignores any changes.
 
 ### Reinstallation
 
-* Opening a userstyle a second time will reveal a "Reinstall" button. Click to reinstall the userstyle.
+* Opening a usercss a second time will reveal a "Reinstall" button. Click to reinstall the usercss.
 * A *disabled* checked checkbox with "Install update from ..." will be shown. This indicates that the installed style is from the same source.
-* A warning will be displayed if the userstyle is an older version of the one that is currently installed.
+* A warning will be displayed if the usercss is an older version of the one that is currently installed.
 
 ## Managing
 
-The following userstyle management options are available on the Stylus extension Manage styles page
+The following usercss management options are available on the Stylus extension Manage styles page
 
-Each userstyle entry will include one or more of the following icons:
+Each usercss entry will include one or more of the following icons:
 
 ![](https://user-images.githubusercontent.com/136959/31188670-4f60de52-a8fb-11e7-955a-6dc2dca5e011.png)
 
@@ -66,13 +66,13 @@ In order from left-to-right, they represent:
 * Update style ("Check for update" tooltip):
   * This checks the url from where it was installed.
   * If the "Install update from ..." checkbox was left unchecked during installation, this icon will not be present.
-* Userstyle configuration (see the next section).
+* Usercss configuration (see the next section).
 
 ## Configuring
 
-To configure a userstyle, go to the manage page and click on the "Configure" icon (Gear icon seen in the screenshot above) to open the dialog.
+To configure a usercss, go to the manage page and click on the "Configure" icon (Gear icon seen in the screenshot above) to open the dialog.
 
-The contents of the configure dialog depend on the userstyle `@var` type settings:
+The contents of the configure dialog depend on the usercss `@var` type settings:
 
 * text - A plain input is provided.
 * color - A color type input is shown along with a slider to set the opacity.
@@ -89,13 +89,13 @@ Make the desired changes and click:
 
 **TO DO**
 
-## Userstyle Metadata
+## Usercss Metadata
 
 ### `@name`
 
-The name of the userstyle. **Mandatory**.
+The name of the usercss. **Mandatory**.
 
-The combination of `@name` and `@namespace` must be unique for each userstyle.
+The combination of `@name` and `@namespace` must be unique for each usercss.
 
 Example:
 
@@ -103,7 +103,7 @@ Example:
 
 ### `@version`
 
-The userstyle version. **Mandatory**.
+The usercss version. **Mandatory**.
 
 This is used for the update check.
 
@@ -115,9 +115,9 @@ Example:
 
 ### `@namespace`
 
-The namespace of the userstyle. **Mandatory**.
+The namespace of the usercss. **Mandatory**.
 
-The combination of `@name` and `@namespace` must be unique for each userstyle.
+The combination of `@name` and `@namespace` must be unique for each usercss.
 
 Example:
 
@@ -129,11 +129,11 @@ A short significant description.
 
 Example:
 
-    @description A userstyle to make people happy
+    @description A usercss to make people happy
 
 ### `@author`
 
-The userstyles author.
+The usercss author.
 
 Example:
 
@@ -141,7 +141,7 @@ Example:
 
 ### `@homepageURL`
 
-The authors homepage that is used in Stylus' manage and edit pages to link to userstyle source.
+The authors homepage that is used in Stylus' manage and edit pages to link to usercss source.
 
 Example:
 
@@ -149,7 +149,7 @@ Example:
 
 ### `@supportURL`
 
-The URL the user can report issues to the userstyle author.
+The URL the user can report issues to the usercss author.
 
 Example:
 
@@ -171,7 +171,7 @@ Include a preprocessor. There are currently 3 preprocessor modes:
 
 #### stylus
 
-This setting will use the [Stylus language](http://stylus-lang.com/) preprocessor on the userstyle.
+This setting will use the [Stylus language](http://stylus-lang.com/) preprocessor on the usercss.
 
 * Please refer to their documentation for more details about Stylus' selectors, variables, interpolation, operators, etc.
 * Also be aware that not all functionality may be available, such as `@import`, `@require` and `@font-face`.
@@ -282,14 +282,14 @@ The default value for the variable
 
 ## xStyle compatibility
 
-The [xStyle extension](https://github.com/FirefoxBar/xStyle) also provides userstyle metadata which differs slightly from our specificiation.
+The [xStyle extension](https://github.com/FirefoxBar/xStyle) also provides usercss metadata which differs slightly from our specificiation.
 
 If writing a new style, make sure to set the `@preprocessor` appropriately. At the time of this writing, the Stylus language preprocessor is not supported by xStyle.
 
 Our implementation supports use of:
 
 * `@preprocessor` must be either undefined, or set to `uso` in the metadata.
-  * The userstyle placeholder (`/*[[my-variable]]*/`) must be used to reference `@advanced` variable names.
+  * The usercss placeholder (`/*[[my-variable]]*/`) must be used to reference `@advanced` variable names.
 * `@advanced` interchangable with our `@var` definition.
 * [`dropdown`](https://github.com/FirefoxBar/xStyle/wiki/Use-advanced-options-in-styles#dropdown) type - Supported but use of `<<<EOT` and `EOT;` is *required*.
 * [`image`](https://github.com/FirefoxBar/xStyle/wiki/Use-advanced-options-in-styles#image) types - supported
