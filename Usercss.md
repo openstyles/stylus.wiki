@@ -224,11 +224,11 @@ This is interchangable with `@advanced` (used by xStyle).
 
 Example:
 
-		/* @var type name label default */
-		@var select nav-color 'Navbar color' {
-			"Red": "red",
-			"Gray": "grey"
-		}
+    /* @var type name label default */
+    @var select nav-color 'Navbar color' {
+      "Red": "red",
+      "Gray": "grey"
+    }
 
 Within in the style, refer to the above variable as follows:
 
@@ -274,13 +274,31 @@ The default value for the variable
 #### Examples
 
 ```
+/* ==UserStyle==
+@name         test
+@description  usercss example
+@namespace    example.com
+@author       me
+@version      0.1.0
+@preprocessor stylus
 @var text     font-size   'Font size'    1.1em
 @var color    font-color  'Font color'   #123456
 @var checkbox font-enable 'Font enabled' 1
-@var select   font-name   'Font name'   ["Arial", "Consolas", "Times New Roman"]
-@var select   font-bkgd   'Font background' {
+@var select   font-name   'Font name'    ["Arial", "Consolas", "Times New Roman"]
+@var select   font-bkgd   'Font bkgd'    {
   "Near Black": "#111111",
   "Near White": "#eeeeee"
+}
+==/UserStyle== */
+@-moz-document domain("example.com") {
+  if font-enable {
+    body {
+      font-size: font-size;
+      font-family: font-name;
+      background: font-bkgd;
+      color: font-color;
+    }
+  }
 }
 ```
 
@@ -314,14 +332,14 @@ Example:
 @advanced text a_text "A Text" "SomeWords"
 @advanced color a_color "A Color" #ffffff;
 @advanced dropdown a_background "Your browser" {
-	fx "Firefox" <<<EOT
+  fx "Firefox" <<<EOT
 background-color: red; EOT;
-	cr "Chrome" <<<EOT
+  cr "Chrome" <<<EOT
 background-color: green; EOT;
 }
 @advanced image a_background "Page background" {
-	bg_1 "Background 1" "http://example.com/example.jpg"
-	bg_2 "Background 2" "http://example.com/photo.php?id=_A_IMAGE_ID_"
+  bg_1 "Background 1" "http://example.com/example.jpg"
+  bg_2 "Background 2" "http://example.com/photo.php?id=_A_IMAGE_ID_"
 }
 ==/UserStyle== */
 
