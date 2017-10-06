@@ -135,9 +135,11 @@ Example:
 
 The usercss author.
 
+If a URL is included, it will be shown as an external link on the install page.
+
 Example:
 
-    @author me <my-email@my-site.com>
+    @author me <my-email@my-site.com> (my-site.com)
 
 ### `@homepageURL`
 
@@ -275,9 +277,10 @@ The default value for the variable
 @var text     font-size   'Font size'    1.1em
 @var color    font-color  'Font color'   #123456
 @var checkbox font-enable 'Font enabled' 1
-@var select   font-name   'Font name'    {
-  "Option 1 Label": "value 1",
-  "Option 2 label": "value 2"
+@var select   font-name   'Font name'   ["Arial", "Consolas", "Times New Roman"]
+@var select   font-bkgd   'Font background' {
+  "Near Black": "#111111",
+  "Near White": "#eeeeee"
 }
 ```
 
