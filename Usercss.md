@@ -36,11 +36,9 @@
 * An "Install" button will be available in the top left corner. Click to install the usercss.
 * A *checked* checkbox with "Install update from ..." will be shown.
   * This indicates that when the extension checks for updates, it will use the URL provided to determine if an update is available.
-  * This checkbox will be unchecked if attempting to reinstall the same usercss from a different source; also, an "Update" button will replace the install button.
 * A "Live reload" checkbox will be shown if installing a usercss from a local source (`file:///...`).
   * If checked, after installation the style within the editor will update automatically when the local file is altered.
-  * The live reload ability is lost when the editor page is closed or the page is switched.
-  * ** **Warning** ** Any changes within the Stylus editor will be lost if the local file is altered as the live reload ignores any changes.
+  * The live reload ability is lost when the installation page is closed.
 
 ### Reinstallation
 
@@ -84,6 +82,10 @@ Make the desired changes and click:
 * "Save" to save your current selections.
 * "Use default" to reset the configuration to the default settings.
 * "Cancel" to igore the current selection changes.
+
+## Creating
+
+You can make Stylus default to create userstyle in usercss format, by setting "Write new style as usercss" option in the options page.
 
 ## Editing
 
@@ -139,7 +141,9 @@ If a URL is included, it will be shown as an external link on the install page.
 
 Example:
 
-    @author me <my-email@my-site.com> (my-site.com)
+    @author me <my-email@my-site.com> (http://my-site.com)
+    
+`<email>` and `(url)` are optional.
 
 ### `@homepageURL`
 
@@ -257,19 +261,20 @@ This name is used within the style as either a stylus language variable (`my-var
 
 #### `label`
 
-The label shown in the configuration popup.
+The label shown in the configuration popup. Must be enclosed with quote (`'` or `"`) if the string contains spaces.
 
 #### `default`
 
 The default value for the variable
 
-* `text` - Include a string value (with quotes)
+* `text` - Include a string value.
 * `color` - Use a hex (3, 4, 6 or 8-digit hex codes), rgb or rgba color.
 * `checkbox` - Set as `1` for checked or `0` for unchecked.
 * `select`
   * Use a JSON format for the values set in the select's options.
   * The object's key:value pairs will have the key shown as a `select` option label, and have the value set when selected.
   * If set as an array, the key and value will be set in the `select` option.
+  * Use backtick (`` ` ``) to enclose multi-line string.
 
 #### Examples
 
