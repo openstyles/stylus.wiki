@@ -278,7 +278,7 @@ The default value for the variable
 
 #### Examples
 
-```
+```css
 /* ==UserStyle==
 @name         test
 @description  usercss example
@@ -327,7 +327,7 @@ For more details, see the [xStyle options](https://github.com/FirefoxBar/xStyle/
 
 Example:
 
-```
+```css
 /* ==UserStyle==
 @name test
 @namespace tester
@@ -342,7 +342,7 @@ background-color: red; EOT;
   cr "Chrome" <<<EOT
 background-color: green; EOT;
 }
-@advanced image a_background "Page background" {
+@advanced image a_background_image "Page background" {
   bg_1 "Background 1" "http://example.com/example.jpg"
   bg_2 "Background 2" "http://example.com/photo.php?id=_A_IMAGE_ID_"
 }
@@ -355,7 +355,7 @@ background-color: green; EOT;
   div.message {
     color: /*[[a_color]]*/
     /*[[a_background]]*/
-    background-image: url(/*[[a_background]]*/);
+    background-image: url(/*[[a_background_image]]*/);
   }
 }
 ```
