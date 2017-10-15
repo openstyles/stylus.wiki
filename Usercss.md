@@ -7,6 +7,7 @@
   * [Reinstallation](#reinstallation)
 * [Managing](#managing)
 * [Configuring](#configuring)
+* [Creating](#creating)
 * [Editing](#editing)
 * [Usercss Metadata](#usercss-metadata)
   * [`@name`](#name)
@@ -85,7 +86,7 @@ Make the desired changes and click:
 
 ## Creating
 
-You can make Stylus default to create userstyle in usercss format, by setting "Write new style as usercss" option in the options page.
+To create a usercss format style, open to the options panel. Look under "Advanced" &gt; "Write new style as usercss" and enable the option. Now, within the manage styles page, "Write new style" button will create a usercss style with a basic template.
 
 ## Editing
 
