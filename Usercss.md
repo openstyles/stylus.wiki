@@ -8,6 +8,10 @@
 * [Managing](#managing)
 * [Configuring](#configuring)
 * [Creating](#creating)
+  * [Metadata](#metadata)
+  * [Choose a preprocessor](#choose-a-preprocessor)
+  * [Linting](#linting)
+  * [Applies to](#applies-to)
 * [Editing](#editing)
 * [Usercss Metadata](#usercss-metadata)
   * [`@name`](#name)
@@ -87,6 +91,37 @@ Make the desired changes and click:
 ## Creating
 
 To create a usercss format style, open to the options panel. Look under "Advanced" &gt; "Write new style as usercss" and enable the option. Now, within the manage styles page, "Write new style" button will create a usercss style with a basic template.
+
+### Metadata
+
+All usercss styles **require** the following metadata entries:
+
+* `@name`.
+* `@version`.
+* `@namespace`.
+* `@license` (not required, but essential if you want to share your work).
+
+See the full list of supported [usercss metadata](#usercss-metadata) below.
+
+### Choose a preprocessor
+
+The [`@preprocessor`](#preprocessor) setting will determine how variables will be defined in the usercss. It is important to pick the preprocessor and follow the convention:
+
+* `@preprocessor:default` or `@preprocessor` omitted *and* `@var` or `@advance` metadata included - Use [CSS variables](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_variables) within the usercss.
+* `@preprocessor:stylus` - Add variables following the [stylus language variable conventions](http://stylus-lang.com/docs/variables.html).
+
+Note: Pure SASS and LESS syntax are not currently supported.
+
+### Linting
+
+If enabled, the CSS linter will automatically switch to use stylelint. This is because stylelint supports a ["sugarss" syntax](https://github.com/postcss/sugarss), which closely approximates the Stylus language. However, stylelint does not correctly report all issues in the Stylus language format because of minor differences within the syntax.
+
+### Applies to
+
+* Add additional entries by typing any [supported `@-moz-document` matching function](https://developer.mozilla.org/en-US/docs/Web/CSS/@document#Syntax) or clicking an "Add" button within the "Applies to" section.
+* Remove entries by deleting the `@-moz-document` matching function or clicking on the "Remove" button within the "Applies to" section.
+
+*Note*: The documentation for `@document` reports that it is [currently only supported in Firefox](https://developer.mozilla.org/en-US/docs/Web/CSS/@document#Browser_compatibility) and must include a `-moz` prefix. This is why we always refer to it as `@-moz-document` within this document.
 
 ## Editing
 
