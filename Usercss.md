@@ -41,8 +41,10 @@
 * An "Install" button will be available in the top left corner. Click to install the usercss.
 * A *checked* checkbox with "Install update from ..." will be shown.
   * This indicates that when the extension checks for updates, it will use the URL provided to determine if an update is available.
-* A "Live reload" checkbox will be shown if installing a usercss from a local source (`file:///...`).
-  * If checked, after installation the style within the editor will update automatically when the local file is altered.
+* A "Live reload" checkbox is shown if installing a usercss from a local source (`file:///...`).
+  * If checked, after installation, the style within the browser editor will update automatically when the local file is altered.
+  * An confirmation will be shown if the local file has been altered and the browser editor style is unsaved.
+  * While editing a usercss locally, any issues within the usercss will be shown on the installation page; you may have to switch tabs to see these messages if the browser editor style isn't updating as expected.
   * The live reload ability is lost when the installation page is closed.
 
 ### Reinstallation
@@ -79,7 +81,7 @@ The contents of the configure dialog depend on the usercss `@var` type settings:
 
 * text - A plain input is provided.
 * color - A color type input is shown along with a slider to set the opacity.
-* checkbox - A checkbox will be provided.
+* checkbox - A checkbox will be provided; it is styled as a sliding switch.
 * select - A select with preset options will be provided.
 
 Make the desired changes and click:
@@ -90,7 +92,11 @@ Make the desired changes and click:
 
 ## Creating
 
-To create a usercss format style, open to the options panel. Look under "Advanced" &gt; "Write new style as usercss" and enable the option. Now, within the manage styles page, "Write new style" button will create a usercss style with a basic template.
+To create a usercss format style:
+
+* Open to the options panel.
+* Look under "Advanced" &gt; "Write new style as usercss" and enable the option.
+* Now, within the manage styles page, clicking on the "Write new style" button will create a usercss style with a basic template.
 
 ### Metadata
 
@@ -107,19 +113,24 @@ See the full list of supported [usercss metadata](#usercss-metadata) below.
 
 The [`@preprocessor`](#preprocessor) setting will determine how variables will be defined in the usercss. It is important to pick the preprocessor and follow the convention:
 
-* `@preprocessor:default` or `@preprocessor` omitted *and* `@var` or `@advance` metadata included - Use [CSS variables](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_variables) within the usercss.
-* `@preprocessor:stylus` - Add variables following the [stylus language variable conventions](http://stylus-lang.com/docs/variables.html).
+* `@preprocessor default`, or an omitted `@preprocessor` entry *and* `@var` or `@advance` metadata definitions included - Use [CSS variables](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_variables) within the usercss.
+* `@preprocessor stylus` - Add variables following the [stylus language variable conventions](http://stylus-lang.com/docs/variables.html).
+* `@preprocessor uso` - Add variables following the [userstyles.org placeholder convention](https://userstyles.org/help/coding#help-style-settings-placeholders). In this case, the linter may need to be manually switched to "stylelint" to ignore some css issues.
 
 Note: Pure SASS and LESS syntax are not currently supported.
 
 ### Linting
 
-If enabled, the CSS linter will automatically switch to use stylelint. This is because stylelint supports a ["sugarss" syntax](https://github.com/postcss/sugarss), which closely approximates the Stylus language. However, stylelint does not correctly report all issues in the Stylus language format because of minor differences within the syntax.
+If enabled, the CSS linter will automatically switch to use stylelint. This is because stylelint supports a ["sugarss" syntax](https://github.com/postcss/sugarss), which closely approximates the Stylus language. However, stylelint does not correctly report all issues in the Stylus language format because of minor differences between the syntax.
 
 ### Applies to
 
-* Add additional entries by typing any [supported `@-moz-document` matching function](https://developer.mozilla.org/en-US/docs/Web/CSS/@document#Syntax) or clicking an "Add" button within the "Applies to" section.
-* Remove entries by deleting the `@-moz-document` matching function or clicking on the "Remove" button within the "Applies to" section.
+* Add additional entries by:
+  * Typing any [supported `@-moz-document` matching function](https://developer.mozilla.org/en-US/docs/Web/CSS/@document#Syntax) within the editor.
+  * Or, clicking an "Add" button within the "Applies to" section.
+* Remove entries by:
+  * Deleting the `@-moz-document` matching function within the editor.
+  * Or, clicking on the "Remove" button within the "Applies to" section. The last entry will not be removed.
 
 *Note*: The documentation for `@document` reports that it is [currently only supported in Firefox](https://developer.mozilla.org/en-US/docs/Web/CSS/@document#Browser_compatibility) and must include a `-moz` prefix. This is why we always refer to it as `@-moz-document` within this document.
 
@@ -167,13 +178,15 @@ A short significant description.
 
 Example:
 
-    @description A usercss to make people happy
+    @description A usercss style to make people happy
 
 ### `@author`
 
 The usercss author.
 
-If a URL is included, it will be shown as an external link on the install page.
+If a URL is included (wrapped in parentheses), it will be shown as an external link on the install page.
+
+If an email is included (wrapped in angle brackets), it will be shown as a "mailto" link on the install page.
 
 Example:
 
@@ -254,7 +267,7 @@ This (userstyle.org) mode is used if:
 * `@preprocessor` is set to `uso`, or
 * `@preprocessor` is missing, and there are variables defined by `@var` or `@advanced`.
 
-This mode replaces userstyle.org placeholders (`/*[[variable-name]]*/`) with its value recursively.
+This mode replaces [userstyle.org placeholders](https://userstyles.org/help/coding#help-style-settings-placeholders) (`/*[[variable-name]]*/`) with its value recursively.
 
 ### `@var`
 
