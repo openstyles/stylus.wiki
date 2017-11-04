@@ -321,8 +321,50 @@ The default value for the variable
 * `checkbox` - Set as `1` for checked or `0` for unchecked.
 * `select`
   * Use a JSON format for the values set in the select's options.
-  * The object's key:value pairs will have the key shown as a `select` option label, and have the value set when selected.
-  * If set as an array, the key and value will be set in the `select` option.
+  * Each key:value pair represents an option.
+  * The key is composed with `OPTION_NAME:OPTION_LABEL`. Option name must be unique from each other:
+    ```
+    @var select font-bkgd 'Font bkgd' {
+      "near_black:Near Black": "#111111",
+      "near_white:Near White": "#eeeeee"
+    }
+    ```
+  * If the option name, label, and value are the same, it can be shortened to an array. For example:
+    ```stylus
+    /* ...
+    @preprocessor stylus
+    @var select font-name 'Font name' ["Arial", "Consolas", "Times New Roman"]
+    ... */
+    @-moz-document domain("example.com") {
+      body {
+        font-family: font-name;
+      }
+    }
+    ```
+  * If the value equals the name, it can be shortened to an array. For example:
+    ```stylus
+    /* ...
+    @preprocessor stylus
+    @var select theme 'Theme' ["dark:Dark theme", "light:Light theme"]
+    ... */
+    @-moz-document domain("example.com") {
+      body {
+        if theme == 'dark' {
+          ...
+        } else if theme == 'light' {
+          ...
+        }
+      }
+    }
+    ```
+  * Option name can be omitted:
+    ```
+    @var select font-bkgd 'Font bkgd' {
+      "Near Black": "#111111",
+      "Near White": "#eeeeee"
+    }
+    ```
+    In this case, the key (option label) is used as the option name, and the setting will be lost if the the key is modified during updates.
   * Use backtick (`` ` ``) to enclose multi-line string.
 
 #### Examples
