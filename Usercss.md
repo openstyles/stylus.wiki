@@ -58,9 +58,19 @@
 
 Add a badge to let users know your style can be installed directly
 
-* ![](https://img.shields.io/badge/Install%20directly%20with-Stylus-00adad.svg) https://img.shields.io/badge/Install%20directly%20with-Stylus-00adad.svg
-* ![](https://img.shields.io/badge/Install%20directly%20with-Stylus-285959.svg) https://img.shields.io/badge/Install%20directly%20with-Stylus-285959.svg
-* ![](https://img.shields.io/badge/Install%20directly%20with-Stylus-238b8b.svg) https://img.shields.io/badge/Install%20directly%20with-Stylus-238b8b.svg
+* ![](https://img.shields.io/badge/Install%20directly%20with-Stylus-00adad.svg) 
+
+  `[![Install directly with Stylus](https://img.shields.io/badge/Install%20directly%20with-Stylus-00adad.svg)]([.USER.CSS])`
+
+* ![](https://img.shields.io/badge/Install%20directly%20with-Stylus-285959.svg)
+
+  `[![Install directly with Stylus](https://img.shields.io/badge/Install%20directly%20with-Stylus-285959.svg)]([.USER.CSS])`
+
+* ![](https://img.shields.io/badge/Install%20directly%20with-Stylus-238b8b.svg)
+
+  `[![Install directly with Stylus](https://img.shields.io/badge/Install%20directly%20with-Stylus-238b8b.svg)]([.USER.CSS])`
+
+Replace `[.USER.CSS]` with a direct link to your style in `user.css` format. Don't forget that the file must end in `.user.css` otherwise Stylish won't recognize it as such.
 
 ## Managing
 
