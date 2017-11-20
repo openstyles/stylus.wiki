@@ -5,6 +5,7 @@
 * [Installation](#installation)
   * [Initial installation](#initial-installation)
   * [Reinstallation](#reinstallation)
+  * [Badges](#badges)
 * [Managing](#managing)
 * [Configuring](#configuring)
 * [Creating](#creating)
@@ -52,6 +53,14 @@
 * Opening a usercss a second time will reveal a "Reinstall" button. Click to reinstall the usercss.
 * A *disabled* checked checkbox with "Install update from ..." will be shown. This indicates that the installed style is from the same source.
 * A warning will be displayed if the usercss is an older version of the one that is currently installed.
+
+### Badges
+
+Add a badge to let users know your style can be installed directly
+
+* ![](https://img.shields.io/badge/Install%20directly%20with-Stylus-00adad.svg) https://img.shields.io/badge/Install%20directly%20with-Stylus-00adad.svg
+* ![](https://img.shields.io/badge/Install%20directly%20with-Stylus-285959.svg) https://img.shields.io/badge/Install%20directly%20with-Stylus-285959.svg
+* ![](https://img.shields.io/badge/Install%20directly%20with-Stylus-238b8b.svg) https://img.shields.io/badge/Install%20directly%20with-Stylus-238b8b.svg
 
 ## Managing
 
