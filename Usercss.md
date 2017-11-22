@@ -5,7 +5,6 @@
 * [Installation](#installation)
   * [Initial installation](#initial-installation)
   * [Reinstallation](#reinstallation)
-  * [Badges](#badges)
 * [Managing](#managing)
 * [Configuring](#configuring)
 * [Creating](#creating)
@@ -13,6 +12,7 @@
   * [Choose a preprocessor](#choose-a-preprocessor)
   * [Linting](#linting)
   * [Applies to](#applies-to)
+  * [Badges](#badges)
 * [Editing](#editing)
 * [Usercss Metadata](#usercss-metadata)
   * [`@name`](#name)
@@ -53,24 +53,6 @@
 * Opening a usercss a second time will reveal a "Reinstall" button. Click to reinstall the usercss.
 * A *disabled* checked checkbox with "Install update from ..." will be shown. This indicates that the installed style is from the same source.
 * A warning will be displayed if the usercss is an older version of the one that is currently installed.
-
-### Badges
-
-Add a badge to let users know your style can be installed directly
-
-* ![](https://img.shields.io/badge/Install%20directly%20with-Stylus-00adad.svg) 
-
-  `[![Install directly with Stylus](https://img.shields.io/badge/Install%20directly%20with-Stylus-00adad.svg)]([.USER.CSS])`
-
-* ![](https://img.shields.io/badge/Install%20directly%20with-Stylus-285959.svg)
-
-  `[![Install directly with Stylus](https://img.shields.io/badge/Install%20directly%20with-Stylus-285959.svg)]([.USER.CSS])`
-
-* ![](https://img.shields.io/badge/Install%20directly%20with-Stylus-238b8b.svg)
-
-  `[![Install directly with Stylus](https://img.shields.io/badge/Install%20directly%20with-Stylus-238b8b.svg)]([.USER.CSS])`
-
-Replace `[.USER.CSS]` with a direct link to your style in `user.css` format. Don't forget that the file must end in `.user.css` otherwise Stylish won't recognize it as such.
 
 ## Managing
 
@@ -152,6 +134,26 @@ If enabled, the CSS linter will automatically switch to use stylelint. This is b
   * Or, clicking on the "Remove" button within the "Applies to" section. The last entry will not be removed.
 
 *Note*: The documentation for `@document` reports that it is [currently only supported in Firefox](https://developer.mozilla.org/en-US/docs/Web/CSS/@document#Browser_compatibility) and must include a `-moz` prefix. This is why we always refer to it as `@-moz-document` within this document.
+
+### Badges
+
+Add a badge to let users know your style can be installed directly
+
+* ![](https://img.shields.io/badge/Install%20directly%20with-Stylus-00adad.svg) 
+
+  `[![Install directly with Stylus](https://img.shields.io/badge/Install%20directly%20with-Stylus-00adad.svg)](MY.USER.CSS)`
+
+* ![](https://img.shields.io/badge/Install%20directly%20with-Stylus-285959.svg)
+
+  `[![Install directly with Stylus](https://img.shields.io/badge/Install%20directly%20with-Stylus-285959.svg)](MY.USER.CSS)`
+
+* ![](https://img.shields.io/badge/Install%20directly%20with-Stylus-238b8b.svg)
+
+  `[![Install directly with Stylus](https://img.shields.io/badge/Install%20directly%20with-Stylus-238b8b.svg)](MY.USER.CSS)`
+
+Replace `MY.USER.CSS` with a direct link to your style in `user.css` format (e.g. GitHub's raw url - `https://raw.githubusercontent.com/{user}/{repo}/master/my-style.user.css`).
+
+Don't forget that the file must end in `.user.css` otherwise Stylish won't recognize it as such.
 
 ## Editing
 
