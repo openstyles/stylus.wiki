@@ -38,7 +38,8 @@ A circle cursor within the color palette, and a larger color circle next to the 
 
 ### Switch Formats
 
-The colorpicker popup supports three formats: hex, rgb and hsl.
+The colorpicker popup supports three formats: HEX, RGB and HSL.
+All three may have the alpha channel (transparency).
 
 To switch between formats, use the following keys while the popup is open and focused:
 
@@ -63,9 +64,9 @@ While in **hex mode**, the controls are similar to chrome-devtools:
 
 ### RGB/HSL
 
-The rgb/hsl modes are also similar to chrome-devtools:
+The RGB/HSL modes are also similar to chrome-devtools:
 
-* <kbd>Ctrl</kbd>-<kbd>Up</kbd> or <kbd>Ctrl</kbd>-<kbd>Down</kbd> steps by 100 (alpha: by 1)
+* <kbd>Ctrl</kbd>-<kbd>Up</kbd> or <kbd>Ctrl</kbd>-<kbd>Down</kbd> steps by 100 in RGB and H, 50 in S and L, 1 in alpha
 * <kbd>Shift</kbd>-<kbd>Up</kbd> or <kbd>Shift</kbd>-<kbd>Down</kbd> steps by 10 (alpha: by .1)
 * <kbd>Up</kbd> or <kbd>Down</kbd> arrows steps by 1 (alpha: by .01)
 
