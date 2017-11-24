@@ -12,6 +12,7 @@
   * [Choose a preprocessor](#choose-a-preprocessor)
   * [Linting](#linting)
   * [Applies to](#applies-to)
+  * [Linking](#linking)
   * [Badges](#badges)
 * [Editing](#editing)
 * [Usercss Metadata](#usercss-metadata)
@@ -134,6 +135,18 @@ If enabled, the CSS linter will automatically switch to use stylelint. This is b
   * Or, clicking on the "Remove" button within the "Applies to" section. The last entry will not be removed.
 
 *Note*: The documentation for `@document` reports that it is [currently only supported in Firefox](https://developer.mozilla.org/en-US/docs/Web/CSS/@document#Browser_compatibility) and must include a `-moz` prefix. This is why we always refer to it as `@-moz-document` within this document.
+
+### Linking
+
+When linking to the user.css file, you'll need to link to the "raw" version of the style.
+
+* [GitHub Repo](https://github.com/): `https://raw.githubusercontent.com/{USER}/{REPO}/master/{NAME}.user.css`.
+* [GitHub Gist](https://gist.github.com/): `https://gist.github.com/{USER}/{SHA}/raw/{REVISION-SHA}/{NAME}.user.css` - Remove the `{REVISION-SHA}` to get the latest version.
+* [RawGit](http://rawgit.com/): `https://rawgit.com/{USER}/{REPO}/master/{NAME}.user.css`.
+* [GitCDN](https://gitcdn.xyz/): `https://gitcdn.xyz/repo/{USER}/{REPO}/master/{NAME}.user.css`.
+* [Bitbucket](https://bitbucket.org/): `https://bitbucket.org/{USER}/{REPO}/raw/HEAD/{NAME}.user.js`
+* [GitLab](https://gitlab.com/): `https://gitlab.com/{USER}/{REPO}/raw/master/{NAME}.user.js`
+* [GitLab Snippets](https://gitlab.com/dashboard/snippets): `https://gitlab.com/{USER}/{REPO}/snippets/{ID}/raw?type=.user.css` - The `?type=.user.css` search parameter *must* be manually added to the link to ensure that the usercss file is detected by Stylus.
 
 ### Badges
 
