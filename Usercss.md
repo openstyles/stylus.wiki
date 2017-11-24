@@ -143,6 +143,7 @@ When linking to the user.css file, you'll need to link to the "raw" version of t
 * [GitHub Repo](https://github.com/): `https://raw.githubusercontent.com/{USER}/{REPO}/master/{NAME}.user.css`.
 * [GitHub Gist](https://gist.github.com/): `https://gist.github.com/{USER}/{SHA}/raw/{REVISION-SHA}/{NAME}.user.css` - Remove the `{REVISION-SHA}` to get the latest version.
 * [RawGit](http://rawgit.com/): `https://rawgit.com/{USER}/{REPO}/master/{NAME}.user.css`.
+* [Raw.GitHack](https://raw.githack.com/): `https://raw.githack.com/{USER}/{REPO}/master/{NAME}.user.css`.
 * [GitCDN](https://gitcdn.xyz/): `https://gitcdn.xyz/repo/{USER}/{REPO}/master/{NAME}.user.css`.
 * [Bitbucket](https://bitbucket.org/): `https://bitbucket.org/{USER}/{REPO}/raw/HEAD/{NAME}.user.js`
 * [GitLab](https://gitlab.com/): `https://gitlab.com/{USER}/{REPO}/raw/master/{NAME}.user.js`
