@@ -1,6 +1,4 @@
-# Styling Firefox UI
-
-**Stylus *cannot* style any Firefox elements**
+# Stylus *cannot* style Firefox UI
 
 Mozilla has opted to *not* create an API allowing Web-Extensions to fully control the browser look previously possible via CSS. This means targeting any form of `@-moz-document url("chrome://browser/content/browser.xul")` will *not* work with Stylus. Same for the built-in pages like `about:addons`.
 
