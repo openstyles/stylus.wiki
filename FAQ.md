@@ -7,6 +7,7 @@
 * [What is new in this version?](#what-is-new-in-this-version)
 * [How can I contribute to this extension?](#how-can-i-contribute-to-this-extension)
 * [How can I export my user styles from Stylish for Firefox add-on?](#how-can-i-export-my-user-styles-from-stylish-for-firefox-add-on)
+* [Why doesn't my favorite style work in Firefox 57+?]()
 
 ## What is the "Stylus" extension and how does it work?
 
@@ -45,3 +46,8 @@ Stylish for Firefox add-on does not support exporting to the JSON format at the 
 * Wait for a few while until all your styles are converted
 
 On successful conversion, you will get a JSON file on your desktop. This file can be exported to the Stylus add-on. Note that Stylish add-on needs to be enabled in order for the extension to be able to read Styles.
+
+## Why doesn't my favorite style work in Firefox 57+?
+
+* The short answer is that Firefox 57+ uses WebExtensions; and because of this change, WebExtensions can not style Firefox's user interface (UI) or any built-in pages.
+* Learn more from reading the [[Styling Firefox UI]] wiki page.
