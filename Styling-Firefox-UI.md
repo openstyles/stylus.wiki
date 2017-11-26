@@ -1,6 +1,6 @@
 ## Stylus *cannot* style Firefox UI
 
-Mozilla has opted to *not* create an API allowing Web-Extensions to fully control the browser look previously possible via CSS. This means targeting any form of `@-moz-document url("chrome://browser/content/browser.xul")` will *not* work with Stylus. Same for the built-in pages like `about:addons`.
+Mozilla has opted to *not* create an API allowing Web-Extensions to control the browser appearance via CSS, which was previously possible. This means targeting any form of `@-moz-document url("chrome://browser/content/browser.xul")` will *not* work with Stylus. Same for the built-in pages like `about:addons`.
 
 You can find details and discussions about removal/inclusion of the Themeing API in the following links:
 - [Theming API](https://bugzilla.mozilla.org/show_bug.cgi?id=1330328), [more](https://bugzilla.mozilla.org/show_bug.cgi?id=1306671), more links to come...
