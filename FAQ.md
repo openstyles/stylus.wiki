@@ -25,7 +25,7 @@ Stylus is a userstyles editor and manager based on the source code of Stylish ve
  
 ## What is new in this version?
 
-Please check the [log section on add0n.com](https://add0n.com/stylus.html#log-container) to find out about the recent changes. For a more comprehensive list of changes, take a look at [GitHub's commit section](https://github.com/openstyles/stylus/commits/master).
+Please check the [changelog section on add0n.com](https://add0n.com/stylus.html#log-container) to find out about the recent changes. For a more comprehensive list of changes, take a look at [GitHub's commit section](https://github.com/openstyles/stylus/commits/master).
 If you have feedback about the recent updates, please share it in the discussion on [add0n.com](https://add0n.com/stylus.html#reviews) or chat with us in [Discord](https://discordapp.com/widget?id=379521691774353408).
 
 ## How can I contribute to this extension?
