@@ -32,13 +32,13 @@ If you have feedback about the recent updates, please share it in the discussion
 
 ## How can I contribute to this extension?
 
-[PR's are welcome](https://github.com/openstyles/stylus/pulls) and you should also report any bugs you come across by [opening an issue](https://github.com/openstyles/stylus/issues). Participation in any form is encouraged, so feel free to browse through the issues and share your thoughts. If you're interested in lending your assistance to expedite any future progress, pay special attention to any issues labeled as "help wanted". To contribute to translations for the Stylus UI, visit transifex at [https://www.transifex.com/github-7/Stylus/](https://www.transifex.com/github-7/Stylus/).
+Participation in any form (translations, bugs, enhancements, feature- & pull requests) is encouraged, please check out the [Contributors section](https://github.com/openstyles/stylus/wiki#contributors) for more information.
 
-Otherwise, if you prefer a more informal method of getting in touch or starting a conversation, please leave a comment in the [discussion section](https://add0n.com/stylus.html#reviews). We will monitor any discussions there and join in, and it may be a more appropriate venue for opinions and less urgent suggestions.
+If you prefer a more informal method of getting in touch or starting a conversation, please [join us on Discord](https://discordapp.com/widget?id=379521691774353408) or leave a comment in the [discussion section](https://add0n.com/stylus.html#reviews). We will monitor any discussions there and join in, and it may be a more appropriate venue for opinions and less urgent suggestions.
 
 ## How can I export my user styles from Stylish for Firefox to Stylus?
 
-[todo: Export from Stylish 3.0.1]
+[todo: Export from Stylish 3.0.1+]
 
 Before version 3.0.1, Stylish add-on for Firefox does not support exporting. There are two workarounds:
 
