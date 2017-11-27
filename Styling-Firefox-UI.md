@@ -1,18 +1,18 @@
-## Stylus *cannot* style Firefox UI
+## Stylus *cannot* style Firefox' user interface (UI)
 
-Mozilla has opted to *not* create an API allowing Web-Extensions to control the browser appearance via CSS, which was previously possible. This means targeting any form of `@-moz-document url("chrome://browser/content/browser.xul")` will *not* work with Stylus. Same for the built-in pages like `about:addons`.
+Mozilla has opted to *not* create an API allowing WebExtensions to control the browser appearance via CSS, which was previously possible. This means targeting any form of `@-moz-document url("chrome://browser/content/browser.xul")` will *not* work with Stylus. The same goes for the built-in pages like `about:addons`.
 
-You can find details and discussions about removal/inclusion of the Themeing API in the following links:
-- [Theming API](https://bugzilla.mozilla.org/show_bug.cgi?id=1330328), [more](https://bugzilla.mozilla.org/show_bug.cgi?id=1306671), more links to come...
+You can find details and discussions about removal / inclusion of the Theming API in the following links:
+- [Bugzilla Bug 1330328](https://bugzilla.mozilla.org/show_bug.cgi?id=1330328), [Bugzilla Bug 1306671](https://bugzilla.mozilla.org/show_bug.cgi?id=1306671), more links to come...
 
 ## Current Workarounds
 
-If you absolutely can't deal with not being able to modify how Firefox UI looks, then there are a couple of different options.
+If you absolutely can't deal with not being able to modify how the Firefox UI looks, then there are a couple of different options.
 
 1. `userChrome.css`.
-    - This is a file found in your firefox profile that *can* change the style of the Firefox UI. This is currently the only thing that can change how Firefox looks. To use it, make the file (if it doesn't exist) and then start targeting elements of the Firefox UI. More information on how to do so can be found both [here](https://www.userchrome.org/), and [here](http://kb.mozillazine.org/index.php?title=UserChrome.css&printable=yes).
+    - This is a file in your Firefox profile that can change the style of the Firefox UI. This is currently the only thing that can change how Firefox looks. More information on how to do so can be found both on [userchrome.org](https://www.userchrome.org/) and [mozillaZine](http://kb.mozillazine.org/index.php?title=UserChrome.css&printable=yes).
 
 2. [reStyle](https://addons.mozilla.org/en-US/firefox/addon/restyle/), [(source)](https://gitlab.com/4151/WebExt/ReStyle). 
-    - This extensions connects to a server (that you also have to install) that then automatically writes the `userChrome.css`. The only thing you have to do with this extension is save the css, then restart Firefox to see the changes.
+    - This extensions connects to a server (that you also have to install) which then automatically writes the `userChrome.css`. The only thing you have to do with this extension is save the CSS, then restart Firefox to see the changes.
 
-A *LOT* of excellent information regarding userChrome.css and how you can use it is available [here](https://github.com/Aris-t2/CustomCSSforFx).
+A *lot* of excellent information regarding userChrome.css, how you can use it and ready-to-use scripts are available in the [CustomCSSforFx Project](https://github.com/Aris-t2/CustomCSSforFx/issues/2#show_issue).
