@@ -6,8 +6,8 @@
 * [What are the main differences and improvements over the original Stylish add-on?](#what-are-the-main-differences-and-improvements-over-the-original-stylish-add-on)
 * [What is new in this version?](#what-is-new-in-this-version)
 * [How can I contribute to this extension?](#how-can-i-contribute-to-this-extension)
-* [How can I export my user styles from Stylish for Firefox add-on?](#how-can-i-export-my-user-styles-from-stylish-for-firefox-add-on)
-* [Why doesn't my favorite style work in Firefox 57+?]()
+* [How can I export my user styles from Stylish for Firefox to Stylus?](#how-can-i-export-my-user-styles-from-stylish-for-firefox-to-stylus)
+* [Why doesn't my favorite style work in Firefox 57+?](#why-doesnt-my-favorite-style-work-in-firefox-57)
 
 ## What is the "Stylus" extension and how does it work?
 
@@ -27,25 +27,41 @@ Stylus is a userstyles editor and manager based on the source code of Stylish ve
  
 ## What is new in this version?
 
-Please check the log section in this page to find-out the recent changes. For more comprehensive list of changes, take a look at the GitHub's commit section.
-If you have a feedback about the recent updates please share it in the discussion on [add0n.com](https://add0n.com/stylus.html#reviews) or chat with us in [Discord](https://discordapp.com/widget?id=379521691774353408).
+Please check the [log section on add0n.com](https://add0n.com/stylus.html#log-container) to find out about the recent changes. For a more comprehensive list of changes, take a look at [GitHub's commit section](https://github.com/openstyles/stylus/commits/master).
+If you have feedback about the recent updates, please share it in the discussion on [add0n.com](https://add0n.com/stylus.html#reviews) or chat with us in [Discord](https://discordapp.com/widget?id=379521691774353408).
 
 ## How can I contribute to this extension?
 
-PR's are welcome on Github https://github.com/openstyles/stylus/issues, and you should also report any bugs you come across by opening an issue there. Participation in any form is encouraged, so feel free to browse through the issues and share your thoughts. If you're interested in lending your assistance to expedite any future progress, pay special attention to any issues labeled as "help wanted". To contribute to translations for the Stylus UI, visit transifex at https://www.transifex.com/github-7/Stylus/.
+[PR's are welcome](https://github.com/openstyles/stylus/pulls) and you should also report any bugs you come across by [opening an issue](https://github.com/openstyles/stylus/issues). Participation in any form is encouraged, so feel free to browse through the issues and share your thoughts. If you're interested in lending your assistance to expedite any future progress, pay special attention to any issues labeled as "help wanted". To contribute to translations for the Stylus UI, visit transifex at [https://www.transifex.com/github-7/Stylus/](https://www.transifex.com/github-7/Stylus/).
 
-Otherwise, if you prefer a more informal method of getting in touch or starting a conversation, please [leave a comment](https://add0n.com/stylus.html#reviews) in the discussion section. We will monitor any discussions there and join in, and it may be a more appropriate venue for opinions and less urgent suggestions.
+Otherwise, if you prefer a more informal method of getting in touch or starting a conversation, please leave a comment in the [discussion section](https://add0n.com/stylus.html#reviews). We will monitor any discussions there and join in, and it may be a more appropriate venue for opinions and less urgent suggestions.
 
-## How can I export my user styles from Stylish for Firefox add-on?
+## How can I export my user styles from Stylish for Firefox to Stylus?
 
-Stylish for Firefox add-on does not support exporting to the JSON format at the moment. For now, use the following experimental extension to generate Stylus compatible JSON file.
+[todo: Export from Stylish 3.0.1]
 
-* Open about:debugging in a browser tab
-* Download [this XPI](https://github.com/schomery/firefox-stylish-export/blob/master/stylish-export.xpi?raw=true).
-* Point “Load as Temporary Add-on” to the downloaded XPI file
-* Wait for a few while until all your styles are converted
+Before version 3.0.1, Stylish add-on for Firefox does not support exporting. There are two workarounds:
 
-On successful conversion, you will get a JSON file on your desktop. This file can be exported to the Stylus add-on. Note that Stylish add-on needs to be enabled in order for the extension to be able to read Styles.
+1. Only for Firefox version 38.0a1 to 56.0
+    
+    You can use the following experimental extension to generate a Stylus compatible JSON file:
+    
+      * Download [this .xpi](https://github.com/schomery/firefox-stylish-export/blob/master/stylish-export.xpi?raw=true).
+      * Open `about:debugging` in a browser tab (just enter it in the address bar).
+      * In that tab, point "Load as temporary add-on" to the downloaded .xpi file.
+      * Wait for a while until all your styles are converted.
+    
+    On successful conversion you will get a JSON file on your desktop. This file can be imported to the Stylus add-on. Note that Stylish add-on needs to be enabled in order for the .xpi to be able to convert Styles.
+    
+2. All Firefox versions (including 57+)
+
+    If you've ever used Stylish before version 2.1.1, then your styles still remain in a file `stylish.sqlite` in your [Firefox user profile](https://support.mozilla.org/en-US/kb/profiles-where-firefox-stores-user-data#w_how-do-i-find-my-profile), no matter if you deleted or updated Stylish.
+    
+    Use the [User Style Extractor](https://www.jeffersonscher.com/res/stylishextract.html) to convert the `stylish.sqlite` to JSON format. For this, drag and drop the `stylish.sqlite` into the grey field and click `All styles`.
+
+    The file you get can then be imported to Stylus (in styles manager). Don't forget to search for style updates afterwards.
+
+    Note that styles concerning the Firefox user interface will not work anymore in Firefox 57+ (see [below](#why-doesnt-my-favorite-style-work-in-firefox-57) for help).
 
 ## Why doesn't my favorite style work in Firefox 57+?
 
