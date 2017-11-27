@@ -337,6 +337,8 @@ The `@var` includes the following properties in this order:
 
     @var <type> <name> <label> <default>
 
+All properties are required, but for the `select` type some can be combined if they're the same.
+
 #### `type`
 
 Choose one of these types to be used within the configuration menu
@@ -358,7 +360,7 @@ The label shown in the configuration popup. Must be enclosed with quote (`'` or 
 
 #### `default`
 
-The default value for the variable
+The default value for the variable. Having a default value isn't optional.
 
 * `text` - Include a string value.
 * `color` - Use a hex (3, 4, 6 or 8-digit hex codes), rgb or rgba color.
