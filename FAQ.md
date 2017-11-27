@@ -38,7 +38,7 @@ If you prefer a more informal method of getting in touch or starting a conversat
 
 [todo: Export from Stylish 3.0.1+]
 
-Before version 3.0.1, Stylish add-on for Firefox does not support exporting. There are two workarounds:
+Before version 3.0.1, Stylish add-on for Firefox does not support exporting. If you've already updated, your styles are *not* lost. There are two workarounds:
 
 1. Only for Firefox version 38.0a1 to 56.0
     
@@ -49,7 +49,7 @@ Before version 3.0.1, Stylish add-on for Firefox does not support exporting. The
       * In that tab, point "Load as temporary add-on" to the downloaded .xpi file.
       * Wait for a while until all your styles are converted.
     
-    On successful conversion you will get a JSON file on your desktop. This file can be imported to the Stylus add-on. Note that Stylish add-on needs to be enabled in order for the .xpi to be able to convert Styles.
+    On successful conversion you will get a JSON file on your desktop. This file can be imported to the Stylus add-on (in the styles manager). Note that Stylish add-on needs to be enabled in order for the .xpi to be able to convert Styles.
     
 2. All Firefox versions (including 57+)
 
@@ -59,7 +59,7 @@ Before version 3.0.1, Stylish add-on for Firefox does not support exporting. The
 
     The file you get can then be imported to Stylus (in styles manager). Don't forget to search for style updates afterwards.
 
-    Note that styles concerning the Firefox user interface will not work anymore in Firefox 57+ (see [below](#why-doesnt-my-favorite-style-work-in-firefox-57) for help).
+    Note that styles concerning the Firefox user interface will not work anymore in Firefox 57+ (see below for help).
 
 ## Why doesn't my favorite style work in Firefox 57+?
 
