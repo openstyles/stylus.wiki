@@ -36,7 +36,7 @@ If you prefer a more informal method of getting in touch or starting a conversat
 
 ## How can I export my user styles from Stylish for Firefox to Stylus?
 
-[todo: Export from Stylish 3.0.1+]
+For exporting styles from Stylish 3.0.1 or higher, just use the built-in backup function. The backup file you get has no extension, so when using Stylus' import function (in the styles manager), make sure to select "All files (*.*)" instead of "*.json" in the dropdown-menu. Otherwise the desired file won't appear for choice.
 
 Before version 3.0.1, Stylish add-on for Firefox does not support exporting. If you've already updated, your styles are *not* lost. There are two workarounds:
 
