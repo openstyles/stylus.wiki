@@ -1,5 +1,3 @@
-<sup>Copied from [FAQ](https://add0n.com/stylus.html#faq)</sup>
-
 ## Contents
 
 * [What is the "Stylus" extension and how does it work?](#what-is-the-stylus-extension-and-how-does-it-work)
