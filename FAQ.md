@@ -49,7 +49,7 @@ Before version 3.0.1, Stylish add-on for Firefox does not support exporting. If 
       * In that tab, point "Load as temporary add-on" to the downloaded .xpi file.
       * Wait for a while until all your styles are converted.
     
-    On successful conversion you will get a JSON file on your desktop. This file can be imported to the Stylus add-on (in the styles manager). Note that Stylish add-on needs to be enabled in order for the .xpi to be able to convert Styles.
+    On successful conversion you will get a JSON file on your desktop. This file can be imported to the Stylus add-on (in the styles manager). Note that Stylish add-on needs to be enabled in order for the .xpi to be able to convert styles.
     
 2. All Firefox versions (including 57+)
 
@@ -63,5 +63,5 @@ Before version 3.0.1, Stylish add-on for Firefox does not support exporting. If 
 
 ## Why doesn't my favorite style work in Firefox 57+?
 
-* The short answer is that Firefox 57+ uses WebExtensions; and because of this change, WebExtensions can not style Firefox's user interface (UI) or any built-in pages.
-* Learn more from reading the [[Styling Firefox UI]] wiki page.
+* Since Firefox 57 only WebExtensions are allowed. This has multiple advantages regarding speed and security, but also has the disadvantage that extensions can not style Firefox's user interface (UI) or any built-in pages anymore. Only webcontent can be styled by Stylus.
+* Learn how to style the Firefox UI in FF57+ from the [[Styling Firefox UI]] wiki page.
