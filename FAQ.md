@@ -63,5 +63,5 @@ Before version 3.0.1, Stylish add-on for Firefox does not support exporting. If 
 
 ## Why doesn't my favorite style work in Firefox 57+?
 
-* Since Firefox 57 only WebExtensions are allowed. This has multiple advantages regarding speed and security, but also has the disadvantage that extensions can not style Firefox's user interface (UI) or any built-in pages anymore. Only webcontent can be styled by Stylus.
+* Since Firefox 57 only [WebExtensions](https://wiki.mozilla.org/WebExtensions/FAQ) (new extension format) are allowed. This has multiple advantages regarding speed and security, but also has the disadvantage that extensions can not style Firefox's user interface (UI) or any built-in pages anymore. Only webcontent can be styled by Stylus.
 * Learn how to style the Firefox UI in FF57+ from the [[Styling Firefox UI]] wiki page.
