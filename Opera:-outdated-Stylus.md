@@ -1,6 +1,7 @@
 ### Outdated version of Stylus in Opera addons gallery
 
 Opera developers are extremely thorough and hence slow at reviewing the updates to extensions. The process can take months.  
+
 Simply install [Stylus from Chrome Webstore][1].
 
 \* You'll need to install a [helper extension][2] written by Opera Software to enable direct installations from CWS in Opera.
