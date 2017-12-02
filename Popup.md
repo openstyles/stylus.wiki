@@ -43,7 +43,7 @@
 
 Open Stylus' options by clicking on the option link (or button in Firefox) from the extensions page, or in Stylus' popup:
 
-* Chrome
+* Chrome: `chrome://extensions/`
 
   ![options-chrome-extensions](https://user-images.githubusercontent.com/136959/33467290-11637d3a-d619-11e7-85b9-e6e35a0bc024.png)
 
