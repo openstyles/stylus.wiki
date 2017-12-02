@@ -92,7 +92,7 @@ Default is off.
 
 ### Keyboard Shortcuts
 
-With the popup open and focused (Press <kbd>Tab</kbd> in Firefox), press the following keys on your physical keyboard to perform an action:
+With the popup open and focused (**Press <kbd>Tab</kbd> in Firefox**), press the following keys on your physical keyboard to perform an action:
 
 * <kbd>1</kbd> - <kbd>9</kbd>, <kbd>0</kbd> (including numpad) - Toggle the Nth style (0 is 10).
 * <kbd>A</kbd> - <kbd>Z</kbd> - Toggle the first style with a name beginning with the pressed letter.
