@@ -97,7 +97,7 @@ With the popup open and focused (Press <kbd>Tab</kbd> in Firefox), press the fol
 * <kbd>Shift</kbd> + Number or Letter - Opens the editor, instead of toggling, for the targeted style.
 * <kbd>Numpad +</kbd> (plus) - Enables all listed styles.
 * <kbd>Numpad -</kbd> (minus) - Disables all listed styles.
-* <kbd>Numpad *</kbd> (times) or <kbd>'<kbd> (backtick) - Toggles *initially* enabled styles.
+* <kbd>Numpad *</kbd> (times) or <kbd>\`</kbd> (backtick) - Toggles *initially* enabled styles.
   * The toggling doesn't apply to subsequently enabled styles while the popup is open.
   * This allows you to restore the initial selection of enabled and disabled styles after testing a style.
   * For example, if you disable all styles using <kbd>Numpad -</kbd>, the initial settings of enabled and disabled styles can be restored by pressing <kbd>Numpad *</kbd>
