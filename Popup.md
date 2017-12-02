@@ -1,3 +1,19 @@
+## Contents
+
+* [Opening the popup](#opening-the-popup)
+  * [Chrome &amp; Opera](#chrome--opera)
+  * [Firefox](#firefox)
+* [Closing the popup](#closing-the-popup)
+* [Options](#options)
+  * [Opening the options](#opening-the-options)
+  * [Option settings](#option-settings)
+    * [Popup width (in pixels)](#popup-width-in-pixels)
+    * [Open editor in a new window](#open-editor-in-a-new-window)
+    * [Styles before commands](#styles-before-commands)
+    * [Add white border on the sides](#add-white-border-on-the-sides)
+* [Interface](#interface)
+* [Keyboard Shortcuts](#keyboard-shortcuts)
+
 ## Opening the popup
 
 ### Chrome &amp; Opera
@@ -23,6 +39,8 @@
 
 ## Options
 
+### Opening the options
+
 Open Stylus' options by clicking on the option link (or button in Firefox) from the extensions page, or in Stylus' popup:
 
 * Chrome
@@ -37,7 +55,11 @@ Open Stylus' options by clicking on the option link (or button in Firefox) from 
 
   ![](https://user-images.githubusercontent.com/136959/33506608-4421d396-d6b6-11e7-9cd4-5aa29f4fe9ca.png)
 
-### Popup width (in pixels)
+### Option settings
+
+![](https://user-images.githubusercontent.com/136959/33509541-2ebe5bb6-d6c8-11e7-8cb3-8f08c4711ce1.png)
+
+#### Popup width (in pixels)
 
 Set the pixel width of the popup window. The value can be set anywhere from `200` to `800` pixels in width.
 
@@ -45,7 +67,7 @@ With a wider popup, longer style names will be more readable; hovering over the 
 
 The default width is `246` (px).
 
-### Open editor in a new window
+#### Open editor in a new window
 
 Setting this option will always open the style editor in a new window.
 
@@ -53,7 +75,7 @@ Doing this will allow a user to edit the style in one window and immediately see
 
 The default setting is off.
 
-### Styles before commands
+#### Styles before commands
 
 The command block contains the "Turn all styles off" label and checkbox, "Find more styles..." link, "Write style for:" link and command buttons (manage, options &amp; shortcuts).
 
@@ -63,7 +85,7 @@ When set this option is set, all styles pertaining to the current page will be s
 
 The default setting is on (the command block is at the bottom).
 
-### Add white border on the sides
+#### Add white border on the sides
 
 This is a Chrome (webkit) only option.
 
