@@ -87,9 +87,9 @@ The default setting is on (the command block is at the bottom).
 
 #### Add white border on the sides
 
-This is a Chrome (webkit) only option.
+This is a Chrome only option.
 
-In the current version of Chrome, an unstylable white border will appear above and below the popup. If you apply a style to the Stylus extension, this border may not be asthetically pleasing. This option adds a white border to either side of the popup 
+In the current version of Chrome, an unstylable white border will appear above and below the popup. If you apply a style to the Stylus extension, this border may not be aesthetically pleasing. This option adds a white border to either side of the popup 
 
 ![](https://user-images.githubusercontent.com/136959/33508000-8ac17480-d6bd-11e7-8ce5-8f1e7c006683.png)
 
