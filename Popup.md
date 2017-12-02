@@ -71,6 +71,8 @@ In the current version of Chrome, an unstylable white border will appear above a
 
 ![](https://user-images.githubusercontent.com/136959/33508000-8ac17480-d6bd-11e7-8ce5-8f1e7c006683.png)
 
+Default is off.
+
 ## Interface
 
 ![popup-final](https://user-images.githubusercontent.com/136959/33467264-da250442-d618-11e7-98c3-a0e89e821086.png)
