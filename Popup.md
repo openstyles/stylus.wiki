@@ -101,20 +101,20 @@ Default is off.
 
 | Element | Function |
 |-|-|
-| 1. Stylus Toolbar button | Opens popup and shows number of active styles on the current page
-| 2. Activate style | Click to toggle the style on or off.
-| 3. Style title | Click to toggle the style on or off.<br>Right-click or Wheel-click to open in editor.
-| 4. Config from homepage | Links to homepage where the style can be configured.
-| 5. Config Usercss | Opens a usercss configuration modal within the popup.
-| 6. Edit style | Opens the style editor.
-| 7. Delete style | A confirmation will open before deletion.
-| 8. Toggle style hotkey | Press the number of the style on the keyboard to toggle the style on or off. Click to reveal more details. See [keyboard shortcuts](#keyboard-shortcuts) section below.
-| 9. Toggle all styles | Click to toggle all styles on or off.
-| 10. Find more styles | Open a link to userstyles.org to find more styles for the current page.
-| 11. Write a style | Click sections of the link to create a new style or the specific domain, folder or page.
-| 12. Manage | Open Stylus' manage styles page.
-| 13. Options | Open the browser's built-in extension options page.
-| 14. Shortcut | Open the browser's built-in keyboard shortcuts page.
+| 1. Stylus Toolbar button | Opens popup and shows number of active styles on the current page
+| 2. Activate style | Click to toggle the style on or off.
+| 3. Style title | Click to toggle the style on or off.<br>Right-click or Wheel-click to open in editor.
+| 4. Config from homepage | Links to homepage where the style can be configured.
+| 5. Config Usercss | Opens a usercss configuration modal within the popup.
+| 6. Edit style | Opens the style editor.
+| 7. Delete style | A confirmation will open before deletion.
+| 8. Toggle style hotkey | Press the number of the style on the keyboard to toggle the style on or off. Click to reveal more details. See [keyboard shortcuts](#keyboard-shortcuts) section below.
+| 9. Toggle all styles | Click to toggle all styles on or off.
+| 10. Find more styles | Open a link to userstyles.org to find more styles for the current page.
+| 11. Write a style | Click sections of the link to create a new style or the specific domain, folder or page.
+| 12. Manage | Open Stylus' manage styles page.
+| 13. Options | Open the browser's built-in extension options page.
+| 14. Shortcut | Open the browser's built-in keyboard shortcuts page.
 
 ### Keyboard Shortcuts
 
