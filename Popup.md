@@ -91,7 +91,7 @@ This is a Chrome only option.
 
 In the current version of Chrome, an unstylable white border will appear above and below the popup. If you apply a style to the Stylus extension, this border may not be aesthetically pleasing. This option adds a white border to either side of the popup 
 
-![](https://user-images.githubusercontent.com/136959/33508000-8ac17480-d6bd-11e7-8ce5-8f1e7c006683.png)
+![](https://user-images.githubusercontent.com/136959/33740402-2709ad2e-db66-11e7-818c-984006cd9d26.png)
 
 Default is off.
 
