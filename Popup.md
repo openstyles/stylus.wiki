@@ -108,7 +108,7 @@ Default is off.
 | 5. Config Usercss | Opens a usercss configuration modal within the popup.
 | 6. Edit style | Opens the style editor.
 | 7. Delete style | A confirmation will open before deletion.
-| 8. Toggle style hotkey | Press the number of the style on the keyboard to toggle the style on or off.<br>Click to reveal more details. <br>See [keyboard shortcuts](#keyboard-shortcuts) section below.
+| 8. Toggle style hotkey | Press the number of the style on the keyboard to toggle the style on or off. Click to reveal more details. See [keyboard shortcuts](#keyboard-shortcuts) section below.
 | 9. Toggle all styles | Click to toggle all styles on or off.
 | 10. Find more styles | Open a link to userstyles.org to find more styles for the current page.
 | 11. Write a style | Click sections of the link to create a new style or the specific domain, folder or page.
