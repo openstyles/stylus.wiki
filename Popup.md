@@ -53,11 +53,11 @@ Open Stylus' options by clicking on the option link (or button in Firefox) from 
 
 * Stylus Popup
 
-  ![](https://user-images.githubusercontent.com/136959/33506608-4421d396-d6b6-11e7-9cd4-5aa29f4fe9ca.png)
+  ![](https://user-images.githubusercontent.com/136959/33920945-75807f86-df86-11e7-9291-9732ba9e3f39.png)
 
 ### Option settings
 
-![](https://user-images.githubusercontent.com/136959/33509541-2ebe5bb6-d6c8-11e7-8cb3-8f08c4711ce1.png)
+![](https://user-images.githubusercontent.com/136959/33921522-fccd8332-df89-11e7-8f27-8b61e6ea8a8a.png)
 
 #### Popup width (in pixels)
 
@@ -79,7 +79,7 @@ The default setting is off.
 
 The command block contains the "Turn all styles off" label and checkbox, "Find more styles..." link, "Write style for:" link and command buttons (manage, options &amp; shortcuts).
 
-![](https://user-images.githubusercontent.com/136959/33507531-d4f8c2fe-d6ba-11e7-8dff-66d20c4b4f70.png)
+![](https://user-images.githubusercontent.com/136959/33921047-07eef320-df87-11e7-8e74-9e0371591a7d.png)
 
 When set this option is set, all styles pertaining to the current page will be shown above the command block. Otherwise, when this option is disabled, the command block will be at the top of the popup.
 
@@ -91,13 +91,13 @@ This is a Chrome only option.
 
 In the current version of Chrome, an unstylable white border will appear above and below the popup. If you apply a style to the Stylus extension, this border may not be aesthetically pleasing. This option adds a white border to either side of the popup 
 
-![](https://user-images.githubusercontent.com/136959/33740402-2709ad2e-db66-11e7-818c-984006cd9d26.png)
+![](https://user-images.githubusercontent.com/136959/33921335-c44dface-df88-11e7-9152-ad14e76109ef.png)
 
 Default is off.
 
 ## Interface
 
-![popup](https://user-images.githubusercontent.com/136959/33739546-16735148-db63-11e7-9a8e-f1393f600fdf.png)
+![](https://user-images.githubusercontent.com/136959/33920586-67d67054-df84-11e7-98b5-9a4a1132c946.png)
 
 | Element | Function |
 |-|-|
@@ -110,7 +110,7 @@ Default is off.
 | 7. Delete style | A confirmation will open before deletion.
 | 8. Toggle style hotkey | Press the number of the style on the keyboard to toggle the style on or off. Click to reveal more details. See [keyboard shortcuts](#keyboard-shortcuts) section below.
 | 9. Toggle all styles | Click to toggle all styles on or off.
-| 10. Find more styles | Open a link to userstyles.org to find more styles for the current page.
+| 10. Find more styles | If "inline" is checked, popular themes from [userstyles.org](https://userstyles.org/) will appear below the command block. If "inline" is not checked, the link will open a page on userstyles.org to show styles for the current page.
 | 11. Write a style | Click sections of the link to create a new style or the specific domain, folder or page.
 | 12. Manage | Open Stylus' manage styles page.
 | 13. Options | Open the browser's built-in extension options page.
