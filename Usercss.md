@@ -8,6 +8,7 @@
 * [Managing](#managing)
 * [Configuring](#configuring)
 * [Creating](#creating)
+  * [Change default template](#change-default-template)
   * [Metadata](#metadata)
   * [Choose a preprocessor](#choose-a-preprocessor)
   * [Linting](#linting)
@@ -97,9 +98,18 @@ Make the desired changes and click:
 
 To create a usercss format style:
 
-* Open to the options panel.
-* Look under "Advanced" &gt; "Write new style as usercss" and enable the option.
-* Now, within the manage styles page, clicking on the "Write new style" button will create a usercss style with a basic template.
+* From the manage page, check the "as Usercss" checkbox next to the "Write new style" button.
+* Click on the "Write new style" button.
+* A basic usercss template will then be available.
+
+### Change default template
+
+* To change the default usercss template, create a usercss style as described above.
+* Within the default template, make any changes to the template to suit your needs.
+* Clear the `@name` meta entry. Make it blank after the `@name`.
+* Click the "Save" button (or use <kbd>Ctrl</kbd> + <kbd>s</kbd>).
+* A confirmation dialog will appear asking if you want to replace the current template, click "Yes".
+* The next time the "Write new style" usercss template it used, the modified template will be used.
 
 ### Metadata
 
