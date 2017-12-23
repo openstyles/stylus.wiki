@@ -46,7 +46,7 @@
   * This indicates that when the extension checks for updates, it will use the URL provided to determine if an update is available.
 * A "Live reload" checkbox is shown if installing a usercss from a local source (`file:///...`).
   * If checked, after installation, the style within the browser editor will update automatically when the local file is altered.
-  * An confirmation will be shown if the local file has been altered and the browser editor style is unsaved.
+  * A confirmation will be shown if the local file has been altered and the browser editor style is unsaved.
   * While editing a usercss locally, any issues within the usercss will be shown on the installation page; you may have to switch tabs to see these messages if the browser editor style isn't updating as expected.
   * The live reload ability is lost when the installation page is closed.
 
