@@ -71,7 +71,7 @@ It also supports advanced features: [preprocessor](#preprocessor) and [variables
 }
 ```
 
-![config-dialog](https://user-images.githubusercontent.com/1310400/34334891-a4c7176c-e95b-11e7-89e1-a3fea5e709f2.png) ![config-dialog](https://user-images.githubusercontent.com/1310400/34334849-2fbbf848-e95b-11e7-81d7-4f89c2261e03.png)
+![config-dialog](https://user-images.githubusercontent.com/1310400/34334891-a4c7176c-e95b-11e7-89e1-a3fea5e709f2.png)![config-dialog](https://user-images.githubusercontent.com/1310400/34334849-2fbbf848-e95b-11e7-81d7-4f89c2261e03.png)
 
 # Table of Contents
 
