@@ -20,8 +20,6 @@ Basically, it's a standard userstyle with metadata in a comment at the start of 
 
 It also supports advanced features: [preprocessor](#preprocessor) and [variables](#var) that the user can customize interactively in a dialog.
 
-<table><tr><td>
-
 ```css
 /* ==UserStyle==
 @name Stack Overflow Navbar Enhancer
@@ -72,11 +70,8 @@ It also supports advanced features: [preprocessor](#preprocessor) and [variables
 	}
 }
 ```
-</pre></code>
-</td><td>
-<img alt="config-dialog" src="https://user-images.githubusercontent.com/1310400/34334891-a4c7176c-e95b-11e7-89e1-a3fea5e709f2.png">
-<img alt="config-dialog" src="https://user-images.githubusercontent.com/1310400/34334849-2fbbf848-e95b-11e7-81d7-4f89c2261e03.png">
-</td></tr></table>
+
+<img align="right" alt="config-dialog" src="https://user-images.githubusercontent.com/1310400/34334891-a4c7176c-e95b-11e7-89e1-a3fea5e709f2.png"><img alt="config-dialog" src="https://user-images.githubusercontent.com/1310400/34334849-2fbbf848-e95b-11e7-81d7-4f89c2261e03.png">
 
 # Table of Contents
 
