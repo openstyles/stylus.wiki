@@ -20,7 +20,7 @@ Basically, it's a standard userstyle with metadata in a comment at the start of 
 
 It also supports advanced features: [preprocessor](#preprocessor) and [user-customizable variables](#var).
 
-![config-dialog](https://user-images.githubusercontent.com/1310400/34334891-a4c7176c-e95b-11e7-89e1-a3fea5e709f2.png)
+![config1](https://user-images.githubusercontent.com/1310400/34337378-d439e222-e96f-11e7-890a-b7e0c692ca6c.png)
 
 ```css
 /* ==UserStyle==
@@ -75,7 +75,9 @@ It also supports advanced features: [preprocessor](#preprocessor) and [user-cust
 
 You can see a really advanced config dialog in [GitHub Dark usercss](https://github.com/StylishThemes/GitHub-Dark):
 
-![config-dialog](https://user-images.githubusercontent.com/1310400/34334849-2fbbf848-e95b-11e7-81d7-4f89c2261e03.png)
+![config2](https://user-images.githubusercontent.com/1310400/34337482-a26b72a0-e970-11e7-94eb-7ae648f866d8.png)
+
+---
 
 # Table of Contents
 
