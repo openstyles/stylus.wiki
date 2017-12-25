@@ -1,6 +1,84 @@
-# Usercss docs (WIP)
+# At a glance
 
-## Table of Contents
+Basically, it's a standard userstyle with metadata in a comment at the start of the code.
+
+```css
+/* ==UserStyle==
+@name        Example
+@namespace   github.com/openstyles/stylus
+@version     1.0.0
+@description Example
+@author      Me
+==/UserStyle== */
+
+@-moz-document domain("example.com") {
+  a {
+    color: red;
+  }
+}
+```
+
+It also supports advanced features: [preprocessor](#preprocessor) and [variables](#var) that the user can customize interactively in a dialog.
+
+<table><tr><td>
+
+```css
+/* ==UserStyle==
+@name Stack Overflow Navbar Enhancer
+@description Move navbar position, change font color, and more.
+@namespace eight04.blogspot
+@version 0.1.8
+@author eight04 <eight04@gmail.com> (https://github.com/eight04)
+@homepageURL http://example.com/
+@supportURL http://example.com/issues
+@license unlicense
+@advanced color font-color 'Font color' #123456
+@var select nav-pos 'Navbar position' {
+	"Top": "top",
+	"Bottom": "bottom"
+}
+@var checkbox affix 'Fixed navbar' 1
+@advanced text nav-height 'Navbar height' 60px
+@preprocessor stylus
+==/UserStyle== */
+
+@-moz-document domain("stackoverflow.com") {
+	body {
+		color: font-color;
+		background: whitesmoke;
+	}
+	if not affix {
+		body {
+			position: relative;
+		}
+		body > header {
+			position: absolute!important;
+		}
+	}
+	if nav-pos == 'bottom' {
+		body > .container {
+			padding-top: 0!important;
+		}
+		body > footer {
+			padding-bottom: 60px!important;
+		}
+		body > header {
+			top: auto!important;
+			bottom: 0!important;
+		}
+	}
+	body > header {
+		height: nav-height!important;
+	}
+}
+```
+</pre></code>
+</td><td>
+<img alt="config-dialog" src="https://user-images.githubusercontent.com/1310400/34334891-a4c7176c-e95b-11e7-89e1-a3fea5e709f2.png">
+<img alt="config-dialog" src="https://user-images.githubusercontent.com/1310400/34334849-2fbbf848-e95b-11e7-81d7-4f89c2261e03.png">
+</td></tr></table>
+
+# Table of Contents
 
 * [Installation](#installation)
   * [Initial installation](#initial-installation)
