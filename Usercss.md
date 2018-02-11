@@ -549,7 +549,7 @@ Our implementation supports use of:
 
 Stylus extension allows `@var` and `@advanced` to be used interchangably.
 
-For more details, see the [xStyle options](https://github.com/FirefoxBar/xStyle/wiki/Use-advanced-options-in-styles) documentation.
+For more details, see the [xStyle options](https://github.com/FirefoxBar/xStyle/wiki/Style-format#use-advanced-options-in-styles) documentation.
 
 Example:
 
