@@ -34,8 +34,8 @@ It also supports advanced features: [preprocessor](#preprocessor) and [user-cust
 @license unlicense
 @advanced color font-color 'Font color' #123456
 @var select nav-pos 'Navbar position' {
-	"Top": "top",
-	"Bottom": "bottom"
+	"Top": "'top'",
+	"Bottom": "'bottom'"
 }
 @var checkbox affix 'Fixed navbar' 1
 @advanced text nav-height 'Navbar height' 60px
