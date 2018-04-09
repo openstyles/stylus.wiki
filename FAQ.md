@@ -36,11 +36,21 @@ If you prefer a more informal method of getting in touch or starting a conversat
 
 ## How can I export my user styles from Stylish for Firefox to Stylus?
 
-For exporting styles from **Stylish 3.0.1 or higher**, just use the built-in backup function. The backup file you get has no extension, so when using Stylus' import function (in the styles manager), make sure to select `All files (*.*)` instead of `*.json` in the dropdown-menu. Otherwise the desired file won't appear for choice.
+### Stylish 3.0.1 or higher
 
-**Before version 3.0.1**, Stylish add-on for Firefox does not support exporting. If you've already updated, your styles are *not* lost. There are two workarounds:
+Use the built-in backup function. The backup file you get from Stylish has no extension, so when using Stylus' import function (in the styles manager), make sure to select `All files (*.*)` instead of `*.json` in the dropdown-menu. Otherwise the desired file won't appear for choice.
 
-1. Only for Firefox version 38.0a1 to 56.0
+### Before Stylish 3.0.1
+Before version 3.0.1, Stylish add-on for Firefox does not support exporting. If you've already updated, your styles are *not* lost. There are two workarounds:
+
+1. All Firefox versions (including 57+)
+
+    If you've ever used Stylish before version 2.1.1, then your styles still remain in a file `stylish.sqlite` in your [Firefox user profile](https://support.mozilla.org/en-US/kb/profiles-where-firefox-stores-user-data#w_how-do-i-find-my-profile), no matter if you deleted or updated Stylish.
+    
+    Use the [User Style Extractor](https://www.jeffersonscher.com/res/stylishextract.html) to convert the `stylish.sqlite` to JSON format. For this, drag and drop the `stylish.sqlite` into the grey field and click `All styles`.  
+    The file you get can then be imported to Stylus (in styles manager). Don't forget to search for style updates afterwards.
+
+2. Only for Firefox version 38.0a1 to 56.0
     
     You can use the following experimental extension to generate a Stylus compatible JSON file:
     
@@ -51,15 +61,7 @@ For exporting styles from **Stylish 3.0.1 or higher**, just use the built-in bac
     
     On successful conversion you will get a JSON file on your desktop. This file can be imported to the Stylus add-on (in the styles manager). Note that Stylish add-on needs to be enabled in order for the .xpi to be able to convert styles.
     
-2. All Firefox versions (including 57+)
-
-    If you've ever used Stylish before version 2.1.1, then your styles still remain in a file `stylish.sqlite` in your [Firefox user profile](https://support.mozilla.org/en-US/kb/profiles-where-firefox-stores-user-data#w_how-do-i-find-my-profile), no matter if you deleted or updated Stylish.
-    
-    Use the [User Style Extractor](https://www.jeffersonscher.com/res/stylishextract.html) to convert the `stylish.sqlite` to JSON format. For this, drag and drop the `stylish.sqlite` into the grey field and click `All styles`.
-
-    The file you get can then be imported to Stylus (in styles manager). Don't forget to search for style updates afterwards.
-
-    Note that styles concerning the Firefox user interface will not work anymore in Firefox 57+ (see below for help).
+Note that styles concerning the Firefox user interface will not work anymore in Firefox 57+ (see below for help).
 
 ## Why doesn't my favorite style work in Firefox 57+?
 
