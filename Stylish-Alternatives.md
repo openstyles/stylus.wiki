@@ -7,7 +7,7 @@
 | [reStyle][resty1] &Dagger; |                | [*][resty1-ff] |                |                |
 | [ReStyle][resty2] &Dagger; |                | [*][resty2-ff] |                |                |
 | [reStyler][restlr]         | [*][restlr-ch] |                | &dagger;       |                |
-| [xStyle][xstyle]           | [*][xstyle-ch] | [*][xstyle-ff] | &dagger;       |                |
+| [xStyle][xstyle] &sect;    | [*][xstyle-ch] | [*][xstyle-ff] | &dagger;       |                |
 | [Custom Style Script][c]   | [*][custss-ch] | [*][custss-ff] | [*][custss-op] |                | 
 
 [stylus]: https://github.com/openstyles/stylus
@@ -43,7 +43,9 @@
 [custss-op]: https://addons.opera.com/en/extensions/details/custom-style-script/
 
 &dagger; Load Chrome Extensions into Opera using [this extension](https://addons.opera.com/en-gb/extensions/details/download-chrome-extension-9/)<br>
-&Dagger; There are 3 different extensions named restyle.
+&Dagger; There are 3 different extensions named restyle.<br>
+&sect; xStyle installs styles from http://freestyler.ws/ (not userstyles.org) 
+
 
 ## Outdated
 
