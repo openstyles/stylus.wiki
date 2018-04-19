@@ -106,6 +106,7 @@ You can see a really advanced config dialog in [GitHub Dark usercss](https://git
   * [`@supportURL`](#supporturl)
   * [`@license`](#license)
   * [`@preprocessor`](#preprocessor)
+    * [`less`](#less)
     * [`stylus`](#stylus)
     * [`default`](#default)
     * [`uso`](#uso)
@@ -205,11 +206,12 @@ See the full list of supported [usercss metadata](#usercss-metadata) below.
 
 The [`@preprocessor`](#preprocessor) setting will determine how variables will be defined in the usercss. It is important to pick the preprocessor and follow the convention:
 
-* `@preprocessor default`, or an omitted `@preprocessor` entry *and* `@var` or `@advance` metadata definitions included - Use [CSS variables](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_variables) within the usercss.
-* `@preprocessor stylus` - Add variables following the [stylus language variable conventions](http://stylus-lang.com/docs/variables.html).
-* `@preprocessor uso` - Add variables following the [userstyles.org placeholder convention](https://userstyles.org/help/coding#help-style-settings-placeholders). In this case, the linter may need to be manually switched to "stylelint" to ignore some css issues.
+* `@preprocessor default`, or an omitted `@preprocessor` entry *and* `@var` or `@advance` metadata definitions included - use [CSS variables](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_variables).
+* `@preprocessor less` - use [variables in LESS](http://lesscss.org/features/#variables-feature).
+* `@preprocessor stylus` - use [variables in stylus-lang](http://stylus-lang.com/docs/variables.html).
+* `@preprocessor uso` - use variables following the [userstyles.org placeholder convention](https://userstyles.org/help/coding#help-style-settings-placeholders).
 
-Note: Pure SASS and LESS syntax are not currently supported.
+Note: Pure SASS syntax is not currently supported.
 
 ### Linting
 
@@ -355,7 +357,12 @@ If [no license](https://choosealicense.com/no-license/) is included, it will be 
 
 ### `@preprocessor`
 
-Include a preprocessor. There are currently 3 preprocessor modes:
+Applies a CSS preprocessor.
+The preprocessors listed below are supported.
+
+#### less
+
+See [documentation for LESS](http://lesscss.org/features/).
 
 #### stylus
 
