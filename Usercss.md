@@ -24,21 +24,21 @@ It also supports advanced features: [preprocessor](#preprocessor) and [user-cust
 
 ```css
 /* ==UserStyle==
-@name Stack Overflow Navbar Enhancer
-@description Move navbar position, change font color, and more.
-@namespace eight04.blogspot
-@version 0.1.8
-@author eight04 <eight04@gmail.com> (https://github.com/eight04)
-@homepageURL http://example.com/
-@supportURL http://example.com/issues
-@license unlicense
-@advanced color font-color 'Font color' #123456
-@var select nav-pos 'Navbar position' {
-	"Top": "'top'",
-	"Bottom": "'bottom'"
+@name         Stack Overflow Navbar Enhancer
+@description  Move navbar position, change font color, and more.
+@namespace    eight04.blogspot
+@version      0.1.8
+@author       eight04 <eight04@gmail.com> (https://github.com/eight04)
+@homepageURL  http://example.com/
+@supportURL   http://example.com/issues
+@license      unlicense
+@advanced     color    font-color 'Font color'    #123456
+@var          select   nav-pos    'Navbar position' {
+    "Top": "'top'",
+    "Bottom": "'bottom'"
 }
-@var checkbox affix 'Fixed navbar' 1
-@advanced text nav-height 'Navbar height' 60px
+@var          checkbox affix      'Fixed navbar'  1
+@advanced     text     nav-height 'Navbar height' 60px
 @preprocessor stylus
 ==/UserStyle== */
 
@@ -562,20 +562,20 @@ Example:
 
 ```css
 /* ==UserStyle==
-@name test
+@name      test
 @namespace tester
-@version 0.1.0
-@license unlicense
+@version   0.1.0
+@license   unlicense
 
-@advanced text a_text "A Text" "SomeWords"
-@advanced color a_color "A Color" #ffffff;
-@advanced dropdown a_background "Your browser" {
+@advanced  text     a_text       "A Text"  "SomeWords"
+@advanced  color    a_color      "A Color" #ffffff;
+@advanced  dropdown a_background "Your browser" {
   fx "Firefox" <<<EOT
 background-color: red; EOT;
   cr "Chrome" <<<EOT
 background-color: green; EOT;
 }
-@advanced image a_background_image "Page background" {
+@advanced  image    a_background_image "Page background" {
   bg_1 "Background 1" "http://example.com/example.jpg"
   bg_2 "Background 2" "http://example.com/photo.php?id=_A_IMAGE_ID_"
 }
