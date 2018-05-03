@@ -11,7 +11,7 @@
 
 Stylus is a userstyles editor and manager based on the source code of Stylish version 1.5.2. Our objective is to maintain and improve upon the original author's version, while becoming more privacy oriented and remaining more user-friendly for style creators.
 
-Stylus injects its own CSS into targeted pages and therefore makes you able to override the present design of a webpage. If you know CSS, you can write your own styles, otherwise you can just install styles by other authors from [userstyles.org](userstyles.org) (USO). You can search for styles for the current site on USO from within the Stylus extension.
+Stylus injects its own CSS into targeted pages and therefore makes you able to override the present design of a webpage. If you know CSS, you can write your own styles. Alternatively you can just install styles by other authors from [userstyles.org](userstyles.org) (USO). You can search for styles for the current site on USO from within the Stylus extension.
 
 ## What are the main differences and improvements over the original Stylish add-on?
 
@@ -40,7 +40,7 @@ If you prefer a more informal method of getting in touch or starting a conversat
 
 ### Stylish 3.0.1 or higher
 
-Use the built-in backup function. The backup file you get from Stylish has no extension, so when using Stylus' import function (in the styles manager), make sure to select `All files (*.*)` instead of `*.json` in the dropdown-menu. Otherwise the desired file won't appear for choice.
+Use the built-in backup function. The backup file you get from Stylish has no filname-extension, so when using Stylus' import function (in the styles manager), make sure to select `All files (*.*)` instead of `*.json` in the dropdown-menu. Otherwise the desired file won't appear for choice.
 
 ### Before Stylish 3.0.1
 Before version 3.0.1, Stylish add-on for Firefox does not support exporting. If you've already updated, your styles are *not* lost. There are two workarounds:
