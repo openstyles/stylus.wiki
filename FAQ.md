@@ -11,6 +11,8 @@
 
 Stylus is a userstyles editor and manager based on the source code of Stylish version 1.5.2. Our objective is to maintain and improve upon the original author's version, while becoming more privacy oriented and remaining more user-friendly for style creators.
 
+Stylus injects its own CSS into targeted pages and therefore makes you able to override the present design of a webpage. If you know CSS, you can write your own styles, otherwise you can just install styles by other authors from [userstyles.org](userstyles.org) (USO). You can search for styles for the current site on USO from within the Stylus extension.
+
 ## What are the main differences and improvements over the original Stylish add-on?
 
 1. Any and all analytics, telemetry, and data-collection have been removed completely. We'd rather not know what you're up to.
@@ -59,7 +61,7 @@ Before version 3.0.1, Stylish add-on for Firefox does not support exporting. If 
       * In that tab, point "Load as temporary add-on" to the downloaded .xpi file.
       * Wait for a while until all your styles are converted.
     
-    On successful conversion you will get a JSON file on your desktop. This file can be imported to the Stylus add-on (in the styles manager). Note that Stylish add-on needs to be enabled in order for the .xpi to be able to convert styles.
+    On successful conversion you will get a JSON file on your desktop. This file can be imported to the Stylus add-on (in the styles manager). Stylish add-on needs to be enabled in order for the .xpi to be able to convert styles.
     
 Note that styles concerning the Firefox user interface will not work anymore in Firefox 57+ (see below for help).
 
