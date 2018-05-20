@@ -11,7 +11,7 @@
 
 Stylus is a userstyles editor and manager based on the source code of Stylish version 1.5.2. Our objective is to maintain and improve upon the original author's version, while becoming more privacy oriented and remaining more user-friendly for style creators.
 
-Stylus injects its own CSS into targeted pages and therefore makes you able to override the present design of a webpage. If you know CSS, you can write your own styles. Alternatively you can just install styles by other authors from [userstyles.org](userstyles.org) (USO). You can search for styles for the current site on USO from within the Stylus extension.
+Stylus injects its own CSS into targeted pages and therefore makes you able to override the present design of a webpage. If you know CSS, you can write your own styles. Alternatively you can just install styles by other authors from [userstyles.org](https://userstyles.org) (USO). You can search for styles for the current site on USO from within the Stylus extension.
 
 ## What are the main differences and improvements over the original Stylish add-on?
 
