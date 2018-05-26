@@ -527,14 +527,17 @@ The default value for the variable. Having a default value isn't optional.
   "Near Black": "#111111",
   "Near White": "#eeeeee"
 }
+@var text     bkgd-img    'Bkgd image'   'http://example.com/bkgd.jpg'
 ==/UserStyle== */
 @-moz-document domain("example.com") {
   if font-enable {
     body {
       font-size: font-size;
       font-family: font-name;
-      background: font-bkgd;
       color: font-color;
+      background-color: font-bkgd;
+      /* This format will not allow setting this value to "none" */
+      background-image: url(bkgd-img);
     }
   }
 }
@@ -551,8 +554,8 @@ Our implementation supports use of:
 * `@preprocessor` must be either undefined, or set to `uso` in the metadata.
   * The usercss placeholder (`/*[[my-variable]]*/`) must be used to reference `@advanced` variable names.
 * `@advanced` interchangable with our `@var` definition.
-* [`dropdown`](https://github.com/FirefoxBar/xStyle/wiki/Use-advanced-options-in-styles#dropdown) type - Supported but use of `<<<EOT` and `EOT;` is *required*.
-* [`image`](https://github.com/FirefoxBar/xStyle/wiki/Use-advanced-options-in-styles#image) types - supported
+* [`dropdown`](https://github.com/FirefoxBar/xStyle/wiki/Style-format#dropdown) type - Supported but use of `<<<EOT` and `EOT;` is *required*.
+* [`image`](https://github.com/FirefoxBar/xStyle/wiki/Style-format#image) types - supported
 
 Stylus extension allows `@var` and `@advanced` to be used interchangably.
 
