@@ -527,7 +527,7 @@ The default value for the variable. Having a default value isn't optional.
   "Near Black": "#111111",
   "Near White": "#eeeeee"
 }
-@var text     bkgd-img    'Bkgd image'   'http://example.com/bkgd.jpg'
+@var text     bkgd-img    'Bkgd image'   ''http://example.com/bkgd.jpg''
 ==/UserStyle== */
 @-moz-document domain("example.com") {
   if font-enable {
