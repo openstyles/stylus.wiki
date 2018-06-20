@@ -116,6 +116,7 @@ You can see a really advanced config dialog in [GitHub Dark usercss](https://git
     * [`label`](#label)
     * [`default`](#default-1)
 * [xStyle compatibility](#xstyle-compatibility)
+* [More examples](#more-examples)
 
 ## Installation
 
@@ -592,6 +593,67 @@ background-color: green; EOT;
     color: /*[[a_color]]*/
     /*[[a_background]]*/
     background-image: url(/*[[a_background_image]]*/);
+  }
+}
+```
+
+## More examples
+
+The settings on userstyles.org allows users to choose a default image or set a custom image. In this usercss example, a combination of select and text are used to give these choices to the user:
+
+* Using `@var`
+
+```css
+/* ==UserStyle==
+@name        Background image
+@description How to add a default & custom background image
+@namespace   examples
+@version     0.1.0
+@var select bg-selected "Background image" {
+ "Default image 1": "url(https://mysite.com/default-background-1.jpg)",
+ "Default image 2": "url(https://mysite.com/default-background-2.jpg)",
+ "Custom": "var(--bg-custom, none)",
+ "None": "none"
+}
+@var text bg-custom "Custom Background; include url()" "url()"
+==/UserStyle== */
+
+@-moz-document domain("mysite.com") {
+  body {
+    background-color: #222 !important;
+    background-image: var(--bg-selected) !important;
+  }
+}
+```
+
+* Using `@advanced`:
+
+```css
+/* ==UserStyle==
+@name        Background image
+@description How to add a default & custom background image
+@namespace   examples
+@version     0.1.0
+@advanced dropdown bg-selected "Background image" {
+ image1 "Default image 1" <<<EOT
+ url(https://mysite.com/default-background-1.jpg) EOT;
+ image2 "Default image 2" <<<EOT
+ url(https://mysite.com/default-background-2.jpg) EOT;
+ custom "Custom background" <<<EOT
+ var(--bg-custom, none) EOT;
+ noBG "None" <<<EOT
+ none EOT;
+}
+@advanced text bg-custom "Custom Background; include url()" "url()"
+==/UserStyle== */
+
+@-moz-document domain("mysite.com") {
+  :root {
+    --bg-custom: /*[[bg-custom]]*/
+  }
+  body {
+    background-color: #222 !important;
+    background-image: /*[[bg-selected]]*/ !important;
   }
 }
 ```
