@@ -32,43 +32,44 @@ It also supports advanced features: [preprocessor](#preprocessor) and [user-cust
 @homepageURL  http://example.com/
 @supportURL   http://example.com/issues
 @license      unlicense
-@advanced     color    font-color 'Font color'    #123456
-@var          select   nav-pos    'Navbar position' {
+@preprocessor stylus
+
+@var          color    fontColor 'Font color'    #123456
+@var          select   navPos    'Navbar position' {
     "Top": "'top'",
     "Bottom": "'bottom'"
 }
-@var          checkbox affix      'Fixed navbar'  1
-@advanced     text     nav-height 'Navbar height' 60px
-@preprocessor stylus
+@var          checkbox fixNav    'Fixed navbar'  1
+@var          text     navHeight  'Navbar height' 60px
 ==/UserStyle== */
 
 @-moz-document domain("stackoverflow.com") {
 	body {
-		color: font-color;
-		background: whitesmoke;
+		color: fontColor;
+		background: #eee;
 	}
-	if not affix {
+	if navPos == 'bottom' {
+		body > .container {
+			padding-top: 0 !important;
+		}
+		body > footer {
+			padding-bottom: 60px !important;
+		}
+		body > header {
+			top: auto !important;
+			bottom: 0 !important;
+		}
+	}
+	if not fixNav {
 		body {
 			position: relative;
 		}
 		body > header {
-			position: absolute!important;
-		}
-	}
-	if nav-pos == 'bottom' {
-		body > .container {
-			padding-top: 0!important;
-		}
-		body > footer {
-			padding-bottom: 60px!important;
-		}
-		body > header {
-			top: auto!important;
-			bottom: 0!important;
+			position: absolute !important;
 		}
 	}
 	body > header {
-		height: nav-height!important;
+		height: navHeight !important;
 	}
 }
 ```
