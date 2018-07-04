@@ -18,18 +18,18 @@
 
 ### Chrome &amp; Opera
 
-1. Click on the Stylus extension icon to open the popup on the current page.
-2. Use your defined keyboard shortcut. To add a shortcut:
-    * Open the "Keyboard Shortcuts for Extensions and Apps"
-      * Chrome: The "Keyboard shortcuts" link is at the bottom of the `chrome://extensions/` page.
-      * Opera: The "Extension keyboard shortcuts" button is at the top of the extensions page.
-      * Click on the "shortcuts" button in the Stylus options panel.
-      * Click the "Shortcuts" button in Stylus' popup.
-    * Modify the "Activate the extension shortcut" entry.
+- Click on the Stylus extension icon to open the popup on the current page.
+- Use your defined keyboard shortcut. To add a shortcut:
+    1. Open the "Keyboard Shortcuts for Extensions and Apps"
+        - Chrome: The "Keyboard shortcuts" link is at the bottom of the `chrome://extensions/` page.
+        - Opera: The "Extension keyboard shortcuts" button is at the top of the extensions page.
+        - Click on the "Shortcuts" button in the Stylus options panel.
+    2. Modify the "Activate the extension shortcut" entry.
 
 ### Firefox
 
-1. Click on the Stylus addon icon to open the popup on the current page.
+- Click on the Stylus addon icon to open the popup on the current page.
+- Use your defined keyboard shortcut. You can define them in the [options](#opening-the-options).
 
 ## Closing the popup
 
@@ -45,15 +45,15 @@ Open Stylus' options by clicking on the option link (or button in Firefox) from 
 
 * Chrome: `chrome://extensions/`
 
-  ![options-chrome-extensions](https://user-images.githubusercontent.com/136959/33467290-11637d3a-d619-11e7-85b9-e6e35a0bc024.png)
+![options-chrome-extensions](https://user-images.githubusercontent.com/136959/33467290-11637d3a-d619-11e7-85b9-e6e35a0bc024.png)
 
 * Firefox: `about:addons`
 
-  ![options-firefox-addons](https://user-images.githubusercontent.com/136959/33467302-2ae338f4-d619-11e7-840d-05a99d5375ce.png)
+![options-firefox-addons](https://user-images.githubusercontent.com/136959/33467302-2ae338f4-d619-11e7-840d-05a99d5375ce.png)
 
 * Stylus Popup
 
-  ![](https://user-images.githubusercontent.com/136959/33920945-75807f86-df86-11e7-9291-9732ba9e3f39.png)
+![](https://user-images.githubusercontent.com/1388389/42277002-276b3d58-7f96-11e8-817a-de4df5d5cf8a.png)
 
 ### Option settings
 
@@ -61,43 +61,35 @@ Open Stylus' options by clicking on the option link (or button in Firefox) from 
 
 #### Popup width (in pixels)
 
-Set the pixel width of the popup window. The value can be set anywhere from `200` to `800` pixels in width.
-
-With a wider popup, longer style names will be more readable; hovering over the title will show a tooltip of the style's full name.
-
+Set the pixel width of the popup window. The value can be set anywhere from `200` to `800` pixels in width.  
+With a wider popup, longer style names will be more readable; hovering over the title will show a tooltip of the style's full name.  
 The default width is `246` (px).
 
 #### Open editor in a new window
 
-Setting this option will always open the style editor in a new window.
-
-Doing this will allow a user to edit the style in one window and immediately see the results in the other window.
-
-The default setting is off.
+Setting this option will always open the style editor in a new window.  
+Doing this will allow a user to edit the style in one window and immediately see the results in the other window.  
+The default setting is "off".
 
 #### Styles before commands
 
-The command block contains the "Turn all styles off" label and checkbox, "Find more styles..." link, "Write style for:" link and command buttons (manage, options &amp; shortcuts).
+The command block contains the "Turn all styles off" label and checkbox, "Find styles" link, "Write style for" link and command buttons (Manage, Options &amp; Wiki).
 
 ![](https://user-images.githubusercontent.com/136959/33921047-07eef320-df87-11e7-8e74-9e0371591a7d.png)
 
-When set this option is set, all styles pertaining to the current page will be shown above the command block. Otherwise, when this option is disabled, the command block will be at the top of the popup.
-
-The default setting is on (the command block is at the bottom).
+If this option is set, all styles belonging to the current page will be shown above the command block. Otherwise the command block will be at the top of the popup.  
+The default setting is "on" (the command block is at the bottom).
 
 #### Add white border on the sides
 
-This is a Chrome only option.
-
-In the current version of Chrome, an unstylable white border will appear above and below the popup. If you apply a style to the Stylus extension, this border may not be aesthetically pleasing. This option adds a white border to either side of the popup 
+This is a Chrome only option.  
+In the current version of Chrome, an unstylable white border will appear above and below the popup. If you apply a style to the Stylus extension, this border may not be aesthetically pleasing. This option adds a white border to either side of the popup. Default is "off".
 
 ![](https://user-images.githubusercontent.com/136959/33921335-c44dface-df88-11e7-9152-ad14e76109ef.png)
 
-Default is off.
-
 ## Interface
 
-![](https://user-images.githubusercontent.com/136959/33920586-67d67054-df84-11e7-98b5-9a4a1132c946.png)
+![](https://user-images.githubusercontent.com/1388389/42276177-2a5b4740-7f93-11e8-8245-22e142566a1c.png)
 
 | Element | Function |
 |-|-|
@@ -114,13 +106,13 @@ Default is off.
 | 11. Write a style | Click sections of the link to create a new style or the specific domain, folder or page.
 | 12. Manage | Open Stylus' manage styles page.
 | 13. Options | Open the browser's built-in extension options page.
-| 14. Shortcut | Open the browser's built-in keyboard shortcuts page.
+| 14. Wiki | Open the Stylus wiki for help.
 
 ### Keyboard Shortcuts
 
-With the popup open and focused (**Press <kbd>Tab</kbd> in Firefox**), press the following keys on your physical keyboard to perform an action:
+There are some handy shortcuts specifically for the opened popup. Press the following keys on your physical keyboard to perform an action:
 
-* <kbd>1</kbd> - <kbd>9</kbd>, <kbd>0</kbd> (including numpad) - Toggle the Nth style (0 is 10).
+* <kbd>0</kbd> - <kbd>9</kbd> (including numpad) - Toggle the n-th style (0 is 10).
 * <kbd>A</kbd> - <kbd>Z</kbd> - Toggle the first style with a name beginning with the pressed letter.
 * <kbd>Shift</kbd> + Number or Letter - Opens the editor, instead of toggling, for the targeted style.
 * <kbd>Numpad +</kbd> (plus) - Enables all listed styles.
