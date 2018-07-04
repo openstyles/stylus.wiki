@@ -89,7 +89,7 @@ In the current version of Chrome, an unstylable white border will appear above a
 
 ## Interface
 
-![](https://user-images.githubusercontent.com/1388389/42276177-2a5b4740-7f93-11e8-8245-22e142566a1c.png)
+![](https://user-images.githubusercontent.com/136959/42282540-78e679ec-7f6c-11e8-99cf-ead63dc30e6e.png)
 
 | Element | Function |
 |-|-|
