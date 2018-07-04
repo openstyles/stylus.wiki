@@ -75,7 +75,7 @@ The default setting is "off".
 
 The command block contains the "Turn all styles off" label and checkbox, "Find styles" link, "Write style for" link and command buttons (Manage, Options &amp; Wiki).
 
-![](https://user-images.githubusercontent.com/136959/33921047-07eef320-df87-11e7-8e74-9e0371591a7d.png)
+![](https://user-images.githubusercontent.com/1388389/42277276-1dd9e680-7f97-11e8-919c-9ad813e00ead.png)
 
 If this option is set, all styles belonging to the current page will be shown above the command block. Otherwise the command block will be at the top of the popup.  
 The default setting is "on" (the command block is at the bottom).
