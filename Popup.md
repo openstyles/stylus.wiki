@@ -53,7 +53,7 @@ Open Stylus' options by clicking on the option link (or button in Firefox) from 
 
 * Stylus Popup
 
-![](https://user-images.githubusercontent.com/1388389/42277002-276b3d58-7f96-11e8-817a-de4df5d5cf8a.png)
+![](https://user-images.githubusercontent.com/1388389/42277407-9110f756-7f97-11e8-9b5b-a97034758a39.png)
 
 ### Option settings
 
