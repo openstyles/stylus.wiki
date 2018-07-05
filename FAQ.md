@@ -43,6 +43,8 @@ If you prefer a more informal method of getting in touch or starting a conversat
 Use the built-in backup function (just the same as in Chrome and Opera).  
 The backup file you get from Stylish has no filname-extension, so when using Stylus' import function (in the styles manager), make sure to select `All files (*.*)` instead of `*.json` in the dropdown-menu. Otherwise the desired file won't appear for choice.
 
+You can also just drag and drop the backup file into Stylus management page. See the more detailed, [illustrated instructions](https://discourse.mozilla.org/t/stylish-to-stylus-migration-how-to-help/29903).
+
 ### Before Stylish 3.0.1
 Before version 3.0.1, Stylish add-on for Firefox does not support exporting. If you've already updated, your styles are *not* lost. There are two workarounds:
 
