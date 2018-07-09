@@ -11,17 +11,17 @@
 
 Stylus is a userstyles editor and manager based on the source code of Stylish version 1.5.2. Our objective is to maintain and improve upon the original author's version, while becoming more privacy oriented and remaining more user-friendly for style creators.
 
-Stylus injects its own CSS into targeted pages and therefore makes you able to override the present design of a webpage. If you know CSS, you can write your own styles. Alternatively you can just install styles by other authors from [userstyles.org](https://userstyles.org) (USO). You can search for styles for the current site on USO from within the Stylus extension.
+Stylus injects its own CSS into targeted pages and therefore makes you able to override the present design of a webpage. If you [know CSS](https://www.w3schools.com/css/), you can [write your own styles](https://github.com/stylish-userstyles/stylish/wiki). Alternatively you can just install styles by other authors from [userstyles.org](https://userstyles.org) (USO). You can search for styles for the current site on USO from [within the Stylus extension](https://github.com/openstyles/stylus/wiki/Popup#interface).
 
 ## What are the main differences and improvements over the original Stylish add-on?
 
 1. Any and all analytics, telemetry, and data-collection have been removed completely. We'd rather not know what you're up to.
-2. A backup feature, compatible with the one recently introduced in Stylish. To transfer your database, simply export from Stylish and import to Stylus.
+2. A backup feature, compatible with the one recently introduced in Stylish. To transfer your database, simply [export from Stylish and import to Stylus](#how-can-i-export-my-user-styles-from-stylish-for-firefox-to-stylus).
 3. An automatic update feature for installed styles. You can now set your own interval for all installed styles to automatically update on their own, silently in the background.
 4. CodeMirror and CSSLint have been updated to their latest versions, respectively. Many false positive editor warnings and errors have been improved via the update, and we've added a few extra exceptions for some other common false positives.
-5. Customizable badge color for the icon. You can now specify what color you'd like the badge to be for "enabled" and "disabled" icons.
+5. Support for handy [shortcuts in the popup](https://github.com/openstyles/stylus/wiki/Popup#keyboard-shortcuts) in addition to the global shortcuts (open popup, open manager, disable/enable all styles) also working in Firefox.
 6. A new icon state, which indicates when all styles are globally disabled.
-7. Stylus supports the installation of usercss styles (see [[Docs|usercss]]):
+7. Stylus supports the installation of UserCSS styles (see [[Docs|usercss]]):
    * These files will have a `.user.css` or `.user.styl` extension.
    * These files can be hosted anywhere &ndash; GitHub repo or gist, GitLab, Bitbucket or a personal server.
  
