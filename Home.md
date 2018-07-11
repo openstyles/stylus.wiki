@@ -2,11 +2,11 @@
 
 ### Stylus
 
-Do you have a basic question? Please check out the [[FAQ]] page first. If that page doesn't help, ask your question in the [discussion section of add0n.com](https://add0n.com/stylus.html#reviews). We'll try to get to your question or comment promptly.
+Do you have a basic question? Please check out the [[FAQ]] page first. If that page doesn't help, ask your question in our [discussion section at add0n.com](https://add0n.com/stylus.html#reviews). We'll try to get to your question or comment promptly.
 
 ### Userstyles.org
 
-If your question pertains to userstyles.org (USO), then also please feel free to ask the question in the [discussion section of add0n.com](https://add0n.com/stylus.html#reviews); but please review the [USO help docs](http://userstyles.org/help/stylish_chrome) and search the [USO forums](https://forum.userstyles.org/) first to check if the question was already asked and answered before.
+If your question pertains to userstyles.org (USO), please review the [USO help docs](http://userstyles.org/help/) and search the [USO forums](https://forum.userstyles.org/) first to check if the question was already asked and answered before. Feel free to also ask the question in the [discussion section at add0n.com](https://add0n.com/stylus.html#reviews).
 
 ## Contributors
 
