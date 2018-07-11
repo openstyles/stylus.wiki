@@ -269,11 +269,13 @@ Add a badge to let users know your style can be installed directly
 
 Replace `MY.USER.CSS` with a direct link to your style in `user.css` format (e.g. GitHub's raw url - `https://raw.githubusercontent.com/{user}/{repo}/master/my-style.user.css`).
 
-Don't forget that the file must end in `.user.css` otherwise Stylish won't recognize it as such.
+Don't forget that the file must end in `.user.css` otherwise Stylus won't recognize it as such.
 
 ## Editing
 
 **TO DO**
+
+For general help on editing, see [[Writing styles]]
 
 ## Usercss Metadata
 
