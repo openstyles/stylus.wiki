@@ -73,7 +73,7 @@ Just like you can create a rule in CSS for multiple selectors, you can specify m
 
 Often, single sites can be accessed on many different URLs and can contain many different kinds of pages. For example, a rule like:
 
-```css
+```
 @-moz-document url-prefix("http://www.example.com/")
 ```
 
@@ -341,7 +341,7 @@ If you stuble upon an inline style spiked important, you have no chance overridi
 While replacing background images is easy with CSS, replacing images created with \<img\> tags is not. You need to do the following trick to switch \<img\> tag images.
 
 ```css
-##your-selector-here {
+#your-selector-here {
     height: 0 !important;
     width: 0 !important;
     /* these numbers match the new image's dimensions */
