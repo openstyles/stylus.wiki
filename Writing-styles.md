@@ -100,7 +100,7 @@ If you are using the "applies to" field, standard RegExp escaping (`\.`) will be
 
 Domain rules should just be the domain name, without protocol, port, or wildcards. A domain rule will affect all pages on that domain and all of its subdomains.
 
-**Valid:**
+Valid:
 ```
 @-moz-document domain("example.com")
 ```
@@ -108,7 +108,7 @@ Domain rules should just be the domain name, without protocol, port, or wildcard
 @-moz-document domain("www.example.com")
 ```
 
-**Invalid:**
+Invalid:
 ```
 @-moz-document domain("*.example.com")
 ```
@@ -123,12 +123,12 @@ Domain rules should just be the domain name, without protocol, port, or wildcard
 
 URL rules should contain a URL you want to affect, including protocol. Wildcards are not permitted.
 
-**Valid:**
+Valid:
 ```
 @-moz-document url("http://www.example.com/page.html")
 ```
 
-**Invalid:**
+Invalid:
 ```
 @-moz-document url("www.example.com/page.html")
 ```
@@ -143,7 +143,7 @@ URL rules should contain a URL you want to affect, including protocol. Wildcards
 
 URL prefix rules should contain the start of URLs you want to affect, including protocol. Wildcards are not permitted.
 
-**Valid:**
+Valid:
 ```
 @-moz-document url-prefix("http://www.example.com/")
 ```
@@ -154,7 +154,7 @@ URL prefix rules should contain the start of URLs you want to affect, including 
 @-moz-document url-prefix("http:")
 ```
 
-**Invalid:**
+Invalid:
 ```
 @-moz-document url-prefix("www.example.com/page.html")
 ```
@@ -167,7 +167,7 @@ URL prefix rules should contain the start of URLs you want to affect, including 
 
 #### RegExp
 
-**Valid:**
+Valid:
 
 An example of alternative terms in the middle of an URL:
 ```css
@@ -214,12 +214,12 @@ An example of matching all except a specific section of a site:
 }
 ```
 
-**Invalid:**
+Invalid:
 
 ```css
 @-moz-document regexp("example")
 ```
-would not match http://www.example.com (or anything URL-like, for that matter).
+would not match `http://www.example.com/` (or anything URL-like, for that matter).
 
 
 
