@@ -1,0 +1,354 @@
+[Writing styles](#writing-styles)
+
+1. [Applying styles to specific sites](#applying-styles-to-specific-sites)
+    1. [Rule types](#rule-types)
+    2. [Syntax](#syntax)
+    3. [Multiple sites](#multiple-sites)
+    4. [Advanced matching with Regular Expressions](#advanced-matching-with-regular-expressions)
+    5. [Valid @-moz-document rules](#valid--moz-document-rules)
+2. [Preventing global styles](#preventing-global-styles)
+3. [Embed images in styles](#embed-images-in-styles)
+4. [Selecting specific elements on a page](#selecting-specific-elements-on-a-page)
+5. [Overwriting page styles](#overwriting-page-styles)
+    1. [Recommendations](#recommendations)
+6. [Replacing images in img tags](#replacing-images-in-img-tags)
+
+
+# Writing styles
+
+Writing a user style from scratch requires a working knowledge of [HTML](https://www.w3schools.com/html/) and [CSS](https://www.w3schools.com/css/). It is also very helpful to know [how to use](https://www.youtube.com/watch?v=fCVvGwoF5cQ) your browser's [DOM inspector](https://developer.mozilla.org/en-US/docs/Tools/Add-ons/DOM_Inspector) (usually `Ctrl + Shift + C` or right-click on an element and choose "Inspect Element"). 
+For those who have limited knowledge of CSS, it's recommended to take an existing style that does something similar to what you want, and attempt to understand and modify it to suit your needs.
+
+There are two style formats: The classic one with plain CSS (can be uploaded to [userstyles.org](https://userstyles.org/) as "Mozilla format") and the more flexible [UserCSS](https://github.com/openstyles/stylus/wiki/Usercss) format, which additionally allows style options, preprocessing ([LESS](http://lesscss.org/) / [Stylus-language](http://stylus-lang.com/)) and self-hosting or uploading to [openusercss.org](https://openusercss.org/).
+
+
+
+## Applying styles to specific sites
+
+Unless you want to write e.g. a global dark theme, styles are only applied to certain URLs defined by [@-moz-document](https://developer.mozilla.org/en/CSS/@document) rules.  
+These rules are autoconverted into more convenient "applies to" fields which can be controlled via user interface and which split the CSS code into several sections.
+
+
+### Rule types
+
+There are four `@-moz-document` rule types:
+* `domain` for all URLs on a domain or subdomain (**not** including the protocol)
+* `url-prefix` for URLs that start with the exact string (including the protocol)
+* `url` for exact URLs (including the protocol)
+* `regexp` for advanced matching with wildcards (including the protocol)
+
+
+### Syntax
+
+`@-moz-document` rules are specified on the "outside" of normal CSS, just like `@media` rules. Quotes around the URL are [recommended](https://www.w3.org/TR/css-values-3/#urls). Backslashes inside [RegExp](#advanced-matching-with-regular-expressions) must be escaped by another backslash for CSS. Make sure not to forget the closing curly bracket at the end.
+
+A rule to turn the background of https://www.example.com/test.html green would look like this:
+
+```css
+@-moz-document url("https://www.example.com/test.html") {
+    body {
+        background-color: green !important;
+    }
+}
+```
+
+
+### Multiple sites
+
+Just like you can create a rule in CSS for multiple selectors, you can specify multiple values per @-moz-document block by separating them with commata. For example:
+
+```css
+@-moz-document domain("images.example.com"),
+               domain('imagehost.com'),
+               url-prefix(https://example.com/images),
+               url(https://www.example.com/test.html) {
+    /*
+        The code in here only applies to:
+            - Pages on the domains images.example.com and imagehost.com
+            - Pages whose URLs start with https://example.com/images
+            - The page https://www.example.com/test.html
+    */
+}
+```
+
+Often, single sites can be accessed on many different URLs and can contain many different kinds of pages. For example, a rule like:
+
+```css
+@-moz-document url-prefix("http://www.example.com/")
+```
+
+would *not* apply to http://example.com/, https://www.example.com/ or http://www.example.com.au/.  
+You should keep this in mind (and try to account for it!) when writing your `@-moz-document` rules, especially if you intend on posting your style to userstyles.org for others to use.
+
+
+### Advanced matching with Regular Expressions
+
+[Regular Expressions](https://www.regular-expressions.info/) (RegExp) offer a powerful way to specify which URLs the style should apply to. RegExp are not recommended when the `url`, `url-prefix`, and `domain` rule types will also do the job, as RegExp are more difficult to understand and more likely to target more than you wanted.
+
+Although there are [good](http://www.proftpd.org/docs/howto/Regex.html) [tutorials](http://rexegg.com/) and pages to [test](https://regex101.com/) and [analyze](https://regexper.com/) your RegExp, in most cases it is sufficient to copy and modify the [following examples](###RegExp).
+
+The RegExp you write must match the entirety of the URL. This means that using `^` and `$` (to match the beginning and end of the string) are unnecessary.
+
+RegExp must be escaped using CSS syntax. For example a `.` (period) matches any character in ReguExp. To match a literal period, you would first need to escape it using RegExp rules to `\.`, then escape that string using CSS rules to `\\.`.
+If you are using the "applies to" field, standard RegExp escaping (`\.`) will be sufficient there.
+
+
+
+### Valid @-moz-document rules
+
+#### Domain
+
+Domain rules should just be the domain name, without protocol, port, or wildcards. A domain rule will affect all pages on that domain and all of its subdomains.
+
+**Valid:**
+```
+@-moz-document domain("example.com")
+```
+```
+@-moz-document domain("www.example.com")
+```
+
+**Invalid:**
+```
+@-moz-document domain("*.example.com")
+```
+```
+@-moz-document domain("http://www.example.com/")
+```
+```
+@-moz-document domain("example.com:80")
+```
+
+#### URL
+
+URL rules should contain a URL you want to affect, including protocol. Wildcards are not permitted.
+
+**Valid:**
+```
+@-moz-document url("http://www.example.com/page.html")
+```
+
+**Invalid:**
+```
+@-moz-document url("www.example.com/page.html")
+```
+```
+@-moz-document url("example.com")
+```
+```
+@-moz-document url("http://www.example.com/*")
+```
+
+#### URL prefix
+
+URL prefix rules should contain the start of URLs you want to affect, including protocol. Wildcards are not permitted.
+
+**Valid:**
+```
+@-moz-document url-prefix("http://www.example.com/")
+```
+```
+@-moz-document url-prefix("http://www.example.")
+```
+```
+@-moz-document url-prefix("http:")
+```
+
+**Invalid:**
+```
+@-moz-document url-prefix("www.example.com/page.html")
+```
+```
+@-moz-document url-prefix("example.com")
+```
+```
+@-moz-document url-prefix("http://*.example.com/")
+```
+
+#### RegExp
+
+**Valid:**
+
+An example of alternative terms in the middle of an URL:
+```css
+@-moz-document regexp("http://www\\.example\\.(com|de|org)/images/.*") {
+    /* 
+        The code in here applies to URLs that start
+        with http://www.example.com/images/
+        or   http://www.example.de/images/
+        or   http://www.example.org/images/
+    */
+}
+```
+
+An example of optional character "s" and no arbitrary ending:
+```css
+@-moz-document regexp("https?://www\\.(example|test)\\.com/") {
+    /* 
+        The code in here applies just to the four URLs
+        http://www.example.com/
+        https://www.example.com/
+        http://www.test.com/
+        https://www.test.com/
+    */
+}
+```
+
+An example of matching all sites (="global") with a certain exception:
+```css
+@-moz-document regexp("(?!http://www\\.exception\\.com/).*") {
+    /*
+        The code in here applies to all URLs except those
+        that start with http://www.example.com/
+    */
+}
+```
+
+An example of matching all except a specific section of a site:
+```css
+@-moz-document regexp("http://www\\.example\\.com/(?!members).*") {
+    /*
+        the code in here applies to all URLs on http://www.example.com/, except
+        those beginning with http://www.example.com/members
+    */
+}
+```
+
+**Invalid:**
+
+```css
+@-moz-document regexp("example")
+```
+would not match http://www.example.com (or anything URL-like, for that matter).
+
+
+
+## Preventing global styles
+
+Global styles are styles that will be applied to all sites the user visits. Some style authors will accidentally post global styles to userstyles.org when they intend to post styles that are more specific. If you use the "applies to" controls to limit what site your style is active on, you need to export the style in "Mozilla Format" before copying and posting the code to userstyles.org
+
+
+
+## Embed images in styles
+
+If your style requires small images, it's often useful to embed these images inside the style. Doing so eliminates the delay and necessity in downloading the image from a server and gurantees availability.
+
+[Data URIs](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/Data_URIs) can be used to embed images in styles. These URIs include the encoded image, so are very long. To generate data URIs you can use the [data URI kitchen](https://software.hixie.ch/utilities/cgi/data/data).
+
+Note that styles posted to userstyles.org are limited to 250 kB, so you will quickly run out of room if you're using large images.
+
+
+## Selecting specific elements on a page
+
+User styles, just like regular stylesheets, select specific elements using [CSS selectors](https://www.w3schools.com/cssref/css_selectors.asp).
+
+When writing HTML, you can modify the markup to more easily apply CSS by including IDs and classes. When writing user styles, you of course cannot control the HTML markup. This means that sometimes you need to get creative to match the elements you want. There are a few strategies you can use:
+
+* Use [combinators](http://www.w3.org/TR/selectors/#combinators) to start from an element that does have an ID or class.
+* [Attribute selectors](http://www.w3.org/TR/selectors/#attribute-selectors) work well if the element has a unique combination of attributes.
+* [Structural pseudo-classes](http://www.w3.org/TR/selectors/#structural-pseudos) select elements based on their position in the document.
+
+For example, given this markup:
+```html
+<table id="prices">
+    <tbody>
+        <tr>
+            <td>Hamburger</td>
+            <td>$5.00</td>
+        </tr>
+        <tr>
+            <td>Hot dog</td>
+            <td>$4.00</td>
+        </tr>
+        <tr>
+            <td>Taco</td>
+            <td>$5.25</td>
+        </tr>
+    </tbody>
+</table>
+```
+If you wanted to right-align the second column, you could use this selector:
+
+```css
+#prices td:nth-child(2)
+```
+
+Given this markup:
+```html
+<div class="container">
+    <p>Paragraph one</p>
+    <p>Paragraph two</p>
+    <p>Maybe the number of paragraphs changes per page.</p>
+    <p style="float: right">A floating aside on the page.</p>
+    <p>More paragraphs...</p>
+</div>
+```
+
+If we wanted to hide the floating paragraph, a type selector with a combinator (e.g. `.container p`) would not work because it's the same element as the other content, and a structural pseudo-class would not work because the number of paragraphs (and thus the aside's position) is variable. Instead, we can use an attribute selector:
+
+```css
+.container p[style="float: right"] {
+    display: none !important;
+}
+```
+
+
+## Overwriting page styles
+
+An important consideration when writing user styles is that you need your style rules to override any existing rules for the same elements. Which rule wins when two apply to the same property of the same element is determined by [CSS cascade rules](http://www.w3.org/TR/2011/REC-CSS2-20110607/cascade.html#cascading-order).
+
+
+### Recommendations
+
+It's recommended that all your declarations include the `!important` keyword. This will give your rules the best chance of applying without additional changes. An example of `!important`:
+
+```css
+a {
+    text-decoration: none !important;
+}
+```
+
+When two rules have the same !importance, the one with the highest [specificity](http://www.w3.org/TR/2011/REC-CSS2-20110607/cascade.html#specificity) wins. You can artificially increase your specificity by writing longer selectors (also see [specifity calculator](https://specificity.keegan.st/)). For example, given the HTML markup:
+
+```html
+<div id="foo">
+    <span class="bar">text</span>
+</div>
+```
+
+and the site specifies the CSS:
+```css
+span {
+    color: red !important;
+}
+```
+
+you can ensure that you win by using a more specific selector, like `div > span`, `.bar`, `div .bar`, `#foo .bar`, `div#foo > span.bar` etc.
+
+In the event of equal specificity, the latest defined (furthest down the page) stylesheet wins. Per the previous section, this means you may or may not win, depending on the browser used. You should avoid this situation by increasing your selector's specificity.
+
+Using `@namespace` or `AGENT_SHEET` is obsolete.
+
+If you stuble upon an inline style spiked important, you have no chance overriding with Stylus (JavaScript necessary):
+```html
+<p style="text-decoration:underline !important;">This text will always be underlined.</p>
+```
+
+
+
+## Replacing images in img tags
+
+While replacing background images is easy with CSS, replacing images created with \<img\> tags is not. You need to do the following trick to switch \<img\> tag images.
+
+```css
+##your-selector-here {
+    height: 0 !important;
+    width: 0 !important;
+    /* these numbers match the new image's dimensions */
+    padding-left: 125px !important;
+    padding-top: 25px !important;
+    background: url(http://example.com/your/image/here) no-repeat !important;
+}
+```
+
+Depending on the HTML you have to deal with, [other](https://css-tricks.com/replace-the-image-in-an-img-with-css/) [techniques](https://css-tricks.com/css-image-replacement/) may be the solution.
