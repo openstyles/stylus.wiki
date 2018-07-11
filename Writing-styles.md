@@ -42,7 +42,7 @@ There are four `@-moz-document` rule types:
 
 `@-moz-document` rules are specified on the "outside" of normal CSS, just like `@media` rules. Quotes around the URL are [recommended](https://www.w3.org/TR/css-values-3/#urls). Backslashes inside [RegExp](#advanced-matching-with-regular-expressions) must be escaped by another backslash for CSS. Make sure not to forget the closing curly bracket at the end.
 
-A rule to turn the background of https://www.example.com/test.html green would look like this:
+A rule to turn the background of `https://www.example.com/test.html` green would look like this:
 
 ```css
 @-moz-document url("https://www.example.com/test.html") {
@@ -77,7 +77,7 @@ Often, single sites can be accessed on many different URLs and can contain many 
 @-moz-document url-prefix("http://www.example.com/")
 ```
 
-would *not* apply to http://example.com/, https://www.example.com/ or http://www.example.com.au/.  
+would *not* apply to `http://example.com/`, `https://www.example.com/` or `http://www.example.com.au/`.  
 You should keep this in mind (and try to account for it!) when writing your `@-moz-document` rules, especially if you intend on posting your style to userstyles.org for others to use.
 
 
