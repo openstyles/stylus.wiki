@@ -361,51 +361,51 @@ If [no license](https://choosealicense.com/no-license/) is included, it will be 
 Applies a CSS preprocessor.
 The preprocessors listed below are supported.
 
-#### less
+#### `less`
 
 See [documentation for LESS](http://lesscss.org/features/).
 
-#### stylus
+#### `stylus`
 
-This setting will use the [Stylus language](http://stylus-lang.com/) preprocessor on the usercss.
+This setting will use the [Stylus language](http://stylus-lang.com/) preprocessor on the UserCSS.
 
 * Please refer to their documentation for more details about Stylus' selectors, variables, interpolation, operators, etc.
 * Also be aware that not all functionality may be available, such as `@import`, `@require` and `@font-face`.
 
-This compiles the CSS variable definition
+The UserCSS variable definition
 
-    @var text my-color "Select a color" #123456
+    @var text myFontSize "Select a font size" 14px
 
-to
+will be compiled to a Stylus-lang definition
 
-    my-color = #123456
+    myFontSize = 14px
 
-then concatenates this setting to the source code, and compiles with Stylus-lang.
+which is then concatenated to the source code and compiled with Stylus-lang.
 
-#### default
+#### `default`
 
 This is set if
 
-* Missing `@preprocessor` meta, and
+* Missing `@preprocessor` meta and
 * No variable is defined by `@var` or `@advanced`.
 
-It uses the CSS variable to generate a variable list:
+It uses the UserCSS variable to generate a variable list:
 
-    @var text my-color "Select a color" #123456
+    @var text myFontSize "Select a font size" 16px
 
-is compiled to:
+is compiled to
 
     :root {
-      --my-color: #123456;
+      --myFontSize: 16px;
     }
 
 then concatenates this setting to each section of style.
 
-#### uso
+#### `uso`
 
 This (userstyle.org) mode is used if:
 
-* `@preprocessor` is set to `uso`, or
+* `@preprocessor` is set to `uso` or
 * `@preprocessor` is missing, and there are variables defined by `@var` or `@advanced`.
 
 This mode replaces [userstyle.org placeholders](https://userstyles.org/help/coding#help-style-settings-placeholders) (`/*[[variable-name]]*/`) with its value recursively.
