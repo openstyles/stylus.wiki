@@ -10,8 +10,9 @@
 3. [Embed images in styles](#embed-images-in-styles)
 4. [Selecting specific elements on a page](#selecting-specific-elements-on-a-page)
 5. [Overwriting page styles](#overwriting-page-styles)
-    1. [Recommendations](#recommendations)
-6. [Replacing images in img tags](#replacing-images-in-img-tags)
+    1. [Specifity](#specifity)
+    2. [Inline !important](#inline-important)
+    3. [Replacing images in img tags](#replacing-images-in-img-tags)
 
 
 # Writing styles
@@ -295,10 +296,7 @@ If we wanted to hide the floating paragraph, a type selector with a combinator (
 
 ## Overwriting page styles
 
-An important consideration when writing user styles is that you need your style rules to override any existing rules for the same elements. Which rule wins when two apply to the same property of the same element is determined by [CSS cascade rules](http://www.w3.org/TR/2011/REC-CSS2-20110607/cascade.html#cascading-order).
-
-
-### Recommendations
+An important consideration when writing user styles is that your style rules often need to override existing rules for the same element. Which rule wins if two rules apply to the same property of the same element is determined by [CSS cascade rules](http://www.w3.org/TR/2011/REC-CSS2-20110607/cascade.html#cascading-order).
 
 It's recommended that all your declarations include the `!important` keyword. This will give your rules the best chance of applying without additional changes. An example of `!important`:
 
@@ -308,7 +306,9 @@ a {
 }
 ```
 
-When two rules have the same !importance, the one with the highest [specificity](http://www.w3.org/TR/2011/REC-CSS2-20110607/cascade.html#specificity) wins. You can artificially increase your specificity by writing longer selectors (also see [specifity calculator](https://specificity.keegan.st/)). For example, given the HTML markup:
+### Specifity
+
+If two rules have the same !importance, the one with the highest [specificity](https://www.w3schools.com/css/css_specificity.asp) wins. You can artificially increase your specificity by writing longer selectors (also see [specifity calculator](https://specificity.keegan.st/)). As an example, consider the following HTML markup:
 
 ```html
 <div id="foo">
@@ -316,27 +316,39 @@ When two rules have the same !importance, the one with the highest [specificity]
 </div>
 ```
 
-and the site specifies the CSS:
+And the site specifies the CSS:
 ```css
 span {
     color: red !important;
 }
 ```
 
-you can ensure that you win by using a more specific selector, like `div > span`, `.bar`, `div .bar`, `#foo .bar`, `div#foo > span.bar` etc.
+You can now make sure that you win by using a more specific selector than the given `span`, like `div > span`, `.bar`, `div .bar`, `#foo .bar`, `div#foo > span.bar` etc.
 
-In the event of equal specificity, the latest defined (furthest down the page) stylesheet wins. Per the previous section, this means you may or may not win, depending on the browser used. You should avoid this situation by increasing your selector's specificity.
+In the event of equal importance and specificity, the latest defined rule wins. That is not just inside your stylesheet, but also how and at what point the stylesheet is applied in the HTML. Stylus tries to ensure highest possible specifity for you, but things may vary depending on the browser you use. So if you encounter compability issues that are no cross-browser display errors, try to increase the specifity of the selector.
 
 Using `@namespace` or `AGENT_SHEET` is obsolete.
 
-If you stuble upon an inline style spiked important, you have no chance overriding with Stylus (JavaScript necessary):
+### Inline !important
+
+If you stumble upon an inline style spiked `!important`, you have *no chance of overwriting* with Stylus:
 ```html
-<p style="text-decoration:underline !important;">This text will always be underlined.</p>
+<p id="notice" style="text-decoration: underline !important;">This text will always be underlined.</p>
 ```
+In some cases you might bypass it by giving another css property that excludes the unwanted one (e.g. ditch an inline `display:block !important` by `float:left`) but in general you need [JavaScript](https://en.wikipedia.org/wiki/JavaScript) for that.
 
+You can apply custom JavaScript as UserScript to sites via extensions like [Tampermonkey](https://tampermonkey.net/) or [Greasemonkey](https://www.greasespot.net/). Something simple like
+```JS
+// ==UserScript==
+// @name         Example.com inline important CSS overwrite
+// @match        https://example.com/*
+// ==/UserScript==
 
+document.getElementById("notice").setAttribute("text-decoration", "none");
+```
+should do the job.
 
-## Replacing images in img tags
+### Replacing images in img tags
 
 While replacing background images is easy with CSS, replacing images created with \<img\> tags is not. You need to do the following trick to switch \<img\> tag images.
 
