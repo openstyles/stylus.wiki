@@ -414,7 +414,7 @@ This mode replaces [userstyle.org placeholders](https://userstyles.org/help/codi
 
 Define a variable to be used by the Stylus language preprocessor or userstyle.org placeholder.
 
-This is interchangable with `@advanced` (used by xStyle).
+This is interchangeable with `@advanced` (used by xStyle).
 
 Example:
 
@@ -554,11 +554,9 @@ Our implementation supports use of:
 
 * `@preprocessor` must be either undefined, or set to `uso` in the metadata.
   * The usercss placeholder (`/*[[my-variable]]*/`) must be used to reference `@advanced` variable names.
-* `@advanced` interchangable with our `@var` definition.
+* `@advanced` interchangeable with our `@var` definition.
 * [`dropdown`](https://github.com/FirefoxBar/xStyle/wiki/Style-format#dropdown) type - Supported but use of `<<<EOT` and `EOT;` is *required*.
 * [`image`](https://github.com/FirefoxBar/xStyle/wiki/Style-format#image) types - supported
-
-Stylus extension allows `@var` and `@advanced` to be used interchangably.
 
 For more details, see the [xStyle options](https://github.com/FirefoxBar/xStyle/wiki/Style-format#use-advanced-options-in-styles) documentation.
 
