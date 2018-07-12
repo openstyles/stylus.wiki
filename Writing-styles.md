@@ -171,7 +171,7 @@ Invalid:
 Valid:
 
 An example of alternative terms in the middle of an URL:
-```css
+```
 @-moz-document regexp("http://www\\.example\\.(com|de|org)/images/.*") {
     /* 
         The code in here applies to URLs that start
@@ -183,7 +183,7 @@ An example of alternative terms in the middle of an URL:
 ```
 
 An example of optional character "s" and no arbitrary ending:
-```css
+```
 @-moz-document regexp("https?://www\\.(example|test)\\.com/") {
     /* 
         The code in here applies just to the four URLs
@@ -196,7 +196,7 @@ An example of optional character "s" and no arbitrary ending:
 ```
 
 An example of matching all sites (="global") with a certain exception:
-```css
+```
 @-moz-document regexp("(?!http://www\\.exception\\.com/).*") {
     /*
         The code in here applies to all URLs except those
@@ -206,10 +206,10 @@ An example of matching all sites (="global") with a certain exception:
 ```
 
 An example of matching all except a specific section of a site:
-```css
+```
 @-moz-document regexp("http://www\\.example\\.com/(?!members).*") {
     /*
-        the code in here applies to all URLs on http://www.example.com/, except
+        The code in here applies to all URLs on http://www.example.com/, except
         those beginning with http://www.example.com/members
     */
 }
@@ -217,7 +217,7 @@ An example of matching all except a specific section of a site:
 
 Invalid:
 
-```css
+```
 @-moz-document regexp("example")
 ```
 would not match `http://www.example.com/` (or anything URL-like, for that matter).
@@ -333,7 +333,9 @@ Using `@namespace` or `AGENT_SHEET` is obsolete.
 
 If you stumble upon an inline style spiked `!important`, you have *no chance of overwriting* with Stylus:
 ```html
-<p id="notice" style="text-decoration: underline !important;">This text will always be underlined.</p>
+<p id="notice" style="text-decoration: underline !important;">
+This text will always be underlined.
+</p>
 ```
 In some cases you might bypass it by giving another css property that excludes the unwanted one (e.g. ditch an inline `display:block !important` by `float:left`) but in general you need [JavaScript](https://en.wikipedia.org/wiki/JavaScript) for that.
 
