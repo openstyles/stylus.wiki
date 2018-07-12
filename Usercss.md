@@ -18,7 +18,7 @@ Basically, it's a standard userstyle with metadata in a comment at the start of 
 }
 ```
 
-It also supports advanced features: [preprocessor](#preprocessor) and [user-customizable variables](#var).
+It also supports advanced features: [preprocessor](#preprocessor) and [user-customizable variables](#var) which can be live-switched.
 
 ![config1](https://user-images.githubusercontent.com/1310400/34337378-d439e222-e96f-11e7-890a-b7e0c692ca6c.png)
 
