@@ -205,7 +205,7 @@ See the full list of supported [usercss metadata](#usercss-metadata) below.
 
 The [`@preprocessor`](#preprocessor) setting will determine how variables will be defined in the usercss. It is important to pick the preprocessor and follow the convention:
 
-* `@preprocessor default`, or an omitted `@preprocessor` entry *and* `@var` or `@advance` metadata definitions included - use [CSS variables](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_variables).
+* `@preprocessor default`, or an omitted `@preprocessor` entry *and* `@var` or `@advance` metadata definitions included - use [CSS variables](https://developer.mozilla.org/docs/Web/CSS/Using_CSS_variables).
 * `@preprocessor less` - use [variables in LESS](http://lesscss.org/features/#variables-feature).
 * `@preprocessor stylus` - use [variables in stylus-lang](http://stylus-lang.com/docs/variables.html).
 * `@preprocessor uso` - use variables following the [userstyles.org placeholder convention](https://userstyles.org/help/coding#help-style-settings-placeholders).
@@ -219,13 +219,13 @@ If enabled, the CSS linter will automatically switch to use stylelint. This is b
 ### Applies to
 
 * Add additional entries by:
-  * Typing any [supported `@-moz-document` matching function](https://developer.mozilla.org/en-US/docs/Web/CSS/@document#Syntax) within the editor.
+  * Typing any [supported `@-moz-document` matching function](https://developer.mozilla.org/docs/Web/CSS/@document#Syntax) within the editor.
   * Or, clicking an "Add" button within the "Applies to" section.
 * Remove entries by:
   * Deleting the `@-moz-document` matching function within the editor.
   * Or, clicking on the "Remove" button within the "Applies to" section. The last entry will not be removed.
 
-*Note*: The documentation for `@document` reports that it is [currently only supported in Firefox](https://developer.mozilla.org/en-US/docs/Web/CSS/@document#Browser_compatibility) and must include a `-moz` prefix. This is why we always refer to it as `@-moz-document` within this document.
+*Note*: The documentation for `@document` reports that it is [currently only supported in Firefox](https://developer.mozilla.org/docs/Web/CSS/@document#Browser_compatibility) and must include a `-moz` prefix. This is why we always refer to it as `@-moz-document` within this document.
 
 ### Linking
 
