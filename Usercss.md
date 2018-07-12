@@ -1,6 +1,6 @@
 # At a glance
 
-Basically, it's a standard userstyle with metadata in a comment at the start of the code.
+Basically, it's a standard userstyle with metadata in a comment at the start of the code:
 
 ```css
 /* ==UserStyle==
@@ -18,10 +18,11 @@ Basically, it's a standard userstyle with metadata in a comment at the start of 
 }
 ```
 
-It also supports advanced features: [preprocessor](#preprocessor) and [user-customizable variables](#var) which can be live-switched.
+Furthermore it supports advanced features like [self-hosting](#linking), [preprocessor](#preprocessor) and [user-customizable variables](#var) which can be live-switched:
 
-![config1](https://user-images.githubusercontent.com/1310400/34337378-d439e222-e96f-11e7-890a-b7e0c692ca6c.png)
-
+Config screenshot of an installed style  
+![Config screenshot of advanced UserCSS example](https://user-images.githubusercontent.com/1310400/34337378-d439e222-e96f-11e7-890a-b7e0c692ca6c.png)  
+Corresponding source code
 ```css
 /* ==UserStyle==
 @name         Stack Overflow Navbar Enhancer
@@ -73,10 +74,6 @@ It also supports advanced features: [preprocessor](#preprocessor) and [user-cust
 	}
 }
 ```
-
-You can see a really advanced config dialog in [GitHub Dark usercss](https://github.com/StylishThemes/GitHub-Dark):
-
-![config2](https://user-images.githubusercontent.com/1310400/34337482-a26b72a0-e970-11e7-94eb-7ae648f866d8.png)
 
 ---
 
@@ -232,7 +229,7 @@ If enabled, the CSS linter will automatically switch to use stylelint. This is b
 
 ### Linking
 
-When linking to the user.css file, you'll need to link to the "raw" version of the style.
+When linking to the .user.css file, you'll need to link to the "raw" version of the style.
 
 * [GitHub Repo](https://github.com/): `https://raw.githubusercontent.com/{USER}/{REPO}/master/{NAME}.user.css`.
 * [RawGit](http://rawgit.com/): `https://rawgit.com/{USER}/{REPO}/master/{NAME}.user.css`.
