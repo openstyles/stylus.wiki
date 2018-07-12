@@ -386,20 +386,29 @@ which is then concatenated to the source code and compiled with Stylus-lang.
 
 This is set if
 
-* Missing `@preprocessor` meta and
-* No variable is defined by `@var` or `@advanced`.
+* `@preprocessor default` is set, or
+* Missing `@preprocessor` meta and no variable is defined by `@var` or `@advanced`.
 
-It uses the UserCSS variable to generate a variable list:
+With the default preprocessor set, a UserCSS variable definition will generate a variable list:
 
+    @preprocessor default
     @var text myFontSize "Select a font size" 16px
 
-is compiled to
+This is compiled and concatenated to each section of style. The above variable becomes:
 
-    :root {
-      --myFontSize: 16px;
-    }
+```css
+:root {
+  --myFontSize: 16px;
+}
+```
 
-then concatenates this setting to each section of style.
+In this case, the variable is used in the style as a css variable:
+
+```css
+.component {
+  font-size: var(--myFontSize);
+}
+```
 
 #### `uso`
 
