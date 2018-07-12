@@ -45,33 +45,33 @@ Corresponding source code
 ==/UserStyle== */
 
 @-moz-document domain("stackoverflow.com") {
-	body {
-		color: fontColor;
-		background: #eee;
-	}
-	if navPos == 'bottom' {
-		body > .container {
-			padding-top: 0 !important;
-		}
-		body > footer {
-			padding-bottom: 60px !important;
-		}
-		body > header {
-			top: auto !important;
-			bottom: 0 !important;
-		}
-	}
-	if not fixNav {
-		body {
-			position: relative;
-		}
-		body > header {
-			position: absolute !important;
-		}
-	}
-	body > header {
-		height: navHeight !important;
-	}
+  body {
+    color: fontColor;
+    background: #eee;
+  }
+  if navPos == 'bottom' {
+    body > .container {
+      padding-top: 0 !important;
+    }
+    body > footer {
+      padding-bottom: 60px !important;
+    }
+    body > header {
+      top: auto !important;
+      bottom: 0 !important;
+    }
+  }
+  if not fixNav {
+    body {
+      position: relative !important;
+    }
+    body > header {
+      position: absolute !important;
+    }
+  }
+  body > header {
+    height: navHeight !important;
+  }
 }
 ```
 
