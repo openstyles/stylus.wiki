@@ -79,7 +79,7 @@ Often, single sites can be accessed on many different URLs and can contain many 
 ```
 
 would *not* apply to `http://example.com/`, `https://www.example.com/` or `http://www.example.com.au/`.  
-You should keep this in mind (and try to account for it!) when writing your `@-moz-document` rules, especially if you intend on posting your style to userstyles.org for others to use.
+You should keep this in mind (and try to account for it!) when writing your `@-moz-document` rules, especially if you intend on publishing your style for others to use.
 
 
 ### Advanced matching with Regular Expressions
@@ -226,7 +226,7 @@ would not match `http://www.example.com/` (or anything URL-like, for that matter
 
 ## Preventing global styles
 
-Global styles are styles that will be applied to all sites the user visits. Some style authors will accidentally post global styles to userstyles.org when they intend to post styles that are more specific. If you use the "applies to" controls to limit what site your style is active on, you need to export the style in "Mozilla Format" before copying and posting the code to userstyles.org
+Global styles are styles that will be applied to all sites the user visits. Some style authors will accidentally post global styles to userstyles.org when they intend to post styles that are more specific. If you use the "applies to" controls to limit what site your style is active on, you need to export the style in "Mozilla Format" before copying and posting the code to userstyles.org.
 
 
 
