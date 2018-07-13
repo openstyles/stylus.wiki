@@ -159,7 +159,7 @@ In order from left to right, they represent:
 
 To configure a UserCSS, go to the manage page and click on the "Configure" icon (Gear icon seen in the screenshot above) to open the dialog.
 
-The contents of the configure dialog depend on the UserCSS `@var` [[type]] settings:
+The contents of the configure dialog depend on the UserCSS `@var` [type](#type) settings:
 
 * text - A plain text input is provided.
 * color - A color type input is shown along with a slider to set the opacity.
@@ -426,7 +426,7 @@ Defines a live-switchable variable which will be compiled to valid CSS according
 
 The `@var` includes the following properties in this order:
 
-@var <[[type]]> <[[name]]> <[[label]]> <[[default value]]>
+@var <[type](#type)> <[name](#name-1)> <[label](#label)> <[default value](#default-value)>
 
 All properties are required, but for the `select` type some [can be combined](#default-value) if they're the same.
 
