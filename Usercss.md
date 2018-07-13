@@ -4,11 +4,10 @@ Basically, it's a standard userstyle with metadata in a comment at the start of 
 
 ```css
 /* ==UserStyle==
-@name        Example
+@name        Example UserCSS style
 @namespace   github.com/openstyles/stylus
 @version     1.0.0
-@description Example
-@author      Me
+@license     unlicense
 ==/UserStyle== */
 
 @-moz-document domain("example.com") {
@@ -18,7 +17,7 @@ Basically, it's a standard userstyle with metadata in a comment at the start of 
 }
 ```
 
-Furthermore it supports advanced features like [self-hosting](#linking), [preprocessor](#preprocessor) and [user-customizable variables](#var) which can be live-switched:
+Furthermore it supports advanced features like [self-hosting](#host-a-usercss), [preprocessor](#preprocessor) and [user-customizable variables](#var) which can be live-switched:
 
 Config screenshot of an installed style  
 ![Config screenshot of advanced UserCSS example](https://user-images.githubusercontent.com/1310400/34337378-d439e222-e96f-11e7-890a-b7e0c692ca6c.png)  
@@ -35,13 +34,13 @@ Corresponding source code
 @license      unlicense
 @preprocessor stylus
 
-@var          color    fontColor 'Font color'    #123456
-@var          select   navPos    'Navbar position' {
-    "Top": "'top'",
-    "Bottom": "'bottom'"
+@var          color    fontColor "Font color"    #123456
+@var          select   navPos    "Navbar position" {
+    "Top": "top",
+    "Bottom": "bottom"
 }
-@var          checkbox fixNav    'Fixed navbar'  1
-@var          text     navHeight  'Navbar height' 60px
+@var          checkbox fixNav    "Fixed navbar"  1
+@var          text     navHeight "Navbar height" 60px
 ==/UserStyle== */
 
 @-moz-document domain("stackoverflow.com") {
@@ -49,7 +48,7 @@ Corresponding source code
     color: fontColor;
     background: #eee;
   }
-  if navPos == 'bottom' {
+  if navPos == "bottom" {
     body > .container {
       padding-top: 0 !important;
     }
@@ -90,11 +89,11 @@ Corresponding source code
   * [Choose a preprocessor](#choose-a-preprocessor)
   * [Linting](#linting)
   * [Applies to](#applies-to)
-  * [Linking](#linking)
+  * [Hosting a UserCSS](#hosting-a-usercss)
     * [Special cases](#special-cases)
   * [Badges](#badges)
 * [Editing](#editing)
-* [Usercss Metadata](#usercss-metadata)
+* [UserCSS Metadata](#usercss-metadata)
   * [`@name`](#name)
   * [`@version`](#version)
   * [`@namespace`](#namespace)
@@ -104,15 +103,15 @@ Corresponding source code
   * [`@supportURL`](#supporturl)
   * [`@license`](#license)
   * [`@preprocessor`](#preprocessor)
-    * [`less`](#less)
-    * [`stylus`](#stylus)
     * [`default`](#default)
     * [`uso`](#uso)
+    * [`less`](#less)
+    * [`stylus`](#stylus)
   * [`@var`](#var)
     * [`type`](#type)
     * [`name`](#name-1)
     * [`label`](#label)
-    * [`default`](#default-1)
+    * [`default value`](#default-value)
 * [xStyle compatibility](#xstyle-compatibility)
 * [More examples](#more-examples)
 
@@ -120,31 +119,31 @@ Corresponding source code
 
 ### Initial installation
 
-* With the Stylus extension enabled in your browser, open any `{name}.user.css` file and it will automatically open a new browser tab with the usercss ready for installation, along with a few options.
-* An "Install" button will be available in the top left corner. Click to install the usercss.
+* With the Stylus extension enabled in your browser, open any `{name}.user.css` file and it will automatically open a new browser tab with the UserCSS ready for installation, along with a few options.
+* An "Install" button will be available in the top left corner. Click to install the UserCSS.
 * A *checked* checkbox with "Install update from ..." will be shown.
   * This indicates that when the extension checks for updates, it will use the URL provided to determine if an update is available.
-* A "Live reload" checkbox is shown if installing a usercss from a local source (`file:///...`).
+* A "Live reload" checkbox is shown if installing a UserCSS from a local source (`file:///...`).
   * If checked, after installation, the style within the browser editor will update automatically when the local file is altered.
   * A confirmation will be shown if the local file has been altered and the browser editor style is unsaved.
-  * While editing a usercss locally, any issues within the usercss will be shown on the installation page; you may have to switch tabs to see these messages if the browser editor style isn't updating as expected.
+  * While editing a UserCSS locally, any issues within the UserCSS will be shown on the installation page; you may have to switch tabs to see these messages if the browser editor style isn't updating as expected.
   * The live reload ability is lost when the installation page is closed.
 
 ### Reinstallation
 
-* Opening a usercss a second time will reveal a "Reinstall" button. Click to reinstall the usercss.
+* Opening a UserCSS a second time will reveal a "Reinstall" button. Click to reinstall the UserCSS.
 * A *disabled* checked checkbox with "Install update from ..." will be shown. This indicates that the installed style is from the same source.
-* A warning will be displayed if the usercss is an older version of the one that is currently installed.
+* A warning will be displayed if the UserCSS is an older version of the one that is currently installed.
 
 ## Managing
 
-The following usercss management options are available on the Stylus extension Manage styles page
+The following UserCSS management options are available on the Stylus extension Manage styles page
 
-Each usercss entry will include one or more of the following icons:
+Each UserCSS entry will include one or more of the following icons:
 
 ![](https://user-images.githubusercontent.com/136959/31188670-4f60de52-a8fb-11e7-955a-6dc2dca5e011.png)
 
-In order from left-to-right, they represent:
+In order from left to right, they represent:
 
 * External link pointing to the source page.
   * Derived from the `@homepageURL` setting.
@@ -154,18 +153,18 @@ In order from left-to-right, they represent:
 * Update style ("Check for update" tooltip):
   * This checks the url from where it was installed.
   * If the "Install update from ..." checkbox was left unchecked during installation, this icon will not be present.
-* Usercss configuration (see the next section).
+* UserCSS configuration (see the next section).
 
 ## Configuring
 
-To configure a usercss, go to the manage page and click on the "Configure" icon (Gear icon seen in the screenshot above) to open the dialog.
+To configure a UserCSS, go to the manage page and click on the "Configure" icon (Gear icon seen in the screenshot above) to open the dialog.
 
-The contents of the configure dialog depend on the usercss `@var` type settings:
+The contents of the configure dialog depend on the UserCSS `@var` [[type]] settings:
 
-* text - A plain input is provided.
+* text - A plain text input is provided.
 * color - A color type input is shown along with a slider to set the opacity.
 * checkbox - A checkbox will be provided; it is styled as a sliding switch.
-* select - A select with preset options will be provided.
+* select - A dropdown select with preset options will be provided.
 
 Make the desired changes and click:
 
@@ -175,42 +174,41 @@ Make the desired changes and click:
 
 ## Creating
 
-To create a usercss format style:
+To create a UserCSS format style:
 
-* From the manage page, check the "as Usercss" checkbox next to the "Write new style" button.
+* From the manage page, check the "as UserCSS" checkbox next to the "Write new style" button.
 * Click on the "Write new style" button.
-* A basic usercss template will then be available.
+* A basic UserCSS template will then be available.
 
 ### Change default template
 
-* To change the default usercss template, create a usercss style as described above.
+* To change the default UserCSS template, create a UserCSS style as described above.
 * Within the default template, make any changes to the template to suit your needs.
 * Clear the `@name` meta entry. Make it blank after the `@name`.
 * Click the "Save" button (or use <kbd>Ctrl</kbd> + <kbd>s</kbd>).
 * A confirmation dialog will appear asking if you want to replace the current template, click "Yes".
-* The next time the "Write new style" usercss template it used, the modified template will be used.
+* The next time the "Write new style" UserCSS template it used, the modified template will be used.
 
 ### Metadata
 
-All usercss styles **require** the following metadata entries:
+All UserCSS styles **require** the following metadata entries:
 
 * `@name`
 * `@version`
 * `@namespace`
 * `@license` (not required, but essential if you want to share your work)
 
-See the full list of supported [usercss metadata](#usercss-metadata) below.
+See the full list of supported [UserCSS metadata](#usercss-metadata) below.
 
 ### Choose a preprocessor
 
-The [`@preprocessor`](#preprocessor) setting will determine how variables will be defined in the usercss. It is important to pick the preprocessor and follow the convention:
+The [`@preprocessor`](#preprocessor) setting will determine how the code will be compiled and therefore what "CSS flavour" you use. These preprocessors can extend the standard CSS syntax by lots of convenient features. It is important to follow the syntax of the preprocessor you picked:
+* [`default`](#default) - [CSS documentation](https://www.w3schools.com/css/)
+* [`uso`](#uso) - [userstyles.org documentation](https://userstyles.org/help/coding)
+* [`less`](#less) - [less documentation](http://lesscss.org/#overview)
+* [`stylus`](#stylus) - [stylus-lang documentation](http://stylus-lang.com/)
 
-* `@preprocessor default`, or an omitted `@preprocessor` entry *and* `@var` or `@advance` metadata definitions included - use [CSS variables](https://developer.mozilla.org/docs/Web/CSS/Using_CSS_variables).
-* `@preprocessor less` - use [variables in LESS](http://lesscss.org/features/#variables-feature).
-* `@preprocessor stylus` - use [variables in stylus-lang](http://stylus-lang.com/docs/variables.html).
-* `@preprocessor uso` - use variables following the [userstyles.org placeholder convention](https://userstyles.org/help/coding#help-style-settings-placeholders).
-
-Note: Pure SASS syntax is not currently supported.
+Pure [SASS](http://sass-lang.com/) syntax is currently not supported.
 
 ### Linting
 
@@ -227,7 +225,7 @@ If enabled, the CSS linter will automatically switch to use stylelint. This is b
 
 *Note*: The documentation for `@document` reports that it is [currently only supported in Firefox](https://developer.mozilla.org/docs/Web/CSS/@document#Browser_compatibility) and must include a `-moz` prefix. This is why we always refer to it as `@-moz-document` within this document.
 
-### Linking
+### Hosting a UserCSS
 
 When linking to the .user.css file, you'll need to link to the "raw" version of the style.
 
@@ -237,16 +235,19 @@ When linking to the .user.css file, you'll need to link to the "raw" version of 
 * [GitCDN](https://gitcdn.xyz/): `https://gitcdn.xyz/repo/{USER}/{REPO}/master/{NAME}.user.css`
 * [Bitbucket](https://bitbucket.org/): `https://bitbucket.org/{USER}/{REPO}/raw/HEAD/{NAME}.user.css`
 * [GitLab](https://gitlab.com/): `https://gitlab.com/{USER}/{REPO}/raw/master/{NAME}.user.css`
+* [GitHub Gist](https://gist.github.com/): `https://gist.github.com/{USER}/{SHA}/raw/{REVISION-SHA}/{NAME}.user.css` Remove the `{REVISION-SHA}` to get the latest version.
 
 #### Special cases:
 
-* [GitHub Gist](https://gist.github.com/): `https://gist.github.com/{USER}/{SHA}/raw/{REVISION-SHA}/{NAME}.user.css`
-
-Remove the `{REVISION-SHA}` to get the latest version.
+If the linked file doesn't end in `.user.css` you have to add a dummy parameter like `?type=.user.css` to the end of the URL:
 
 * [GitLab Snippets](https://gitlab.com/dashboard/snippets): `https://gitlab.com/{USER}/{REPO}/snippets/{ID}/raw?type=.user.css`
 
-The `?type=.user.css` dummy search parameter *must* be manually added to the link to ensure that the usercss file is detected by Stylus.
+* [Dropbox](https://www.dropbox.com/): `https://dl.dropboxusercontent.com/s/{RANDOM}/{NAME}.user.css?dl=0&dummy=.user.css`
+    1. Copy the public share link of your file.
+    2. Replace `www` subdomain by `dl`.
+    3. Add `?dl=0` (parameter necessary by Dropbox).
+    4. Add `&dummy=.user.css` (after an already given parameter use ampersand instead of question mark).
 
 ### Badges
 
@@ -278,18 +279,27 @@ For general help on editing, see [[Writing styles]]
 
 ### `@name`
 
-The name of the usercss. **Mandatory**.
-
-The combination of `@name` and `@namespace` must be unique for each usercss.
+The name of you UserCSS style. **Mandatory**.  
+The combination of `@name` and `@namespace` must be unique for each UserCSS.
 
 Example:
 
-    @name my user style
+    @name example site awesome dark
+
+### `@namespace`
+
+The namespace of the UserCSS. **Mandatory**.  
+Helps to distinguish between styles with the same name. Usually author's nickname or homepage. Can contain spaces and special characters.
+
+The combination of `@name` and `@namespace` must be unique for each UserCSS.
+
+Example:
+
+    @namespace https://github.com/octocat
 
 ### `@version`
 
-The usercss version. **Mandatory**.
-
+The version of your style. **Mandatory**.  
 This is used for the update check.
 
 Follow [semver](http://semver.org/) versioning.
@@ -298,41 +308,34 @@ Example:
 
     @version 1.0.0
 
-### `@namespace`
-
-The namespace of the usercss. **Mandatory**.
-
-The combination of `@name` and `@namespace` must be unique for each usercss.
-
-Example:
-
-    @namespace https://github.com/octocat
-
 ### `@description`
 
 A short significant description.
 
 Example:
 
-    @description A usercss style to make people happy
+    @description A UserCSS style to make people happy
 
 ### `@author`
 
-The usercss author.
+Info about the author of the UserCSS style.
+
+Order of parameters is compulsory: name [<email optional>] [(URL optional)].
+
+If an email address is included (wrapped in angle brackets), it will be shown as a "mailto" link on the install page. 
 
 If a URL is included (wrapped in parentheses), it will be shown as an external link on the install page.
 
-If an email is included (wrapped in angle brackets), it will be shown as a "mailto" link on the install page.
 
 Example:
 
     @author me <my-email@my-site.com> (http://my-site.com)
-    
-`<email>` and `(url)` are optional.
+
 
 ### `@homepageURL`
 
-The authors homepage that is used in Stylus' manage and edit pages to link to usercss source.
+The project's homepage that is used in Stylus' manage and edit pages to link to UserCSS source.  
+This is not an update URL. The update path is the URL the UserCSS was installed from.
 
 Example:
 
@@ -340,7 +343,7 @@ Example:
 
 ### `@supportURL`
 
-The URL the user can report issues to the usercss author.
+The URL the user can report issues to the UserCSS author.
 
 Example:
 
@@ -358,18 +361,50 @@ If [no license](https://choosealicense.com/no-license/) is included, it will be 
 
 ### `@preprocessor`
 
-Applies a CSS preprocessor.
+Applies a CSS preprocessor.  
 The preprocessors listed below are supported.
+
+#### `default`
+
+The default mode with [standard CSS syntax](https://www.w3schools.com/css/css_syntax.asp) is used if
+
+* `@preprocessor default` is set or
+* `@preprocessor` is missing and no variable is defined by `@var` or `@advanced`.
+
+With the default preprocessor set, UserCSS variable definitions like
+
+    @preprocessor default
+    @var text  myFontSize        "Font size"        16px
+    @var color myBackgroundColor "Background color" #0b0
+
+will generate a variable list, which is concatenated to each section of the style:
+
+```css
+:root {
+  --myFontSize: 16px;
+  --myBackgroundColor: #0b0;
+}
+```
+
+#### `uso`
+
+This mode inspired by the [userstyles.org syntax](https://userstyles.org/help/coding) is used if
+
+* `@preprocessor uso` is set or
+* `@preprocessor` is missing and *there are* variables defined by `@var` or `@advanced`.
+
+In addition to standard CSS features, [userstyles.org placeholders](https://userstyles.org/help/coding#help-style-settings-placeholders) (`/*[[variable-name]]*/`) will be replaced with their values recursively.
 
 #### `less`
 
-See [documentation for LESS](http://lesscss.org/features/).
+The UserCSS will be compiled following the [less syntax](http://lesscss.org/#overview).
 
 #### `stylus`
 
-This setting will use the [Stylus language](http://stylus-lang.com/) preprocessor on the UserCSS.
+This setting will use the Stylus-language preprocessor on the UserCSS.
 
-* Please refer to their documentation for more details about Stylus' selectors, variables, interpolation, operators, etc.
+* Please refer to the [Stylus-lang documentation](http://stylus-lang.com/) for more details about Stylus' selectors, variables, interpolation, operators, etc.
+* Note that Stylus-language is aware of indents and *can* be written without any brackets. This might cause errors if you are relying on brackets only. However, always pay attention to proper indentation.
 * Also be aware that not all functionality may be available, such as `@import`, `@require` and `@font-face`.
 
 The UserCSS variable definition
@@ -382,101 +417,69 @@ will be compiled to a Stylus-lang definition
 
 which is then concatenated to the source code and compiled with Stylus-lang.
 
-#### `default`
-
-This is set if
-
-* `@preprocessor default` is set, or
-* Missing `@preprocessor` meta and no variable is defined by `@var` or `@advanced`.
-
-With the default preprocessor set, a UserCSS variable definition will generate a variable list:
-
-    @preprocessor default
-    @var text myFontSize "Select a font size" 16px
-
-This is compiled and concatenated to each section of style. The above variable becomes:
-
-```css
-:root {
-  --myFontSize: 16px;
-}
-```
-
-In this case, the variable is used in the style as a css variable:
-
-```css
-.component {
-  font-size: var(--myFontSize);
-}
-```
-
-#### `uso`
-
-This (userstyle.org) mode is used if:
-
-* `@preprocessor` is set to `uso` or
-* `@preprocessor` is missing, and there are variables defined by `@var` or `@advanced`.
-
-This mode replaces [userstyle.org placeholders](https://userstyles.org/help/coding#help-style-settings-placeholders) (`/*[[variable-name]]*/`) with its value recursively.
 
 ### `@var`
 
-Define a variable to be used by the Stylus language preprocessor or userstyle.org placeholder.
+Defines a live-switchable variable which will be compiled to valid CSS according to the preprocessor that is set.
 
-This is interchangeable with `@advanced` (used by xStyle).
-
-Example:
-
-    /* @var type name label default */
-    @var select nav-color 'Navbar color' {
-      "Red": "red",
-      "Gray": "grey"
-    }
-
-Within in the style, refer to the above variable as follows:
-
-* `nav-color` (When `@preprocessor stylus` is set)
-* `/*[[nav-color]]*/` (When `@preprocessor` is set to `uso` or is undefined).
-
+`@var` is interchangeable with `@advanced` (used by xStyle).
 
 The `@var` includes the following properties in this order:
 
-    @var <type> <name> <label> <default>
+@var <[[type]]> <[[name]]> <[[label]]> <[[default value]]>
 
-All properties are required, but for the `select` type some can be combined if they're the same.
+All properties are required, but for the `select` type some [can be combined](#default-value) if they're the same.
+
+Example:
+
+    /*
+    @var <type> <name>   <label>        <default value> */
+    @var text   myBorder "Border style" 3px dotted blue
+
+Do *not* include the keyword `!important` into the variable value.
+
+Within the style, refer to the above variable as follows:
+
+* `@preprocessor default` - use [standard CSS variables](https://developer.mozilla.org/docs/Web/CSS/Using_CSS_variables):  
+    `#exampleID { border: var(--myBorder) !important; }`
+* `@preprocessor uso` - use variables following the [userstyles.org placeholder convention](https://userstyles.org/help/coding#help-style-settings-placeholders):  
+    `#exampleID { border: /*[[myBorder]]*/ !important; }`
+* `@preprocessor less` - use [variables in LESS](http://lesscss.org/features/#variables-feature):  
+    `#exampleID { border: @myBorder !important; }`
+* `@preprocessor stylus` - use [variables in stylus-lang](http://stylus-lang.com/docs/variables.html):  
+    `#exampleID { border: myBorder !important; }`
 
 #### `type`
 
 Choose one of these types to be used within the configuration menu
 
-* text - Provides a plain input.
+* text - Provides a plain text input.
 * color - Provides color type input with alpha slider.
-* checkbox - Provides a checkbox
-* select - Provides a select element (Same as `dropdown` and `image` types provided by xStyle)
+* checkbox - Provides a checkbox styled as slide switch.
+* select - Provides a select element (same as `dropdown` and `image` types provided by xStyle).
 
 #### `name`
 
-The name of the variable (must match regular expression `/[\w-]+/`).
-
-This name is used within the style as either a stylus language variable (`my-variable`), or userstyle.org placeholder (`/*[[my-variable]]*/`).
+The name of the variable. Must match regular expression `/[\w-]+/` which means letters (small and caps), numbers, `_` and `-`.
 
 #### `label`
 
-The label shown in the configuration popup. Must be enclosed with quote (`'` or `"`) if the string contains spaces.
+The label describing a variable shown in the configuration popup. Must be enclosed with quotes (`'` or `"`) if the string contains spaces or special characters.
 
-#### `default`
+#### `default value`
 
-The default value for the variable. Having a default value isn't optional.
+The default value for the variable. Having a default value is mandatory.
 
-* `text` - Include a string value.
+* `text` - Include a string value.  
+    If the string contains a colon (`:`), wrapping in sngle quotes *and* additional wrapping in double quotes is required.
 * `color` - Use a hex (3, 4, 6 or 8-digit hex codes), rgb or rgba color.
-* `checkbox` - Set as `1` for checked or `0` for unchecked.
+* `checkbox` - Set `1` for checked or `0` for unchecked.
 * `select`
   * Use a JSON format for the values set in the select's options.
   * Each key:value pair represents an option.
-  * The key is composed with `OPTION_NAME:OPTION_LABEL`. Option name must be unique from each other:
+  * The key is composed with `OPTION_NAME:OPTION_LABEL`. Option names must be unique from each other:
     ```
-    @var select font-bkgd 'Font bkgd' {
+    @var select font-bkgd "Font bkgd" {
       "near_black:Near Black": "#111111",
       "near_white:Near White": "#eeeeee"
     }
@@ -485,11 +488,11 @@ The default value for the variable. Having a default value isn't optional.
     ```stylus
     /* ...
     @preprocessor stylus
-    @var select font-name 'Font name' ["Arial", "Consolas", "Times New Roman"]
+    @var select font-name "Font name" ["Arial", "Consolas", "Times New Roman"]
     ... */
     @-moz-document domain("example.com") {
       body {
-        font-family: font-name;
+        font-family: font-name !important;
       }
     }
     ```
@@ -497,13 +500,13 @@ The default value for the variable. Having a default value isn't optional.
     ```stylus
     /* ...
     @preprocessor stylus
-    @var select theme 'Theme' ["dark:Dark theme", "light:Light theme"]
+    @var select theme "Theme" ["dark:Dark theme", "light:Light theme"]
     ... */
     @-moz-document domain("example.com") {
       body {
-        if theme == 'dark' {
+        if theme == dark {
           ...
-        } else if theme == 'light' {
+        } else if theme == light {
           ...
         }
       }
@@ -511,43 +514,51 @@ The default value for the variable. Having a default value isn't optional.
     ```
   * Option name can be omitted:
     ```
-    @var select font-bkgd 'Font bkgd' {
+    @var select font-bkgd "Font bkgd" {
       "Near Black": "#111111",
       "Near White": "#eeeeee"
     }
     ```
-    In this case, the key (option label) is used as the option name, and the setting will be lost if the the key is modified during updates.
-  * Use backtick (`` ` ``) to enclose multi-line string.
+    In this case, the option name (key) is used as option label.
 
-#### Examples
+Settings will be kept during updates if the option names / keys don't change.
+
+Use backtick (`` ` ``) to enclose multi-line string.
+
+#### Variable examples
 
 ```css
 /* ==UserStyle==
 @name         test
-@description  usercss example
+@description  UserCSS example
 @namespace    example.com
 @author       me
 @version      0.1.0
 @preprocessor stylus
-@var text     font-size   'Font size'    1.1em
-@var color    font-color  'Font color'   #123456
-@var checkbox font-enable 'Font enabled' 1
-@var select   font-name   'Font name'    ["Arial", "Consolas", "Times New Roman"]
-@var select   font-bkgd   'Font bkgd'    {
+@var text     font-size   "Font size"    2.1em
+@var color    font-color  "Font color"   #123456
+@var checkbox font-enable "Font enabled" 1
+@var select   font-name   "Font name"    ["Arial", "Consolas", "Times New Roman"]
+@var select   font-bkgd   "Font bkgd"    {
   "Near Black": "#111111",
   "Near White": "#eeeeee"
 }
-@var text     bkgd-img    'Bkgd image'   ''http://example.com/bkgd.jpg''
+@var text     bkgd-img    "Bkgd image"   "'http://example.com/bkgd.jpg'"
+@var text     logo-img    "Logo image"   none
 ==/UserStyle== */
 @-moz-document domain("example.com") {
   if font-enable {
     body {
-      font-size: font-size;
-      font-family: font-name;
-      color: font-color;
-      background-color: font-bkgd;
-      /* This format will not allow setting this value to "none" */
-      background-image: url(bkgd-img);
+      font-size: font-size !important;
+      font-family: font-name !important;
+      color: font-color !important;
+      background-color: font-bkgd !important;
+      /* This approach will not allow setting the background-image to "none" */
+      background-image: url(bkgd-img) !important;
+    }
+    #logo {
+       /* This approach will, but needs url('URL_HERE') written in the config input if set to a URL */
+      background-image: logo-img !important;
     }
   }
 }
@@ -555,21 +566,21 @@ The default value for the variable. Having a default value isn't optional.
 
 ## xStyle compatibility
 
-The [xStyle extension](https://github.com/FirefoxBar/xStyle) also provides usercss metadata which differs slightly from our specificiation.
+The [xStyle extension](https://github.com/FirefoxBar/xStyle) also provides UserCSS metadata which differs slightly from our specificiation.
 
 If writing a new style, make sure to set the `@preprocessor` appropriately. At the time of this writing, the Stylus language preprocessor is not supported by xStyle.
 
 Our implementation supports use of:
 
 * `@preprocessor` must be either undefined, or set to `uso` in the metadata.
-  * The usercss placeholder (`/*[[my-variable]]*/`) must be used to reference `@advanced` variable names.
+  * The UserCSS placeholder (`/*[[my-variable]]*/`) must be used to reference `@advanced` variable names.
 * `@advanced` interchangeable with our `@var` definition.
 * [`dropdown`](https://github.com/FirefoxBar/xStyle/wiki/Style-format#dropdown) type - Supported but use of `<<<EOT` and `EOT;` is *required*.
 * [`image`](https://github.com/FirefoxBar/xStyle/wiki/Style-format#image) types - supported
 
 For more details, see the [xStyle options](https://github.com/FirefoxBar/xStyle/wiki/Style-format#use-advanced-options-in-styles) documentation.
 
-Example:
+xStyle Example:
 
 ```css
 /* ==UserStyle==
@@ -606,7 +617,7 @@ background-color: green; EOT;
 
 ## More examples
 
-The settings on userstyles.org allows users to choose a default image or set a custom image. In this usercss example, a combination of select and text are used to give these choices to the user:
+The settings on userstyles.org allow users to choose a default image or set a custom image. In this UserCSS example, a combination of select and text are used to give these choices to the user:
 
 * Using `@var`
 
