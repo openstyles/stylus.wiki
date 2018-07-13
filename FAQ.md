@@ -3,7 +3,6 @@
 * [What is the "Stylus" extension and how does it work?](#what-is-the-stylus-extension-and-how-does-it-work)
 * [What are the main differences and improvements over the original Stylish add-on?](#what-are-the-main-differences-and-improvements-over-the-original-stylish-add-on)
 * [What is new in this version?](#what-is-new-in-this-version)
-* [How can I contribute to this extension?](#how-can-i-contribute-to-this-extension)
 * [How can I export my user styles from Stylish for Firefox to Stylus?](#how-can-i-export-my-user-styles-from-stylish-for-firefox-to-stylus)
 * [Why doesn't my favorite style work in Firefox 57+?](#why-doesnt-my-favorite-style-work-in-firefox-57)
 
@@ -29,12 +28,6 @@ Stylus injects its own CSS into targeted pages and therefore makes you able to o
 
 Please check the [changelog section on add0n.com](https://add0n.com/stylus.html#log-container) to find out about the recent changes. For a more comprehensive list of changes, take a look at [GitHub's commit section](https://github.com/openstyles/stylus/commits/master).
 If you have feedback about the recent updates, please share it in the discussion on [add0n.com](https://add0n.com/stylus.html#reviews) or chat with us in [Discord](https://discordapp.com/widget?id=379521691774353408).
-
-## How can I contribute to this extension?
-
-Participation in any form (translations, bugs, enhancements, feature- & pull requests) is encouraged, please check out the [Contributors section](https://github.com/openstyles/stylus/wiki#contributors) for more information.
-
-If you prefer a more informal method of getting in touch or starting a conversation, please [join us on Discord](https://discordapp.com/widget?id=379521691774353408) or leave a comment in the [discussion section](https://add0n.com/stylus.html#reviews). We will monitor any discussions there and join in, and it may be a more appropriate venue for opinions and less urgent suggestions.
 
 ## How can I export my user styles from Stylish for Firefox to Stylus?
 
