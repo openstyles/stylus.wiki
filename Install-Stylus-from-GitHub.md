@@ -1,10 +1,12 @@
+This article describes temporary installation for testing. See [releases](https://github.com/openstyles/stylus#releases) on the mainpage for permanent installation.
+
 ## Contents:
 
 * [Download and Extract the Extension](#download-and-extract-the-extension).
 * [Install in Chrome](#install-in-chrome).
 * [Install in Firefox](#install-in-firefox).
 
-To test an update to our extension, you'll need to take a few extra steps to load it into the browser:
+To test an unreleased update to our extension, you'll need to take a few extra steps to load it into the browser:
 
 ## Download and Extract the Extension
 
