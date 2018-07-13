@@ -5,7 +5,7 @@ Furthermore there is lots of helpful advanced information in this wiki, just che
 
 If that doesn't help, ask your question in our [discussion section at add0n.com](https://add0n.com/stylus.html#reviews) or contact us on [Discord](https://discordapp.com/widget?id=379521691774353408). We'll try to get to your question or comment promptly.
 
-For bugreports, feature requests or pull requests please check our [contributing guide](https://github.com/openstyles/stylus/blob/master/.github/CONTRIBUTING.md).
+For bugreports, feature requests, pull requests or new translations please check our [contributing guide](https://github.com/openstyles/stylus/blob/master/.github/CONTRIBUTING.md).
 
 ## Userstyles.org
 
