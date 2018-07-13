@@ -320,7 +320,7 @@ Example:
 
 Info about the author of the UserCSS style.
 
-Order of parameters is compulsory: name [<email optional>] [(URL optional)].
+Order of parameters is compulsory: `name [<email optional>] [(URL optional)]`.
 
 If an email address is included (wrapped in angle brackets), it will be shown as a "mailto" link on the install page. 
 
@@ -343,7 +343,7 @@ Example:
 
 ### `@supportURL`
 
-The URL the user can report issues to the UserCSS author.
+The URL the user can report issues to the UserCSS author. Displayed as "Feedback" link in the style's UserCSS configuration popup.
 
 Example:
 
