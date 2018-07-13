@@ -617,16 +617,17 @@ background-color: green; EOT;
 
 ## More examples
 
-The settings on userstyles.org allow users to choose a default image or set a custom image. In this UserCSS example, a combination of select and text are used to give these choices to the user:
+The settings on userstyles.org allow users to choose a default image or set a custom image. To realize this in UserCSS, a tricky combination of select and text is used:
 
 * Using `@var`
 
 ```css
 /* ==UserStyle==
-@name        Background image
-@description How to add a default & custom background image
-@namespace   examples
-@version     0.1.0
+@name         Background image
+@description  How to add a default & custom background image
+@namespace    examples
+@version      0.1.0
+@preprocessor default
 @var select bg-selected "Background image" {
  "Default image 1": "url(https://mysite.com/default-background-1.jpg)",
  "Default image 2": "url(https://mysite.com/default-background-2.jpg)",
@@ -644,7 +645,7 @@ The settings on userstyles.org allow users to choose a default image or set a cu
 }
 ```
 
-* Using `@advanced`:
+* The same using `@advanced`:
 
 ```css
 /* ==UserStyle==
