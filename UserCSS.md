@@ -476,20 +476,20 @@ The default value for the variable. Having a default value is mandatory.
   * Each key:value pair represents an option.
   * The key is composed with `OPTION_NAME:OPTION_LABEL`. Option names must be unique from each other:
     ```
-    @var select font-bkgd "Font bkgd" {
-      "near_black:Near Black": "#111111",
-      "near_white:Near White": "#eeeeee"
+    @var select fontBkgd "Background" {
+      "near_black:Near Black": "#222",
+      "near_white:Near White": "#ddd"
     }
     ```
   * If the option name, label, and value are the same, it can be shortened to an array. For example:
     ```stylus
     /* ...
     @preprocessor stylus
-    @var select font-name "Font name" ["Arial", "Consolas", "Times New Roman"]
+    @var select fontName "Font name" ["Arial", "Consolas", "Times New Roman"]
     ... */
     @-moz-document domain("example.com") {
       body {
-        font-family: font-name !important;
+        font-family: fontName !important;
       }
     }
     ```
@@ -511,14 +511,14 @@ The default value for the variable. Having a default value is mandatory.
     ```
   * Option name can be omitted:
     ```
-    @var select font-bkgd "Font bkgd" {
-      "Near Black": "#111111",
-      "Near White": "#eeeeee"
+    @var select fontBkgd "Background" {
+      "Near Black": "#111",
+      "Near White": "#eee"
     }
     ```
     In this case, the option name (key) is used as option label.
 
-Settings will be kept during updates if the option names / keys don't change.
+Settings will be kept during updates if the option names / option keys don't change.
 
 Use backtick (`` ` ``) to enclose multi-line string.
 
@@ -532,30 +532,30 @@ Use backtick (`` ` ``) to enclose multi-line string.
 @author       me
 @version      0.1.0
 @preprocessor stylus
-@var text     font-size   "Font size"    2.1em
-@var color    font-color  "Font color"   #123456
-@var checkbox font-enable "Font enabled" 1
-@var select   font-name   "Font name"    ["Arial", "Consolas", "Times New Roman"]
-@var select   font-bkgd   "Font bkgd"    {
+@var checkbox fontEnable "Font enabled" 1
+@var text     fontSize   "Font size"    2.1em
+@var color    fontColor  "Font color"   #123456
+@var select   fontName   "Font name"    ["Arial", "Consolas", "Times New Roman"]
+@var select   fontBkgd   "Body background color"   {
   "Near Black": "#111111",
   "Near White": "#eeeeee"
 }
-@var text     bkgd-img    "Bkgd image"   "'http://example.com/bkgd.jpg'"
-@var text     logo-img    "Logo image"   none
+@var text     bkgdImg    "Bkgd image"   "'http://example.com/bkgd.jpg'"
+@var text     logoImg    "Logo image"   none
 ==/UserStyle== */
 @-moz-document domain("example.com") {
   if font-enable {
     body {
-      font-size: font-size !important;
-      font-family: font-name !important;
-      color: font-color !important;
-      background-color: font-bkgd !important;
+      font-size: fontSize !important;
+      color: fontColor !important;
+      font-family: fontName !important;
+      background-color: fontBkgd !important;
       /* This approach will not allow setting the background-image to "none" */
-      background-image: url(bkgd-img) !important;
+      background-image: url(bkgdImg) !important;
     }
     #logo {
        /* This approach will, but needs url('URL_HERE') written in the config input if set to a URL */
-      background-image: logo-img !important;
+      background-image: logoImg !important;
     }
   }
 }
