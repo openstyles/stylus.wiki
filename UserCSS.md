@@ -17,7 +17,7 @@ Basically, it's a standard userstyle with metadata in a comment at the start of 
 }
 ```
 
-Furthermore it supports advanced features like [self-hosting](#host-a-usercss), [preprocessor](#preprocessor) and [user-customizable variables](#var) which can be live-switched:
+Furthermore it supports advanced features like [self-hosting](#hosting-a-usercss), [preprocessor](#preprocessor) and [user-customizable variables](#var) which can be live-switched:
 
 Config screenshot of an installed style  
 ![Config screenshot of advanced UserCSS example](https://user-images.githubusercontent.com/1310400/34337378-d439e222-e96f-11e7-890a-b7e0c692ca6c.png)  
@@ -235,19 +235,16 @@ When linking to the .user.css file, you'll need to link to the "raw" version of 
 * [GitCDN](https://gitcdn.xyz/): `https://gitcdn.xyz/repo/{USER}/{REPO}/master/{NAME}.user.css`
 * [Bitbucket](https://bitbucket.org/): `https://bitbucket.org/{USER}/{REPO}/raw/HEAD/{NAME}.user.css`
 * [GitLab](https://gitlab.com/): `https://gitlab.com/{USER}/{REPO}/raw/master/{NAME}.user.css`
-* [GitHub Gist](https://gist.github.com/): `https://gist.github.com/{USER}/{SHA}/raw/{REVISION-SHA}/{NAME}.user.css` Remove the `{REVISION-SHA}` to get the latest version.
+* [GitHub Gist](https://gist.github.com/): `https://gist.github.com/{USER}/{SHA}/raw/{REVISION-SHA}/{NAME}.user.css`  
+Remove the `{REVISION-SHA}` to get the latest version.
+* [Dropbox](https://www.dropbox.com/): `https://dl.dropboxusercontent.com/s/{RANDOM}/{NAME}.user.css?dl=0`  
+Modify the public share link by changing the subdomain from `www` to `dl` and adding `?dl=0` to the end.
 
-#### Special cases:
+#### Special case:
 
-If the linked file doesn't end in `.user.css` you have to add a dummy parameter like `?type=.user.css` to the end of the URL:
+If the linked file doesn't end in `.user.css` or `.user.css?` with parameters you have to add a dummy parameter like `?dummy=.user.css` to the end of the URL:
 
-* [GitLab Snippets](https://gitlab.com/dashboard/snippets): `https://gitlab.com/{USER}/{REPO}/snippets/{ID}/raw?type=.user.css`
-
-* [Dropbox](https://www.dropbox.com/): `https://dl.dropboxusercontent.com/s/{RANDOM}/{NAME}.user.css?dl=0&dummy=.user.css`
-    1. Copy the public share link of your file.
-    2. Replace `www` subdomain by `dl`.
-    3. Add `?dl=0` (parameter necessary by Dropbox).
-    4. Add `&dummy=.user.css` (after an already given parameter use ampersand instead of question mark).
+* [GitLab Snippets](https://gitlab.com/dashboard/snippets): `https://gitlab.com/{USER}/{REPO}/snippets/{ID}/raw?dummy=.user.css`
 
 ### Badges
 
