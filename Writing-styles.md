@@ -296,7 +296,7 @@ If we wanted to hide the floating paragraph, a type selector with a combinator (
 
 ## Overwriting page styles
 
-An important consideration when writing user styles is that your style rules often need to override existing rules. Which rule wins if two rules apply to the same property of the same element is determined by [CSS cascade rules](http://www.w3.org/TR/2011/REC-CSS2-20110607/cascade.html#cascading-order).
+An important consideration when writing user styles is that your style rules often need to override existing rules. Which rule wins if two rules apply to the same property of the same element is determined by [CSS cascade rules](https://www.w3.org/TR/css-cascade-3/#cascading).
 
 It's recommended that all your declarations include the `!important` keyword. This will give your rules the best chance of applying without additional changes. An example of `!important`:
 
