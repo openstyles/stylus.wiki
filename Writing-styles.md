@@ -26,7 +26,7 @@ There are two style formats: The classic one with plain CSS (can be uploaded to 
 
 ## Applying styles to specific sites
 
-Unless you want to write e.g. a global dark theme, styles are only applied to certain URLs defined by [@-moz-document](https://developer.mozilla.org/en/CSS/@document) rules.  
+Unless you want to write e.g. a global dark theme, styles are only applied to certain URLs defined by [@-moz-document](https://developer.mozilla.org/en/CSS/@document) rules.<br>
 These rules are autoconverted into more convenient "applies to" fields which can be controlled via user interface and which split the CSS code into several sections.
 
 
@@ -78,7 +78,7 @@ Often, single sites can be accessed on many different URLs and can contain many 
 @-moz-document url-prefix("http://www.example.com/")
 ```
 
-would *not* apply to `http://example.com/`, `https://www.example.com/` or `http://www.example.com.au/`.  
+would *not* apply to `http://example.com/`, `https://www.example.com/` or `http://www.example.com.au/`.<br>
 You should keep this in mind (and try to account for it!) when writing your `@-moz-document` rules, especially if you intend on publishing your style for others to use.
 
 
