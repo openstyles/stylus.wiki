@@ -241,13 +241,13 @@ Note that styles posted to userstyles.org are limited to 250 kB, so you will qui
 
 ## Selecting specific elements on a page
 
-User styles, just like regular stylesheets, select specific elements using [CSS selectors](https://www.w3schools.com/cssref/css_selectors.asp).
+User styles, just like regular stylesheets, [select specific elements](https://css-tricks.com/how-css-selectors-work/) using [CSS selectors](https://www.w3schools.com/cssref/css_selectors.asp).
 
 When writing HTML, you can modify the markup to more easily apply CSS by including IDs and classes. When writing user styles, you of course cannot control the HTML markup. This means that sometimes you need to get creative to match the elements you want. There are a few strategies you can use:
 
-* Use [combinators](http://www.w3.org/TR/selectors/#combinators) to start from an element that does have an ID or class.
-* [Attribute selectors](http://www.w3.org/TR/selectors/#attribute-selectors) work well if the element has a unique combination of attributes.
-* [Structural pseudo-classes](http://www.w3.org/TR/selectors/#structural-pseudos) select elements based on their position in the document.
+* Use [combinators](https://www.w3schools.com/css/css_combinators.asp) to start from an element that does have an ID or class [(See specifications)](http://www.w3.org/TR/selectors/#combinators).
+* [Attribute selectors](https://css-tricks.com/almanac/selectors/a/attribute/) work well if the element has a unique combination of attributes [(See specifications)](http://www.w3.org/TR/selectors/#attribute-selectors).
+* [Structural pseudo-classes](https://www.w3schools.com/css/css_pseudo_classes.asp) like [:nth-child()](https://css-tricks.com/useful-nth-child-recipies/) select elements based on their position in the document [(See specifications)](http://www.w3.org/TR/selectors/#structural-pseudos).
 
 For example, given this markup:
 ```html
