@@ -19,8 +19,8 @@ Basically, it's a standard userstyle with metadata in a comment at the start of 
 
 Furthermore it supports advanced features like [self-hosting](#hosting-a-usercss), [preprocessor](#preprocessor) and [user-customizable variables](#var) which can be live-switched:
 
-Config screenshot of an installed style  
-![Config screenshot of advanced UserCSS example](https://user-images.githubusercontent.com/1310400/34337378-d439e222-e96f-11e7-890a-b7e0c692ca6c.png)  
+Config screenshot of an installed style<br>
+![Config screenshot of advanced UserCSS example](https://user-images.githubusercontent.com/1310400/34337378-d439e222-e96f-11e7-890a-b7e0c692ca6c.png)<br>
 Corresponding source code
 ```css
 /* ==UserStyle==
@@ -235,9 +235,9 @@ When linking to the .user.css file, you'll need to link to the "raw" version of 
 * [GitCDN](https://gitcdn.xyz/): `https://gitcdn.xyz/repo/{USER}/{REPO}/master/{NAME}.user.css`
 * [Bitbucket](https://bitbucket.org/): `https://bitbucket.org/{USER}/{REPO}/raw/HEAD/{NAME}.user.css`
 * [GitLab](https://gitlab.com/): `https://gitlab.com/{USER}/{REPO}/raw/master/{NAME}.user.css`
-* [GitHub Gist](https://gist.github.com/): `https://gist.github.com/{USER}/{SHA}/raw/{REVISION-SHA}/{NAME}.user.css`  
+* [GitHub Gist](https://gist.github.com/): `https://gist.github.com/{USER}/{SHA}/raw/{REVISION-SHA}/{NAME}.user.css`<br>
 Remove the `{REVISION-SHA}` to get the latest version.
-* [Dropbox](https://www.dropbox.com/): `https://dl.dropboxusercontent.com/s/{RANDOM}/{NAME}.user.css?dl=0`  
+* [Dropbox](https://www.dropbox.com/): `https://dl.dropboxusercontent.com/s/{RANDOM}/{NAME}.user.css?dl=0`<br>
 Modify the public share link by changing the subdomain from `www` to `dl` and adding `?dl=0` to the end.
 
 #### Special case:
@@ -276,7 +276,7 @@ For general help on editing, see [[Writing styles]]
 
 ### `@name`
 
-The name of you UserCSS style. **Mandatory**.  
+The name of you UserCSS style. **Mandatory**.<br>
 The combination of `@name` and `@namespace` must be unique for each UserCSS.
 
 Example:
@@ -285,7 +285,7 @@ Example:
 
 ### `@namespace`
 
-The namespace of the UserCSS. **Mandatory**.  
+The namespace of the UserCSS. **Mandatory**.<br>
 Helps to distinguish between styles with the same name. Usually author's nickname or homepage. Can contain spaces and special characters.
 
 The combination of `@name` and `@namespace` must be unique for each UserCSS.
@@ -296,7 +296,7 @@ Example:
 
 ### `@version`
 
-The version of your style. **Mandatory**.  
+The version of your style. **Mandatory**.<br>
 This is used for the update check.
 
 Follow [semver](http://semver.org/) versioning.
@@ -331,7 +331,7 @@ Example:
 
 ### `@homepageURL`
 
-The project's homepage that is used in Stylus' manage and edit pages to link to UserCSS source.  
+The project's homepage that is used in Stylus' manage and edit pages to link to UserCSS source.<br>
 This is not an update URL. The update path is the URL the UserCSS was installed from.
 
 Example:
@@ -358,7 +358,7 @@ If [no license](https://choosealicense.com/no-license/) is included, it will be 
 
 ### `@preprocessor`
 
-Applies a CSS preprocessor.  
+Applies a CSS preprocessor.<br>
 The preprocessors listed below are supported.
 
 #### `default`
@@ -437,13 +437,13 @@ Do *not* include the keyword `!important` into the variable value.
 
 Within the style, refer to the above variable as follows:
 
-* `@preprocessor default` - use [standard CSS variables](https://developer.mozilla.org/docs/Web/CSS/Using_CSS_variables):  
+* `@preprocessor default` - use [standard CSS variables](https://developer.mozilla.org/docs/Web/CSS/Using_CSS_variables):<br>
     `#exampleID { border: var(--myBorder) !important; }`
-* `@preprocessor uso` - use variables following the [userstyles.org placeholder convention](https://userstyles.org/help/coding#help-style-settings-placeholders):  
+* `@preprocessor uso` - use variables following the [userstyles.org placeholder convention](https://userstyles.org/help/coding#help-style-settings-placeholders):<br>
     `#exampleID { border: /*[[myBorder]]*/ !important; }`
-* `@preprocessor less` - use [variables in LESS](http://lesscss.org/features/#variables-feature):  
+* `@preprocessor less` - use [variables in LESS](http://lesscss.org/features/#variables-feature):<br>
     `#exampleID { border: @myBorder !important; }`
-* `@preprocessor stylus` - use [variables in stylus-lang](http://stylus-lang.com/docs/variables.html):  
+* `@preprocessor stylus` - use [variables in stylus-lang](http://stylus-lang.com/docs/variables.html):<br>
     `#exampleID { border: myBorder !important; }`
 
 #### `type`
@@ -467,7 +467,7 @@ The label describing a variable shown in the configuration popup. Must be enclos
 
 The default value for the variable. Having a default value is mandatory.
 
-* `text` - Include a string value.  
+* `text` - Include a string value.<br>
     If the string contains a colon (`:`), wrapping in sngle quotes *and* additional wrapping in double quotes is required.
 * `color` - Use a hex (3, 4, 6 or 8-digit hex codes), rgb or rgba color.
 * `checkbox` - Set `1` for checked or `0` for unchecked.
