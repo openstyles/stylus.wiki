@@ -1,14 +1,14 @@
 
-| Extension                  | Chrome         | Firefox v57+   | Opera          | Safari         |
-|----------------------------|:--------------:|:--------------:|:--------------:|:--------------:|
-| [Stylus][stylus]           | [*][stylus-ch] | [*][stylus-ff] | [*][stylus-op] |                | 
-| [Freestyler][freest]       | [*][freest-ch] | [*][freest-ff] | [*][freest-op] | [*][freest-sf] |
-| [Osprey][osprey]           | [*][osprey-ch] |                | &dagger;       |                |
-| [reStyle][resty1] &Dagger; |                | [*][resty1-ff] |                |                |
-| [ReStyle][resty2] &Dagger; |                | [*][resty2-ff] |                |                |
-| [reStyler][restlr]         | [*][restlr-ch] |                | &dagger;       |                |
-| [xStyle][xstyle] &sect;    | [*][xstyle-ch] | [*][xstyle-ff] | &dagger;       |                |
-| [Custom Style Script][c]   | [*][custss-ch] | [*][custss-ff] | [*][custss-op] |                | 
+| Extension                  | Chrome         | Firefox v57+   | Opera                  | Safari         |
+|----------------------------|:--------------:|:--------------:|:----------------------:|:--------------:|
+| [Stylus][stylus]           | [*][stylus-ch] | [*][stylus-ff] | [*][stylus-op]         |                | 
+| [Freestyler][freest]       | [*][freest-ch] | [d][freest-ff] | [d][freest-op]&dagger; | [d][freest-sf] |
+| [Osprey][osprey]           | [*][osprey-ch] |                | &dagger;               |                |
+| [reStyle][resty1] &Dagger; |                | [*][resty1-ff] |                        |                |
+| [ReStyle][resty2] &Dagger; |                | [*][resty2-ff] |                        |                |
+| [reStyler][restlr]         | [*][restlr-ch] |                | &dagger;               |                |
+| [xStyle][xstyle] &sect;    | [*][xstyle-ch] | [*][xstyle-ff] | &dagger;               |                |
+| [Custom Style Script][c]   | [*][custss-ch] | [*][custss-ff] | [*][custss-op]         |                | 
 
 [stylus]: https://github.com/openstyles/stylus
 [stylus-ch]: https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne
@@ -44,8 +44,8 @@
 
 &dagger; Load Chrome Extensions into Opera using [this extension](https://addons.opera.com/en-gb/extensions/details/download-chrome-extension-9/)<br>
 &Dagger; There are 3 different extensions named restyle.<br>
-&sect; xStyle installs styles from http://freestyler.ws/ (not userstyles.org) 
-
+&sect; xStyle installs styles from http://freestyler.ws/ (not userstyles.org)<br>
+d Download &amp; install the extension (not really practical).
 
 ## Outdated
 
