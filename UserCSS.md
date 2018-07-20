@@ -128,6 +128,7 @@ Corresponding source code
   * A confirmation will be shown if the local file has been altered and the browser editor style is unsaved.
   * While editing a UserCSS locally, any issues within the UserCSS will be shown on the installation page; you may have to switch tabs to see these messages if the browser editor style isn't updating as expected.
   * The live reload ability is lost when the installation page is closed.
+  * Note that you have to give Stylus extra permission to make *live reload* work in Chrome: Extensions -> Stylus Details -> Flip switch "Allow access to file URLs"
 
 ### Reinstallation
 
