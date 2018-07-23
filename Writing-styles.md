@@ -10,7 +10,7 @@
 3. [Embed images in styles](#embed-images-in-styles)
 4. [Selecting specific elements on a page](#selecting-specific-elements-on-a-page)
 5. [Overwriting page styles](#overwriting-page-styles)
-    1. [Specifity](#specifity)
+    1. [Specificity](#specificity)
     2. [Inline !important](#inline-important)
     3. [Replacing images in img tags](#replacing-images-in-img-tags)
 
@@ -306,9 +306,9 @@ a {
 }
 ```
 
-### Specifity
+### Specificity
 
-If two rules have the same !importance, the one with the highest [specificity](https://www.w3schools.com/css/css_specificity.asp) wins. You can artificially increase your specificity by writing longer selectors (also see [specifity calculator](https://specificity.keegan.st/)). As an example, consider the following HTML markup:
+If two rules have the same !importance, the one with the highest [specificity](https://www.w3schools.com/css/css_specificity.asp) wins. You can artificially increase your specificity by writing longer selectors (also see [specificity calculator](https://specificity.keegan.st/)). As an example, consider the following HTML markup:
 
 ```html
 <div id="foo">
@@ -325,7 +325,7 @@ span {
 
 You can now make sure that you win by using a more specific selector than the given `span`, like `div > span`, `.bar`, `div .bar`, `#foo .bar`, `div#foo > span.bar` etc.
 
-In the event of equal importance and specificity, the latest defined rule wins. That is not just inside your stylesheet, but also how and at what point the stylesheet is applied in the HTML. Stylus tries to ensure highest possible specifity for you, but things may vary depending on the browser you use. So if you encounter compability issues that are no cross-browser display errors, try to increase the specifity of the selector.
+In the event of equal importance and specificity, the latest defined rule wins. That is not just inside your stylesheet, but also how and at what point the stylesheet is applied in the HTML. Stylus tries to ensure highest possible specificity for you, but things may vary depending on the browser you use. So if you encounter compability issues that are no cross-browser display errors, try to increase the specificity of the selector.
 
 Using `@namespace` or `AGENT_SHEET` is obsolete.
 
