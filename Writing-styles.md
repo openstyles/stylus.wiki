@@ -361,7 +361,7 @@ While replacing background images is easy with CSS, replacing images created wit
     /* these numbers match the new image's dimensions */
     padding-left: 125px !important;
     padding-top: 25px !important;
-    background: url(http://example.com/your/image/here) no-repeat !important;
+    background: url("http://example.com/your/image/here.jpg") no-repeat !important;
 }
 ```
 
