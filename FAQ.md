@@ -5,6 +5,7 @@
 * [What is new in this version?](#what-is-new-in-this-version)
 * [How can I export my user styles from Stylish for Firefox to Stylus?](#how-can-i-export-my-user-styles-from-stylish-for-firefox-to-stylus)
 * [Why doesn't my favorite style work in Firefox 57+?](#why-doesnt-my-favorite-style-work-in-firefox-57)
+* [Why doesn't my favorite style work in Firefox 61+?](#why-doesnt-my-favorite-style-work-in-firefox-61)
 
 ## What is the "Stylus" extension and how does it work?
 
@@ -65,3 +66,21 @@ Note that styles concerning the Firefox user interface will not work anymore in 
 Since Firefox 57 only [WebExtensions](https://wiki.mozilla.org/WebExtensions/FAQ) (new extension format) are allowed. This has multiple advantages regarding speed and security, but also has the disadvantage that extensions can not style Firefox's user interface (UI) or any built-in pages anymore. Only webcontent can be styled by Stylus.
 
 Learn how to style the Firefox UI in FF57+ from the [[Styling Firefox UI]] wiki page.
+
+## Why doesn't my favorite style work in Firefox 61+?
+
+Firefox v61+ no longer supports `@-moz-document` ([ref](https://developer.mozilla.org/en-US/docs/Web/CSS/@document#Browser_compatibility)):
+
+> From version 61: this feature is behind the `layout.css.moz-document.content.enabled` preference (needs to be set to `true`). To change preferences in Firefox, visit [about:config](about:config).
+
+To fix this, copy the `@-moz-document` entries into its corresponding "applies to" section.
+
+| Before | After |
+|:------:|:-----:|
+| ![before](https://user-images.githubusercontent.com/136959/43366969-1c554ffc-930b-11e8-8d21-b76c8ea30877.png) | ![2018-07-29 08_40_35-_ add style](https://user-images.githubusercontent.com/136959/43366981-4e097e42-930b-11e8-8590-288ac9de78d4.png) |
+
+The easiest way to do this is to click inside the editor, then:
+* Select all content (<kbd>⌘</kbd> or <kbd>Ctrl</kbd> + <kbd>a</kbd>).
+* Cut (<kbd>⌘</kbd> or <kbd>Ctrl</kbd> + <kbd>x</kbd>).
+* Paste (<kbd>⌘</kbd> or <kbd>Ctrl</kbd> + <kbd>v</kbd>) the content back into the editor.
+* A "Paste the Mozilla-format code" dialog box will open. Use the "Overwrite style" button.
