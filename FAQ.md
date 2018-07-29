@@ -71,13 +71,13 @@ Learn how to style the Firefox UI in FF57+ from the [[Styling Firefox UI]] wiki 
 
 Firefox v61+ no longer supports `@-moz-document` ([ref](https://developer.mozilla.org/en-US/docs/Web/CSS/@document#Browser_compatibility)):
 
-> From version 61: this feature is behind the `layout.css.moz-document.content.enabled` preference (needs to be set to `true`). To change preferences in Firefox, visit [about:config](about:config).
+> From version 61: this feature is behind the `layout.css.moz-document.content.enabled` preference (needs to be set to `true`). To change preferences in Firefox, visit `about:config`.
 
-To fix this, copy the `@-moz-document` entries into its corresponding "applies to" section.
+To fix this, copy the `@-moz-document` entries into its corresponding "Applies to" section.
 
 | Before | After |
 |:------:|:-----:|
-| ![before](https://user-images.githubusercontent.com/136959/43366969-1c554ffc-930b-11e8-8d21-b76c8ea30877.png) | ![2018-07-29 08_40_35-_ add style](https://user-images.githubusercontent.com/136959/43366981-4e097e42-930b-11e8-8590-288ac9de78d4.png) |
+| ![before](https://user-images.githubusercontent.com/136959/43366969-1c554ffc-930b-11e8-8d21-b76c8ea30877.png) |  ![after](https://user-images.githubusercontent.com/136959/43366981-4e097e42-930b-11e8-8590-288ac9de78d4.png) |
 
 The easiest way to do this is to click inside the editor, then:
 * Select all content (<kbd>⌘</kbd> or <kbd>Ctrl</kbd> + <kbd>a</kbd>).
