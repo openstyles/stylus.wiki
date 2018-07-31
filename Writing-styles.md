@@ -101,126 +101,89 @@ If you are using the "applies to" field, standard RegExp escaping (`\.`) will be
 
 Domain rules should just be the domain name, without protocol, port, or wildcards. A domain rule will affect all pages on that domain and all of its subdomains.
 
-Valid:
-```
-@-moz-document domain("example.com")
-```
-```
-@-moz-document domain("www.example.com")
-```
+* Valid examples:
+  * `@-moz-document domain("example.com")`
+  * `@-moz-document domain("www.example.com")`
 
-Invalid:
-```
-@-moz-document domain("*.example.com")
-```
-```
-@-moz-document domain("http://www.example.com/")
-```
-```
-@-moz-document domain("example.com:80")
-```
+* Invalid examples:
+  * `@-moz-document domain("*.example.com")`
+  * `@-moz-document domain("http://www.example.com/")`
+  * `@-moz-document domain("example.com:80")`
 
 #### URL
 
 URL rules should contain a URL you want to affect, including protocol. Wildcards are not permitted.
 
-Valid:
-```
-@-moz-document url("http://www.example.com/page.html")
-```
+* Valid examples:
+  * `@-moz-document url("http://www.example.com/page.html")`
 
-Invalid:
-```
-@-moz-document url("www.example.com/page.html")
-```
-```
-@-moz-document url("example.com")
-```
-```
-@-moz-document url("http://www.example.com/*")
-```
+* Invalid examples:
+  * `@-moz-document url("www.example.com/page.html")`
+  * `@-moz-document url("example.com")`
+  * `@-moz-document url("http://www.example.com/*")`
 
 #### URL prefix
 
 URL prefix rules should contain the start of URLs you want to affect, including protocol. Wildcards are not permitted.
 
-Valid:
-```
-@-moz-document url-prefix("http://www.example.com/")
-```
-```
-@-moz-document url-prefix("http://www.example.")
-```
-```
-@-moz-document url-prefix("http:")
-```
+* Valid examples:
+  * `@-moz-document url-prefix("http://www.example.com/")`
+  * `@-moz-document url-prefix("http://www.example.")`
+  * `@-moz-document url-prefix("http:")`
 
-Invalid:
-```
-@-moz-document url-prefix("www.example.com/page.html")
-```
-```
-@-moz-document url-prefix("example.com")
-```
-```
-@-moz-document url-prefix("http://*.example.com/")
-```
+* Invalid examples:
+  * `@-moz-document url-prefix("www.example.com/page.html")`
+  * `@-moz-document url-prefix("example.com")`
+  * `@-moz-document url-prefix("http://*.example.com/")`
 
 #### RegExp
 
-Valid:
+* Valid examples:
+  
+  * Alternative terms
 
-An example of alternative terms in the middle of an URL:
-```
-@-moz-document regexp("http://www\\.example\\.(com|de|org)/images/.*") {
-    /* 
-        The code in here applies to URLs that start
-        with http://www.example.com/images/
-        or   http://www.example.de/images/
-        or   http://www.example.org/images/
-    */
-}
-```
+    `@-moz-document regexp("http://www\\.example\\.(com|de|org)/images/.*")`
 
-An example of optional character "s" and no arbitrary ending:
-```
-@-moz-document regexp("https?://www\\.(example|test)\\.com/") {
-    /* 
-        The code in here applies just to the four URLs
-        http://www.example.com/
-        https://www.example.com/
-        http://www.test.com/
-        https://www.test.com/
-    */
-}
-```
+    Applies to URLs that start with:
+    * http://www.example.com/images/
+    * http://www.example.de/images/
+    * http://www.example.org/images/
+  
+  * Optional character and an exact URL ending
 
-An example of matching all sites (="global") with a certain exception:
-```
-@-moz-document regexp("(?!http://www\\.exception\\.com/).*") {
-    /*
-        The code in here applies to all URLs except those
-        that start with http://www.example.com/
-    */
-}
-```
+    `@-moz-document regexp("https?://www\\.(example|test)\\.com/")`
 
-An example of matching all except a specific section of a site:
-```
-@-moz-document regexp("http://www\\.example\\.com/(?!members).*") {
-    /*
-        The code in here applies to all URLs on http://www.example.com/, except
-        those beginning with http://www.example.com/members
-    */
-}
-```
+    Applies just to these four exact URLs:
+    * http://www.example.com/
+    * https://www.example.com/
+    * http://www.test.com/
+    * https://www.test.com/
+  
+  * Negative lookahead - match everything except any pages on www.example.com
+    
+    `@-moz-document regexp("(?!https?://www\\.example\\.com/).*")`
 
-Invalid:
+  * Negative lookahead - match everything except any pages on www.aaa.com, www.bbb.com, and ccc.org 
+    
+    `@-moz-document regexp("(?!https://(www\\.aaa\\.com|www\\.bbb\\.com|ccc\\.org)/).*")`
+    
+    You can group aaa and bbb since they share www and com:
 
-```
-@-moz-document regexp("example")
-```
-would not match `http://www.example.com/` (or anything URL-like, for that matter).
+    `@-moz-document regexp("(?!https://(www\\.(aaa|bbb)\\.com|ccc\\.org)/).*")`
+    
+    Sometimes you may encounter a similar expression but without `\\`, which is technically wrong, but practically might be acceptable because even though `.` stands for "any character" in `www.aaa.com` it's unlikely you'll visit a site like `www_aaa_com`.       
+
+  * Negative lookahead - match everything except a specific section of a site
+  
+    `@-moz-document regexp("http://www\\.example\\.com/(?!members).*")`
+
+    Applies to all URLs on http://www.example.com/, except those beginning with http://www.example.com/members
+  
+* Invalid examples:
+  
+  * `@-moz-document regexp("example")`
+
+    would not match `http://www.example.com/` or anything URL-like, for that matter.
 
 
 
