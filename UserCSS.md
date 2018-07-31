@@ -119,7 +119,7 @@ Corresponding source code
 
 ### Initial installation
 
-* With the Stylus extension enabled in your browser, open any `{name}.user.css` file and it will automatically open a new browser tab with the UserCSS ready for installation, along with a few options.
+* With the Stylus extension enabled in your browser, open any `{name}.user.css` file (Firefox: `Ctrl + O`) and it will automatically open a new browser tab with the UserCSS ready for installation, along with a few options.
 * An "Install" button will be available in the top left corner. Click to install the UserCSS.
 * A *checked* checkbox with "Install update from ..." will be shown.
   * This indicates that when the extension checks for updates, it will use the URL provided to determine if an update is available.
