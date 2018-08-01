@@ -44,7 +44,7 @@
 
 &dagger; Load Chrome Extensions into Opera using [this extension](https://addons.opera.com/en-gb/extensions/details/download-chrome-extension-9/)<br>
 &Dagger; There are 3 different extensions named restyle.<br>
-&sect; xStyle installs styles from http://freestyler.ws/ (not userstyles.org)<br>
+&sect; xStyle installs styles from http://freestyler.ws/ (as well as userstyles.org)<br>
 d Download &amp; install the extension (not really practical).
 
 ## Outdated
