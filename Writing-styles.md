@@ -122,6 +122,10 @@ URL rules should contain a URL you want to affect, including protocol. Wildcards
   * `@-moz-document url("example.com")`
   * `@-moz-document url("http://www.example.com/*")`
 
+Be aware of inconsistent behaviour of html anchors (`#`):<br />
+`@-moz-document url("http://example.com/page.html#firstheading")` will not match `http://example.com/page.html`, but<br />
+`@-moz-document url("http://example.com/page.html")` *will* match `http://example.com/page.html#firstheading`.
+
 #### URL prefix
 
 URL prefix rules should contain the start of URLs you want to affect, including protocol. Wildcards are not permitted.
