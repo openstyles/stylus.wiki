@@ -122,7 +122,7 @@ URL rules should contain a URL you want to affect, including protocol. Wildcards
   * `@-moz-document url("example.com")`
   * `@-moz-document url("http://www.example.com/*")`
 
-Be aware of inconsistent behaviour of html anchors (`#`):<br />
+Be aware of [inconsistent behaviour](https://github.com/openstyles/stylus/issues/155) of html anchors (`#`):<br />
 `@-moz-document url("http://example.com/page.html#firstheading")` will not match `http://example.com/page.html`, but<br />
 `@-moz-document url("http://example.com/page.html")` *will* match `http://example.com/page.html#firstheading`.
 
