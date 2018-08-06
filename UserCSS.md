@@ -269,8 +269,6 @@ Don't forget that the file must end in `.user.css` otherwise Stylus won't recogn
 
 ## Editing
 
-**TO DO**
-
 For general help on editing, see [[Writing styles]]
 
 ## Usercss Metadata
