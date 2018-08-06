@@ -269,7 +269,7 @@ Don't forget that the file must end in `.user.css` otherwise Stylus won't recogn
 
 ## Editing
 
-For general help on editing, see [[Writing styles]]
+For general help on editing, see [[Writing styles]].
 
 ## Usercss Metadata
 
@@ -403,6 +403,7 @@ This setting will use the Stylus-language preprocessor on the UserCSS.
 
 * Please refer to the [Stylus-lang documentation](http://stylus-lang.com/) for more details about Stylus' selectors, variables, interpolation, operators, etc.
 * Note that Stylus-language is aware of indents and *can* be written without any brackets. This might cause errors if you are relying on brackets only. However, always pay attention to proper indentation.
+* Known pitfall: Stylus-lang replaces the known `url()` with [its own function](http://stylus-lang.com/docs/functions.url.html) so if you want to use base64-encoded [data-URIs](https://css-tricks.com/data-uris/), you need to declare it as [literal CSS](http://stylus-lang.com/docs/literal.html).
 * Also be aware that not all functionality may be available, such as `@import`, `@require` and `@font-face`.
 
 The UserCSS variable definition
