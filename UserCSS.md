@@ -278,6 +278,8 @@ For general help on editing, see [[Writing styles]]
 The name of you UserCSS style. **Mandatory**.<br>
 The combination of `@name` and `@namespace` must be unique for each UserCSS.
 
+Leave `@name` empty to create a template for new UserCSS styles.
+
 Example:
 
     @name example site awesome dark
