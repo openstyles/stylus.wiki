@@ -30,11 +30,11 @@ Styles are applied only to certain URLs defined by [`@-moz-document`](https://de
 In Stylus, these rules are autoconverted into more convenient "applies to" fields which can be controlled via user interface and which can split the CSS code into several sections. So usually you will see the literal `@-moz-document` rules only in Mozilla Format (when exporting or editing on userstyles.org) or in UserCSS if you set the corresponding option.<br/>
 Speaking differently, `@-moz-document` rules must not appear inside code sections - it's completely controlled by the "applies to" fields.
 
-Example mozilla format code as you would copy and paste it
-![mozilla format](https://user-images.githubusercontent.com/1388389/43821670-1da94e4e-9aea-11e8-8637-d0eb526277c5.jpg)
+Example Mozilla format code as you would copy and paste it
+![Mozilla format](https://user-images.githubusercontent.com/1388389/43850911-82281b3a-9b39-11e8-9efe-77498505b6e3.png)
 
 The same style as shown in Stylus
-![default stylus format](https://user-images.githubusercontent.com/1388389/43821650-0ad29cd0-9aea-11e8-8248-765d8829ece7.jpg)
+![Stylus format](https://user-images.githubusercontent.com/1388389/43850913-8246c6f2-9b39-11e8-8d66-ce477e3c000d.png)
 
 
 ### Rule types
