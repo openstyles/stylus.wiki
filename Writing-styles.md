@@ -26,8 +26,15 @@ There are two style formats: The classic one with plain CSS (can be uploaded to 
 
 ## Applying styles to specific sites
 
-Unless you want to write e.g. a global dark theme, styles are only applied to certain URLs defined by [@-moz-document](https://developer.mozilla.org/en/CSS/@document) rules.<br>
-These rules are autoconverted into more convenient "applies to" fields which can be controlled via user interface and which split the CSS code into several sections.
+Styles are applied only to certain URLs defined by [`@-moz-document`](https://developer.mozilla.org/en/CSS/@document) rules.<br/>
+In Stylus, these rules are autoconverted into more convenient "applies to" fields which can be controlled via user interface and which can split the CSS code into several sections. So usually you will see the literal `@-moz-document` rules only in Mozilla Format (when exporting or editing on userstyles.org) or in UserCSS if you set the corresponding option.<br/>
+Speaking differently, `@-moz-document` rules must not appear inside code sections - it's completely controlled by the "applies to" fields.
+
+Example mozilla format code as you would copy and paste it
+![mozilla format](https://user-images.githubusercontent.com/1388389/43821670-1da94e4e-9aea-11e8-8637-d0eb526277c5.jpg)
+
+The same style as shown in Stylus
+![default stylus format](https://user-images.githubusercontent.com/1388389/43821650-0ad29cd0-9aea-11e8-8248-765d8829ece7.jpg)
 
 
 ### Rule types
