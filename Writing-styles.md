@@ -20,7 +20,7 @@
 Writing a user style from scratch requires a working knowledge of [HTML](https://www.w3schools.com/html/) and [CSS](https://www.w3schools.com/css/). It is also very helpful to know [how to use](https://www.youtube.com/watch?v=fCVvGwoF5cQ) your browser's [DOM inspector](https://developer.mozilla.org/en-US/docs/Tools/Add-ons/DOM_Inspector) (usually `Ctrl + Shift + C` or right-click on an element and choose "Inspect Element"). 
 For those who have limited knowledge of CSS, it's recommended to take an existing style that does something similar to what you want, and attempt to understand and modify it to suit your needs.
 
-There are two style formats: The classic one with plain CSS (can be uploaded to [userstyles.org](https://userstyles.org/) as "Mozilla format") and the more flexible [UserCSS](https://github.com/openstyles/stylus/wiki/Usercss) format, which additionally allows style options, preprocessing ([LESS](http://lesscss.org/) / [Stylus-language](http://stylus-lang.com/)) and self-hosting or uploading to [openusercss.org](https://openusercss.org/).
+There are two style formats: The classic one with plain CSS (can be uploaded to [userstyles.org](https://userstyles.org/) as "Mozilla Format") and the more flexible [UserCSS](https://github.com/openstyles/stylus/wiki/Usercss) format, which additionally allows style options, preprocessing ([LESS](http://lesscss.org/) / [Stylus-language](http://stylus-lang.com/)) and self-hosting or uploading to [openusercss.org](https://openusercss.org/).
 
 
 
@@ -30,8 +30,8 @@ Styles are applied only to certain URLs defined by [`@-moz-document`](https://de
 In Stylus, these rules are autoconverted into more convenient "applies to" fields which can be controlled via user interface and which can split the CSS code into several sections. So usually you will see the literal `@-moz-document` rules only in Mozilla Format (when exporting or editing on userstyles.org) or in UserCSS if you set the corresponding option.<br/>
 Speaking differently, `@-moz-document` rules must not appear inside code sections - it's completely controlled by the "applies to" fields.
 
-Example Mozilla format code as you would copy and paste it
-![Mozilla format](https://user-images.githubusercontent.com/1388389/43850911-82281b3a-9b39-11e8-9efe-77498505b6e3.png)
+Example Mozilla Format code as you would copy and paste it
+![Mozilla Format](https://user-images.githubusercontent.com/1388389/43850911-82281b3a-9b39-11e8-9efe-77498505b6e3.png)
 
 The same style as shown in Stylus
 ![Stylus format](https://user-images.githubusercontent.com/1388389/43850913-8246c6f2-9b39-11e8-8d66-ce477e3c000d.png)
