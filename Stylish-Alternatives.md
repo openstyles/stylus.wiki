@@ -49,7 +49,7 @@
 
 ## Outdated
 
-Older, possibly unmaintained extensions
+Older, possibly unmaintained extensions (showing last update)
 
 * [restyle](https://chrome.google.com/webstore/detail/restyle/bldnjpcciemkbmbbfpehdmdhiaemidce) :warning: (Chrome & Opera) - 2/2017
 * [Stylebot](https://chrome.google.com/webstore/detail/stylebot/oiaejidbmkiecgbjeifoejpgmdaleoha) (Chrome) - 12/2013
