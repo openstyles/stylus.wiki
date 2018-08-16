@@ -5,8 +5,8 @@ This article describes installation of Stylus for testing. See [releases](https:
 * [Download and Extract the Extension](#download-and-extract-the-extension).
 * [Install in Chrome](#install-in-chrome).
 * [Install in Firefox](#install-in-firefox).
-  * Temporary installation.
-  * Semi-permanent installation.
+  * [Temporary installation](#temporary-firefox-installation).
+  * [Semi-permanent installation(#semi-permanent-firefox-installation).
 
 To test an unreleased update to our extension, you'll need to take a few extra steps to load it into the browser:
 
@@ -40,7 +40,7 @@ To test an unreleased update to our extension, you'll need to take a few extra s
 
 ## Install in Firefox
 
-### Temporary installation
+### Temporary Firefox installation
 
 * Open the following URL: `about:debugging#addons`
 * Click the "Load Temporary Add-on" button (1).
@@ -53,11 +53,11 @@ To test an unreleased update to our extension, you'll need to take a few extra s
 * Don't forget to *disable any other versions of Stylus* that are already installed!
 * Also see [Mozilla's video](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Temporary_Installation_in_Firefox).
 
-### Semi-permanent installation
+### Semi-permanent Firefox installation
 
 To install Stylus in Firefox without needing to follow the above steps every time you load Firefox:
 
-* Open the `manifest.json` file in the extracted "stylus" folder (step 2 above).
+* Open the `manifest.json` file from the extracted "stylus" folder (step 2 above) in an editor.
 * Delete the last two closing curly brackets (`}`) and add the following (we're adding Stylus' ID from the Mozilla addons site):
 
   ```js
@@ -71,4 +71,4 @@ To install Stylus in Firefox without needing to follow the above steps every tim
   ```
 
 * Then proceed with step 3 & 4 above to install the web extension.
-* We're labeling this as semi-permanent because you'll likely want to update Stylus when a new release is available.
+* We're labeling this as "semi-permanent" because you'll likely want to update Stylus when a new release is available.
