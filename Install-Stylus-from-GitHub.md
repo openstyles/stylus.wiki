@@ -1,10 +1,12 @@
-This article describes temporary installation for testing. See [releases](https://github.com/openstyles/stylus#releases) on the mainpage for permanent installation.
+This article describes installation of Stylus for testing. See [releases](https://github.com/openstyles/stylus#releases) on the main page for permanent installation.
 
 ## Contents:
 
 * [Download and Extract the Extension](#download-and-extract-the-extension).
 * [Install in Chrome](#install-in-chrome).
 * [Install in Firefox](#install-in-firefox).
+  * Temporary installation.
+  * Semi-permanent installation.
 
 To test an unreleased update to our extension, you'll need to take a few extra steps to load it into the browser:
 
@@ -38,6 +40,8 @@ To test an unreleased update to our extension, you'll need to take a few extra s
 
 ## Install in Firefox
 
+### Temporary installation
+
 * Open the following URL: `about:debugging#addons`
 * Click the "Load Temporary Add-on" button (1).
 * Select the extracted "stylus" folder (2).
@@ -47,3 +51,24 @@ To test an unreleased update to our extension, you'll need to take a few extra s
   ![firefox developer tools](https://user-images.githubusercontent.com/136959/34463065-39a2de92-ee17-11e7-97fc-04985c34b87b.png)
 
 * Don't forget to *disable any other versions of Stylus* that are already installed!
+* Also see [Mozilla's video](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Temporary_Installation_in_Firefox).
+
+### Semi-permanent installation
+
+To install Stylus in Firefox without needing to follow the above steps every time you load Firefox:
+
+* Open the `manifest.json` file in the extracted "stylus" folder (step 2 above).
+* Delete the last two closing curly brackets (`}`) and add the following (we're adding Stylus' ID from the Mozilla addons site):
+
+  ```js
+    },
+    "applications": {
+      "gecko": {
+        "id": "{7a7a4a92-a2a0-41d1-9fd7-1e92480d612d}"
+      }
+    }
+  }
+  ```
+
+* Then proceed with step 3 & 4 above to install the web extension.
+* We're labeling this as semi-permanent because you'll likely want to update Stylus when a new release is available.
