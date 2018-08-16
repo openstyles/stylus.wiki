@@ -6,7 +6,7 @@ This article describes installation of Stylus for testing. See [releases](https:
 * [Install in Chrome](#install-in-chrome).
 * [Install in Firefox](#install-in-firefox).
   * [Temporary installation](#temporary-firefox-installation).
-  * [Semi-permanent installation(#semi-permanent-firefox-installation).
+  * [Semi-permanent installation](#semi-permanent-firefox-installation).
 
 To test an unreleased update to our extension, you'll need to take a few extra steps to load it into the browser:
 
