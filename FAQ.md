@@ -6,6 +6,7 @@
 * [How can I export my user styles from Stylish for Firefox to Stylus?](#how-can-i-export-my-user-styles-from-stylish-for-firefox-to-stylus)
 * [Why doesn't my favorite style work in Firefox 57+?](#why-doesnt-my-favorite-style-work-in-firefox-57)
 * [Why doesn't my favorite style work in Firefox 61+?](#why-doesnt-my-favorite-style-work-in-firefox-61)
+* [How do I install Stylus from GitHub?](#how-do-i-install-stylus-from-github)
 
 ## What is the "Stylus" extension and how does it work?
 
@@ -84,3 +85,7 @@ The easiest way to do this is to click inside the editor, then:
 * Cut (<kbd>⌘</kbd> or <kbd>Ctrl</kbd> + <kbd>x</kbd>).
 * Paste (<kbd>⌘</kbd> or <kbd>Ctrl</kbd> + <kbd>v</kbd>) the content back into the editor.
 * A "Paste the Mozilla-format code" dialog box will open. Use the "Overwrite style" button.
+
+## How do I install Stylus from GitHub?
+
+Please refer to the [[Install-Stylus-from-GitHub]] wiki page for detailed instructions.

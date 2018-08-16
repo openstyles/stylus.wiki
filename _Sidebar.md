@@ -1,9 +1,10 @@
-* [Home](Home)
-* [FAQ](FAQ)
-* [Popup](Popup)
-* [Writing styles](Writing-styles)
-    - [Colorpicker](Colorpicker)
-    - [UserCSS](UserCSS)
-    - [Styling Firefox UI](Styling-Firefox-UI)
-* [Opera, Outdated Stylus](Opera,-Outdated-Stylus)
-* [Stylish Alternatives](Stylish-Alternatives)
+* [[Home]]
+* [[FAQ]]
+* [[Popup]]
+* [[Writing styles]]
+    - [[Colorpicker]]
+    - [[UserCSS]]
+    - [[Styling Firefox UI]]
+* [[Opera, Outdated Stylus]]
+* [[Stylish Alternatives]]
+* [[Install Stylus from GitHub]]
