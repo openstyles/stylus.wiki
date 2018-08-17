@@ -71,7 +71,7 @@ To install Stylus in Firefox without needing to follow the above steps every tim
   }
   ```
 
-* Now zip the entire stylus folder.
+* Now zip all of the contents of the stylus folder.
 * Go to the Firefox `about:addons` page.
 * Click the gear icon and choose "Install Add-on From File..."
 
