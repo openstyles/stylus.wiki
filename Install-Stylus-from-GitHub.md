@@ -57,7 +57,8 @@ To test an unreleased update to our extension, you'll need to take a few extra s
 
 To install Stylus in Firefox without needing to follow the above steps every time you load Firefox:
 
-* Open the `manifest.json` file from the extracted "stylus" folder (step 2 above) in an editor.
+* First, you'll need to have the [Firefox Developer Edition](https://www.mozilla.org/en-US/firefox/developer/) installed.
+* Open the `manifest.json` file from the extracted "stylus" folder in an editor.
 * Delete the last two closing curly brackets (`}`) and add the following (we're adding Stylus' ID from the Mozilla addons site):
 
   ```js
@@ -70,5 +71,11 @@ To install Stylus in Firefox without needing to follow the above steps every tim
   }
   ```
 
-* Then proceed with step 3 & 4 above to install the web extension.
-* We're labeling this as "semi-permanent" because you'll likely want to update Stylus when a new release is available.
+* Now zip the entire stylus folder.
+* Go to the Firefox `about:addons` page.
+* Click the gear icon and choose "Install Add-on From File..."
+
+  ![install addon from file](https://user-images.githubusercontent.com/136959/44241193-f2be1300-a187-11e8-941a-fe9b3baf8d84.png)
+
+* Select the zipped stylus folder & click the "Open" button.
+* If you get a message saying that the add-on could not be installed because it's not verified, then check to make sure you're using the Firefox developer edition; otherwise, you might be out of luck.
