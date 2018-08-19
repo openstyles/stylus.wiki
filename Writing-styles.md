@@ -50,7 +50,7 @@ There are four `@-moz-document` rule types:
 
 `@-moz-document` rules are specified on the "outside" of normal CSS, just like `@media` rules. Quotes around the URL are [recommended](https://www.w3.org/TR/css-values-3/#urls). Backslashes inside [RegExp](#advanced-matching-with-regular-expressions) must be escaped by another backslash for CSS. Make sure not to forget the closing curly bracket at the end.
 
-A rule to turn the background of `https://www.example.com/test.html` green would look like this:
+A rule to turn the background of https://<i></i>www.example.com/test.html green would look like this:
 
 ```css
 @-moz-document url("https://www.example.com/test.html") {
@@ -63,7 +63,7 @@ A rule to turn the background of `https://www.example.com/test.html` green would
 
 ### Multiple sites
 
-Just like you can create a rule in CSS for multiple selectors, you can specify multiple values per @-moz-document block by separating them with commata. For example:
+Just like you can create a rule in CSS for multiple selectors, you can specify multiple values per `@-moz-document` block by separating them with commata. For example:
 
 ```css
 @-moz-document domain("images.example.com"),
@@ -85,7 +85,7 @@ Often, single sites can be accessed on many different URLs and can contain many 
 @-moz-document url-prefix("http://www.example.com/")
 ```
 
-would *not* apply to `http://example.com/`, `https://www.example.com/` or `http://www.example.com.au/`.<br>
+would *not* apply to http://<i></i>example.com/, https://<i></i>www.example.com/ or http://<i></i>www.example.com.au/.<br>
 You should keep this in mind (and try to account for it!) when writing your `@-moz-document` rules, especially if you intend on publishing your style for others to use.
 
 
@@ -97,8 +97,8 @@ Although there are [good](http://www.proftpd.org/docs/howto/Regex.html) [tutoria
 
 The RegExp you write must match the entirety of the URL. This means that using `^` and `$` (to match the beginning and end of the string) are unnecessary.
 
-RegExp must be escaped using CSS syntax. For example a `.` (period) matches any character in ReguExp. To match a literal period, you would first need to escape it using RegExp rules to `\.`, then escape that string using CSS rules to `\\.`.
-If you are using the "applies to" field, standard RegExp escaping (`\.`) will be sufficient there.
+RegExp must be escaped using CSS syntax. For example a `?` is a control character in RegExp. To match a literal question mark, you would first need to escape it using RegExp rules to `\?`, then escape that string using CSS rules to `\\?`.
+If you are using the "applies to" field, standard RegExp escaping (`\?`) will be sufficient there.
 
 
 
@@ -130,8 +130,8 @@ URL rules should contain a URL you want to affect, including protocol. Wildcards
   * `@-moz-document url("http://www.example.com/*")`
 
 Be aware of [inconsistent behaviour](https://github.com/openstyles/stylus/issues/155) of html anchors (`#`):<br />
-`@-moz-document url("http://example.com/page.html#firstheading")` will not match `http://example.com/page.html`, but<br />
-`@-moz-document url("http://example.com/page.html")` *will* match `http://example.com/page.html#firstheading`.
+`@-moz-document url("http://example.com/page.html#firstheading")` will not match http://<i></i>example.com/page.html, but<br />
+`@-moz-document url("http://example.com/page.html")` *will* match http://<i></i>example.com/page.html#firstheading.
 
 #### URL prefix
 
@@ -149,54 +149,54 @@ URL prefix rules should contain the start of URLs you want to affect, including 
 
 #### RegExp
 
-* Valid examples:
+##### Valid examples:
   
   * Alternative terms
 
     `@-moz-document regexp("http://www\\.example\\.(com|de|org)/images/.*")`
 
     Applies to URLs that start with:
-    * http://www.example.com/images/
-    * http://www.example.de/images/
-    * http://www.example.org/images/
+    * http://<i></i>www.example.com/images/
+    * http://<i></i>www.example.de/images/
+    * http://<i></i>www.example.org/images/
   
   * Optional character and an exact URL ending
 
     `@-moz-document regexp("https?://www\\.(example|test)\\.com/")`
 
     Applies just to these four exact URLs:
-    * http://www.example.com/
-    * https://www.example.com/
-    * http://www.test.com/
-    * https://www.test.com/
+    * http://<i></i>www.example.com/
+    * https://<i></i>www.example.com/
+    * http://<i></i>www.test.com/
+    * https://<i></i>www.test.com/
   
-  * Negative lookahead - match everything except any pages on www.example.com
+  * Negative lookahead - match everything except any pages on www<i></i>.example.com
     
     `@-moz-document regexp("(?!https?://www\\.example\\.com/).*")`
 
-  * Negative lookahead - match everything except any pages on www.aaa.com, www.bbb.com, and ccc.org 
+  * Negative lookahead - match everything except any pages on www<i></i>.aaa.com, www<i></i>.bbb.com, and ccc.org 
     
     `@-moz-document regexp("(?!https://(www\\.aaa\\.com|www\\.bbb\\.com|ccc\\.org)/).*")`
     
     You can group aaa and bbb since they share www and com:
 
     `@-moz-document regexp("(?!https://(www\\.(aaa|bbb)\\.com|ccc\\.org)/).*")`
-    
-    Sometimes you may encounter a similar expression but without `\\`, which is technically wrong, but practically might be acceptable because even though `.` stands for "any character" in `www.aaa.com` it's unlikely you'll visit a site like `www_aaa_com`.       
 
   * Negative lookahead - match everything except a specific section of a site
   
     `@-moz-document regexp("http://www\\.example\\.com/(?!members).*")`
 
-    Applies to all URLs on http://www.example.com/, except those beginning with http://www.example.com/members
+    Applies to all URLs on http://<i></i>www.example.com/, except those beginning with http://<i></i>www.example.com/members
   
-* Invalid examples:
+##### Invalid examples:
   
   * `@-moz-document regexp("example")`
 
-    would not match `http://www.example.com/` or anything URL-like, for that matter.
+    would not match http://<i></i>www.example.com/ or anything URL-like, for that matter.
 
+Sometimes you may encounter RegExps containing URLs with unescaped dots (`.` instead of `\\.`). This is technically wrong, but practically might be acceptable because `.` in RegExp stands for "any character". So using `www.aaa.com` is unlikely to fail because you probably won't visit a site like `https://wwwxaaaxcom.org` or `https://www.wwwfaaafcom.com`.
 
+Furthermore *not* escaping slashes `/` when using RegExp in the Stylus context is ok, too.
 
 ## Preventing global styles
 
@@ -259,7 +259,9 @@ Given this markup:
 </div>
 ```
 
-If we wanted to hide the floating paragraph, a type selector with a combinator (e.g. `.container p`) would not work because it's the same element as the other content, and a structural pseudo-class would not work because the number of paragraphs (and thus the aside's position) is variable. Instead, we can use an attribute selector:
+If we wanted to hide the floating paragraph, a type selector with a combinator (e.g. `.container p`) would not work because it's the same element type as the other content (thus would hide all paragraphs).<br/>
+A structural pseudo-class (e.g. `.container p:nth-of-type(3)`) would not work because the number of paragraphs is variable.<br/>
+Instead, we can use an attribute selector:
 
 ```css
 .container p[style="float: right"] {
