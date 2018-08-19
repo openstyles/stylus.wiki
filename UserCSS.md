@@ -119,28 +119,28 @@ Corresponding source code
 
 ### Initial installation
 
-* With the Stylus extension enabled in your browser, open any `{name}.user.css` file (Firefox: `Ctrl + O`) and it will automatically open a new browser tab with the UserCSS ready for installation, along with a few options.
+With the Stylus extension enabled in your browser, open any `{name}.user.css` file (Firefox: `Ctrl + O`) and it will automatically open a new browser tab with the UserCSS ready for installation, along with a few options:
+
 * An "Install" button will be available in the top left corner. Click to install the UserCSS.
-* A *checked* checkbox with "Install update from ..." will be shown.
-  * This indicates that when the extension checks for updates, it will use the URL provided to determine if an update is available.
+* A *checked* checkbox with "Install update from ..." will be shown. This indicates that when the extension checks for updates, it will use the URL provided to determine if an update is available.
 * A "Live reload" checkbox is shown if installing a UserCSS from a local source (`file:///...`).
-  * If checked, after installation, the style within the browser editor will update automatically when the local file is altered.
-  * A confirmation will be shown if the local file has been altered and the browser editor style is unsaved.
-  * While editing a UserCSS locally, any issues within the UserCSS will be shown on the installation page; you may have to switch tabs to see these messages if the browser editor style isn't updating as expected.
-  * The live reload ability is lost when the installation page is closed.
-  * Note that you have to give Stylus extra permission to make *live reload* work in Chrome: Extensions -> Stylus Details -> Flip switch "Allow access to file URLs".
+    * If checked, after installation, the style within the browser editor will update automatically when the local file is altered.
+    * A confirmation will be shown if the local file has been altered and the browser editor style is unsaved.
+    * While editing a UserCSS locally, any issues within the UserCSS will be shown on the installation page; you may have to switch tabs to see these messages if the browser editor style isn't updating as expected.
+    * The live reload ability is lost when the installation page is closed.
+    * Note that you have to give Stylus extra permission to make *live reload* work in Chrome: Extensions -> Stylus Details -> Flip switch "Allow access to file URLs".
 
 ### Reinstallation
 
-* Opening a UserCSS a second time will reveal a "Reinstall" button. Click to reinstall the UserCSS.
-* A *disabled* checked checkbox with "Install update from ..." will be shown. This indicates that the installed style is from the same source.
-* A warning will be displayed if the UserCSS is an older version of the one that is currently installed.
+Opening a UserCSS a second time will reveal a "Reinstall" button. Click to reinstall the UserCSS.
+
+A *disabled* checked checkbox with "Install update from ..." will be shown. This indicates that the installed style is from the same source.
+
+A warning will be displayed if the UserCSS is an older version of the one that is currently installed.
 
 ## Managing
 
-The following UserCSS management options are available on the Stylus extension Manage styles page
-
-Each UserCSS entry will include one or more of the following icons:
+On the Manage page ("Installed Styles") each UserCSS entry will include one or more of the following icons:
 
 ![](https://user-images.githubusercontent.com/136959/31188670-4f60de52-a8fb-11e7-955a-6dc2dca5e011.png)
 
@@ -150,15 +150,15 @@ In order from left to right, they represent:
   * Derived from the `@homepageURL` setting.
   * Hovering over the icon will show the URL in the tooltip.
   * This icon will not be present if no `@homepageURL` was defined.
-* Delete style ("Delete" tooltip).
-* Update style ("Check for update" tooltip):
-  * This checks the url from where it was installed.
+* Delete style.
+* Update style:
+  * This checks the URL from where it was installed.
   * If the "Install update from ..." checkbox was left unchecked during installation, this icon will not be present.
-* UserCSS configuration (see the next section).
+* UserCSS configuration (see the [next section](#configuring)).
 
 ## Configuring
 
-To configure a UserCSS, go to the manage page and click on the "Configure" icon (Gear icon seen in the screenshot above) to open the dialog.
+To configure a UserCSS, go to the Manage page and click on the "Configure" icon (Gear icon seen in the screenshot above) to open the dialog.
 
 The contents of the configure dialog depend on the UserCSS `@var` [type](#type) settings:
 
@@ -177,7 +177,7 @@ Make the desired changes and click:
 
 To create a UserCSS format style:
 
-* From the manage page, check the "as UserCSS" checkbox next to the "Write new style" button.
+* From the Manage page, check the "as UserCSS" checkbox next to the "Write new style" button.
 * Click on the "Write new style" button.
 * A basic UserCSS template will then be available.
 
@@ -263,7 +263,7 @@ Add a badge to let users know your style can be installed directly
 
   `[![Install directly with Stylus](https://img.shields.io/badge/Install%20directly%20with-Stylus-238b8b.svg)](MY.USER.CSS)`
 
-Replace `MY.USER.CSS` with a direct link to your style in `user.css` format (e.g. GitHub's raw url - `https://raw.githubusercontent.com/{user}/{repo}/master/my-style.user.css`).
+Replace `MY.USER.CSS` with a direct link to your style in `user.css` format (e.g. GitHub's raw URL - `https://raw.githubusercontent.com/{user}/{repo}/master/my-style.user.css`).
 
 Don't forget that the file must end in `.user.css` otherwise Stylus won't recognize it as such.
 
@@ -332,7 +332,7 @@ Example:
 
 ### `@homepageURL`
 
-The project's homepage that is used in Stylus' manage and edit pages to link to UserCSS source.<br>
+The project's homepage that is used in Stylus' Manage and Edit pages to link to UserCSS source.<br>
 This is not an update URL. The update path is the URL the UserCSS was installed from.
 
 Example:
