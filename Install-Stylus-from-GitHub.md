@@ -22,7 +22,7 @@ To test an unreleased update to our extension, you'll need to take a few extra s
 
 * Extract the ZIP folder in an easy to find location, like the desktop.
   * Extracting a ZIP file is built-in to newer versions of Windows & Mac OS.
-  * For older versions, [search Google for "unzip"](https://www.google.com/search?q=unzip). And install the necessary software.
+  * For older versions, [search Google for "unzip"](https://www.google.com/search?q=unzip)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png). And install the necessary software.
 
 ## Install in Chrome
 
@@ -51,15 +51,15 @@ To test an unreleased update to our extension, you'll need to take a few extra s
   ![firefox developer tools](https://user-images.githubusercontent.com/136959/34463065-39a2de92-ee17-11e7-97fc-04985c34b87b.png)
 
 * Don't forget to *disable any other versions of Stylus* that are already installed!
-* Also see [Mozilla's video](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Temporary_Installation_in_Firefox).
+* Also see [Mozilla's video](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Temporary_Installation_in_Firefox)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png).
 
 ### Semi-permanent Firefox installation
 
 To install Stylus in Firefox without needing to follow the above steps every time you load Firefox:
 
-* First, you'll need to have the [Firefox Developer Edition](https://www.mozilla.org/en-US/firefox/developer/) installed.
+* First, you'll need to have the [Firefox Developer Edition](https://www.mozilla.org/en-US/firefox/developer/)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) installed.
 * Open the `manifest.json` file from the extracted "stylus" folder in an editor.
-* Delete the last two closing curly brackets (`}`) and add the following (we're adding Stylus' ID from the Mozilla addons site):
+* Delete the last two closing curly brackets "`}`" and add the following (we're adding Stylus' ID from the Mozilla addons site):
 
   ```js
     },
