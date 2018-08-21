@@ -204,27 +204,27 @@ See the full list of supported [UserCSS metadata](#usercss-metadata) below.
 ### Choose a preprocessor
 
 The [`@preprocessor`](#preprocessor) setting will determine how the code will be compiled and therefore what "CSS flavour" you use. These preprocessors can extend the standard CSS syntax by lots of convenient features. It is important to follow the syntax of the preprocessor you picked:
-* [`default`](#default) - [CSS documentation](https://www.w3schools.com/css/)
-* [`uso`](#uso) - [userstyles.org documentation](https://userstyles.org/help/coding)
-* [`less`](#less) - [less documentation](http://lesscss.org/#overview)
-* [`stylus`](#stylus) - [stylus-lang documentation](http://stylus-lang.com/)
+* [`default`](#default) - [CSS documentation](https://www.w3schools.com/css/)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png)
+* [`uso`](#uso) - [userstyles.org documentation](https://userstyles.org/help/coding)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png)
+* [`less`](#less) - [less documentation](http://lesscss.org/#overview)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png)
+* [`stylus`](#stylus) - [stylus-lang documentation](http://stylus-lang.com/)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png)
 
-Pure [SASS](http://sass-lang.com/) syntax is currently not supported.
+Pure [SASS](http://sass-lang.com/)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) syntax is currently not supported.
 
 ### Linting
 
-If enabled, the CSS linter will automatically switch to use stylelint. This is because stylelint supports a ["sugarss" syntax](https://github.com/postcss/sugarss), which closely approximates the Stylus language. However, stylelint does not correctly report all issues in the Stylus language format because of minor differences between the syntax.
+If enabled, the CSS linter will automatically switch to use stylelint. This is because stylelint supports a ["sugarss" syntax](https://github.com/postcss/sugarss)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png), which closely approximates the Stylus language. However, stylelint does not correctly report all issues in the Stylus language format because of minor differences between the syntax.
 
 ### Applies to
 
 * Add additional entries by:
-  * Typing any [supported `@-moz-document` matching function](https://developer.mozilla.org/docs/Web/CSS/@document#Syntax) within the editor.
+  * Typing any supported [`@-moz-document`](https://developer.mozilla.org/docs/Web/CSS/@document#Syntax)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) matching function within the editor.
   * Or, clicking an "Add" button within the "Applies to" section.
 * Remove entries by:
   * Deleting the `@-moz-document` matching function within the editor.
   * Or, clicking on the "Remove" button within the "Applies to" section. The last entry will not be removed.
 
-*Note*: The documentation for `@document` reports that it is [currently only supported in Firefox](https://developer.mozilla.org/docs/Web/CSS/@document#Browser_compatibility) and must include a `-moz` prefix. This is why we always refer to it as `@-moz-document` within this document.
+*Note*: The documentation for `@document` reports that it is currently [only supported in Firefox](https://developer.mozilla.org/docs/Web/CSS/@document#Browser_compatibility)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) and must include a `-moz` prefix. This is why we always refer to it as `@-moz-document` within this document.
 
 ### Hosting a UserCSS
 
@@ -300,7 +300,7 @@ Example:
 The version of your style. **Mandatory**.<br>
 This is used for the update check.
 
-Follow [semver](http://semver.org/) versioning.
+Follow [semver](http://semver.org/)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) versioning.
 
 Example:
 
@@ -349,13 +349,13 @@ Example:
 
 ### `@license`
 
-Include a license based on the [SPDX license identifier](https://spdx.org/licenses/). **Essential**.
+Include a license based on the [SPDX license identifier](https://spdx.org/licenses/)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png). **Essential**.
 
 Example:
 
     @license CC-BY-SA-4.0
 
-If [no license](https://choosealicense.com/no-license/) is included, it will be assumed that no one can use, copy, distribute, or modify the work.
+If [no license](https://choosealicense.com/no-license/)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) is included, it will be assumed that no one can use, copy, distribute, or modify the work.
 
 ### `@preprocessor`
 
@@ -364,7 +364,7 @@ The preprocessors listed below are supported.
 
 #### `default`
 
-The default mode with [standard CSS syntax](https://www.w3schools.com/css/css_syntax.asp) is used if
+The default mode with [standard CSS syntax](https://www.w3schools.com/css/css_syntax.asp)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) is used if
 
 * `@preprocessor default` is set or
 * `@preprocessor` is missing and no variable is defined by `@var` or `@advanced`.
@@ -386,24 +386,24 @@ will generate a variable list, which is concatenated to each section of the styl
 
 #### `uso`
 
-This mode inspired by the [userstyles.org syntax](https://userstyles.org/help/coding) is used if
+This mode inspired by the [userstyles.org syntax](https://userstyles.org/help/coding)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) is used if
 
 * `@preprocessor uso` is set or
 * `@preprocessor` is missing and *there are* variables defined by `@var` or `@advanced`.
 
-In addition to standard CSS features, [userstyles.org placeholders](https://userstyles.org/help/coding#help-style-settings-placeholders) (`/*[[variable-name]]*/`) will be replaced with their values recursively.
+In addition to standard CSS features, [userstyles.org placeholders](https://userstyles.org/help/coding#help-style-settings-placeholders)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) (`/*[[variable-name]]*/`) will be replaced with their values recursively.
 
 #### `less`
 
-The UserCSS will be compiled following the [less syntax](http://lesscss.org/#overview).
+The UserCSS will be compiled following the [less syntax](http://lesscss.org/#overview)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png).
 
 #### `stylus`
 
 This setting will use the Stylus-language preprocessor on the UserCSS.
 
-* Please refer to the [Stylus-lang documentation](http://stylus-lang.com/) for more details about Stylus' selectors, variables, interpolation, operators, etc.
+* Please refer to the [Stylus-lang documentation](http://stylus-lang.com/)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) for more details about Stylus' selectors, variables, interpolation, operators, etc.
 * Note that Stylus-language is aware of indents and *can* be written without any brackets. This might cause errors if you are relying on brackets only. However, always pay attention to proper indentation.
-* Known pitfall: Stylus-lang replaces the known `url()` with [its own function](http://stylus-lang.com/docs/functions.url.html) so if you want to use base64-encoded [data-URIs](https://css-tricks.com/data-uris/), you need to declare it as [literal CSS](http://stylus-lang.com/docs/literal.html).
+* Known pitfall: Stylus-lang replaces the known `url()` with [its own function](http://stylus-lang.com/docs/functions.url.html)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) so if you want to use base64-encoded [data-URIs](https://css-tricks.com/data-uris/)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png), you need to declare it as [literal CSS](http://stylus-lang.com/docs/literal.html)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png).
 * Also be aware that not all functionality may be available, such as `@import`, `@require` and `@font-face`.
 
 The UserCSS variable definition
@@ -439,13 +439,13 @@ Do *not* include the keyword `!important` into the variable value.
 
 Within the style, refer to the above variable as follows:
 
-* `@preprocessor default` - use [standard CSS variables](https://developer.mozilla.org/docs/Web/CSS/Using_CSS_variables):<br>
+* `@preprocessor default` - use [standard CSS variables](https://developer.mozilla.org/docs/Web/CSS/Using_CSS_variables)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png):<br>
     `#exampleID { border: var(--myBorder) !important; }`
-* `@preprocessor uso` - use variables following the [userstyles.org placeholder convention](https://userstyles.org/help/coding#help-style-settings-placeholders):<br>
+* `@preprocessor uso` - use variables following the [userstyles.org placeholder convention](https://userstyles.org/help/coding#help-style-settings-placeholders)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png):<br>
     `#exampleID { border: /*[[myBorder]]*/ !important; }`
-* `@preprocessor less` - use [variables in LESS](http://lesscss.org/features/#variables-feature):<br>
+* `@preprocessor less` - use [variables in LESS](http://lesscss.org/features/#variables-feature)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png):<br>
     `#exampleID { border: @myBorder !important; }`
-* `@preprocessor stylus` - use [variables in stylus-lang](http://stylus-lang.com/docs/variables.html):<br>
+* `@preprocessor stylus` - use [variables in stylus-lang](http://stylus-lang.com/docs/variables.html)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png):<br>
     `#exampleID { border: myBorder !important; }`
 
 #### `type`
@@ -565,7 +565,7 @@ Use backtick (`` ` ``) to enclose multi-line string.
 
 ## xStyle compatibility
 
-The [xStyle extension](https://github.com/FirefoxBar/xStyle) also provides UserCSS metadata which differs slightly from our specificiation.
+The [xStyle extension](https://github.com/FirefoxBar/xStyle)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) also provides UserCSS metadata which differs slightly from our specificiation.
 
 If writing a new style, make sure to set the `@preprocessor` appropriately. At the time of this writing, the Stylus language preprocessor is not supported by xStyle.
 
@@ -574,10 +574,10 @@ Our implementation supports use of:
 * `@preprocessor` must be either undefined, or set to `uso` in the metadata.
   * The UserCSS placeholder (`/*[[my-variable]]*/`) must be used to reference `@advanced` variable names.
 * `@advanced` interchangeable with our `@var` definition.
-* [`dropdown`](https://github.com/FirefoxBar/xStyle/wiki/Style-format#dropdown) type - Supported but use of `<<<EOT` and `EOT;` is *required*.
-* [`image`](https://github.com/FirefoxBar/xStyle/wiki/Style-format#image) types - supported
+* [`dropdown`](https://github.com/FirefoxBar/xStyle/wiki/Style-format#dropdown)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) type - Supported but use of `<<<EOT` and `EOT;` is *required*.
+* [`image`](https://github.com/FirefoxBar/xStyle/wiki/Style-format#image)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) types - supported
 
-For more details, see the [xStyle options](https://github.com/FirefoxBar/xStyle/wiki/Style-format#use-advanced-options-in-styles) documentation.
+For more details, see the [xStyle options](https://github.com/FirefoxBar/xStyle/wiki/Style-format#use-advanced-options-in-styles)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) documentation.
 
 xStyle Example:
 
