@@ -93,7 +93,7 @@ In the current version of Chrome, an unstylable white border will appear above a
 
 | Element | Function |
 |-|-|
-| 1. Stylus Toolbar button | Opens popup and shows number of active styles on the current page
+| 1.&nbsp;Stylus&nbsp;Toolbar&nbsp;button | Opens popup and shows number of active styles on the current page
 | 2. Activate style | Click to toggle the style on or off.
 | 3. Style title | Click to toggle the style on or off.<br>Right-click or Wheel-click to open in editor.
 | 4. Config from homepage | Links to homepage where the style can be configured.
