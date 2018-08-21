@@ -12,7 +12,7 @@
 
 Stylus is a userstyles editor and manager based on the source code of Stylish version 1.5.2. Our objective is to maintain and improve upon the original author's version, while becoming more privacy oriented and remaining more user-friendly for style creators.
 
-Stylus injects its own CSS into targeted pages and therefore makes you able to override the present design of a webpage. If you [know CSS](https://www.w3schools.com/css/), you can [write your own styles](https://github.com/openstyles/stylus/wiki/Writing-styles). Alternatively you can just install styles by other authors from [userstyles.org](https://userstyles.org) (USO). You can search for styles for the current site on USO from [within the Stylus extension](https://github.com/openstyles/stylus/wiki/Popup#interface).
+Stylus injects its own CSS into targeted pages and therefore makes you able to override the present design of a webpage. If you [know CSS](https://www.w3schools.com/css/)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png), you can [write your own styles](https://github.com/openstyles/stylus/wiki/Writing-styles). Alternatively you can just install styles by other authors from [userstyles.org](https://userstyles.org)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) (USO). You can search for styles for the current site on USO from [within the Stylus extension](https://github.com/openstyles/stylus/wiki/Popup#interface).
 
 ## What are the main differences and improvements over the original Stylish add-on?
 
@@ -28,8 +28,8 @@ Stylus injects its own CSS into targeted pages and therefore makes you able to o
  
 ## What is new in this version?
 
-Please check the [changelog section on add0n.com](https://add0n.com/stylus.html#log-container) to find out about the recent changes. For a more comprehensive list of changes, take a look at [GitHub's commit section](https://github.com/openstyles/stylus/commits/master).
-If you have feedback about the recent updates, please share it in the discussion on [add0n.com](https://add0n.com/stylus.html#reviews) or chat with us in [Discord](https://discordapp.com/widget?id=379521691774353408).
+Please check the [changelog section on add0n.com](https://add0n.com/stylus.html#log-container)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) to find out about the recent changes. For a more comprehensive list of changes, take a look at [GitHub's commit section](https://github.com/openstyles/stylus/commits/master).
+If you have feedback about the recent updates, please share it in the discussion on [add0n.com](https://add0n.com/stylus.html#reviews)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) or chat with us in [Discord](https://discordapp.com/widget?id=379521691774353408)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png).
 
 ## How can I export my user styles from Stylish for Firefox to Stylus?
 
@@ -38,22 +38,22 @@ If you have feedback about the recent updates, please share it in the discussion
 Use the built-in backup function (just the same as in Chrome and Opera).<br>
 The backup file you get from Stylish has no filname-extension, so when using Stylus' import function (in the styles manager), make sure to select `All files (*.*)` instead of `*.json` in the dropdown-menu. Otherwise the desired file won't appear for choice.
 
-You can also just drag and drop the backup file into Stylus management page. See the more detailed, [illustrated instructions](https://discourse.mozilla.org/t/stylish-to-stylus-migration-how-to-help/29903).
+You can also just drag and drop the backup file into Stylus management page. See the more detailed, [illustrated instructions](https://discourse.mozilla.org/t/stylish-to-stylus-migration-how-to-help/29903)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png).
 
 ### Before Stylish 3.0.1
 Before version 3.0.1, Stylish add-on for Firefox does not support exporting. If you've already updated, your styles are *not* lost. There are two workarounds:
 
 1. All Firefox versions (including 57+)
 
-    If you've ever used Stylish before version 2.1.1, then your styles still remain in a file `stylish.sqlite` in your [Firefox user profile](https://support.mozilla.org/en-US/kb/profiles-where-firefox-stores-user-data#w_how-do-i-find-my-profile), no matter if you deleted or updated Stylish.
+    If you've ever used Stylish before version 2.1.1, then your styles still remain in a file `stylish.sqlite` in your [Firefox user profile](https://support.mozilla.org/en-US/kb/profiles-where-firefox-stores-user-data#w_how-do-i-find-my-profile)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png), no matter if you deleted or updated Stylish.
     
-    Use the [User Style Extractor](https://www.jeffersonscher.com/res/stylishextract.html) to convert the `stylish.sqlite` to JSON format. For this, drag and drop the `stylish.sqlite` into the grey field and click `All styles`.<br>
+    Use the [User Style Extractor](https://www.jeffersonscher.com/res/stylishextract.html)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) to convert the `stylish.sqlite` to JSON format. For this, drag and drop the `stylish.sqlite` into the grey field and click `All styles`.<br>
     The file you get can then be imported to Stylus (in styles manager). Don't forget to search for style updates afterwards.
 
 2. Only for Firefox version 38.0a1 to 56.0
     
     You can use the following experimental extension to generate a Stylus compatible JSON file:
-      * Download [this .xpi](https://raw.githubusercontent.com/schomery/firefox-stylish-export/master/stylish-export.xpi).
+      * Download [this .xpi](https://raw.githubusercontent.com/schomery/firefox-stylish-export/master/stylish-export.xpi)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png).
       * Open `about:debugging` in a browser tab (just enter it in the address bar).
       * In that tab, point "Load as temporary add-on" to the downloaded .xpi file.
       * Wait for a while until all your styles are converted.
@@ -64,13 +64,13 @@ Note that styles concerning the Firefox user interface will not work anymore in 
 
 ## Why doesn't my favorite style work in Firefox 57+?
 
-Since Firefox 57 only [WebExtensions](https://wiki.mozilla.org/WebExtensions/FAQ) (new extension format) are allowed. This has multiple advantages regarding speed and security, but also has the disadvantage that extensions can not style Firefox's user interface (UI) or any built-in pages anymore. Only webcontent can be styled by Stylus.
+Since Firefox 57 only [WebExtensions](https://wiki.mozilla.org/WebExtensions/FAQ)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) (new extension format) are allowed. This has multiple advantages regarding speed and security, but also has the disadvantage that extensions can not style Firefox's user interface (UI) or any built-in pages anymore. Only webcontent can be styled by Stylus.
 
 Learn how to style the Firefox UI in FF57+ from the [[Styling Firefox UI]] wiki page.
 
 ## Why doesn't my favorite style work in Firefox 61+?
 
-Firefox v61+ no longer supports `@-moz-document` ([ref](https://developer.mozilla.org/en-US/docs/Web/CSS/@document#Browser_compatibility)):
+Firefox v61+ no longer supports [`@-moz-document`![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png)](https://developer.mozilla.org/en-US/docs/Web/CSS/@document#Browser_compatibility):
 
 > From version 61: this feature is behind the `layout.css.moz-document.content.enabled` preference (needs to be set to `true`). To change preferences in Firefox, visit `about:config`.
 
