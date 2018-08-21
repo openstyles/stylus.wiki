@@ -17,16 +17,16 @@
 
 # Writing styles
 
-Writing a user style from scratch requires a working knowledge of [HTML](https://www.w3schools.com/html/)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) and [CSS](https://www.w3schools.com/css/)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png). It is also very helpful to know [how to use](https://www.youtube.com/watch?v=fCVvGwoF5cQ)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) your browser's [DOM inspector](https://developer.mozilla.org/en-US/docs/Tools/Add-ons/DOM_Inspector)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) (usually <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd> or right-click on an element and choose "Inspect Element"). 
+Writing a user style from scratch requires a working knowledge of [HTML](https://www.w3schools.com/html/)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) and [CSS](https://www.w3schools.com/css/)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png). It is also very helpful to know [how to use](https://www.youtube.com/watch?v=fCVvGwoF5cQ)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) your browser's [DOM inspector](https://developer.mozilla.org/en-US/docs/Tools/Add-ons/DOM_Inspector)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) (usually <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd> or right-click on an element and choose "Inspect Element"). 
 For those who have limited knowledge of CSS, it's recommended to take an existing style that does something similar to what you want, and attempt to understand and modify it to suit your needs.
 
-There are two style formats: The classic one with plain CSS (can be uploaded to [userstyles.org](https://userstyles.org/)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) as "Mozilla Format") and the more flexible [UserCSS](https://github.com/openstyles/stylus/wiki/Usercss) format, which additionally allows style options, preprocessing ([LESS](http://lesscss.org/)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) / [Stylus-language](http://stylus-lang.com/)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) ) and self-hosting or uploading to [openusercss.org](https://openusercss.org/)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png).
+There are two style formats: The classic one with plain CSS (can be uploaded to [userstyles.org](https://userstyles.org/)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) as "Mozilla Format") and the more flexible [UserCSS](https://github.com/openstyles/stylus/wiki/Usercss) format, which additionally allows style options, preprocessing ([LESS](http://lesscss.org/)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) / [Stylus-language](http://stylus-lang.com/)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) ) and self-hosting or uploading to [openusercss.org](https://openusercss.org/)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png).
 
 
 
 ## Applying styles to specific sites
 
-Styles are applied only to certain URLs defined by [`@-moz-document`](https://developer.mozilla.org/en/CSS/@document)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) rules.<br/>
+Styles are applied only to certain URLs defined by [`@-moz-document`](https://developer.mozilla.org/en/CSS/@document)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) rules.<br/>
 In Stylus, these rules are autoconverted into more convenient "applies to" fields which can be controlled via user interface and which can split the CSS code into several sections. So usually you will see the literal `@-moz-document` rules only in Mozilla Format (when exporting or editing on userstyles.org) or in UserCSS if you set the corresponding option.<br/>
 Speaking differently, `@-moz-document` rules *must not appear inside code sections* - it's completely controlled by the "applies to" fields.
 
@@ -48,7 +48,7 @@ There are four `@-moz-document` rule types:
 
 ### Syntax
 
-`@-moz-document` rules are specified on the "outside" of normal CSS, just like `@media` rules. Quotes around the URL are [recommended](https://www.w3.org/TR/css-values-3/#urls)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png). Backslashes inside [RegExp](#advanced-matching-with-regular-expressions) must be escaped by another backslash for CSS. Make sure not to forget the closing curly bracket at the end.
+`@-moz-document` rules are specified on the "outside" of normal CSS, just like `@media` rules. Quotes around the URL are [recommended](https://www.w3.org/TR/css-values-3/#urls)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png). Backslashes inside [RegExp](#advanced-matching-with-regular-expressions) must be escaped by another backslash for CSS. Make sure not to forget the closing curly bracket at the end.
 
 A rule to turn the background of `https://www.example.com/test.html` green would look like this:
 
@@ -91,9 +91,9 @@ You should keep this in mind (and try to account for it!) when writing your `@-m
 
 ### Advanced matching with Regular Expressions
 
-[Regular Expressions](https://www.regular-expressions.info/)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) (RegExp) offer a powerful way to specify which URLs the style should apply to. RegExp are not recommended when the `url`, `url-prefix`, and `domain` rule types will also do the job, as RegExp are more difficult to understand and more likely to target more than you wanted.
+[Regular Expressions](https://www.regular-expressions.info/)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) (RegExp) offer a powerful way to specify which URLs the style should apply to. RegExp are not recommended when the `url`, `url-prefix`, and `domain` rule types will also do the job, as RegExp are more difficult to understand and more likely to target more than you wanted.
 
-Although there are [good](http://www.proftpd.org/docs/howto/Regex.html)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) [tutorials](http://rexegg.com/)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) and pages to [test](https://regex101.com/)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) and [analyze](https://regexper.com/)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) your RegExp, in most cases it is sufficient to copy and modify the [following examples](###RegExp).
+Although there are [good](http://www.proftpd.org/docs/howto/Regex.html)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) [tutorials](http://rexegg.com/)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) and pages to [test](https://regex101.com/)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) and [analyze](https://regexper.com/)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) your RegExp, in most cases it is sufficient to copy and modify the [following examples](###RegExp).
 
 The RegExp you write must match the entirety of the URL. This means that using `^` and `$` (to match the beginning and end of the string) are unnecessary.
 
@@ -208,20 +208,20 @@ Global styles are styles that will be applied to all sites the user visits. Some
 
 If your style requires small images, it's often useful to embed these images inside the style. Doing so eliminates the delay and necessity in downloading the image from a server and gurantees availability.
 
-[Data URIs](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/Data_URIs)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) can be used to embed images in styles. These URIs include the encoded image, so are very long. To generate data URIs you can use the [data URI kitchen](https://software.hixie.ch/utilities/cgi/data/data)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png).
+[Data URIs](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/Data_URIs)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) can be used to embed images in styles. These URIs include the encoded image, so are very long. To generate data URIs you can use the [data URI kitchen](https://software.hixie.ch/utilities/cgi/data/data)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png).
 
 Note that styles posted to userstyles.org are limited to 250 kB, so you will quickly run out of room if you're using large images.
 
 
 ## Selecting specific elements on a page
 
-User styles, just like regular stylesheets, [select specific elements](https://css-tricks.com/how-css-selectors-work/)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) using [CSS selectors](https://www.w3schools.com/cssref/css_selectors.asp)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png).
+User styles, just like regular stylesheets, [select specific elements](https://css-tricks.com/how-css-selectors-work/)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) using [CSS selectors](https://www.w3schools.com/cssref/css_selectors.asp)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png).
 
 When writing HTML, you can modify the markup to more easily apply CSS by including IDs and classes. When writing user styles, you of course cannot control the HTML markup. This means that sometimes you need to get creative to match the elements you want. There are a few strategies you can use:
 
-* Use [combinators](https://www.w3schools.com/css/css_combinators.asp)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) to start from an element that does have an ID or class [(See specifications)](http://www.w3.org/TR/selectors/#combinators)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png).
-* [Attribute selectors](https://css-tricks.com/almanac/selectors/a/attribute/)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) work well if the element has a unique combination of attributes [(See specifications)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png)](http://www.w3.org/TR/selectors/#attribute-selectors).
-* [Structural pseudo-classes](https://www.w3schools.com/css/css_pseudo_classes.asp)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) like [:nth-child()](https://css-tricks.com/useful-nth-child-recipies/)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) select elements based on their position in the document [(See specifications)](http://www.w3.org/TR/selectors/#structural-pseudos)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png).
+* Use [combinators](https://www.w3schools.com/css/css_combinators.asp)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) to start from an element that does have an ID or class [(See specifications)](http://www.w3.org/TR/selectors/#combinators)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png).
+* [Attribute selectors](https://css-tricks.com/almanac/selectors/a/attribute/)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) work well if the element has a unique combination of attributes [(See specifications)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png)](http://www.w3.org/TR/selectors/#attribute-selectors).
+* [Structural pseudo-classes](https://www.w3schools.com/css/css_pseudo_classes.asp)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) like [:nth-child()](https://css-tricks.com/useful-nth-child-recipies/)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) select elements based on their position in the document [(See specifications)](http://www.w3.org/TR/selectors/#structural-pseudos)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png).
 
 For example, given this markup:
 ```html
@@ -272,7 +272,7 @@ Instead, we can use an attribute selector:
 
 ## Overwriting page styles
 
-An important consideration when writing user styles is that your style rules often need to override existing rules. Which rule wins if two rules apply to the same property of the same element is determined by [CSS cascade rules](https://www.w3.org/TR/css-cascade-3/#cascading)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png).
+An important consideration when writing user styles is that your style rules often need to override existing rules. Which rule wins if two rules apply to the same property of the same element is determined by [CSS cascade rules](https://www.w3.org/TR/css-cascade-3/#cascading)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png).
 
 It's recommended that all your declarations include the `!important` keyword. This will give your rules the best chance of applying without additional changes. An example of `!important`:
 
@@ -284,7 +284,7 @@ a {
 
 ### Specificity
 
-If two rules have the same !importance, the one with the highest [specificity](https://www.w3schools.com/css/css_specificity.asp)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) wins. You can artificially increase your specificity by writing longer selectors (also see [specificity calculator](https://specificity.keegan.st/)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) ). As an example, consider the following HTML markup:
+If two rules have the same !importance, the one with the highest [specificity](https://www.w3schools.com/css/css_specificity.asp)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) wins. You can artificially increase your specificity by writing longer selectors (also see [specificity calculator](https://specificity.keegan.st/)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) ). As an example, consider the following HTML markup:
 
 ```html
 <div id="foo">
@@ -313,9 +313,9 @@ If you stumble upon an inline style spiked `!important`, you have *no chance of 
 This text will always be underlined.
 </p>
 ```
-In some cases you might bypass it by giving another css property that excludes the unwanted one (e.g. ditch an inline `display:block !important` by `float:left`) but in general you need [JavaScript](https://en.wikipedia.org/wiki/JavaScript)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) for that.
+In some cases you might bypass it by giving another css property that excludes the unwanted one (e.g. ditch an inline `display:block !important` by `float:left`) but in general you need [JavaScript](https://en.wikipedia.org/wiki/JavaScript)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) for that.
 
-You can apply custom JavaScript as UserScript to sites via extensions like [Tampermonkey](https://tampermonkey.net/)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) or [Greasemonkey](https://www.greasespot.net/)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png). Something simple like
+You can apply custom JavaScript as UserScript to sites via extensions like [Tampermonkey](https://tampermonkey.net/)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) or [Greasemonkey](https://www.greasespot.net/)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png). Something simple like
 ```JS
 // ==UserScript==
 // @name         Example.com inline important CSS overwrite
@@ -341,4 +341,4 @@ While replacing background images is easy with CSS, replacing images created wit
 }
 ```
 
-Depending on the HTML you have to deal with, [other](https://css-tricks.com/replace-the-image-in-an-img-with-css/)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) [techniques](https://css-tricks.com/css-image-replacement/)![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) may be the solution.
+Depending on the HTML you have to deal with, [other](https://css-tricks.com/replace-the-image-in-an-img-with-css/)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) [techniques](https://css-tricks.com/css-image-replacement/)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) may be the solution.
