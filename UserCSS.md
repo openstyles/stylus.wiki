@@ -327,7 +327,7 @@ If a URL is included (wrapped in parentheses), it will be shown as an external l
 
 Example:
 
-    @author me <my-email@my-site.com> (http://my-site.com)
+    @author My Name <my-email@my-site.com> (http://my-site.com)
 
 
 ### `@homepageURL`
