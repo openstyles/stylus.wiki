@@ -1,14 +1,14 @@
 ### Outdated version of Stylus in Opera addons gallery
 
-Opera developers are extremely thorough and hence slow at reviewing the updates to extensions. The process can take months. Simply install [Stylus from Chrome Webstore][1] as explained below.
+Opera developers are extremely thorough and hence slow at reviewing the updates to extensions. The process can take months. Simply install Stylus from Chrome Webstore as explained below.
 
 ### Workaround
 
-1. Install a [helper extension][2] written by Opera Software to enable direct installations from CWS in Opera:
+1. Install a [helper extension][2]![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png) written by Opera Software to enable direct installations from CWS in Opera:
 
     [![icon][3]][2]
 
-2. Open [Stylus in Chrome Webstore][1]
+2. Open [Stylus in Chrome Webstore][1]![external link](https://user-images.githubusercontent.com/1388389/44428674-6e0f3280-a595-11e8-9ca7-1936df09459a.png)
 3. Click `Add to Opera` button (or icon in address bar)
 4. Wait a bit, open the extensions manager (Ctrl-Shift-E in Windows) `opera://extensions`
 6. Click `Install` button in the Stylus entry
