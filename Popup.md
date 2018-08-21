@@ -102,7 +102,7 @@ In the current version of Chrome, an unstylable white border will appear above a
 | 7. Delete style | A confirmation will open before deletion.
 | 8. Toggle style hotkey | Press the number of the style on the keyboard to toggle the style on or off. Click to reveal more details. See [keyboard shortcuts](#keyboard-shortcuts) section below.
 | 9. Toggle all styles | Click to toggle all styles on or off.
-| 10. Find styles | If "inline" is checked, popular themes from [userstyles.org](https://userstyles.org/)![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) will appear below the command block. If "inline" is not checked, the link will open a page on userstyles.org to show styles for the current page.
+| 10. Find styles | If "inline" is checked, popular themes from [userstyles.org](https://userstyles.org/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) will appear below the command block. If "inline" is not checked, the link will open a page on userstyles.org to show styles for the current page.
 | 11. Write a style | Click sections of the link to create a new style or the specific domain, folder or page.
 | 12. Manage | Open Stylus' manage styles page.
 | 13. Options | Open the browser's built-in extension options page.

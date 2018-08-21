@@ -4,11 +4,11 @@ Opera developers are extremely thorough and hence slow at reviewing the updates 
 
 ### Workaround
 
-1. Install a [helper extension][2]![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) written by Opera Software to enable direct installations from CWS in Opera:
+1. Install a [helper extension][2] ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) written by Opera Software to enable direct installations from CWS in Opera:
 
     [![icon][3]][2]
 
-2. Open [Stylus in Chrome Webstore][1]![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png)
+2. Open [Stylus in Chrome Webstore][1] ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png)
 3. Click `Add to Opera` button (or icon in address bar)
 4. Wait a bit, open the extensions manager (Ctrl-Shift-E in Windows) `opera://extensions`
 6. Click `Install` button in the Stylus entry
