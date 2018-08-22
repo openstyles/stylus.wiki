@@ -101,6 +101,7 @@ Corresponding source code
   * [`@author`](#author)
   * [`@homepageURL`](#homepageurl)
   * [`@supportURL`](#supporturl)
+  * [`@updateURL`](#updateurl)
   * [`@license`](#license)
   * [`@preprocessor`](#preprocessor)
     * [`default`](#default)
@@ -346,6 +347,16 @@ The URL the user can report issues to the UserCSS author. Displayed as "Feedback
 Example:
 
     @supportURL https://github.com/octocat/Spoon-Knife/issues
+
+### `@updateURL`
+
+When defined, this URL is used when updating the style otherwise the style is updated from where it was installed.
+
+The only exception to this is when the style is installed from a `file://` URL, in which case the file URL is used instead of the `@updateURL` because it's the usual case when developing styles in an external editor.
+
+Example:
+
+    @updateURL https://github.com/octocat/Spoon-Knife/my-style.user.css
 
 ### `@license`
 
