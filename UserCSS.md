@@ -205,7 +205,7 @@ See the full list of supported [UserCSS metadata](#usercss-metadata) below.
 ### Choose a preprocessor
 
 The [`@preprocessor`](#preprocessor) setting will determine how the code will be compiled and therefore what "CSS flavour" you use. These preprocessors can extend the standard CSS syntax by lots of convenient features. It is important to follow the syntax of the preprocessor you picked:
-* [`default`](#default) - [CSS documentation](https://www.w3schools.com/css/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png)
+* [`default`](#default) - [CSS documentation](https://learn.freecodecamp.org/responsive-web-design/basic-css/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png)
 * [`uso`](#uso) - [userstyles.org documentation](https://userstyles.org/help/coding) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png)
 * [`less`](#less) - [less documentation](http://lesscss.org/#overview) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png)
 * [`stylus`](#stylus) - [stylus-lang documentation](http://stylus-lang.com/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png)
