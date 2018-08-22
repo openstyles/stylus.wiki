@@ -7,7 +7,7 @@ By default, the hotkey to open the colorpicker is not set.
 ![hotkey icon](https://user-images.githubusercontent.com/136959/33187880-d00ec0ec-d05a-11e7-9569-c46e3bba4c27.png)
 
 * Click on the gear icon next to the colorpicker option while on the edit page.
-* Within the "Press a hotkey" popup input, press on the desired key (e.g. `F2` as shown in the screenshot) or a combination of keys (e.g. `Ctrl-B`) to set the hotkey.
+* Within the "Press a hotkey" popup input, press on the desired key (e.g. <kbd>F2</kbd> as shown in the screenshot) or a combination of keys (e.g. <kbd>Ctrl</kbd>+<kbd>B</kbd>) to set the hotkey.
 * If a key or key combination is not allowed, the "Press a hotkey" popup input background color will turn red.
 * To clear the hotkey, click on the "x" inside the input; then close the popup or press <kbd>Esc</kbd>.
 
@@ -57,18 +57,18 @@ While viewing the RGB and HSL formats, cycle between the channels while the popu
 
 While in **hex mode**, the controls are similar to chrome-devtools:
 
-* <kbd>Ctrl</kbd>-<kbd>Up</kbd> or <kbd>Ctrl</kbd>-<kbd>Down</kbd> to modify the R channel.
-* <kbd>Shift</kbd>-<kbd>Up</kbd> or <kbd>Shift</kbd>-<kbd>Down</kbd> to modify the G channel.
-* <kbd>Alt</kbd>-<kbd>Up</kbd> or <kbd>Alt</kbd>-<kbd>Down</kbd> to modify the B channel.
-* <kbd>Up</kbd> or <kbd>Down</kbd> arrows treats the entire color as a hex integer (e.g. `#00f` -> `#010`)
+* <kbd>Ctrl</kbd>+<kbd>&uarr;</kbd> (up arrow) or <kbd>Ctrl</kbd>+<kbd>&darr;</kbd> (down arrow) to modify the R channel.
+* <kbd>Shift</kbd>+<kbd>&uarr;</kbd> (up) or <kbd>Shift</kbd>+<kbd>&darr;</kbd> (down) to modify the G channel.
+* <kbd>Alt</kbd>+<kbd>&uarr;</kbd> (up) or <kbd>Alt</kbd>+<kbd>&darr;</kbd> (down) to modify the B channel.
+* <kbd>&uarr;</kbd> (up) or <kbd>&darr;</kbd> (down) arrows treats the entire color as a hex integer (e.g. `#00f` -> `#010`)
 
 ### RGB/HSL
 
 The RGB/HSL modes are also similar to chrome-devtools:
 
-* <kbd>Ctrl</kbd>-<kbd>Up</kbd> or <kbd>Ctrl</kbd>-<kbd>Down</kbd> steps by 100 in RGB and H, 50 in S and L, 1 in alpha
-* <kbd>Shift</kbd>-<kbd>Up</kbd> or <kbd>Shift</kbd>-<kbd>Down</kbd> steps by 10 (alpha: by .1)
-* <kbd>Up</kbd> or <kbd>Down</kbd> arrows steps by 1 (alpha: by .01)
+* <kbd>Ctrl</kbd>+<kbd>&uarr;</kbd> (up arrow) or <kbd>Ctrl</kbd>+<kbd>&darr;</kbd> (down arrow) steps by 100 in RGB and H, 50 in S and L, 1 in alpha
+* <kbd>Shift</kbd>+<kbd>&uarr;</kbd> (up) or <kbd>Shift</kbd>+<kbd>&darr;</kbd> (down) steps by 10 (alpha: by .1)
+* <kbd>&uarr;</kbd> (up) or <kbd>&darr;</kbd> (down) arrows steps by 1 (alpha: by .01)
 
 ### Changing hex case
 
@@ -78,4 +78,4 @@ To output the Hex format (only) as either all upper case or lower case, click on
 
 Press <kbd>Esc</kbd> at any time to close the colorpicker popup. This will not revert any changes made.
 
-If a color selection was accidentally added or the changes need to be removed, use <kbd>Ctrl</kbd>-<kbd>Z</kbd> to undo the change.
+If a color selection was accidentally added or the changes need to be removed, use <kbd>Ctrl</kbd>+<kbd>Z</kbd> to undo the change.

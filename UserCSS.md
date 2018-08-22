@@ -120,7 +120,7 @@ Corresponding source code
 
 ### Initial installation
 
-With the Stylus extension enabled in your browser, open any `{name}.user.css` file (Firefox: `Ctrl + O`) and it will automatically open a new browser tab with the UserCSS ready for installation, along with a few options:
+With the Stylus extension enabled in your browser, open any `{name}.user.css` file (Firefox: <kbd>Ctrl</kbd> + <kbd>O</kbd>) and it will automatically open a new browser tab with the UserCSS ready for installation, along with a few options:
 
 * An "Install" button will be available in the top left corner. Click to install the UserCSS.
 * A *checked* checkbox with "Install update from ..." will be shown. This indicates that when the extension checks for updates, it will use the URL provided to determine if an update is available.
@@ -187,7 +187,7 @@ To create a UserCSS format style:
 * To change the default UserCSS template, create a UserCSS style as described above.
 * Within the default template, make any changes to the template to suit your needs.
 * Clear the `@name` meta entry. Make it blank after the `@name`.
-* Click the "Save" button (or use <kbd>Ctrl</kbd> + <kbd>s</kbd>).
+* Click the "Save" button (or use <kbd>Ctrl</kbd>+<kbd>s</kbd>).
 * A confirmation dialog will appear asking if you want to replace the current template, click "Yes".
 * The next time the "Write new style" UserCSS template it used, the modified template will be used.
 
