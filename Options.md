@@ -227,19 +227,15 @@ Enter a key or combination of keys (e.g. <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Z
 
 If a key combination is already used by the browser (for example, <kbd>Ctrl</kbd>+<kbd>P</kbd>), or by an existing add-on, then you can't override it. You will be allowed to define it, but it won't perform the Stylus action when used.
 
-* (**Required**) <kbd>Ctrl</kbd>, <kbd>Command</kbd> or <kbd>Alt</kbd>.
-* (**Optional**) Include <kbd>Shift</kbd> modifier; other modifiers are not allowed.
-* (**Required**) Include a supported key:
- 
-  <kbd>A</kbd> through <kbd>Z</kbd>, <kbd>0</kbd> through <kbd>9</kbd>
-  
-  <kbd>Comma</kbd>, <kbd>Period</kbd>, <kbd>Home</kbd>, <kbd>End</kbd>, <kbd>PageUp</kbd>, <kbd>PageDown</kbd>, <kbd>Space</kbd>, <kbd>Insert</kbd>, <kbd>Delete</kbd>
-  
-  Arrow keys (<kbd>Up</kbd>, <kbd>Down</kbd>, <kbd>Left</kbd>, <kbd>Right</kbd>)
-  
-  Media Keys&Dagger; (<kbd>MediaNextTrack</kbd>, <kbd>MediaPlayPause</kbd>, <kbd>MediaPrevTrack</kbd>, <kbd>MediaStop</kbd>).
+1. (**Required**) <kbd>Ctrl</kbd>, <kbd>Command</kbd> or <kbd>Alt</kbd>.
+2. (**Optional**) Include <kbd>Shift</kbd> modifier; other modifiers are not allowed.
+3. (**Required**) Include a supported key:
+    * <kbd>A</kbd> through <kbd>Z</kbd>, <kbd>0</kbd> through <kbd>9</kbd>
+    * <kbd>Comma</kbd>, <kbd>Period</kbd>, <kbd>Home</kbd>, <kbd>End</kbd>, <kbd>PageUp</kbd>, <kbd>PageDown</kbd>, <kbd>Space</kbd>, <kbd>Insert</kbd>, <kbd>Delete</kbd>
+    * Arrow keys (<kbd>Up</kbd>, <kbd>Down</kbd>, <kbd>Left</kbd>, <kbd>Right</kbd>)
+    * Media Keys&Dagger; (<kbd>MediaNextTrack</kbd>, <kbd>MediaPlayPause</kbd>, <kbd>MediaPrevTrack</kbd>, <kbd>MediaStop</kbd>).
 
-&Dagger; Modifiers (<kbd>Ctrl</kbd>, <kbd>Alt</kbd> or <kbd>Shift</kbd>) are not allowed in combination with media keys 
+   <sup>&Dagger; Modifiers (<kbd>Ctrl</kbd>, <kbd>Alt</kbd> or <kbd>Shift</kbd>) are not allowed in combination with media keys</sup>
 
 #### Firefox
 
@@ -249,17 +245,13 @@ A popup overlaying the options will open
 
 Key Combinations ([source](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/manifest.json/commands#Key_combinations)  ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png)):
 
-* (**Required**; except for function keys) <kbd>Ctrl</kbd> (or <kbd>Command</kbd>), or <kbd>Alt</kbd>
-* (**Optional**) Include <kbd>Shift</kbd> modifier or any one of <kbd>Ctrl</kbd>, <kbd>Alt</kbd>, <kbd>Command</kbd> and <kbd>MacCtrl</kbd>, which has not been used as the main modifier.
-* (**Required**) Include a supported key:
-
-  <kbd>A</kbd> through <kbd>Z</kbd>, <kbd>0</kbd> through <kbd>9</kbd>
-
-  <kbd>F1</kbd> through <kbd>F12</kbd>
-
-  <kbd>Comma</kbd>, <kbd>Period</kbd>, <kbd>Home</kbd>, <kbd>End</kbd>, <kbd>PageUp</kbd>, <kbd>PageDown</kbd>, <kbd>Space</kbd>, <kbd>Insert</kbd>, <kbd>Delete</kbd>
-
-  Arrow keys (<kbd>Up</kbd>, <kbd>Down</kbd>, <kbd>Left</kbd>, <kbd>Right</kbd>)
+1. (**Required**; except for function keys) <kbd>Ctrl</kbd> (or <kbd>Command</kbd>), or <kbd>Alt</kbd>
+2. (**Optional**) Include <kbd>Shift</kbd> modifier or any one of <kbd>Ctrl</kbd>, <kbd>Alt</kbd>, <kbd>Command</kbd> and <kbd>MacCtrl</kbd>, which has not been used as the main modifier.
+3. (**Required**) Include a supported key:
+    * <kbd>A</kbd> through <kbd>Z</kbd>, <kbd>0</kbd> through <kbd>9</kbd>
+    * <kbd>F1</kbd> through <kbd>F12</kbd>
+    * <kbd>Comma</kbd>, <kbd>Period</kbd>, <kbd>Home</kbd>, <kbd>End</kbd>, <kbd>PageUp</kbd>, <kbd>PageDown</kbd>, <kbd>Space</kbd>, <kbd>Insert</kbd>, <kbd>Delete</kbd>
+    * Arrow keys (<kbd>Up</kbd>, <kbd>Down</kbd>, <kbd>Left</kbd>, <kbd>Right</kbd>)
 
 Note: Although the sequence in which you are pushing the modifier keys is arbitrary, the order in the options input field is not.<br/>
 According to the first bullet point `Shift+Alt+S` is invalid whereas `Alt+Shift+S` is a valid input value.
