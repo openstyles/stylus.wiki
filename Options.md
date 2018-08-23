@@ -24,7 +24,7 @@
 
 # Opening the options
 
-Open Stylus' options by clicking on the option link (or button in Firefox) from the extensions page, or in Stylus' popup:
+Open Stylus' options by clicking on the option link (or button in Firefox) from the extensions page, or in Stylus' popup and manager:
 
 * Chrome: `chrome://extensions`
 
