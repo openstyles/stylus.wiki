@@ -26,9 +26,15 @@
 
 Open Stylus' options by clicking on the option link (or button in Firefox) from the extensions page, or in Stylus' popup:
 
-* Chrome: `chrome://extensions/`
+* Chrome: `chrome://extensions`
 
-  ![options-chrome-extensions](https://user-images.githubusercontent.com/136959/33467290-11637d3a-d619-11e7-85b9-e6e35a0bc024.png)
+  From this page, click on Stylus' "Details" button. You will end up on this page:
+  
+  `chrome://extensions/?id=clngdbkpkpeebahjckkjfobafhncgmne`
+
+  ![options-chrome-extension](https://user-images.githubusercontent.com/136959/44525734-8ec7ad00-a6a7-11e8-8814-5fa088f38cc7.png)
+
+  Click anywhere in this entry to open the options.
 
 * Firefox: `about:addons`
 
