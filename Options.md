@@ -38,6 +38,9 @@ Open Stylus' options by clicking on the option link (or button in Firefox) from 
 
   ![](https://user-images.githubusercontent.com/1388389/42277407-9110f756-7f97-11e8-9b5b-a97034758a39.png)
 
+* Stylus Manager
+
+  ![](https://user-images.githubusercontent.com/136959/44523571-ec57fb80-a69f-11e8-812c-72316254d37b.png)
 
 # Option settings
 
