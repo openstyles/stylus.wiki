@@ -39,24 +39,6 @@
 
 ## Options
 
-### Opening the options
-
-Open Stylus' options by clicking on the option link (or button in Firefox) from the extensions page, or in Stylus' popup:
-
-* Chrome: `chrome://extensions/`
-
-![options-chrome-extensions](https://user-images.githubusercontent.com/136959/33467290-11637d3a-d619-11e7-85b9-e6e35a0bc024.png)
-
-* Firefox: `about:addons`
-
-![options-firefox-addons](https://user-images.githubusercontent.com/136959/33467302-2ae338f4-d619-11e7-840d-05a99d5375ce.png)
-
-* Stylus Popup
-
-![](https://user-images.githubusercontent.com/1388389/42277407-9110f756-7f97-11e8-9b5b-a97034758a39.png)
-
-### Option settings
-
 This section was moved to the [[options]] page.
 
 ## Interface
