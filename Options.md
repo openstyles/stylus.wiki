@@ -254,4 +254,4 @@ Key Combinations ([source](https://developer.mozilla.org/en-US/docs/Mozilla/Add-
     * Arrow keys (<kbd>Up</kbd>, <kbd>Down</kbd>, <kbd>Left</kbd>, <kbd>Right</kbd>)
 
 Note: Although the sequence in which you are pushing the modifier keys is arbitrary, the order in the options input field is not.<br/>
-According to the first bullet point `Shift+Alt+S` is invalid whereas `Alt+Shift+S` is a valid input value.
+According to 1. item `Shift+Alt+S` is invalid whereas `Alt+Shift+S` is a valid input value.
