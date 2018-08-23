@@ -235,7 +235,7 @@ If a key combination is already used by the browser (for example, <kbd>Ctrl</kbd
     * Arrow keys (<kbd>Up</kbd>, <kbd>Down</kbd>, <kbd>Left</kbd>, <kbd>Right</kbd>)
     * Media Keys&Dagger; (<kbd>MediaNextTrack</kbd>, <kbd>MediaPlayPause</kbd>, <kbd>MediaPrevTrack</kbd>, <kbd>MediaStop</kbd>).
 
-   <sup>&Dagger; Modifiers (<kbd>Ctrl</kbd>, <kbd>Alt</kbd> or <kbd>Shift</kbd>) are not allowed in combination with media keys</sup>
+   <sup>&Dagger; Modifiers (<kbd>Ctrl</kbd>, <kbd>Alt</kbd> or <kbd>Shift</kbd>) are not allowed in combination with Media Keys</sup>
 
 #### Firefox
 
