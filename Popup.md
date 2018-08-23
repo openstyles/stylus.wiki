@@ -57,35 +57,7 @@ Open Stylus' options by clicking on the option link (or button in Firefox) from 
 
 ### Option settings
 
-![](https://user-images.githubusercontent.com/136959/33921522-fccd8332-df89-11e7-8f27-8b61e6ea8a8a.png)
-
-#### Popup width (in pixels)
-
-Set the pixel width of the popup window. The value can be set anywhere from `200` to `800` pixels in width.<br>
-With a wider popup, longer style names will be more readable; hovering over the title will show a tooltip of the style's full name.<br>
-The default width is `246` (px).
-
-#### Open editor in a new window
-
-Setting this option will always open the style editor in a new window.<br>
-Doing this will allow a user to edit the style in one window and immediately see the results in the other window.<br>
-The default setting is "off".
-
-#### Styles before commands
-
-The command block contains the "Turn all styles off" label and checkbox, "Find styles" link, "Write style for" link and command buttons (Manage, Options &amp; Wiki).
-
-![](https://user-images.githubusercontent.com/1388389/42277276-1dd9e680-7f97-11e8-919c-9ad813e00ead.png)
-
-If this option is set, all styles belonging to the current page will be shown above the command block. Otherwise the command block will be at the top of the popup.<br>
-The default setting is "on" (the command block is at the bottom).
-
-#### Add white border on the sides
-
-This is a Chrome only option.<br>
-In the current version of Chrome, an unstylable white border will appear above and below the popup. If you apply a style to the Stylus extension, this border may not be aesthetically pleasing. This option adds a white border to either side of the popup. Default is "off".
-
-![](https://user-images.githubusercontent.com/136959/33921335-c44dface-df88-11e7-9152-ad14e76109ef.png)
+This section was moved to the [[options]] page.
 
 ## Interface
 

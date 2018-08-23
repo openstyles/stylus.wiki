@@ -1,6 +1,7 @@
 * [[Home]]
 * [[FAQ]]
 * Using Stylus
+  - [[Options]]
   - [[Popup]]
   - [[Colorpicker]]
 * Userstyles
