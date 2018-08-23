@@ -1,3 +1,27 @@
+# Contents
+
+* [Opening the options](#opening-the-options)
+* [Option settings](#option-settings)
+  * [Toolbar icon](#toolbar-icon)
+  * [Badge on the toolbar icon](#badge-on-the-toolbar-icon)
+    * [Number of styles active for the current site](#number-of-styles-active-for-the-current-site)
+    * [Background color](#background-color-)
+    * [Background color when disabled](#background-color-when-disabled-)
+  * [Popup](#popup)
+    * [Popup width (in pixels)](#popup-width-in-pixels)
+    * [Open editor in a new window](#open-editor-in-a-new-window)
+    * [Styles before commands](#styles-before-commands)
+    * [Add white border on the sides](#add-white-border-on-the-sides)
+  * [Updates](#updates)
+  * [Advanced](#advanced)
+    * [Expose iframes via `HTML[stylus-iframe]`](#expose-iframes-via-htmlstylus-iframe)
+    * [Add 'Delete' in editor context menu](#add-delete-in-editor-context-menu)
+  * [Actions](#actions)
+    * [Reset options](#reset-options)
+    * [Manage styles](#manage-styles)
+    * [Update styles](#update-styles)
+    * [Shortcuts](#shortcuts)
+
 # Opening the options
 
 Open Stylus' options by clicking on the option link (or button in Firefox) from the extensions page, or in Stylus' popup:

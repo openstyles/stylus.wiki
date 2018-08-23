@@ -5,12 +5,6 @@
   * [Firefox](#firefox)
 * [Closing the popup](#closing-the-popup)
 * [Options](#options)
-  * [Opening the options](#opening-the-options)
-  * [Option settings](#option-settings)
-    * [Popup width (in pixels)](#popup-width-in-pixels)
-    * [Open editor in a new window](#open-editor-in-a-new-window)
-    * [Styles before commands](#styles-before-commands)
-    * [Add white border on the sides](#add-white-border-on-the-sides)
 * [Interface](#interface)
 * [Keyboard Shortcuts](#keyboard-shortcuts)
 
