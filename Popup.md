@@ -14,8 +14,8 @@
 
 - Click on the Stylus extension icon to open the popup on the current page.
 - Use your defined keyboard shortcut. To add a shortcut:
-    1. Open the "Keyboard Shortcuts for Extensions and Apps"
-        - Chrome: The "Keyboard shortcuts" link is at the bottom of the `chrome://extensions/` page.
+    1. Open the "Keyboard Shortcuts"
+        - Chrome: Open the `chrome://extensions/shortcuts` page; accessed from the extensions page side bar.
         - Opera: The "Extension keyboard shortcuts" button is at the top of the extensions page.
         - Click on the "Shortcuts" button in the Stylus options panel.
     2. Modify the "Activate the extension shortcut" entry.
