@@ -1,6 +1,7 @@
 * [[Home]]
 * [[FAQ]]
 * Using Stylus
+  - [[Manager]]
   - [[Options]]
   - [[Popup]]
   - [[Colorpicker]]
