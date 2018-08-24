@@ -1,14 +1,26 @@
 ## Contents
 
-* [What is the "Stylus" extension and how does it work?](#what-is-the-stylus-extension-and-how-does-it-work)
-* [What are the main differences and improvements over the original Stylish add-on?](#what-are-the-main-differences-and-improvements-over-the-original-stylish-add-on)
+* [Your feedback](#your-feedback)
 * [What is new in this version?](#what-is-new-in-this-version)
+* [What is the “Stylus” extension and how does it work?](#what-is-the-stylus-extension-and-how-does-it-work)
+* [What are the main differences and improvements over the original Stylish add-on?](#what-are-the-main-differences-and-improvements-over-the-original-stylish-add-on)
 * [How can I export my user styles from Stylish for Firefox to Stylus?](#how-can-i-export-my-user-styles-from-stylish-for-firefox-to-stylus)
 * [Why doesn't my favorite style work in Firefox 57+?](#why-doesnt-my-favorite-style-work-in-firefox-57)
 * [Why doesn't my favorite style work in Firefox 61+?](#why-doesnt-my-favorite-style-work-in-firefox-61)
 * [How do I install Stylus from GitHub?](#how-do-i-install-stylus-from-github)
 
-## What is the "Stylus" extension and how does it work?
+## Your feedback
+
+* Chat room on [Discord](https://discordapp.com/invite/tzXVNJz) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png)
+* Reviews on [add0n.com](https://add0n.com/stylus.html#reviews) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png)
+
+## What is new in this version?
+
+* Short changelog [on AMO](https://addons.mozilla.org/firefox/addon/styl-us/versions/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png)
+* Short changelog [on add0n.com](https://add0n.com/stylus.html#log-container) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png)
+* Full changelog [in commit history](https://github.com/openstyles/stylus/commits/master)
+
+## What is the “Stylus” extension and how does it work?
 
 Stylus is a userstyles editor and manager based on the source code of Stylish version 1.5.2. Our objective is to maintain and improve upon the original author's version, while becoming more privacy oriented and remaining more user-friendly for style creators.
 
@@ -25,11 +37,6 @@ Stylus injects its own CSS into targeted pages and therefore makes you able to o
 7. Stylus supports the installation of UserCSS styles (see [[Docs|usercss]]):
    * These files will have a `.user.css` or `.user.styl` extension.
    * These files can be hosted anywhere &ndash; GitHub repo or gist, GitLab, Bitbucket or a personal server.
- 
-## What is new in this version?
-
-Please check the [changelog section on add0n.com](https://add0n.com/stylus.html#log-container) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) to find out about the recent changes. For a more comprehensive list of changes, take a look at [GitHub's commit section](https://github.com/openstyles/stylus/commits/master).
-If you have feedback about the recent updates, please share it in the discussion on [add0n.com](https://add0n.com/stylus.html#reviews) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) or chat with us in [Discord](https://discordapp.com/widget?id=379521691774353408) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png).
 
 ## How can I export my user styles from Stylish for Firefox to Stylus?
 
@@ -55,7 +62,7 @@ Before version 3.0.1, Stylish add-on for Firefox does not support exporting. If 
     You can use the following experimental extension to generate a Stylus compatible JSON file:
       * Download [this .xpi](https://raw.githubusercontent.com/schomery/firefox-stylish-export/master/stylish-export.xpi) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png).
       * Open `about:debugging` in a browser tab (just enter it in the address bar).
-      * In that tab, point "Load as temporary add-on" to the downloaded .xpi file.
+      * In that tab, point “Load as temporary add-on” to the downloaded .xpi file.
       * Wait for a while until all your styles are converted.
     
     On successful conversion you will get a JSON file on your desktop. This file can be imported to the Stylus add-on (in the styles manager). Stylish add-on needs to be enabled in order for the .xpi to be able to convert styles.
@@ -74,7 +81,7 @@ Firefox v61+ no longer supports [`@-moz-document` ![external link](https://user-
 
 > From version 61: this feature is behind the `layout.css.moz-document.content.enabled` preference (needs to be set to `true`). To change preferences in Firefox, visit `about:config`.
 
-To fix this, copy the `@-moz-document` entries into its corresponding "Applies to" section.
+To fix this, copy the `@-moz-document` entries into its corresponding “Applies to” section.
 
 | Before | After |
 |:------:|:-----:|
@@ -84,7 +91,7 @@ The easiest way to do this is to click inside the editor, then:
 * Select all content (<kbd>⌘</kbd> or <kbd>Ctrl</kbd> + <kbd>a</kbd>).
 * Cut (<kbd>⌘</kbd> or <kbd>Ctrl</kbd> + <kbd>x</kbd>).
 * Paste (<kbd>⌘</kbd> or <kbd>Ctrl</kbd> + <kbd>v</kbd>) the content back into the editor.
-* A "Paste the Mozilla-format code" dialog box will open. Use the "Overwrite style" button.
+* A “Paste the Mozilla-format code” dialog box will open. Use the “Overwrite style” button.
 
 ## How do I install Stylus from GitHub?
 
