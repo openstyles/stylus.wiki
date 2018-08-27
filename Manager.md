@@ -70,7 +70,7 @@ The search will include entry text from the *name*, *code*, *homepage URL* and s
 
 Information similar to the above information can be accessed in a popup within the manager by clicking on the information icon (![info-icon](https://user-images.githubusercontent.com/136959/44562158-eb65af00-a71d-11e8-8dcc-cce67aa0857f.png)).
 
-One a filter is applied, a label will be visible next to the "Filter" title showing `{x} shown of {y} total` meaning of the `{y}` total number of installed entries, only `{x}` number are now visible in the manager.
+Once a filter is applied, a label will be visible next to the "Filter" title showing `{x} shown of {y} total` meaning of the `{y}` total number of installed styles, only `{x}` styles are now visible in the manager.
 
 ![filtered](https://user-images.githubusercontent.com/136959/44524776-6d18f680-a6a4-11e8-8157-ae503b50b18a.png)
 
