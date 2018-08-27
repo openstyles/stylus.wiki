@@ -28,14 +28,54 @@ There are two style formats: The classic one with plain CSS (can be uploaded to 
 
 Styles are applied only to certain URLs defined by [`@-moz-document`](https://developer.mozilla.org/en/CSS/@document) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) rules.<br/>
 <br/>
-In Stylus, these rules are autoconverted into more convenient "applies to" fields which can be controlled via user interface and which can split the CSS code into several sections. So usually you will see the literal `@-moz-document` rules only in Mozilla Format (when exporting or editing on userstyles.org) or in UserCSS if you set the corresponding option. Speaking differently, the **`@-moz-document` rules *must not* appear inside code sections in regular CSS styles** (not UserCSS styles) - it's completely controlled by the "applies to" fields.
+In Stylus, these rules are autoconverted into more convenient "applies to" fields which can be controlled via user interface and which can split the CSS code into several sections.
+
+The `@-moz-document` rules are:
+
+* **Not seen in regular CSS code sections** - managing sites is controlled by the **Applies to** fields in the editor.
+* Visible when pasting a plain CSS style into the editor. A **​Paste the Mozilla-format code** modal popup will open. Once applied, the `@-moz-document` is no longer seen.
+* Always visible in UserCSS styles - managing sites can be controlled by:
+  * The **Applies to** fields, if the **Display 'Applies to' info** option is set.
+  * Modifying the `@-moz-document` directly in the code. 
+* Seen in hosted source code styles (e.g. userstyles.org).
 
 Example Mozilla Format code as you would copy and paste it
-![Mozilla Format](https://user-images.githubusercontent.com/1388389/43850911-82281b3a-9b39-11e8-9efe-77498505b6e3.png)
+```css
+@-moz-document url("https://asdf.com/index.html"),
+               url("https://asdf.com/guestbook.html") {
+  /* This code is for index and guessbook page only */
+}
+
+@-moz-document domain("asdf.com"),
+               domain("example.com") {
+  /* This code is for the whole domain asdf.com
+     and example.com including subdomains */
+}
+
+@-moz-document url-prefix("https://goodfurniture.com/bookshelves/") {
+  /* This code is for something completely different,
+     but in the same style */
+}
+```
 
 The same style as shown in Stylus
-![Stylus format](https://user-images.githubusercontent.com/1388389/43850913-8246c6f2-9b39-11e8-8d66-ce477e3c000d.png)
 
+<details>
+<summary>As a plain CSS style</summary>
+
+<!-- leave a blank line above -->
+![Plain css format](https://user-images.githubusercontent.com/1388389/43850913-8246c6f2-9b39-11e8-8d66-ce477e3c000d.png)
+</details>
+
+<details>
+<summary>As a UserCSS style (with metadata added)*</summary>
+
+<!-- leave a blank line above -->
+![UserCSS format](https://user-images.githubusercontent.com/136959/44685897-37606e80-aa12-11e8-8af7-3d76c9fd641a.png)
+</details>
+<br/>
+
+\* Note that the `@-moz-document` is visible in the UserCSS format only.
 
 ### Rule types
 
