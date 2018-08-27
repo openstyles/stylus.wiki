@@ -28,7 +28,7 @@ There are two style formats: The classic one with plain CSS (can be uploaded to 
 
 Styles are applied only to certain URLs defined by [`@-moz-document`](https://developer.mozilla.org/en/CSS/@document) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) rules.<br/>
 In Stylus, these rules are autoconverted into more convenient "applies to" fields which can be controlled via user interface and which can split the CSS code into several sections. So usually you will see the literal `@-moz-document` rules only in Mozilla Format (when exporting or editing on userstyles.org) or in UserCSS if you set the corresponding option.<br/>
-Speaking differently, `@-moz-document` rules *must not appear inside code sections* - it's completely controlled by the "applies to" fields.
+Speaking differently, in regular CSS styles (not UserCSS styles), the `@-moz-document` rules *must not appear inside code sections* - it's completely controlled by the "applies to" fields.
 
 Example Mozilla Format code as you would copy and paste it
 ![Mozilla Format](https://user-images.githubusercontent.com/1388389/43850911-82281b3a-9b39-11e8-9efe-77498505b6e3.png)
