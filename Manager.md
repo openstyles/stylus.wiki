@@ -65,7 +65,7 @@ The search will include entry text from the *name*, *code*, *homepage URL* and s
 
 * **Plain text**: Search through all entry data mentioned above. Words less than 3 letters long are ignored.
 * **Exact text**: Wrap the query in double quotes, e.g. `".header ~ div"`.
-* **URL only**: Add a `url:` prefix to only search within the applies to entry data.
+* **URL only**: Add a `url:` prefix to matches the url you put in against all applies to fields.
 * **Regular expressions**: Include slashes &amp; tags to apply the regular expression to the entry text data. Include slashes and flags, e.g. `/background(-color)?/gmi`.
 
 Information similar to the above information can be accessed in a popup within the manager by clicking on the information icon (![info-icon](https://user-images.githubusercontent.com/136959/44562158-eb65af00-a71d-11e8-8dcc-cce67aa0857f.png)).
