@@ -60,7 +60,7 @@ Before version 3.0.1, Stylish add-on for Firefox does not support exporting. If 
 2. Only for Firefox version 38.0a1 to 56.0
     
     You can use the following experimental extension to generate a Stylus compatible JSON file:
-      * Download [this .xpi](https://raw.githubusercontent.com/schomery/firefox-stylish-export/master/stylish-export.xpi) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png).
+      * Download [this .xpi](https://github.com/openstyles/firefox-stylish-export/raw/master/stylish-export.xpi) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png).
       * Open `about:debugging` in a browser tab (just enter it in the address bar).
       * In that tab, point “Load as temporary add-on” to the downloaded .xpi file.
       * Wait for a while until all your styles are converted.
