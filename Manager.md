@@ -221,7 +221,7 @@ Opens a tab to userstyles.org
 
 ### Get help
 
-Opens a tab to https://add0n.com/stylus.html#features (FAQs section).
+Opens a tab to https://add0n.com/stylus.html#features ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) (FAQs section).
 
 ### Wiki
 
