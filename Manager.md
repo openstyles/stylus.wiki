@@ -51,7 +51,7 @@ Check the box to the left of the select to apply the filter to the installed sty
 
 * **Only enabled styles** vs. **Only disabled styles** - Only show enabled or disabled styles.
 * **Only locally created styles** vs. **Only external styles** - Only show locally created styles (i.e. styles created by clicking the "Write new style button") or styles installed from a website.
-* **Only Usercss styles** vs. **Only non-Usercss styles** - Only show plain or Usercss styles. [[Usercss]] styles are styles that can be installed from anywhere; they contain a metadata block at the top of the style.
+* **Only UserCSS styles** vs. **Only non-UserCSS styles** - Only show plain or UserCSS styles. [[UserCSS]] styles are styles that can be installed from anywhere; they contain a metadata block at the top of the style.
 
 ### Filter input
 
@@ -104,12 +104,12 @@ Combination of groups like "Enabled + Title" will first sort all the enabled sty
 * Enabled, sorted from A to Z.
 * Disabled, sorted from A to Z.
 
-The triple combo "Enabled + Usercss + Title" will result in the following order of entries:
+The triple combo "Enabled + UserCSS + Title" will result in the following order of entries:
 
-* Enabled usercss, sorted from A to Z.
-* Enabled non-usercss, sorted from A to Z.
-* Disabled usercss, sorted from A to Z.
-* Disabled non-usercss, sorted from A to Z.
+* Enabled UserCSS, sorted from A to Z.
+* Enabled non-UserCSS, sorted from A to Z.
+* Disabled UserCSS, sorted from A to Z.
+* Disabled non-UserCSS, sorted from A to Z.
 
 If you feel like your preferred group sorting method is missing, please let us know by [contacting us](https://github.com/openstyles/stylus#help).
 
@@ -140,7 +140,7 @@ Similar to using **Write style for** in the [popup](https://github.com/openstyle
 
 Clicking this button opens the editor.
 
-Checking the **as Usercss** box will open the editor in Usercss mode; meaning a generic Usercss metadata block is included in the editor.
+Checking the **as UserCSS** box will open the editor in UserCSS mode; meaning a generic UserCSS metadata block is included in the editor.
 
 Clicking on the external link icon (![external-link](https://user-images.githubusercontent.com/136959/44557521-5d30ff00-a704-11e8-8727-75001af6a0e4.png)) will open the [[UserCSS]] documentation page.
 
@@ -247,7 +247,7 @@ The first column has a checkbox showing the state of the installed style. Checke
 ## **Title**
 
 * The name of the installed style is shown.
-* Labels highlighting the **disabled** state and if the style is a **usercss** are shown in this column.
+* Labels highlighting the **disabled** state and if the style is a **UserCSS** are shown in this column.
 
 ## **Entry Actions**
 
@@ -255,9 +255,9 @@ The first column has a checkbox showing the state of the installed style. Checke
 
 ### Homepage
 
-Clicking on the homepage icon (![external-link](https://user-images.githubusercontent.com/136959/44557521-5d30ff00-a704-11e8-8727-75001af6a0e4.png)) opens a new tab to the style's install location, or the style's homepage (if defined in the [`@homepageURL`](UserCSS#homepageurl) in the usercss metadata).
+Clicking on the homepage icon (![external-link](https://user-images.githubusercontent.com/136959/44557521-5d30ff00-a704-11e8-8727-75001af6a0e4.png)) opens a new tab to the style's install location, or the style's homepage (if defined in the [`@homepageURL`](UserCSS#homepageurl) in the UserCSS metadata).
 
-This icon is not seen when a style was created in the editor page; but may be added if a usercss was created with an `@homepageURL` metadata entry.
+This icon is not seen when a style was created in the editor page; but may be added if a UserCSS was created with an `@homepageURL` metadata entry.
 
 ### Delete
 
@@ -280,15 +280,15 @@ The icon will change depending on the state of the style
 
 This icon is not seen if a style was created in the editor page.
 
-### Usercss Options
+### UserCSS Options
 
-Clicking on the Usercss settings icon (![entry-usercss](https://user-images.githubusercontent.com/136959/44560622-3f6c9580-a716-11e8-9bb0-bed76fcbed8f.png)) will open a dialog containing customizable settings enabled by the Usercss author.
+Clicking on the UserCSS settings icon (![entry-usercss](https://user-images.githubusercontent.com/136959/44560622-3f6c9580-a716-11e8-9bb0-bed76fcbed8f.png)) will open a dialog containing customizable settings enabled by the UserCSS author.
 
-Usercss options may include a color picker, select dropdown, toggle switch or text input. These settings are dependent on the usercss author's settings provided to you. 
+UserCSS options may include a color picker, select dropdown, toggle switch or text input. These settings are dependent on the UserCSS author's settings provided to you. 
 
 ![usercss-settings](https://user-images.githubusercontent.com/1310400/34337378-d439e222-e96f-11e7-890a-b7e0c692ca6c.png)
 
-Some Usercss styles may not have any settings, and therefore this icon would not appear.
+Some UserCSS styles may not have any settings, and therefore this icon would not appear.
 
 ## **Applies-to**
 
