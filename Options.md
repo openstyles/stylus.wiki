@@ -291,6 +291,4 @@ Key Combinations ([source](https://developer.mozilla.org/en-US/docs/Mozilla/Add-
     * <kbd>Comma</kbd>, <kbd>Period</kbd>, <kbd>Home</kbd>, <kbd>End</kbd>, <kbd>PageUp</kbd>, <kbd>PageDown</kbd>, <kbd>Space</kbd>, <kbd>Insert</kbd>, <kbd>Delete</kbd>
     * Arrow keys (<kbd>Up</kbd>, <kbd>Down</kbd>, <kbd>Left</kbd>, <kbd>Right</kbd>)
 
-Note: Although the sequence in which you are pushing the modifier keys is arbitrary, the order in the options input field is not.
-
-According to item 1, `Shift+Alt+S` is invalid whereas `Alt+Shift+S` is a valid input value.
+Note: Although the sequence in which you are pushing the modifier keys is arbitrary, the order in the options input field is not. According to item 1, `Shift+Alt+S` is invalid whereas `Alt+Shift+S` is a valid input value.
