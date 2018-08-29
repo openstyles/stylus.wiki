@@ -179,7 +179,7 @@ In other words, because the parent page (e.g. `https://twitter.com`) css **canno
 The HTML tag *within* the `iframe` will have an attribute of `stylus-iframe` set to the URL of the site which includes the iframe.
 
 ```html
-<!-- iframe -->
+<!-- iframe embedded on twitter.com -->
 <html stylus-iframe="https://twitter.com">
   <head></head>
   <body>
@@ -197,6 +197,7 @@ The HTML tag *within* the `iframe` will have an attribute of `stylus-iframe` set
 If the iframe is embedded from another domain, you'll need to include a specific `@-moz-document` to target the iframe's domain as well:
 
 ```css
+/* Main target of the userstyle - darken an anime site */
 @-moz-document domain("my-favorite-anime-site.com") {
   body {
     background: #000 !important;
