@@ -169,12 +169,49 @@ The default setting is `24` hours.
 When enabled, the top site domain is exposed within each iframe. This allows the writing of iframe-specific CSS like this:
 
 ```css
-html[stylus-iframe="twitter.com"] h1 {
+html[stylus-iframe*="twitter.com"] h1 {
   display:none;
 }
 ```
 
-In other words, the HTML tag *within* the `iframe` will have an attribute of `stylus-iframe` set to the URL of the site which includes the iframe.
+In other words, because the parent page (e.g. `https://twitter.com`) css **cannot target any elements within the iframe**, this method allows targeting the element from within the iframe.
+
+The HTML tag *within* the `iframe` will have an attribute of `stylus-iframe` set to the URL of the site which includes the iframe.
+
+```html
+<!-- iframe -->
+<html stylus-iframe="https://twitter.com">
+  <head></head>
+  <body>
+    <h1>Header to hide</h1>
+  </body>
+  <!-- style injected by Stylus -->
+  <style id="stylus-99" type="text/css" class="stylus">
+  html[stylus-iframe*="twitter.com"] h1 {
+    display:none;
+  }
+  </style>
+</html>
+```
+
+If the iframe is embedded from another domain, you'll need to include a specific `@-moz-document` to target the iframe's domain as well:
+
+```css
+@-moz-document domain("my-favorite-anime-site.com") {
+  body {
+    background: #000 !important;
+    color: #ddd !important;
+  }
+}
+
+/* Only target the chat-app when it's embedded on the anime site */
+@-moz-document domain("chat-app.com") {
+  html[stylus-iframe*="my-favorite-anime-site.com"] body {
+    background: #000 !important;
+    color: #ddd !important;
+  }
+}
+```
 
 This option is disabled by default.
 
