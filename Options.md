@@ -261,7 +261,7 @@ The browser will navigate to `chrome://extensions/shortcuts`.
 
 Key Combinations ([source](https://developer.chrome.com/apps/commands#usage) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png)).
 
-Enter a key or combination of keys (e.g. <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd>) to activate the shortcut.
+Enter a key or combination of keys (e.g. `Ctrl+Shift+Z`) to activate the shortcut.
 
 If a key combination is already used by the browser (for example, <kbd>Ctrl</kbd>+<kbd>P</kbd>), or by an existing add-on, then you can't override it. You will be allowed to define it, but it won't perform the Stylus action when used.
 
@@ -273,7 +273,7 @@ If a key combination is already used by the browser (for example, <kbd>Ctrl</kbd
     * Arrow keys (<kbd>Up</kbd>, <kbd>Down</kbd>, <kbd>Left</kbd>, <kbd>Right</kbd>)
     * Media Keys&Dagger; (<kbd>MediaNextTrack</kbd>, <kbd>MediaPlayPause</kbd>, <kbd>MediaPrevTrack</kbd>, <kbd>MediaStop</kbd>).
 
-   <sup>&Dagger; Modifiers (<kbd>Ctrl</kbd>, <kbd>Alt</kbd> or <kbd>Shift</kbd>) are not allowed in combination with Media Keys</sup>
+   <br/><sup>&Dagger;</sup> Modifiers (<kbd>Ctrl</kbd>, <kbd>Alt</kbd> or <kbd>Shift</kbd>) are not allowed in combination with Media Keys
 
 #### Firefox
 
@@ -291,5 +291,6 @@ Key Combinations ([source](https://developer.mozilla.org/en-US/docs/Mozilla/Add-
     * <kbd>Comma</kbd>, <kbd>Period</kbd>, <kbd>Home</kbd>, <kbd>End</kbd>, <kbd>PageUp</kbd>, <kbd>PageDown</kbd>, <kbd>Space</kbd>, <kbd>Insert</kbd>, <kbd>Delete</kbd>
     * Arrow keys (<kbd>Up</kbd>, <kbd>Down</kbd>, <kbd>Left</kbd>, <kbd>Right</kbd>)
 
-Note: Although the sequence in which you are pushing the modifier keys is arbitrary, the order in the options input field is not.<br/>
-According to 1. item `Shift+Alt+S` is invalid whereas `Alt+Shift+S` is a valid input value.
+Note: Although the sequence in which you are pushing the modifier keys is arbitrary, the order in the options input field is not.
+
+According to item 1, `Shift+Alt+S` is invalid whereas `Alt+Shift+S` is a valid input value.
