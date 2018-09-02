@@ -5,7 +5,6 @@
 | [Freestyler][freest]       | [✔️][freest-ch] | [:arrow_down:][freest-ff] | [:arrow_down:][freest-op] :star: | [:arrow_down:][freest-sf] |
 | [reStyle][resty1] :warning:| ❌              | [✔️][resty1-ff]  | ❌              | ❌     |
 | [ReStyle][resty2] :warning:| ❌              | [✔️][resty2-ff]  | ❌              | ❌     |
-| [reStyler][restlr]         | [✔️][restlr-ch] | ❌               | :star:          | ❌     |
 | [xStyle][xstyle] :+1:      | [✔️][xstyle-ch] | [✔️][xstyle-ff]  | :star:          | ❌     |
 
 [stylus]: https://github.com/openstyles/stylus
@@ -25,9 +24,6 @@
 [resty2]: https://gitlab.com/4151/WebExt/ReStyle
 [resty2-ff]: https://addons.mozilla.org/en-US/firefox/addon/restyle/
 
-[restlr]: https://github.com/asimen1/restyler
-[restlr-ch]: https://chrome.google.com/webstore/detail/restyler/ofkkcnbmhaodoaehikkibjanliaeffel
-
 [xstyle]: https://github.com/FirefoxBar/xStyle
 [xstyle-ch]: https://chrome.google.com/webstore/detail/xstyle/hncgkmhphmncjohllpoleelnibpmccpj
 [xstyle-ff]: https://addons.mozilla.org/en-US/firefox/addon/xstyle/
@@ -40,10 +36,11 @@
 
 ## Outdated
 
-Older, possibly unmaintained extensions (showing last update)
+Older, possibly unmaintained extensions (showing last update; older than one year)
 
-* [Custom Style Script](https://mybrowseraddon.com/custom-style-script.html) (Chrome, Firefox v57+, Opera) - 05/2017
-* [restyle](https://chrome.google.com/webstore/detail/restyle/bldnjpcciemkbmbbfpehdmdhiaemidce) :warning: (Chrome) - 2/2017
-* [Osprey](https://github.com/JackCDK/osprey) (Chrome) - 03/2017
+* [Custom Style Script](https://mybrowseraddon.com/custom-style-script.html) ([Chrome](https://chrome.google.com/webstore/detail/custom-style-script/ecjfaoeopefafjpdgnfcjnhinpbldjij), [Firefox v57+](https://addons.mozilla.org/en-US/firefox/addon/custom-style-script/), [Opera](https://addons.opera.com/en/extensions/details/custom-style-script/)) - 05/2017
+* [restyle](https://github.com/marcan/restyle) :warning: ([Chrome](https://chrome.google.com/webstore/detail/restyle/bldnjpcciemkbmbbfpehdmdhiaemidce)) - 2/2017
+* [reStyler](https://github.com/asimen1/restyler) ([Chrome](https://chrome.google.com/webstore/detail/restyler/ofkkcnbmhaodoaehikkibjanliaeffel)) - 09/2017
+* [Osprey](https://github.com/JackCDK/osprey) ([Chrome](https://chrome.google.com/webstore/detail/osprey/ekjapccimkannnfgcnnoajhfdglobgak)) - 03/2017
 * [Stylebot](https://chrome.google.com/webstore/detail/stylebot/oiaejidbmkiecgbjeifoejpgmdaleoha) (Chrome) - 12/2013
-* [StylRRR](https://addons.mozilla.org/en-US/firefox/addon/stylrrr/) (Firefox < v57) - 09/2016
+* StylRRR ([Firefox < v57](https://addons.mozilla.org/en-US/firefox/addon/stylrrr/)) - 09/2016
