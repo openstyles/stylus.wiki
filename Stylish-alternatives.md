@@ -9,6 +9,8 @@
 | User JavaScript and CSS :muscle:      | [✔️][ujscss-ch] | ❌               | :star:         | ❌     | ❌   |
 | [xStyle][xstyle] :pear:               | [✔️][xstyle-ch] | [✔️][xstyle-ff]  | :star:         | ❌     | ❌   |
 
+[//]: # (Can Styler and ujscss install from USO?)
+
 [stylus]: https://github.com/openstyles/stylus
 [stylus-ch]: https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne
 [stylus-ff]: https://addons.mozilla.org/en-US/firefox/addon/styl-us/
