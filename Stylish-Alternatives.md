@@ -3,7 +3,6 @@
 |----------------------------|:---------------:|:-----------------:|:---------------:|:-------:|
 | [Stylus][stylus]           | [✔️][stylus-ch] | [✔️][stylus-ff]  | [✔️][stylus-op] | ❌     | 
 | [Freestyler][freest]       | [✔️][freest-ch] | [:arrow_down:][freest-ff] | [:arrow_down:][freest-op] :star: | [:arrow_down:][freest-sf] |
-| [Osprey][osprey]           | [✔️][osprey-ch] | ❌               | :star:          | ❌     |
 | [reStyle][resty1] :warning:| ❌              | [✔️][resty1-ff]  | ❌              | ❌     |
 | [ReStyle][resty2] :warning:| ❌              | [✔️][resty2-ff]  | ❌              | ❌     |
 | [reStyler][restlr]         | [✔️][restlr-ch] | ❌               | :star:          | ❌     |
@@ -19,9 +18,6 @@
 [freest-ff]: http://freestyler.ws/download.php?browser=firefox
 [freest-op]: https://addons.opera.com/extensions/download/freestyler/
 [freest-sf]: http://freestyler.ws/download.php?browser=safari
-
-[osprey]: https://github.com/JackCDK/osprey
-[osprey-ch]: https://chrome.google.com/webstore/detail/osprey/ekjapccimkannnfgcnnoajhfdglobgak
 
 [resty1]: https://github.com/NiklasGollenstede/re-style
 [resty1-ff]: https://addons.mozilla.org/en-US/firefox/addon/re-style/
@@ -48,5 +44,6 @@ Older, possibly unmaintained extensions (showing last update)
 
 * [Custom Style Script](https://mybrowseraddon.com/custom-style-script.html) (Chrome, Firefox v57+, Opera) - 05/2017
 * [restyle](https://chrome.google.com/webstore/detail/restyle/bldnjpcciemkbmbbfpehdmdhiaemidce) :warning: (Chrome & Opera) - 2/2017
+* [Osprey](https://github.com/JackCDK/osprey) (Chrome) - 03/2017
 * [Stylebot](https://chrome.google.com/webstore/detail/stylebot/oiaejidbmkiecgbjeifoejpgmdaleoha) (Chrome) - 12/2013
 * [StylRRR](https://addons.mozilla.org/en-US/firefox/addon/stylrrr/) (Firefox < v57) - 09/2016
