@@ -8,7 +8,6 @@
 | [ReStyle][resty2] :warning:| ❌              | [✔️][resty2-ff]  | ❌              | ❌     |
 | [reStyler][restlr]         | [✔️][restlr-ch] | ❌               | :star:          | ❌     |
 | [xStyle][xstyle] :+1:      | [✔️][xstyle-ch] | [✔️][xstyle-ff]  | :star:          | ❌     |
-| [Custom Style Script][c]   | [✔️][custss-ch] | [✔️][custss-ff]  | [✔️][custss-op] | ❌     | 
 
 [stylus]: https://github.com/openstyles/stylus
 [stylus-ch]: https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne
@@ -37,20 +36,17 @@
 [xstyle-ch]: https://chrome.google.com/webstore/detail/xstyle/hncgkmhphmncjohllpoleelnibpmccpj
 [xstyle-ff]: https://addons.mozilla.org/en-US/firefox/addon/xstyle/
 
-[c]: https://mybrowseraddon.com/custom-style-script.html
-[custss-ch]: https://chrome.google.com/webstore/detail/custom-style-script/ecjfaoeopefafjpdgnfcjnhinpbldjij
-[custss-ff]: https://addons.mozilla.org/en-US/firefox/addon/custom-style-script/
-[custss-op]: https://addons.opera.com/en/extensions/details/custom-style-script/
-
 :star: Load Chrome Extensions into Opera using [this extension](https://addons.opera.com/en-gb/extensions/details/download-chrome-extension-9/)<br>
 :+1: xStyle installs styles from http://freestyler.ws/ (as well as userstyles.org)<br>
 :warning: There are 3 different extensions named restyle.<br>
 :arrow_down: Download &amp; install the extension (not really practical).
 
+
 ## Outdated
 
 Older, possibly unmaintained extensions (showing last update)
 
+* [Custom Style Script](https://mybrowseraddon.com/custom-style-script.html) (Chrome, Firefox v57+, Opera) - 05/2017
 * [restyle](https://chrome.google.com/webstore/detail/restyle/bldnjpcciemkbmbbfpehdmdhiaemidce) :warning: (Chrome & Opera) - 2/2017
 * [Stylebot](https://chrome.google.com/webstore/detail/stylebot/oiaejidbmkiecgbjeifoejpgmdaleoha) (Chrome) - 12/2013
-* [StylRRR](https://addons.mozilla.org/en-US/firefox/addon/stylrrr/) (Firefox < v57) - 9/2016
+* [StylRRR](https://addons.mozilla.org/en-US/firefox/addon/stylrrr/) (Firefox < v57) - 09/2016
