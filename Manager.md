@@ -248,6 +248,8 @@ The first column has a checkbox showing the state of the installed style. Checke
 
 * The name of the installed style is shown.
 * Labels highlighting the **disabled** state and if the style is a **UserCSS** are shown in this column.
+* Hover the title to see the date the userstyle was installed/created and when it was last updated.
+* Clicking on the title (optionally include <kbd>Ctrl</kbd> or <kbd>Shift</kbd>) to open the userstyle in the editor.
 
 ## **Entry Actions**
 
