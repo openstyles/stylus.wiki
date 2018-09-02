@@ -43,7 +43,7 @@
 Older, possibly unmaintained extensions (showing last update)
 
 * [Custom Style Script](https://mybrowseraddon.com/custom-style-script.html) (Chrome, Firefox v57+, Opera) - 05/2017
-* [restyle](https://chrome.google.com/webstore/detail/restyle/bldnjpcciemkbmbbfpehdmdhiaemidce) :warning: (Chrome & Opera) - 2/2017
+* [restyle](https://chrome.google.com/webstore/detail/restyle/bldnjpcciemkbmbbfpehdmdhiaemidce) :warning: (Chrome) - 2/2017
 * [Osprey](https://github.com/JackCDK/osprey) (Chrome) - 03/2017
 * [Stylebot](https://chrome.google.com/webstore/detail/stylebot/oiaejidbmkiecgbjeifoejpgmdaleoha) (Chrome) - 12/2013
 * [StylRRR](https://addons.mozilla.org/en-US/firefox/addon/stylrrr/) (Firefox < v57) - 09/2016
