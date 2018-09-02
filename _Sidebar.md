@@ -13,4 +13,4 @@
 * Browser Extension
   * [[Install Stylus from GitHub]]
   * [[Opera, Outdated Stylus]]
-  * [[Stylish Alternatives]]
+  * [[Stylish alternatives]]
