@@ -1,6 +1,7 @@
 * [[Home]]
 * [[FAQ]]
 * Using Stylus
+  - [[Editor]]
   - [[Manager]]
   - [[Options]]
   - [[Popup]]
