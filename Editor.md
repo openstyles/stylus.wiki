@@ -139,7 +139,7 @@ This checkbox allows toggling the overall state of the style. On or off. Alterin
 
 This option is not available upon creating a new style. Once the style has been saved, this option appears.
 
-When active, the live preview method will apply the style to the effected page while actively editing the css in the editor. This mode does not automatically save the modifications, so leaving the editor will prompt you to save the updated style.
+When active, the live preview method will apply the style to the effected page while actively editing the CSS in the editor. This mode does not automatically save the modifications, so leaving the editor will prompt you to save the updated style.
 
 An alert icon will become visible next to the live preview label if there are any parsing errors. Click on it to open a popup showing the issue.
 
@@ -158,7 +158,7 @@ Once saved, all pages effected by the style will be automatically updated.
 
 ## Beautify
 
-Once this button is clicked, the style will be beautified by re-indenting and applying the selected formating rules.
+Once this button is clicked, the style will be beautified by re-indenting and applying the selected formatting rules.
 
 A popup will appear (defaults shown)
 
@@ -166,7 +166,7 @@ A popup will appear (defaults shown)
 
 Every select dropdown has two options, a space or `\n` (symbol for a carriage return). Modifying these dropdowns will automatically apply the changes to the style in the editor.
 
-**Preserve new lines**, when enabled, will prevent removal of any extra carriage returns within the style, e.g. double carriage returns between certain blocks of css will be maintained.
+**Preserve new lines**, when enabled, will prevent removal of any extra carriage returns within the style, e.g. double carriage returns between certain blocks of CSS will be maintained.
 
 **Indent `@media`, `@supports`**, when enabled, will indent the style within these blocks. Without this enabled, the code within the blocks will be indented to the same level as the wrapper.
 
@@ -389,7 +389,9 @@ Right-clicking (or use <kbd>Ctrl</kbd>+<kbd>v</kbd> depending on the keymap) and
 ![paste-moz-popup](https://user-images.githubusercontent.com/136959/44952140-1302f880-ae3d-11e8-9160-42144c03159b.png)
 </details>
 
-Use **Overwrite style** to replace *all* the current css in the editor with the newly pasted in code, or use **Append to style** to add a new section with the pasted in code added to the end of the current style.
+<br>
+
+Use **Overwrite style** to replace *all* the current CSS in the editor with the newly pasted in code, or use **Append to style** to add a new section with the pasted in code added to the end of the current style.
 
 ## UserCSS mode
 
