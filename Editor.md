@@ -316,7 +316,6 @@ An "Applies to" block will appear **after** every editor.
 
 #### Applies to row for plain CSS
 
-* Clicking on the info icon (![info-icon](https://user-images.githubusercontent.com/136959/44562158-eb65af00-a71d-11e8-8dcc-cce67aa0857f.png)) will display this message in a popup: Use the 'Applies to' controls to limit what URLs the code in this section applies to.
 * Select the `@-moz-document` rule to apply: ([ref](https://developer.mozilla.org/en-US/docs/Web/CSS/@document#Syntax))
   * **URL** (`url()`) matches an exact URL.
   * **URLs starting with** (`url-prefix()`) matches if the document URL starts with the value provided.
