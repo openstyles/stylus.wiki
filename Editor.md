@@ -316,12 +316,12 @@ An "Applies to" block will appear **after** every editor.
 
 #### Applies to row for plain CSS
 
-* Select the `@-moz-document` rule to apply: ([ref](https://developer.mozilla.org/en-US/docs/Web/CSS/@document#Syntax))
+* Select the [`@-moz-document`](https://developer.mozilla.org/en-US/docs/Web/CSS/@document#Syntax) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) rule to apply:
   * **URL** (`url()`) matches an exact URL.
   * **URLs starting with** (`url-prefix()`) matches if the document URL starts with the value provided.
   * **URLs on the domain** (`domain()`) matches if the document URL is on the domain provided (or a subdomain of it).
   * **URLs matching the regexp** (`regexp()`) matches if the document URL is matched by the regular expression provided. The expression must match the entire URL. Make sure to escape special characters as needed using two backslashes (`.` becomes `\\.`)
-* Enter the URL, partial URL or regular expression in the input next to the dropdown.
+* Enter the URL, partial URL or regular expression in the input next to the dropdown. For more detailed info see our wiki on [writing styles](https://github.com/openstyles/stylus/wiki/Writing-styles#applying-styles-to-specific-sites).
 * Use the `-` button to delete the entry. Deleting the last entry will hide the dropdown & input and show "Everything". Meaning the style will be applied to every page.
 
   ![applies-to-everything](https://user-images.githubusercontent.com/136959/44955903-d527c380-ae80-11e8-9c82-268d078ff1fa.png)
@@ -379,12 +379,12 @@ An "Applies to" block will appear **before** every `@-moz-document` block.
 
 #### Applies to row for UserCSS
 
-* Select the `@-moz-document` rule to apply: ([ref](https://developer.mozilla.org/en-US/docs/Web/CSS/@document#Syntax))
+* Select the [`@-moz-document`](https://developer.mozilla.org/en-US/docs/Web/CSS/@document#Syntax) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) rule to apply:
   * **URL** (`url()`) matches an exact URL.
   * **URLs starting with** (`url-prefix()`) matches if the document URL starts with the value provided.
   * **URLs on the domain** (`domain()`) matches if the document URL is on the domain provided (or a subdomain of it).
   * **URLs matching the regexp** (`regexp()`) matches if the document URL is matched by the regular expression provided. The expression must match the entire URL. Make sure to escape special characters as needed using two backslashes (`.` becomes `\\.`)
-* Enter the URL, partial URL or regular expression in the input next to the dropdown.
+* Enter the URL, partial URL or regular expression in the input next to the dropdown. For more detailed info see our wiki on [writing styles](https://github.com/openstyles/stylus/wiki/Writing-styles#applying-styles-to-specific-sites).
 * Use the `-` button to delete the entry. Deleting the last entry will show a popup stating that you cannot remove the last 'applies to' entry. To make the style apply to every page, remove the `@-moz-document` wrapper.
 * Use the `+` button to add a new dropdown & input to include even more URLs or regular expressions.
 
