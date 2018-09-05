@@ -69,74 +69,75 @@ These browser extensions are not a true replacement as they don't allow to inser
 
 You can click the checkmarks for a direct link to the respective extension gallery.
 
-| Extension                               | Chrome               | Firefox v57+         | Opera          | Safari | Edge |
-|-----------------------------------------|:--------------------:|:--------------------:|:--------------:|:------:|:----:|
-| [Dark Background and Light Text][dbalt] | ❌                   | [✔️][dbalt-ff]        | ❌             | ❌     | ❌   |
-| [Dark Mode][dmode]                      | [✔️][dmode-ch]        | [✔️][dmode-ff]       | [✔️][dmode-op]  | ❌     | ❌   |
-| [Dark Mode Global][dmglobal]            | [✔️][dmglobal-ch]     | [✔️][dmglobal-ff]    | :star:         | ❌     | ❌   |
-| [Dark Mode / Night Reader][dmnreader]   | [✔️][dmnreader-ch]    | [✔️][dmnreader-ff]   | :star:         | ❌     | ❌   |
-| [Dark Night Mode][dnm]                  | [✔️][dnm-ch]          | [✔️][dnm-ff]         | :star:         | ❌     | ❌   |
-| [Dark reader][dreader]                  | [✔️][dreader-ch]      | [✔️][dreader-ff]     | :star:         | ❌     | ❌   |
-| [Dark theme everywhere][dtevery]        | [✔️][dtevery-ch]      | ❌                   | :star:         | ❌     | ❌   |
-| [Dark View][dview]                      | [✔️][dview-ch]        | [✔️][dview-ff]       | :star:         | ❌     | ❌   |
-| [Global Dark Style][globalds]           | [✔️][globalds-ch]     | [✔️][globalds-ff]    | :star:         | ❌     | ❌   |
-| [Night Light Mode][nightlight]          | [✔️][nightlight-ch]   | [✔️][nightlight-ff]  | :star:         | ❌     | ❌   |
-| [Night Eye][nighteye]                   | [✔️][nighteye-ch]     | [✔️][nighteye-ff]    | :star:         | ❌     | [✔️][nighteye-ed] |
-| [Night Mode Pro][nmpro]                 | [✔️][nmpro-ch]        | [✔️][nmpro-ff]       | [✔️][nmpro-op]  | ❌     | ❌   |
-| [Super Dark Mode][superdm]              | [✔️][superdm-ch]      | [✔️][superdm-ff]     | :star:          | ❌     | ❌   |
+| Extension                               | Chrome               | Firefox v57+         | Opera          | Safari | Edge | Users   |
+|-----------------------------------------|:--------------------:|:--------------------:|:--------------:|:------:|:----:|:-------:|
+| [Dark reader][dreader]                  | [✔️][dreader-ch]      | [✔️][dreader-ff]     | :star:         | ❌     | ❌   | 540,000 |
+| [Dark Mode][dmode]                      | [✔️][dmode-ch]        | [✔️][dmode-ff]       | [✔️][dmode-op]  | ❌     | ❌   | 330,000 |
+| [Night Mode Pro][nmpro]                 | [✔️][nmpro-ch]        | [✔️][nmpro-ff]       | [✔️][nmpro-op]  | ❌     | ❌   | 200,000 |
+| [Dark Background and Light Text][dbalt] | ❌                   | [✔️][dbalt-ff]        | ❌             | ❌     | ❌   | 48,000  |
+| [Dark Night Mode][dnm]                  | [✔️][dnm-ch]          | [✔️][dnm-ff]         | :star:         | ❌     | ❌   | 34,000  |
+| [Dark Mode / Night Reader][dmnreader]   | [✔️][dmnreader-ch]    | [✔️][dmnreader-ff]   | :star:         | ❌     | ❌   | 14,000  |
+| [Super Dark Mode][superdm]              | [✔️][superdm-ch]      | [✔️][superdm-ff]     | :star:         | ❌     | ❌   | 12,000  |
+| [Dark theme everywhere][dtevery]        | [✔️][dtevery-ch]      | ❌                   | :star:         | ❌     | ❌   | 7,000   |
+| [Owl][owl]                              | ❌                    | [✔️][owl-ff]         | ❌             | ❌     | ❌   | 5,200   |
+| [Night Eye][nighteye]                   | [✔️][nighteye-ch]     | [✔️][nighteye-ff]    | :star:         | ❌     | [✔️][nighteye-ed] | 3,700 |
+| [Dark View][dview]                      | [✔️][dview-ch]        | [✔️][dview-ff]       | :star:         | ❌     | ❌   | 2,000   |
+| [Night Light Mode][nightlight]          | [✔️][nightlight-ch]   | [✔️][nightlight-ff]  | :star:         | ❌     | ❌   | 1,900   |
+| [Dark Mode Global][dmglobal]            | [✔️][dmglobal-ch]     | [✔️][dmglobal-ff]    | :star:         | ❌     | ❌   | 250     |
+| [Global Dark Style][globalds]           | [✔️][globalds-ch]     | [✔️][globalds-ff]    | :star:         | ❌     | ❌   | 100     |
 
-[dbalt]: https://github.com/m-khvoinitsky/dark-background-light-text-extension
-[dbalt-ff]: https://addons.mozilla.org/firefox/addon/dark-background-light-text/
+[dreader]: https://darkreader.org/
+[dreader-ch]: https://chrome.google.com/webstore/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh
+[dreader-ff]: https://addons.mozilla.org/firefox/addon/darkreader/
 
 [dmode]: https://mybrowseraddon.com/dark-mode.html
 [dmode-ch]: https://chrome.google.com/webstore/detail/dark-mode/dmghijelimhndkbmpgbldicpogfkceaj
 [dmode-ff]: https://addons.mozilla.org/firefox/addon/dark-mode-webextension/
 [dmode-op]: https://addons.opera.com/en/extensions/details/dark-mode/
 
-[dmglobal]: https://add0n.com/dark-mode-global.html
-[dmglobal-ch]: https://chrome.google.com/webstore/detail/ngfbfmhhkpknjodmiklpkipnlmolabee
-[dmglobal-ff]: https://addons.mozilla.org/firefox/addon/dark-mode-global/
+[nmpro]: https://mybrowseraddon.com/night-mode.html
+[nmpro-ch]: https://chrome.google.com/webstore/detail/night-mode/gbilbeoogenjmnabenfjfoockmpfnjoh
+[nmpro-ff]: https://addons.mozilla.org/firefox/addon/night-mode-pro/
+[nmpro-op]: https://addons.opera.com/extensions/details/night-mode-2/
 
-[dmnreader]: https://gitlab.com/o9000/darken
-[dmnreader-ch]: https://chrome.google.com/webstore/detail/dark-mode-night-reader/hmafjphdklmdjfcnljjeonfpgafanjjc
-[dmnreader-ff]: https://addons.mozilla.org/firefox/addon/dark-mode-night-reader/
+[dbalt]: https://github.com/m-khvoinitsky/dark-background-light-text-extension
+[dbalt-ff]: https://addons.mozilla.org/firefox/addon/dark-background-light-text/
 
 [dnm]: https://darknightmode.com/
 [dnm-ch]: https://chrome.google.com/webstore/detail/dark-night-mode/bhbekkddpbpbibiknkcjamlkhoghieie
 [dnm-ff]: https://addons.mozilla.org/firefox/addon/dark-night-mode/
 
-[dreader]: https://darkreader.org/
-[dreader-ch]: https://chrome.google.com/webstore/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh
-[dreader-ff]: https://addons.mozilla.org/firefox/addon/darkreader/
+[dmnreader]: https://gitlab.com/o9000/darken
+[dmnreader-ch]: https://chrome.google.com/webstore/detail/dark-mode-night-reader/hmafjphdklmdjfcnljjeonfpgafanjjc
+[dmnreader-ff]: https://addons.mozilla.org/firefox/addon/dark-mode-night-reader/
+
+[superdm]: https://sites.google.com/view/crx/sdm
+[superdm-ch]: https://chrome.google.com/webstore/detail/super-dark-mode/nlgphodeccebbcnkgmokeegopgpnjfkc
+[superdm-ff]: https://addons.mozilla.org/firefox/addon/super-darkmode/
 
 [dtevery]: https://github.com/rileyjshaw/dark-theme-everywhere/
 [dtevery-ch]: https://chrome.google.com/webstore/detail/dark-theme-everywhere/nibjplbnmmklkfnkpecgbffkifmdbjed
-
-[dview]: https://addons.lightalex.com/darkview
-[dview-ch]: https://chrome.google.com/webstore/detail/ppnppfpknkjeipmglcigdiinakeaofbj
-[dview-ff]: https://addons.mozilla.org/firefox/addon/darkview/
-
-[globalds]: https://add0n.com/global-dark-style.html
-[globalds-ch]: https://chrome.google.com/webstore/detail/edlgnjpkhngmffcpmnebfkjcbenmbjoj
-[globalds-ff]: https://addons.mozilla.org/firefox/addon/global-dark-style/
-
-[nightlight]: https://github.com/conceptualspace/nightlight
-[nightlight-ch]: https://chrome.google.com/webstore/detail/nightlight/aionebabdognkieabomemdegmjedkked
-[nightlight-ff]: https://addons.mozilla.org/firefox/addon/night-light-mode/
 
 [nighteye]: https://nighteye.app/
 [nighteye-ch]: https://chrome.google.com/webstore/detail/night-eye-dark-mode-on-an/alncdjedloppbablonallfbkeiknmkdi
 [nighteye-ff]: https://addons.mozilla.org/firefox/addon/night-eye-dark-mode/
 [nighteye-ed]: https://www.microsoft.com/p/night-eye/9nx05xscw3nb
 
-[nmpro]: https://mybrowseraddon.com/night-mode.html
-[nmpro-ch]: https://chrome.google.com/webstore/detail/night-mode/gbilbeoogenjmnabenfjfoockmpfnjoh
-[nmpro-ff]: https://addons.mozilla.org/firefox/addon/night-mode-pro/
-[nmpro-op]: https://addons.opera.com/extensions/details/night-mode-2/
+[dview]: https://addons.lightalex.com/darkview
+[dview-ch]: https://chrome.google.com/webstore/detail/ppnppfpknkjeipmglcigdiinakeaofbj
+[dview-ff]: https://addons.mozilla.org/firefox/addon/darkview/
+
+[nightlight]: https://github.com/conceptualspace/nightlight
+[nightlight-ch]: https://chrome.google.com/webstore/detail/nightlight/aionebabdognkieabomemdegmjedkked
+[nightlight-ff]: https://addons.mozilla.org/firefox/addon/night-light-mode/
+
+[dmglobal]: https://add0n.com/dark-mode-global.html
+[dmglobal-ch]: https://chrome.google.com/webstore/detail/ngfbfmhhkpknjodmiklpkipnlmolabee
+[dmglobal-ff]: https://addons.mozilla.org/firefox/addon/dark-mode-global/
+
+[globalds]: https://add0n.com/global-dark-style.html
+[globalds-ch]: https://chrome.google.com/webstore/detail/edlgnjpkhngmffcpmnebfkjcbenmbjoj
+[globalds-ff]: https://addons.mozilla.org/firefox/addon/global-dark-style/
 
 [owl]: https://owl.sidhant.io/
 [owl-ff]: https://addons.mozilla.org/firefox/addon/owl/
-
-[superdm]: https://sites.google.com/view/crx/sdm
-[superdm-ch]: https://chrome.google.com/webstore/detail/super-dark-mode/nlgphodeccebbcnkgmokeegopgpnjfkc
-[superdm-ff]: https://addons.mozilla.org/firefox/addon/super-darkmode/
