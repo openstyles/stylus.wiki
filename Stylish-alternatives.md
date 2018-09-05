@@ -1,3 +1,5 @@
+[//]: # ( Add and sort by summarized number of users )
+
 # CSS injectors
 
 | Extension                                  | Chrome            | Firefox v57+      | Opera          | Safari | Edge |
@@ -59,18 +61,78 @@ Older, possibly unmaintained extensions (showing last update; older than one yea
 [//]: # ([aStyle-ff]: https://addons.mozilla.org/firefox/addon/astyle_easy/ )
 [//]: # ([Decreased Productivity]: https://chrome.google.com/webstore/detail/decreased-productivity/nlbpiflhmdcklcbihngeffpmoklbiooj )
 
-[//]: # (# Global dark extensions)
-[//]: # ([Global Dark Style]: https://add0n.com/global-dark-style.html - Chrome, FF, GitHub)
-[//]: # ([Dark Night Mode]: https://darknightmode.com/ - Chrome, FF, GitHub)
-[//]: # ([Dark Reader]: https://darkreader.org/ - Chrome, FF, GitHub)
-[//]: # ([Dark Mode]: https://mybrowseraddon.com/dark-mode.html - Chrome, ~~FF~~, GitHub)
-[//]: # ([Owl]: http://owl.sidhant.io/ - FF, GitHub)
-[//]: # ([Dark View]: https://addons.lightalex.com/darkview - Chrome, FF)
-[//]: # ([Dark Background and Light Text]: https://github.com/m-khvoinitsky/dark-background-light-text-extension - FF, GitHub - https://addons.mozilla.org/firefox/addon/dark-background-light-text/ )
-[//]: # ([Dark Theme Everywhere]: https://github.com/rileyjshaw/dark-theme-everywhere/ - Chrome, GitHub)
-[//]: # ([Super Dark Mode]: https://sites.google.com/view/crx/sdm - Chrome, FF)
-[//]: # ([Night Mode Pro]: http://mybrowseraddon.com/night-mode.html - Chrome, FF *outdated*, Opera, seems not so cool)
-[//]: # ([Dark Mode / Night Reader]: https://gitlab.com/o9000/darken - Chrome, FF, seems not so cool)
-[//]: # ([Night Light Mode]: https://github.com/conceptualspace/nightlight - FF, GitHub)
-[//]: # ([Night Eye]: https://nighteye.app/ - Chrome, FF, wide browser support planned)
-[//]: # ([Dark Mode Global]: https://add0n.com/dark-mode-global.html - Chrome, FF, GitHub)
+# Global dark extensions
+
+These browser extensions are not a true replacement as they don't allow to insert site-specific custom CSS. Nevertheless for many people the main purpose for many people is to make pages easy at the eyes, thus darken them.
+
+| Extension                               | Chrome               | Firefox v57+         | Opera          | Safari | Edge |
+|-----------------------------------------|:--------------------:|:--------------------:|:--------------:|:------:|:----:|
+| [Dark Background and Light Text][dbalt] | ❌                   | [✔️][dbalt-ff]        | ❌             | ❌     | ❌   |
+| [Dark Mode][dmode]                      | [✔️][dmode-ch]        | [✔️][dmode-ff]       | [✔️][dmode-op]  | ❌     | ❌   |
+| [Dark Mode Global][dmglobal]            | [✔️][dmglobal-ch]     | [✔️][dmglobal-ff]    | :star:         | ❌     | ❌   |
+| [Dark Mode / Night Reader][dmnr]        | [✔️][dmnreader-ch]    | [✔️][dmnreader-ff]   | :star:         | ❌     | ❌   |
+| [Dark Night Mode][dnm]                  | [✔️][dnm-ch]          | [✔️][dnm-ff]         | :star:         | ❌     | ❌   |
+| [Dark reader][dreader]                  | [✔️][dreader-ch]      | [✔️][dreader-ff]     | :star:         | ❌     | ❌   |
+| [Dark theme everywhere][dtevery]        | [✔️][dtevery-ch]      | ❌                   | :star:         | ❌     | ❌   |
+| [Dark View][dview]                      | [✔️][dview-ch]        | [✔️][dview-ff]       | :star:         | ❌     | ❌   |
+| [Global Dark Style][globalds]           | [✔️][globalds-ch]     | [✔️][globalds-ff]    | :star:         | ❌     | ❌   |
+| [Night Light Mode][nightlight]          | [✔️][nightlight-ch]   | [✔️][nightlight-ff]  | :star:         | ❌     | ❌   |
+| [Night Eye][nighteye]                   | [✔️][nighteye-ch]     | [✔️][nighteye-ff]    | :star:         | ❌     | [✔️][nighteye-ed] |
+| [Night Mode Pro][nmpro]                 | [✔️][nmpro-ch]        | [✔️][nmpro-ff]       | [✔️][nmpro-op]  | ❌     | ❌   |
+| [Super Dark Mode][superdm]              | [✔️][superdm-ch]      | [✔️][superdm-ff]     | :star:          | ❌     | ❌   |
+
+[dbalt]: https://github.com/m-khvoinitsky/dark-background-light-text-extension
+[dbalt-ff]: https://addons.mozilla.org/firefox/addon/dark-background-light-text/
+
+[dmode]: https://mybrowseraddon.com/dark-mode.html
+[dmode-ch]: https://chrome.google.com/webstore/detail/dark-mode/dmghijelimhndkbmpgbldicpogfkceaj
+[dmode-ff]: https://addons.mozilla.org/firefox/addon/dark-mode-webextension/
+[dmode-op]: https://addons.opera.com/en/extensions/details/dark-mode/
+
+[dmglobal]: https://add0n.com/dark-mode-global.html
+[dmglobal-ch]: https://chrome.google.com/webstore/detail/ngfbfmhhkpknjodmiklpkipnlmolabee
+[dmglobal-ff]: https://addons.mozilla.org/firefox/addon/dark-mode-global/
+
+[dmnreader]: https://gitlab.com/o9000/darken
+[dmnreader-ch]: https://chrome.google.com/webstore/detail/dark-mode-night-reader/hmafjphdklmdjfcnljjeonfpgafanjjc
+[dmnreader-ff]: https://addons.mozilla.org/firefox/addon/dark-mode-night-reader/
+
+[dnm]: https://darknightmode.com/
+[dnm-ch]: https://chrome.google.com/webstore/detail/dark-night-mode/bhbekkddpbpbibiknkcjamlkhoghieie
+[dnm-ff]: https://addons.mozilla.org/firefox/addon/dark-night-mode/
+
+[dreader]: https://darkreader.org/
+[dreader-ch]: https://chrome.google.com/webstore/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh
+[dreader-ff]: https://addons.mozilla.org/firefox/addon/darkreader/
+
+[dtevery]: https://github.com/rileyjshaw/dark-theme-everywhere/
+[dtevery-ch]: https://chrome.google.com/webstore/detail/dark-theme-everywhere/nibjplbnmmklkfnkpecgbffkifmdbjed
+
+[dview]: https://addons.lightalex.com/darkview
+[dview-ch]: https://chrome.google.com/webstore/detail/ppnppfpknkjeipmglcigdiinakeaofbj
+[dview-ff]: https://addons.mozilla.org/firefox/addon/darkview/
+
+[globalds]: https://add0n.com/global-dark-style.html
+[globalds-ch]: https://chrome.google.com/webstore/detail/edlgnjpkhngmffcpmnebfkjcbenmbjoj
+[globalds-ff]: https://addons.mozilla.org/firefox/addon/global-dark-style/
+
+[nightlight]: https://github.com/conceptualspace/nightlight
+[nightlight-ch]: https://chrome.google.com/webstore/detail/nightlight/aionebabdognkieabomemdegmjedkked
+[nightlight-ff]: https://addons.mozilla.org/firefox/addon/night-light-mode/
+
+[nighteye]: https://nighteye.app/
+[nighteye-ch]: https://chrome.google.com/webstore/detail/night-eye-dark-mode-on-an/alncdjedloppbablonallfbkeiknmkdi
+[nighteye-ff]: https://addons.mozilla.org/firefox/addon/night-eye-dark-mode/
+[nighteye-ed]: https://www.microsoft.com/p/night-eye/9nx05xscw3nb
+
+[nmpro]: https://mybrowseraddon.com/night-mode.html
+[nmpro-ch]: https://chrome.google.com/webstore/detail/night-mode/gbilbeoogenjmnabenfjfoockmpfnjoh
+[nmpro-ff]: https://addons.mozilla.org/firefox/addon/night-mode-pro/
+[nmpro-op]: https://addons.opera.com/extensions/details/night-mode-2/
+
+[owl]: https://owl.sidhant.io/
+[owl-ff]: https://addons.mozilla.org/firefox/addon/owl/
+
+[superdm]: https://sites.google.com/view/crx/sdm
+[superdm-ch]: https://chrome.google.com/webstore/detail/super-dark-mode/nlgphodeccebbcnkgmokeegopgpnjfkc
+[superdm-ff]: https://addons.mozilla.org/firefox/addon/super-darkmode/
