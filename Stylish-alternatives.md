@@ -143,7 +143,7 @@ You can click the checkmarks for a direct link to the respective extension galle
 [owl-ff]: https://addons.mozilla.org/firefox/addon/owl/
 
 
-# Outdated Global Dark extensions
+## Outdated Global Dark extensions
 
 Older, possibly unmaintained extensions (showing last update; older than one year):
 
