@@ -2,6 +2,8 @@
 
 # CSS injectors
 
+You can click the checkmarks for a direct link to the respective extension gallery.
+
 | Extension                                  | Chrome            | Firefox v57+      | Opera          | Safari | Edge | Users   |
 |--------------------------------------------|:-----------------:|:-----------------:|:--------------:|:------:|:----:|:-------:|
 | [Stylus][stylus] :lollipop:                | [✔️][stylus-ch]    | [✔️][stylus-ff]   | [✔️][stylus-op] | ❌     | ❌   | 250,000 |
@@ -63,7 +65,9 @@ Older, possibly unmaintained extensions (showing last update; older than one yea
 
 # Global dark extensions
 
-These browser extensions are not a true replacement as they don't allow to insert site-specific custom CSS. Nevertheless for many people the main purpose for many people is to make pages easy at the eyes, thus darken them.
+These browser extensions are not a true replacement as they don't allow to insert site-specific custom CSS. Nevertheless for many people the main purpose of Stylish is to make pages easy at the eyes, thus darken them.
+
+You can click the checkmarks for a direct link to the respective extension gallery.
 
 | Extension                               | Chrome               | Firefox v57+         | Opera          | Safari | Edge |
 |-----------------------------------------|:--------------------:|:--------------------:|:--------------:|:------:|:----:|
