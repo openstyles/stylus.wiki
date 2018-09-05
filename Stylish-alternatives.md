@@ -1,20 +1,24 @@
 # CSS injectors
 
-| Extension                             | Chrome          | Firefox v57+      | Opera        | Safari | Edge |
-|---------------------------------------|:---------------:|:-----------------:|:------------:|:------:|:----:|
-| [Stylus][stylus]                      | [✔️][stylus-ch] | [✔️][stylus-ff]  | [✔️][stylus-op] | ❌     | ❌   |
-| [reStyle][resty1] :eyes:              | ❌              | [✔️][resty1-ff]  | ❌             | ❌     | ❌   |
-| [ReStyle][resty2] :eyes:              | ❌              | [✔️][resty2-ff]  | ❌             | ❌     | ❌   |
-| Styler :muscle:                       | [✔️][styler-ch] | [✔️][styler-ff]  | :star:         | ❌     | ❌   |
-| User JavaScript and CSS :muscle:      | [✔️][ujscss-ch] | ❌               | :star:         | ❌     | ❌   |
-| [xStyle][xstyle] :pear:               | [✔️][xstyle-ch] | [✔️][xstyle-ff]  | :star:         | ❌     | ❌   |
-
-[//]: # (Can Styler and ujscss install from USO?)
+| Extension                                  | Chrome            | Firefox v57+      | Opera          | Safari | Edge |
+|--------------------------------------------|:-----------------:|:-----------------:|:--------------:|:------:|:----:|
+| [Stylus][stylus] :lollipop:                | [✔️][stylus-ch]    | [✔️][stylus-ff]   | [✔️][stylus-op] | ❌     | ❌   |
+| JavaScript Tricks :muscle:                 | [✔️][jstricks1-ch] | ❌                | ❌             | ❌     | ❌   |
+| JScript tricks :muscle:                    | [✔️][jstricks2-ch] | ❌                | ❌             | ❌     | ❌   |
+| [reStyle][resty1] :eyes: :lollipop:        | ❌                 | [✔️][resty1-ff]   | ❌             | ❌     | ❌   |
+| [ReStyle][resty2] :eyes:                   | ❌                 | [✔️][resty2-ff]   | ❌             | ❌     | ❌   |
+| Styler :muscle:                            | [✔️][styler-ch]    | [✔️][styler-ff]   | :star:         | ❌     | ❌   |
+| User JavaScript and CSS :muscle:           | [✔️][ujscss-ch]    | ❌                | :star:         | ❌     | ❌   |
+| [xStyle][xstyle] :pear: :lollipop:         | [✔️][xstyle-ch]    | [✔️][xstyle-ff]   | :star:         | ❌     | ❌   |
 
 [stylus]: https://github.com/openstyles/stylus
 [stylus-ch]: https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne
 [stylus-ff]: https://addons.mozilla.org/en-US/firefox/addon/styl-us/
 [stylus-op]: https://addons.opera.com/en/extensions/details/stylus/
+
+[jstricks1-ch]: https://chrome.google.com/webstore/detail/javascript-tricks/dpkgacdhagkgdhgmbfdhbmgdgnjibodb
+
+[jstricks2-ch]: https://chrome.google.com/webstore/detail/jscript-tricks/odialddippdmebbfbflcneemfdglimod
 
 [resty1]: https://github.com/NiklasGollenstede/re-style
 [resty1-ff]: https://addons.mozilla.org/en-US/firefox/addon/re-style/
@@ -31,10 +35,11 @@
 [xstyle-ch]: https://chrome.google.com/webstore/detail/xstyle/hncgkmhphmncjohllpoleelnibpmccpj
 [xstyle-ff]: https://addons.mozilla.org/en-US/firefox/addon/xstyle/
 
-:eyes: There are 3 different extensions named restyle.<br>
-:muscle: Can also inject JavaScript.<br>
-:pear: Installs styles from https://freestyler.ws/ (as well as userstyles.org).<br>
-:star: Load Chrome extension into Opera using [this extension](https://addons.opera.com/en-gb/extensions/details/download-chrome-extension-9/).<br>
+:lollipop: Can install styles from userstyles.org<br>
+:pear: Can install styles from freestyler.ws<br>
+:eyes: There are 3 different extensions named restyle<br>
+:muscle: Can also inject JavaScript<br>
+:star: Load Chrome extension into Opera using [this extension](https://addons.opera.com/en-gb/extensions/details/download-chrome-extension-9/)<br>
 
 
 ## Outdated CSS injectors
