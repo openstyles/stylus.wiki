@@ -4,7 +4,7 @@
 
 You can click the checkmarks for a direct link to the respective extension gallery.
 
-| Extension                                  | Chrome            | Firefox v57+      | Opera          | Safari | Edge | Users   |
+| Extension                                  | Chrome            | Firefox<br>v57+   | Opera          | Safari | Edge | Users<br>(09/2018) |
 |--------------------------------------------|:-----------------:|:-----------------:|:--------------:|:------:|:----:|:-------:|
 | [Stylus][stylus] :lollipop:                | [✔️][stylus-ch]    | [✔️][stylus-ff]   | [✔️][stylus-op] | ❌     | ❌   | 250,000 |
 | User JavaScript and CSS :muscle:           | [✔️][ujscss-ch]    | ❌                | :star:         | ❌     | ❌   | 20,000  |
@@ -69,7 +69,7 @@ These browser extensions are not a true replacement as they don't allow to inser
 
 You can click the checkmarks for a direct link to the respective extension gallery.
 
-| Extension                               | Chrome               | Firefox v57+         | Opera          | Safari | Edge | Users   |
+| Extension                               | Chrome               | Firefox<br>v57+      | Opera          | Safari | Edge | Users<br>(09/2018) |
 |-----------------------------------------|:--------------------:|:--------------------:|:--------------:|:------:|:----:|:-------:|
 | [Dark reader][dreader]                  | [✔️][dreader-ch]      | [✔️][dreader-ff]     | :star:         | ❌     | ❌   | 540,000 |
 | [Dark Mode][dmode]                      | [✔️][dmode-ch]        | [✔️][dmode-ff]       | [✔️][dmode-op]  | ❌     | ❌   | 330,000 |
