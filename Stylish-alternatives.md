@@ -70,7 +70,7 @@ These browser extensions are not a true replacement as they don't allow to inser
 | [Dark Background and Light Text][dbalt] | ❌                   | [✔️][dbalt-ff]        | ❌             | ❌     | ❌   |
 | [Dark Mode][dmode]                      | [✔️][dmode-ch]        | [✔️][dmode-ff]       | [✔️][dmode-op]  | ❌     | ❌   |
 | [Dark Mode Global][dmglobal]            | [✔️][dmglobal-ch]     | [✔️][dmglobal-ff]    | :star:         | ❌     | ❌   |
-| [Dark Mode / Night Reader][dmnr]        | [✔️][dmnreader-ch]    | [✔️][dmnreader-ff]   | :star:         | ❌     | ❌   |
+| [Dark Mode / Night Reader][dmnreader]   | [✔️][dmnreader-ch]    | [✔️][dmnreader-ff]   | :star:         | ❌     | ❌   |
 | [Dark Night Mode][dnm]                  | [✔️][dnm-ch]          | [✔️][dnm-ff]         | :star:         | ❌     | ❌   |
 | [Dark reader][dreader]                  | [✔️][dreader-ch]      | [✔️][dreader-ff]     | :star:         | ❌     | ❌   |
 | [Dark theme everywhere][dtevery]        | [✔️][dtevery-ch]      | ❌                   | :star:         | ❌     | ❌   |
