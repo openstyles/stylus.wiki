@@ -78,7 +78,6 @@ You can click the checkmarks for a direct link to the respective extension galle
 | [Dark Night Mode][dnm]                  | [✔️][dnm-ch]          | [✔️][dnm-ff]         | :star:         | ❌     | ❌   | 34,000  |
 | [Dark Mode / Night Reader][dmnreader]   | [✔️][dmnreader-ch]    | [✔️][dmnreader-ff]   | :star:         | ❌     | ❌   | 14,000  |
 | [Super Dark Mode][superdm]              | [✔️][superdm-ch]      | [✔️][superdm-ff]     | :star:         | ❌     | ❌   | 12,000  |
-| [Dark theme everywhere][dtevery]        | [✔️][dtevery-ch]      | ❌                   | :star:         | ❌     | ❌   | 7,000   |
 | [Owl][owl]                              | ❌                    | [✔️][owl-ff]         | ❌             | ❌     | ❌   | 5,200   |
 | [Night Eye][nighteye]                   | [✔️][nighteye-ch]     | [✔️][nighteye-ff]    | :star:         | ❌     | [✔️][nighteye-ed] | 3,700 |
 | [Dark View][dview]                      | [✔️][dview-ch]        | [✔️][dview-ff]       | :star:         | ❌     | ❌   | 2,000   |
@@ -115,9 +114,6 @@ You can click the checkmarks for a direct link to the respective extension galle
 [superdm-ch]: https://chrome.google.com/webstore/detail/super-dark-mode/nlgphodeccebbcnkgmokeegopgpnjfkc
 [superdm-ff]: https://addons.mozilla.org/firefox/addon/super-darkmode/
 
-[dtevery]: https://github.com/rileyjshaw/dark-theme-everywhere/
-[dtevery-ch]: https://chrome.google.com/webstore/detail/dark-theme-everywhere/nibjplbnmmklkfnkpecgbffkifmdbjed
-
 [nighteye]: https://nighteye.app/
 [nighteye-ch]: https://chrome.google.com/webstore/detail/night-eye-dark-mode-on-an/alncdjedloppbablonallfbkeiknmkdi
 [nighteye-ff]: https://addons.mozilla.org/firefox/addon/night-eye-dark-mode/
@@ -150,3 +146,6 @@ Older, possibly unmaintained extensions (showing last update; older than one yea
 | Extension                                  | Chrome               | Firefox v57+         | Opera          | Safari | Edge | Users   |
 |--------------------------------------------|:--------------------:|:--------------------:|:--------------:|:------:|:----:|:-------:|
 | [Dark theme everywhere][dtevery] (06/2016) | [✔️][dtevery-ch]      | ❌                   | :star:         | ❌     | ❌   | 7,000   |
+
+[dtevery]: https://github.com/rileyjshaw/dark-theme-everywhere/
+[dtevery-ch]: https://chrome.google.com/webstore/detail/dark-theme-everywhere/nibjplbnmmklkfnkpecgbffkifmdbjed
