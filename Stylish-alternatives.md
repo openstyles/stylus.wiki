@@ -141,3 +141,12 @@ You can click the checkmarks for a direct link to the respective extension galle
 
 [owl]: https://owl.sidhant.io/
 [owl-ff]: https://addons.mozilla.org/firefox/addon/owl/
+
+
+# Outdated Global Dark extensions
+
+Older, possibly unmaintained extensions (showing last update; older than one year):
+
+| Extension                                  | Chrome               | Firefox v57+         | Opera          | Safari | Edge | Users   |
+|--------------------------------------------|:--------------------:|:--------------------:|:--------------:|:------:|:----:|:-------:|
+| [Dark theme everywhere][dtevery] (06/2016) | [✔️][dtevery-ch]      | ❌                   | :star:         | ❌     | ❌   | 7,000   |
