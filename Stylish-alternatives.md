@@ -7,12 +7,13 @@ You can click the checkmarks for a direct link to the respective extension galle
 | Extension                                  | Chrome            | Firefox<br>v57+   | Opera          | Safari | Edge | Users<br>(09/2018) |
 |--------------------------------------------|:-----------------:|:-----------------:|:--------------:|:------:|:----:|:-------:|
 | [Stylus][stylus] :lollipop:                | [✔️][stylus-ch]    | [✔️][stylus-ff]   | [✔️][stylus-op] | ❌    | ❌   | 250,000 |
+| [Live CSS Editor][livecss]                 | [✔️][livecss-ch]   | ❌                | :star:         | ?     | ❌   | 43,000  |
 | [Magic CSS][magic]                         | [✔️][magic-ch]     | [✔️][magic-ff]    | [✔️][magic-op]  | ❌ | [✔️][magic-ed] | 32,000 |
 | User JavaScript and CSS :muscle:           | [✔️][ujscss-ch]    | ❌                | :star:         | ❌    | ❌   | 20,000  |
 | Styler :muscle:                            | [✔️][styler-ch]    | [✔️][styler-ff]   | :star:         | ❌    | ❌   | 10,000  |
-| JScript tricks :muscle:                    | [✔️][jstricks2-ch] | ❌                | ❌             | ❌    | ❌   | 3,300   |
+| JScript tricks :muscle:                    | [✔️][jstricks2-ch] | ❌                | :star:         | ❌    | ❌   | 3,300   |
 | [xStyle][xstyle] :pear: :lollipop:         | [✔️][xstyle-ch]    | [✔️][xstyle-ff]   | :star:         | ❌    | ❌   | 3,000   |
-| JavaScript Tricks :muscle:                 | [✔️][jstricks1-ch] | ❌                | ❌             | ❌    | ❌   | 550     |
+| JavaScript Tricks :muscle:                 | [✔️][jstricks1-ch] | ❌                | :star:         | ❌    | ❌   | 550     |
 | [reStyle][resty1] :eyes: :lollipop:        | ❌                 | [✔️][resty1-ff]   | ❌             | ❌    | ❌   | 130     |
 | [ReStyle][resty2] :eyes:                   | ❌                 | [✔️][resty2-ff]   | ❌             | ❌    | ❌   | 70      |
 | [Super CSS Inject][supercss]               | [✔️][supercss-ch]  | [✔️][supercss-ff] | :star:         | ❌    | ❌   | 20      |
@@ -21,6 +22,10 @@ You can click the checkmarks for a direct link to the respective extension galle
 [stylus-ch]: https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne
 [stylus-ff]: https://addons.mozilla.org/en-US/firefox/addon/styl-us/
 [stylus-op]: https://addons.opera.com/en/extensions/details/stylus/
+
+[livecss]: http://www.livecsseditor.com/
+[livecss-ch]: https://chrome.google.com/webstore/detail/live-css-editor/oelggcmknbjmhkpgjfhakedcfnkgbdpg
+[livecss-ff]: 
 
 [magic]: https://webextensions.org/
 [magic-ch]: https://chrome.google.com/webstore/detail/ifhikkcafabcgolfjegfcgloomalapol
