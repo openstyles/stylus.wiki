@@ -26,7 +26,6 @@ You can click the checkmarks for a direct link to the respective extension galle
 
 [livecss]: http://www.livecsseditor.com/
 [livecss-ch]: https://chrome.google.com/webstore/detail/live-css-editor/oelggcmknbjmhkpgjfhakedcfnkgbdpg
-[livecss-ff]: 
 
 [magic]: https://webextensions.org/
 [magic-ch]: https://chrome.google.com/webstore/detail/ifhikkcafabcgolfjegfcgloomalapol
