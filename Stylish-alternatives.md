@@ -6,19 +6,27 @@ You can click the checkmarks for a direct link to the respective extension galle
 
 | Extension                                  | Chrome            | Firefox<br>v57+   | Opera          | Safari | Edge | Users<br>(09/2018) |
 |--------------------------------------------|:-----------------:|:-----------------:|:--------------:|:------:|:----:|:-------:|
-| [Stylus][stylus] :lollipop:                | [✔️][stylus-ch]    | [✔️][stylus-ff]   | [✔️][stylus-op] | ❌     | ❌   | 250,000 |
-| User JavaScript and CSS :muscle:           | [✔️][ujscss-ch]    | ❌                | :star:         | ❌     | ❌   | 20,000  |
-| Styler :muscle:                            | [✔️][styler-ch]    | [✔️][styler-ff]   | :star:         | ❌     | ❌   | 10,000  |
-| JScript tricks :muscle:                    | [✔️][jstricks2-ch] | ❌                | ❌             | ❌     | ❌   | 3,300   |
-| [xStyle][xstyle] :pear: :lollipop:         | [✔️][xstyle-ch]    | [✔️][xstyle-ff]   | :star:         | ❌     | ❌   | 3,000   |
-| JavaScript Tricks :muscle:                 | [✔️][jstricks1-ch] | ❌                | ❌             | ❌     | ❌   | 550     |
-| [reStyle][resty1] :eyes: :lollipop:        | ❌                 | [✔️][resty1-ff]   | ❌             | ❌     | ❌   | 130     |
-| [ReStyle][resty2] :eyes:                   | ❌                 | [✔️][resty2-ff]   | ❌             | ❌     | ❌   | 70      |
+| [Stylus][stylus] :lollipop:                | [✔️][stylus-ch]    | [✔️][stylus-ff]   | [✔️][stylus-op] | ❌    | ❌   | 250,000 |
+| [Magic CSS][magic]                         | [✔️][magic-ch]     | [✔️][magic-ff]    | [✔️][magic-op]  | ❌ | [✔️][magic-ed] | 32,000 |
+| User JavaScript and CSS :muscle:           | [✔️][ujscss-ch]    | ❌                | :star:         | ❌    | ❌   | 20,000  |
+| Styler :muscle:                            | [✔️][styler-ch]    | [✔️][styler-ff]   | :star:         | ❌    | ❌   | 10,000  |
+| JScript tricks :muscle:                    | [✔️][jstricks2-ch] | ❌                | ❌             | ❌    | ❌   | 3,300   |
+| [xStyle][xstyle] :pear: :lollipop:         | [✔️][xstyle-ch]    | [✔️][xstyle-ff]   | :star:         | ❌    | ❌   | 3,000   |
+| JavaScript Tricks :muscle:                 | [✔️][jstricks1-ch] | ❌                | ❌             | ❌    | ❌   | 550     |
+| [reStyle][resty1] :eyes: :lollipop:        | ❌                 | [✔️][resty1-ff]   | ❌             | ❌    | ❌   | 130     |
+| [ReStyle][resty2] :eyes:                   | ❌                 | [✔️][resty2-ff]   | ❌             | ❌    | ❌   | 70      |
+| [Super CSS Inject][supercss]               | [✔️][supercss-ch]  | [✔️][supercss-ff] | :star:         | ❌    | ❌   | 20      |
 
 [stylus]: https://github.com/openstyles/stylus
 [stylus-ch]: https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne
 [stylus-ff]: https://addons.mozilla.org/en-US/firefox/addon/styl-us/
 [stylus-op]: https://addons.opera.com/en/extensions/details/stylus/
+
+[magic]: https://webextensions.org/
+[magic-ch]: https://chrome.google.com/webstore/detail/ifhikkcafabcgolfjegfcgloomalapol
+[magic-ff]: https://addons.mozilla.org/firefox/addon/live-editor-for-css-and-less/
+[magic-op]: https://addons.opera.com/extensions/details/live-editor-for-css-and-less-magic-css/
+[magic-ed]: https://www.microsoft.com/store/p/live-editor-for-css-and-less-magic-css/9nzmvhmw5md1
 
 [ujscss-ch]: https://chrome.google.com/webstore/detail/user-javascript-and-css/nbhcbdghjpllgmfilhnhkllmkecfmpld
 
@@ -39,6 +47,10 @@ You can click the checkmarks for a direct link to the respective extension galle
 [resty2]: https://gitlab.com/4151/WebExt/ReStyle
 [resty2-ff]: https://addons.mozilla.org/en-US/firefox/addon/restyle/
 
+[supercss]: https://github.com/nelsonr/super_css_inject
+[supercss-ff]: https://addons.mozilla.org/firefox/addon/super-css-inject/
+[supercss-ch]: https://chrome.google.com/webstore/detail/super-css-inject/pcfpmmmjdgngeidaggcahhoncahmpiin
+
 :lollipop: Can install styles from userstyles.org<br>
 :pear: Can install styles from freestyler.ws<br>
 :eyes: There are 3 different extensions named restyle<br>
@@ -52,6 +64,7 @@ Older, possibly unmaintained extensions (showing last update; older than one yea
 
 * [Custom Style Script](https://mybrowseraddon.com/custom-style-script.html) ([Chrome](https://chrome.google.com/webstore/detail/custom-style-script/ecjfaoeopefafjpdgnfcjnhinpbldjij), [Firefox v57+](https://addons.mozilla.org/en-US/firefox/addon/custom-style-script/), [Opera](https://addons.opera.com/en/extensions/details/custom-style-script/)) - 05/2017
 * [Freestyler](https://freestyler.ws/) ([Chrome](https://chrome.google.com/webstore/detail/hihigldmabkodfpehkgdemjklmaebmca), Firefox < v57 *inofficial*, [Opera](https://addons.opera.com/extensions/download/freestyler/), [Safari](https://safari-extensions.apple.com/details/?id=ws.freestyler.freestyler-SRV36C8E2C)) - 03/2016
+* Jimmy's CSS Injector ([Chrome](https://chrome.google.com/webstore/detail/jimmys-css-injector/cdelafiegdlpmfomhfcckgaihmclcgmd)) - 09/2017
 * [restyle](https://github.com/marcan/restyle) :eyes: ([Chrome](https://chrome.google.com/webstore/detail/restyle/bldnjpcciemkbmbbfpehdmdhiaemidce)) - 2/2017
 * [reStyler](https://github.com/asimen1/restyler) ([Chrome](https://chrome.google.com/webstore/detail/restyler/ofkkcnbmhaodoaehikkibjanliaeffel)) - 09/2017
 * [Osprey](https://github.com/JackCDK/osprey) ([Chrome](https://chrome.google.com/webstore/detail/osprey/ekjapccimkannnfgcnnoajhfdglobgak)) - 03/2017
