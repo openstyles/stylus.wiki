@@ -9,6 +9,7 @@ You can click the checkmarks for a direct link to the respective extension galle
 | [Stylus][stylus] :lollipop:                | [✔️][stylus-ch]    | [✔️][stylus-ff]   | [✔️][stylus-op] | ❌    | ❌   | 250,000 |
 | [Live CSS Editor][livecss]                 | [✔️][livecss-ch]   | ❌                | :star:         | ?     | ❌   | 43,000  |
 | [Magic CSS][magic]                         | [✔️][magic-ch]     | [✔️][magic-ff]    | [✔️][magic-op]  | ❌ | [✔️][magic-ed] | 32,000 |
+| [User CSS][user-css]                       | [✔️][user-css-ch]  | ❌                | :star:         | ❌    | ❌   | 21,000 |
 | User JavaScript and CSS :muscle:           | [✔️][ujscss-ch]    | ❌                | :star:         | ❌    | ❌   | 20,000  |
 | Styler :muscle:                            | [✔️][styler-ch]    | [✔️][styler-ff]   | :star:         | ❌    | ❌   | 10,000  |
 | JScript tricks :muscle:                    | [✔️][jstricks2-ch] | ❌                | :star:         | ❌    | ❌   | 3,300   |
@@ -32,6 +33,9 @@ You can click the checkmarks for a direct link to the respective extension galle
 [magic-ff]: https://addons.mozilla.org/firefox/addon/live-editor-for-css-and-less/
 [magic-op]: https://addons.opera.com/extensions/details/live-editor-for-css-and-less-magic-css/
 [magic-ed]: https://www.microsoft.com/store/p/live-editor-for-css-and-less-magic-css/9nzmvhmw5md1
+
+[user-css]: http://dimox.name/user-css-extension-custom-styles-for-web-sites/
+[user-css-ch]: https://chrome.google.com/webstore/detail/user-css/okpjlejfhacmgjkmknjhadmkdbcldfcb
 
 [ujscss-ch]: https://chrome.google.com/webstore/detail/user-javascript-and-css/nbhcbdghjpllgmfilhnhkllmkecfmpld
 
