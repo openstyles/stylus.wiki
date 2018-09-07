@@ -117,7 +117,7 @@ You can click the checkmarks for a direct link to the respective extension galle
 
 [nmpro]: https://mybrowseraddon.com/night-mode.html
 [nmpro-ch]: https://chrome.google.com/webstore/detail/night-mode/gbilbeoogenjmnabenfjfoockmpfnjoh
-[nmpro-ff]: https://addons.mozilla.org/firefox/addon/night-mode-pro/
+[nmpro-ff]: https://addons.mozilla.org/firefox/addon/night-mode-pro-w/
 [nmpro-op]: https://addons.opera.com/extensions/details/night-mode-2/
 
 [dbalt]: https://github.com/m-khvoinitsky/dark-background-light-text-extension
