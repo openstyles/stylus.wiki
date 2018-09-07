@@ -7,7 +7,6 @@ You can click the checkmarks for a direct link to the respective extension galle
 | Extension                                  | Chrome            | Firefox<br>v57+   | Opera          | Safari | Edge | Users<br>(09/2018) |
 |--------------------------------------------|:-----------------:|:-----------------:|:--------------:|:------:|:----:|:-------:|
 | [Stylus][stylus] :lollipop:                | [✔️][stylus-ch]    | [✔️][stylus-ff]   | [✔️][stylus-op] | ❌    | ❌   | 250,000 |
-| [Live CSS Editor][livecss]                 | [✔️][livecss-ch]   | ❌                | :star:         | ?     | ❌   | 43,000  |
 | [Magic CSS][magic]                         | [✔️][magic-ch]     | [✔️][magic-ff]    | [✔️][magic-op]  | ❌ | [✔️][magic-ed] | 32,000 |
 | [User CSS][user-css]                       | [✔️][user-css-ch]  | ❌                | :star:         | ❌    | ❌   | 21,000 |
 | User JavaScript and CSS :muscle:           | [✔️][ujscss-ch]    | ❌                | :star:         | ❌    | ❌   | 20,000  |
@@ -23,9 +22,6 @@ You can click the checkmarks for a direct link to the respective extension galle
 [stylus-ch]: https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne
 [stylus-ff]: https://addons.mozilla.org/en-US/firefox/addon/styl-us/
 [stylus-op]: https://addons.opera.com/en/extensions/details/stylus/
-
-[livecss]: http://www.livecsseditor.com/
-[livecss-ch]: https://chrome.google.com/webstore/detail/live-css-editor/oelggcmknbjmhkpgjfhakedcfnkgbdpg
 
 [magic]: https://webextensions.org/
 [magic-ch]: https://chrome.google.com/webstore/detail/ifhikkcafabcgolfjegfcgloomalapol
@@ -73,11 +69,15 @@ Older, possibly unmaintained extensions (showing last update; older than one yea
 * [Custom Style Script](https://mybrowseraddon.com/custom-style-script.html) ([Chrome](https://chrome.google.com/webstore/detail/custom-style-script/ecjfaoeopefafjpdgnfcjnhinpbldjij), [Firefox v57+](https://addons.mozilla.org/en-US/firefox/addon/custom-style-script/), [Opera](https://addons.opera.com/en/extensions/details/custom-style-script/)) - 05/2017
 * [Freestyler](https://freestyler.ws/) ([Chrome](https://chrome.google.com/webstore/detail/hihigldmabkodfpehkgdemjklmaebmca), Firefox < v57 *inofficial*, [Opera](https://addons.opera.com/extensions/download/freestyler/), [Safari](https://safari-extensions.apple.com/details/?id=ws.freestyler.freestyler-SRV36C8E2C)) - 03/2016
 * Jimmy's CSS Injector ([Chrome](https://chrome.google.com/webstore/detail/jimmys-css-injector/cdelafiegdlpmfomhfcckgaihmclcgmd)) - 09/2017
+* [Live CSS Editor][livecss] ([Chrome][livecss-ch]) - 12/2014
 * [restyle](https://github.com/marcan/restyle) :eyes: ([Chrome](https://chrome.google.com/webstore/detail/restyle/bldnjpcciemkbmbbfpehdmdhiaemidce)) - 2/2017
 * [reStyler](https://github.com/asimen1/restyler) ([Chrome](https://chrome.google.com/webstore/detail/restyler/ofkkcnbmhaodoaehikkibjanliaeffel)) - 09/2017
 * [Osprey](https://github.com/JackCDK/osprey) ([Chrome](https://chrome.google.com/webstore/detail/osprey/ekjapccimkannnfgcnnoajhfdglobgak)) - 03/2017
 * [Stylebot](http://stylebot.me/) ([Chrome](https://chrome.google.com/webstore/detail/stylebot/oiaejidbmkiecgbjeifoejpgmdaleoha)) - 12/2013
 * StylRRR ([Firefox < v57](https://addons.mozilla.org/en-US/firefox/addon/stylrrr/)) - 09/2016
+
+[livecss]: http://www.livecsseditor.com/
+[livecss-ch]: https://chrome.google.com/webstore/detail/live-css-editor/oelggcmknbjmhkpgjfhakedcfnkgbdpg
 
 
 [//]: # (Style changers, no direct CSS editing)
