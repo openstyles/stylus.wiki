@@ -39,7 +39,7 @@ Now we need to find a style to install.
 
 To install a file, open the file within the browser. The file can be hosted *anywhere* on the web, or on your local drive.
 
-For example, to add a [Quora.com](https://www.quora.com/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) Dark theme, go to https://github.com/StylishThemes/Quora-Dark#installation (you don't need to be logged in), then click the "Install the usercss" link.
+For example, to add a [Quora.com](https://www.quora.com/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) Dark theme, go to [Quora Dark installation instructions](https://github.com/StylishThemes/Quora-Dark#installation) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) (you don't need to be logged in), then click the "Install the usercss" link.
 
 ![install the usercss](https://user-images.githubusercontent.com/136959/45229279-0b06e680-b28b-11e8-8f73-4b8ce6ba6cf9.png)
 
