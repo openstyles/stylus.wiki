@@ -6,9 +6,10 @@
   - [[Options]]
   - [[Popup]]
   - [[Colorpicker]]
+  - [[UserCSS]]
 * Userstyles
   - [[Writing styles]]
-  - [[UserCSS]]
+  - [[UserCSS authors]]
   - [[Styling Firefox UI]]
 * Browser Extension
   * [[Install Stylus from GitHub]]

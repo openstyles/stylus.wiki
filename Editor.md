@@ -173,7 +173,7 @@ Clicking on the information icon (![info-icon](https://user-images.githubusercon
 
 * Clicking "Export" will open a "Style in Mozilla format" popup window.
 * All content will be initially selected.
-* Copy the content using (<kbd>Ctrl</kbd> or <kbd>Command</kbd>)+<kbd>c</kbd> (depending on the keymap) or right-click and select copy.
+* Copy the content using (<kbd>Ctrl</kbd> or <kbd>⌘</kbd>) + <kbd>c</kbd> (depending on the keymap) or right-click and select copy.
 * Paste the style elsewhere.
 
 ## Options
@@ -352,7 +352,7 @@ An "Applies to" block will appear **after** every editor.
 
 ### Pasting into the editor
 
-Right-clicking (or use <kbd>Ctrl</kbd>+<kbd>v</kbd> depending on the keymap) and pasting CSS that contains a `@-moz-document` wrapper into any editor section will open a "Paste the Mozilla-format code" popup.
+Right-clicking (or use <kbd>Ctrl</kbd> or <kbd>⌘</kbd> + <kbd>v</kbd> depending on the keymap) and pasting CSS that contains a `@-moz-document` wrapper into any editor section will open a "Paste the Mozilla-format code" popup.
 
 <details>
 <summary>Paste Mozilla-format popup</summary>
@@ -390,4 +390,4 @@ An "Applies to" block will appear **before** every `@-moz-document` block.
 
 ### Pasting into the editor
 
-Right-clicking (or use <kbd>Ctrl</kbd>+<kbd>v</kbd> depending on the keymap) and pasting CSS that contains a `@-moz-document` wrapper into the editor while in UserCSS mode will paste the CSS at the current cursor position and add a new applies to block above it the wrapper.
+Right-clicking (or use <kbd>Ctrl</kbd> or <kbd>⌘</kbd> + <kbd>v</kbd> depending on the keymap) and pasting CSS that contains a `@-moz-document` wrapper into the editor while in UserCSS mode will paste the CSS at the current cursor position and add a new applies to block above it the wrapper.
