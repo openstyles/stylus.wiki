@@ -5,7 +5,7 @@ UserCSS authors, please refer to the [[UserCSS authors|UserCSS-authors]] page fo
 * [What is UserCSS?](#what-is-usercss)
 * [How do I install UserCSS?](#how-do-i-install-usercss)
 * [How do I customize UserCSS?](#how-do-i-customize-usercss)
-* [Awesome! Now I want to create my own](#awesome--now-i-want-to-create-my-own)
+* [Awesome! Now I want to create my own](#awesome-now-i-want-to-create-my-own)
 
 # What is UserCSS?
 
