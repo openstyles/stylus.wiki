@@ -117,7 +117,7 @@ Do the following:
 
 # How do I customize UserCSS?
 
-To configure a UserCSS, go to the [[Manager]] page (or the [[Popup|Popup#interface]) and click on the "Configure" icon (![config-icon](https://user-images.githubusercontent.com/136959/44560622-3f6c9580-a716-11e8-9bb0-bed76fcbed8f.png)) next to the style name to open the dialog.
+To configure a UserCSS, go to the [[Manager]] page (or the [[Popup|Popup#interface]]) and click on the "Configure" icon (![config-icon](https://user-images.githubusercontent.com/136959/44560622-3f6c9580-a716-11e8-9bb0-bed76fcbed8f.png)) next to the style name to open the dialog.
 
 ![usercss-config-icon](https://user-images.githubusercontent.com/136959/45587811-b1c53580-b8d0-11e8-9e32-2363a239aa00.png)
 
