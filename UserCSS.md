@@ -23,8 +23,8 @@ First, you need a userstyle manager that supports installing UserCSS.
 
 Currently these two extensions support UserCSS, but the UserCSS is not standardized, so a userstyle may work in one, but not the other.
 
-* Stylus for [Firefox](https://addons.mozilla.org/en-US/firefox/addon/styl-us/), [Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne) or [Opera](https://addons.opera.com/en-gb/extensions/details/stylus/) (recommended).
-* xStyle for [Firefox](https://addons.mozilla.org/firefox/addon/xstyle/) or [Chrome](https://chrome.google.com/webstore/detail/xstyle/hncgkmhphmncjohllpoleelnibpmccpj).
+* Stylus for [Firefox](https://addons.mozilla.org/en-US/firefox/addon/styl-us/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png), [Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) or [Opera](https://addons.opera.com/en-gb/extensions/details/stylus/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) (recommended).
+* xStyle for [Firefox](https://addons.mozilla.org/firefox/addon/xstyle/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) or [Chrome](https://chrome.google.com/webstore/detail/xstyle/hncgkmhphmncjohllpoleelnibpmccpj) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png).
 
 We do work very hard to make sure Stylus supports all existing standards of UserCSS; we're also trying to improve that standard.
 
@@ -39,7 +39,7 @@ Now we need to find a style to install.
 
 To install a file, open the file within the browser. The file can be hosted *anywhere* on the web, or on your local drive.
 
-For example, to add a [Quora.com](https://www.quora.com/) Dark theme, go to https://github.com/StylishThemes/Quora-Dark#installation (you don't need to be logged in), then click the "Install the usercss" link.
+For example, to add a [Quora.com](https://www.quora.com/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) Dark theme, go to https://github.com/StylishThemes/Quora-Dark#installation (you don't need to be logged in), then click the "Install the usercss" link.
 
 ![install the usercss](https://user-images.githubusercontent.com/136959/45229279-0b06e680-b28b-11e8-8f73-4b8ce6ba6cf9.png)
 
@@ -150,10 +150,10 @@ After making the desired changes and click on:
 
 Before we jump into creating UserCSS styles. Make sure you learn or already know some of the following:
 
-* [Basic CSS](https://learn.freecodecamp.org/responsive-web-design/basic-css).
+* [Basic CSS](https://learn.freecodecamp.org/responsive-web-design/basic-css) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png).
 * Advanced CSS (optional):
   * CSS variables (Covered in the Basic CSS course above)
-  * [LESS](http://lesscss.org/)
-  * [Stylus language](http://stylus-lang.com/)
+  * [LESS](http://lesscss.org/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png).
+  * [Stylus language](http://stylus-lang.com/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png).
 
 Then when you're ready, read over our documentation for [[Writing styles]] and [[UserCSS authors]].
