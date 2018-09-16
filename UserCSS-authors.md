@@ -168,7 +168,7 @@ The contents of the configure dialog depend on the UserCSS `@var` [type](#type) 
 * checkbox - A checkbox will be provided; it is styled as a sliding switch.
 * select - A dropdown select with preset options will be provided.
 * number - A plain number input is provided (added in Stylus v1.4.22).
-* range - A plain range slider is provided; and surrounded by spans showing the default & any min or max value, if set (added in Stylus v1.4.22).
+* range - A plain range slider is provided along with the current value and any units (if set) (added in Stylus v1.4.22).
 
 Make the desired changes and click:
 
@@ -490,8 +490,9 @@ The default value for the variable. Having a default value is mandatory.
 * `checkbox` - Set `1` for checked or `0` for unchecked.
 * `range` - Include an array of values (added in Stylus v1.4.22):
   * Set as `[default, min, max, step, units]`.
-  * All items but the `default` value are optional; and the default value is *always* expected to be first.
-  * The `units` value may be added in at any position since it's non-numeric; but the `min`, `max` and `step` values are set in order, e.g. `[5, 'px', 0, 10, 1]`, `[5, 0, 'px', 10, 1]`, `[5, 0, 10, 'px', 1]` or `[5, 0, 10, 1, 'px']` *will all* set the default to `5`, min to `0`, max to `10`, step to `1` and the units to `px`.
+  * All items but the `default` value are optional.
+  * The `default`, `min`, `max` and `step` values *must* be numeric, or they are ignored or throw an error.
+  * The `units` value may be added in at any position since it's non-numeric; but the `default`, `min`, `max` and `step` values are set in order, e.g. `['px', 5, 0, 10, 1]`, `[5, 0, 'px', 10, 1]` or `[5, 0, 10, 'px', 1]`, etc, *will all* set the default to `5`, min to `0`, max to `10`, step to `1` and the units to `px`.
   * Only the first units value entry will be used, any additional (non numeric) entries will be ignored, e.g. `[5, 0, 10, 1, 'px', 'em']` will only set the units to `px`. The `em` entry is removed.
   * ⚠ because we're parsing the meta data as JSON, all fractional values *must* include an integer value, e.g. `[.5]` will cause a parse error, so use `[0.5]`
   * ⚠ this variable option is not (yet) supported by other userstyle managers, so make sure your users are aware of this fact.
@@ -570,7 +571,7 @@ Use backtick (`` ` ``) to enclose multi-line string.
 @var select   fontName   "Font name"    ["Arial", "Consolas*", "Times New Roman"]
 @var select   fontBkgd   "Body background color"   {
   "Near Black": "#111111",
-  "Near White": "#eeeeee"
+  "Near White*": "#eeeeee"
 }
 @var text     bkgdImg    "Bkgd image"   "'http://example.com/bkgd.jpg'"
 @var text     logoImg    "Logo image"   none
