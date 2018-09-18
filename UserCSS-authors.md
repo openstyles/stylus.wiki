@@ -500,7 +500,7 @@ The default value for the variable. Having a default value is mandatory.
 * `number` - Same as `range` (added in Stylus v1.4.22). The only differences are:
   * A plain number type input is rendered.
   * Min & max values are not included around the input.
-  * Any manual user inputs will be clamped to the min (`0` if not set), max (`100` if not set), and step (if set), e.g. if the max is set to `10` and the user inputs `12`, the value will be set to `10`; also if the step is set to `0.5` and the user inputs `1.9`, the value will be adjusted to `1.5` as it rounds down to get to the closest step.
+  * Any manual user inputs will be clamped to the min, max, and step (if set), e.g. if the max is set to `10` and the user inputs `12`, the value will be set to `10`; also if the step is set to `0.5` and the user inputs `1.9`, the value will be adjusted to `1.5` as it rounds the value to get to the closest step.
 * `select`
   * Use a JSON format for the values set in the select's options.
   * Each key:value pair represents an option.
