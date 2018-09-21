@@ -167,8 +167,8 @@ The contents of the configure dialog depend on the UserCSS `@var` [type](#type) 
 * color - A color type input is shown along with a slider to set the opacity.
 * checkbox - A checkbox will be provided; it is styled as a sliding switch.
 * select - A dropdown select with preset options will be provided.
-* number - A plain number input is provided (added in Stylus v1.4.22).
-* range - A plain range slider is provided along with the current value and any units (if set) (added in Stylus v1.4.22).
+* number - A plain number input is provided (added in Stylus v1.4.23).
+* range - A plain range slider is provided along with the current value and any units (if set) (added in Stylus v1.4.23).
 
 Make the desired changes and click:
 
@@ -469,8 +469,8 @@ Choose one of these types to be used within the configuration menu
 * color - Provides color type input with alpha slider.
 * checkbox - Provides a checkbox styled as slide switch.
 * select - Provides a select element (same as `dropdown` and `image` types provided by xStyle).
-* range - Provides a range slider with the current value, and any units, displayed (added in Stylus v1.4.22).
-* number - Provides a plain number type input element with user input clamped to any min, max or step values (added in Stylus v1.4.22).
+* range - Provides a range slider with the current value, and any units, displayed (added in Stylus v1.4.23).
+* number - Provides a plain number type input element with user input clamped to any min, max or step values (added in Stylus v1.4.23).
 
 #### `name`
 
@@ -488,7 +488,7 @@ The default value for the variable. Having a default value is mandatory.
     If the string contains a colon (`:`), wrapping in sngle quotes *and* additional wrapping in double quotes is required.
 * `color` - Use a hex (3, 4, 6 or 8-digit hex codes), rgb or rgba color.
 * `checkbox` - Set `1` for checked or `0` for unchecked.
-* `range` - Include an array of values (added in Stylus v1.4.22):
+* `range` - Include an array of values (added in Stylus v1.4.23):
   * Set as `[default, min, max, step, units]`.
   * All items but the `default` value are optional.
   * The `default`, `min`, `max` and `step` values *must* be numeric (or `null`), or it will cause a parsing error.
@@ -497,11 +497,11 @@ The default value for the variable. Having a default value is mandatory.
   * Only the first units value entry will be used, any additional (non numeric) entries will be ignored, e.g. `[5, 0, 10, 1, 'px', 'em']` will only set the units to `px`. The `em` entry is removed.
   * ⚠ because we're parsing the meta data as JSON, all fractional values *must* include an integer value, e.g. `[.5]` will cause a parse error, so use `[0.5]`
   * ⚠ this variable option is not (yet) supported by other userstyle managers, so please make sure your users are aware of this fact.
-* `number` - Same as `range` (added in Stylus v1.4.22). The only difference is that a plain number type input is rendered.
+* `number` - Same as `range` (added in Stylus v1.4.23). The only difference is that a plain number type input is rendered.
 * `select`
   * Use a JSON format for the values set in the select's options.
   * Each key:value pair represents an option.
-  * Default options can be indicated by adding an asterisk to the end of the key name (added in Stylus v1.4.22), e.g.
+  * Default options can be indicated by adding an asterisk to the end of the key name (added in Stylus v1.4.23), e.g.
     * `["Arial", "Consolas*", "Times New Roman"]` ("Consolas" will be set as the default).
     * `"nearWhite*": "#ddd"` ("nearWhite" is set as the default).
     * `"near_white*:Near White": "#ddd"` ("near_white" is set as the default).
