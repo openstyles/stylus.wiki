@@ -13,7 +13,7 @@ UserCSS is essentially a CSS stylesheet with some extra data added to the beginn
 
 So what's all the **hype** about it?
 
-The important thing to know is that using it can **preserve your privacy**. A UserCSS style can be hosted and installed from anywhere, even your own drive. Some userstyle web sites will track everything you do, every style you install, and every page you visit; when paired with a userstyle manager in the browser, they can know everything you do within that browser. Everything! We emphasize *can perserve* as it is dependent on where the UserCSS is hosted.
+The important thing to know is that using it can **preserve your privacy**. A UserCSS style can be hosted and installed from anywhere, even your own drive. Some userstyle web sites will track everything you do, every style you install, and every page you visit; when paired with a userstyle manager in the browser, they can know everything you do within that browser. Everything! We emphasize *can preserve* as it is dependent on where the UserCSS is hosted.
 
 # How do I install UserCSS?
 
