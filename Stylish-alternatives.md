@@ -97,6 +97,7 @@ You can click the checkmarks for a direct link to the respective extension galle
 | [Night Mode Pro][nmpro]                 | [✔️][nmpro-ch]        | [✔️][nmpro-ff]       | [✔️][nmpro-op]  | ❌     | ❌   | 200,000 |
 | [Dark Background and Light Text][dbalt] | ❌                   | [✔️][dbalt-ff]        | ❌             | ❌     | ❌   | 48,000  |
 | [Dark Night Mode][dnm]                  | [✔️][dnm-ch]          | [✔️][dnm-ff]         | :star:         | ❌     | ❌   | 34,000  |
+| [Midnight Lizard][lizard]               | [✔️][lizard-ch]       | [✔️][lizard-ff]      | :star:         | ❌     | ❌   | 21,000  |
 | [Dark Mode / Night Reader][dmnreader]   | [✔️][dmnreader-ch]    | [✔️][dmnreader-ff]   | :star:         | ❌     | ❌   | 14,000  |
 | [Super Dark Mode][superdm]              | [✔️][superdm-ch]      | [✔️][superdm-ff]     | :star:         | ❌     | ❌   | 12,000  |
 | [Owl][owl]                              | ❌                    | [✔️][owl-ff]         | ❌             | ❌     | ❌   | 5,200   |
@@ -126,6 +127,10 @@ You can click the checkmarks for a direct link to the respective extension galle
 [dnm]: https://darknightmode.com/
 [dnm-ch]: https://chrome.google.com/webstore/detail/dark-night-mode/bhbekkddpbpbibiknkcjamlkhoghieie
 [dnm-ff]: https://addons.mozilla.org/firefox/addon/dark-night-mode/
+
+[lizard]: https://github.com/Midnight-Lizard/Midnight-Lizard
+[lizard-ch]: https://chrome.google.com/webstore/detail/midnight-lizard/pbnndmlekkboofhnbonilimejonapojg
+[lizard-ff]: https://addons.mozilla.org/firefox/addon/midnight-lizard-quantum/
 
 [dmnreader]: https://gitlab.com/o9000/darken
 [dmnreader-ch]: https://chrome.google.com/webstore/detail/dark-mode-night-reader/hmafjphdklmdjfcnljjeonfpgafanjjc
