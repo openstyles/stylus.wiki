@@ -17,6 +17,7 @@ You can click the checkmarks for a direct link to the respective extension galle
 | [reStyle][resty1] :eyes: :lollipop:        | ❌                 | [✔️][resty1-ff]   | ❌             | ❌    | ❌   | 130     |
 | [ReStyle][resty2] :eyes:                   | ❌                 | [✔️][resty2-ff]   | ❌             | ❌    | ❌   | 70      |
 | [Super CSS Inject][supercss]               | [✔️][supercss-ch]  | [✔️][supercss-ff] | :star:         | ❌    | ❌   | 20      |
+| [Cascadea][cascadea]                       | ❌                 | ❌                | ❌             | [✔️][cascadea] | ❌ | ? |
 
 [stylus]: https://github.com/openstyles/stylus
 [stylus-ch]: https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne
@@ -54,6 +55,8 @@ You can click the checkmarks for a direct link to the respective extension galle
 [supercss]: https://github.com/nelsonr/super_css_inject
 [supercss-ff]: https://addons.mozilla.org/firefox/addon/super-css-inject/
 [supercss-ch]: https://chrome.google.com/webstore/detail/super-css-inject/pcfpmmmjdgngeidaggcahhoncahmpiin
+
+[cascadea]:https://cascadea.app/
 
 :lollipop: Can install styles from userstyles.org<br>
 :pear: Can install styles from freestyler.ws<br>
