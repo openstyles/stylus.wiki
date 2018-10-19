@@ -17,7 +17,7 @@ You can click the checkmarks for a direct link to the respective extension galle
 | [reStyle][resty1] :eyes: :lollipop:        | ❌                 | [✔️][resty1-ff]   | ❌             | ❌    | ❌   | 130     |
 | [ReStyle][resty2] :eyes:                   | ❌                 | [✔️][resty2-ff]   | ❌             | ❌    | ❌   | 70      |
 | [Super CSS Inject][supercss]               | [✔️][supercss-ch]  | [✔️][supercss-ff] | :star:         | ❌    | ❌   | 20      |
-| [Cascadea][cascadea]                       | ❌                 | ❌                | ❌             | [✔️][cascadea] | ❌ | ? |
+| [Cascadea][cascadea] :lollipop:                      | ❌                 | ❌                | ❌             | [✔️][cascadea]  | ❌ | ? |
 
 [stylus]: https://github.com/openstyles/stylus
 [stylus-ch]: https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne
