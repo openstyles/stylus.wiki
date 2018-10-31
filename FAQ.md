@@ -88,6 +88,7 @@ To fix this, copy the `@-moz-document` entries into its corresponding “Applies
 | ![before](https://user-images.githubusercontent.com/136959/43366969-1c554ffc-930b-11e8-8d21-b76c8ea30877.png) |  ![after](https://user-images.githubusercontent.com/136959/43366981-4e097e42-930b-11e8-8590-288ac9de78d4.png) |
 
 The easiest way to do this is to click inside the editor, then:
+* **Click the Export button** under "Mozilla Format"
 * Select all content (<kbd>⌘</kbd> or <kbd>Ctrl</kbd> + <kbd>a</kbd>).
 * Cut (<kbd>⌘</kbd> or <kbd>Ctrl</kbd> + <kbd>x</kbd>).
 * Paste (<kbd>⌘</kbd> or <kbd>Ctrl</kbd> + <kbd>v</kbd>) the content back into the editor.
