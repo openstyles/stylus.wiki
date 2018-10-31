@@ -8,6 +8,7 @@
 * [Why doesn't my favorite style work in Firefox 57+?](#why-doesnt-my-favorite-style-work-in-firefox-57)
 * [Why doesn't my favorite style work in Firefox 61+?](#why-doesnt-my-favorite-style-work-in-firefox-61)
 * [How do I install Stylus from GitHub?](#how-do-i-install-stylus-from-github)
+* [What is the easiest way to duplicate a style (locally)?](#what-is-the-easiest-way-to-duplicate-a-style)
 
 ## Your feedback
 
@@ -93,6 +94,17 @@ The easiest way to do this is to click inside the editor, then:
 * Cut (<kbd>⌘</kbd> or <kbd>Ctrl</kbd> + <kbd>x</kbd>).
 * Paste (<kbd>⌘</kbd> or <kbd>Ctrl</kbd> + <kbd>v</kbd>) the content back into the editor.
 * A “Paste the Mozilla-format code” dialog box will open. Use the “Overwrite style” button.
+
+## What is the easiest way to duplicate a style?
+
+**1. From the Editor View**
+* **Click the Export button** under "Mozilla Format"
+* Select all > Copy
+
+**2. From the Manage View**
+* Click **Write new style** button.
+* Simply paste into the code block area.
+* A "Paste the Mozilla-format code" dialog box will open. Use the “Overwrite style” button.
 
 ## How do I install Stylus from GitHub?
 
