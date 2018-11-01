@@ -445,7 +445,9 @@ We now have the following copied over to the companion style (with some modifica
 }
 ```
 
-Now we can add our customization. Here's the final style:
+Now we can add our customization. Note that you may need to increase the specificity of the selector to override the original style setting.
+
+Here's the final style:
 
 ```css
 /* ==UserStyle==
