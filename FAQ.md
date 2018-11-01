@@ -106,7 +106,7 @@ When a userstyle is installed from a page, Stylus stores the url of that page in
 
 If that userstyle is then modified or even renamed, it will still maintain the original install location. All automatic updates of the modified userstyle will be blocked. A manual update of that userstyle is required to update, but be warned that an update *will* overwrite all changes, i.e. **all modifications will be lost**!
 
-To get around this, create a "companion style". Please refer to the [Writing Styles page](Writing-styles.md#making-a-companion-style) for more details.
+To get around this, create a "companion style". Please refer to the [[Writing Styles page|Writing-styles#making-a-companion-style]] for more details.
 
 ## What is the easiest way to duplicate a style?
 
