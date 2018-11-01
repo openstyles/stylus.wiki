@@ -13,7 +13,7 @@
     1. [Specificity](#specificity)
     2. [Inline !important](#inline-important)
     3. [Replacing images in img tags](#replacing-images-in-img-tags)
-
+6. [Making a companion style](#making-a-companion-style)
 
 # Writing styles
 
@@ -382,3 +382,90 @@ While replacing background images is easy with CSS, replacing images created wit
 ```
 
 Depending on the HTML you have to deal with, [other](https://css-tricks.com/replace-the-image-in-an-img-with-css/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) [techniques](https://css-tricks.com/css-image-replacement/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) may be the solution.
+
+## Making a companion style
+
+What is a companion style? It's a style that overrides specific portions of an original style. 
+
+Why? If there are some thing about an existing style that you want to change, it is better *not* to modify the original style. Because if the style is ever updated (manually only), all changes will be overwritten in the update. All your customizations will be gone! Instead, create a new style using the same `@-moz-document` selectors from the section to be modified.
+
+Still not clear? Let's explain it with examples:
+
+Say you installed the [Google - Fixed search bar](https://openusercss.org/theme/5a2f049bba666f0b00b9c82b) UserCSS. This style fixes the Google search results header.
+
+```css
+/* ==UserStyle==
+@name         Google - Fixed search bar
+@namespace    https://openusercss.org/theme/5a2f049bba666f0b00b9c82b
+@homepageURL  https://openusercss.org/theme/5a2f049bba666f0b00b9c82b
+@version      1.0.0
+@license      Other
+@description  This theme makes the navigation bar on top of Google searches stick to the top.
+@author       DecentM (https://openusercss.org/profile/5a2f0361ba666f0b00b9c827)
+@preprocessor uso
+==/UserStyle== */
+@-moz-document regexp("https?\:\/\/(www\.)?google\.[a-z]{2,3}(\.[a-z]{2,3})?\/search.*") {
+  body > div:nth-child(6),
+  #searchform,
+  #top_nav {
+    position: fixed !important;
+    width: 100%;
+    z-index: 100;
+  }
+  .hdtb-mn-cont {
+    background: #FAFAFA;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    margin-top: -1rem !important;
+  }
+}
+```
+
+It's nice, but the fixed header is too tall. Now what?
+
+Don't modify the original "Google - Fixed search bar" userstyle, instead [create a new style](Editor#creating-a-new-style) &ndash; create either a regular userstyle or UserCSS, it doesn't matter.
+
+The easiest way to have the companion style target the same pages as the original is to copy the `@-moz-document` block from the original and paste it into the companion. But, if the style has a lot of sections, it might be even easier to [duplicate the style first](FAQ##what-is-the-easiest-way-to-duplicate-a-style) to include all the `@-moz-document` selectors, then remove duplicate CSS definitions &amp; selectors to make the companion style only target the areas you want to customize.
+
+We now have the following copied over to the companion style (with some modifications to the meta data):
+
+```css
+/* ==UserStyle==
+@name         Google - Fixed search bar COMPANION
+@namespace    https://openusercss.org/theme/5a2f049bba666f0b00b9c82b
+@homepageURL  https://openusercss.org/theme/5a2f049bba666f0b00b9c82b
+@version      1.0.0
+@license      Other
+@description  This theme makes the navigation bar on top of Google searches stick to the top.
+@author       DecentM (https://openusercss.org/profile/5a2f0361ba666f0b00b9c827)
+@preprocessor uso
+==/UserStyle== */
+@-moz-document regexp("https?\:\/\/(www\.)?google\.[a-z]{2,3}(\.[a-z]{2,3})?\/search.*") {
+  /* Insert code here... */
+}
+```
+
+Now we can add our customization. Here's the final style:
+
+```css
+/* ==UserStyle==
+@name         Google - Fixed search bar COMPANION
+@namespace    https://openusercss.org/theme/5a2f049bba666f0b00b9c82b
+@homepageURL  https://openusercss.org/theme/5a2f049bba666f0b00b9c82b
+@version      1.0.0
+@license      Other
+@description  This theme makes the navigation bar on top of Google searches stick to the top.
+@author       DecentM (https://openusercss.org/profile/5a2f0361ba666f0b00b9c827)
+@preprocessor uso
+==/UserStyle== */
+@-moz-document regexp("https?\:\/\/(www\.)?google\.[a-z]{2,3}(\.[a-z]{2,3})?\/search.*") {
+  #searchform {
+    top: 10px !important;
+  }
+  #top_nav {
+    top: 60px !important;
+  }
+}
+```
+
+Now when the "Google - Fixed search bar" style gets updated, we'll still have our customized fixed bar height.

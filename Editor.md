@@ -18,21 +18,39 @@
 
 # Opening the editor
 
-## Manager
+## Existing styles
+
+### Manager
+
+![manager-title](https://user-images.githubusercontent.com/136959/44952048-a2f37300-ae3a-11e8-97dd-e53abe568795.png)
 
 * Click on the userstyle name.
 * <kbd>Ctrl</kbd>+click on the userstyle name to open the editor in a new tab.
 * <kbd>Shift</kbd>+click on the userstyle name to open the editor in a new window.
 
-![manager-title](https://user-images.githubusercontent.com/136959/44952048-a2f37300-ae3a-11e8-97dd-e53abe568795.png)
+### Popup
 
-## Popup
+![popup-title](https://user-images.githubusercontent.com/136959/44952049-a38c0980-ae3a-11e8-910d-35c346840688.png)
 
 * Click on the pencil icon.
 * <kbd>Ctrl</kbd>+Click on the userstyle name.
 * Right-click on the userstyle name.
 
-![popup-title](https://user-images.githubusercontent.com/136959/44952049-a38c0980-ae3a-11e8-910d-35c346840688.png)
+## Creating a new style
+
+### Manager
+
+![manager-write-style](https://user-images.githubusercontent.com/136959/47827044-78923900-dd49-11e8-9128-2e8bff113819.png)
+
+* Check or uncheck the "as Usercss" checkbox to set the [editor mode](#editor-modes).
+* Click on the "Write new style" button in the side bar.
+
+### Popup
+
+![popup-write-style](https://user-images.githubusercontent.com/136959/47827042-762fdf00-dd49-11e8-98ce-b60bd84be6b8.png)
+
+* Click on a portion of the link below the "Write style for:" label.
+* The link is separated by domain, subdomain and path. Clicking on that portion of the url will add the `@-moz-document` selector shown in the tooltip.
 
 # Editor Modes
 

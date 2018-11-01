@@ -1,6 +1,6 @@
 ## Contents
 
-* [Your feedback](#your-feedback)
+* [I want to share some feedback!](#your-feedback)
 * [What is new in this version?](#what-is-new-in-this-version)
 * [What is the “Stylus” extension and how does it work?](#what-is-the-stylus-extension-and-how-does-it-work)
 * [What are the main differences and improvements over the original Stylish add-on?](#what-are-the-main-differences-and-improvements-over-the-original-stylish-add-on)
@@ -8,12 +8,13 @@
 * [Why doesn't my favorite style work in Firefox 57+?](#why-doesnt-my-favorite-style-work-in-firefox-57)
 * [Why doesn't my favorite style work in Firefox 61+?](#why-doesnt-my-favorite-style-work-in-firefox-61)
 * [How do I install Stylus from GitHub?](#how-do-i-install-stylus-from-github)
+* [How do I maintain my local changes?](#how-do-i-maintain-my-local-changes)
 * [What is the easiest way to duplicate a style (locally)?](#what-is-the-easiest-way-to-duplicate-a-style)
 
 ## Your feedback
 
-* Chat room on [Discord](https://discordapp.com/invite/tzXVNJz) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png)
-* Reviews on [add0n.com](https://add0n.com/stylus.html#reviews) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png)
+* Come chat with us on [Discord](https://discordapp.com/invite/tzXVNJz) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png).
+* Add a review or question on [add0n.com](https://add0n.com/stylus.html#reviews) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png).
 
 ## What is new in this version?
 
@@ -95,17 +96,30 @@ The easiest way to do this is to click inside the editor, then:
 * Paste (<kbd>⌘</kbd> or <kbd>Ctrl</kbd> + <kbd>v</kbd>) the content back into the editor.
 * A “Paste the Mozilla-format code” dialog box will open. Use the “Overwrite style” button.
 
-## What is the easiest way to duplicate a style?
-
-**1. From the Editor View**
-* **Click the Export button** under "Mozilla Format"
-* Select all > Copy
-
-**2. From the Manage View**
-* Click **Write new style** button.
-* Simply paste into the code block area.
-* A "Paste the Mozilla-format code" dialog box will open. Use the “Overwrite style” button.
-
 ## How do I install Stylus from GitHub?
 
 Please refer to the [[Install-Stylus-from-GitHub]] wiki page for detailed instructions.
+
+## How do I maintain my local changes?
+
+When a userstyle is installed from a page, Stylus stores the url of that page internally along with the CSS style.
+
+If that userstyle is then modified or even renamed, it will still maintain the original install location. All automatic updates of the modified userstyle will be blocked. A manual update of that userstyle is required to update, but be warned that an update *will* overwrite all changes, i.e. **all modifications will be lost**!
+
+To get around this, create a "companion style". Please refer to the [Writing Styles page](Writing-styles.md#making-a-companion-style) for more details.
+
+## What is the easiest way to duplicate a style?
+
+We recommend doing this only for styles that won't ever be updated from the original source.
+
+1. Open the selected style in the Editor:
+
+* Click the "Export styles"** button under "Mozilla Format"
+* All content should automatically be selected, if not use (<kbd>⌘</kbd> or <kbd>Ctrl</kbd> + <kbd>a</kbd>), then Copy (<kbd>⌘</kbd> or <kbd>Ctrl</kbd> + <kbd>c</kbd>) the style.
+
+2. From the Manager:
+
+* Click the "Write new style" button to create a new style.
+* Paste (<kbd>⌘</kbd> or <kbd>Ctrl</kbd> + <kbd>v</kbd>) the style into the code block area.
+* A "Paste the Mozilla-format code" dialog box will open. Use the “Overwrite style” button.
+* Name, then save the new style.
