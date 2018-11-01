@@ -114,7 +114,7 @@ We recommend doing this only for styles that won't ever be updated from the orig
 
 1. Open the selected style in the Editor:
 
-* Click the "Export styles"** button under "Mozilla Format"
+* Click the **"Export styles"** button under "Mozilla Format"
 * All content should automatically be selected, if not use (<kbd>⌘</kbd> or <kbd>Ctrl</kbd> + <kbd>a</kbd>), then Copy (<kbd>⌘</kbd> or <kbd>Ctrl</kbd> + <kbd>c</kbd>) the style.
 
 2. From the Manager:
