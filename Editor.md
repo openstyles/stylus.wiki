@@ -12,7 +12,7 @@
   * [Mozilla format](#mozilla-format)
   * [Options](#options)
   * [Issues](#issues)
-* [Editor](#)
+* [Editor](#editor)
   * [Plain CSS mode](#plain-css-mode)
   * [UserCSS mode](#usercss-mode)
 
