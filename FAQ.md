@@ -1,15 +1,23 @@
 ## Contents
 
-* [I want to share some feedback!](#your-feedback)
-* [What is new in this version?](#what-is-new-in-this-version)
-* [What is the “Stylus” extension and how does it work?](#what-is-the-stylus-extension-and-how-does-it-work)
-* [What are the main differences and improvements over the original Stylish add-on?](#what-are-the-main-differences-and-improvements-over-the-original-stylish-add-on)
-* [How can I export my user styles from Stylish for Firefox to Stylus?](#how-can-i-export-my-user-styles-from-stylish-for-firefox-to-stylus)
-* [Why doesn't my favorite style work in Firefox 57+?](#why-doesnt-my-favorite-style-work-in-firefox-57)
-* [Why doesn't my favorite style work in Firefox 61+?](#why-doesnt-my-favorite-style-work-in-firefox-61)
-* [How do I install Stylus from GitHub?](#how-do-i-install-stylus-from-github)
-* [How do I maintain my local changes?](#how-do-i-maintain-my-local-changes)
-* [What is the easiest way to duplicate a style (locally)?](#what-is-the-easiest-way-to-duplicate-a-style)
+* **Intro**
+  * [I want to share some feedback!](#your-feedback)
+  * [What is new in this version?](#what-is-new-in-this-version)
+
+* **New users**
+  * [What is the “Stylus” extension and how does it work?](#what-is-the-stylus-extension-and-how-does-it-work)
+  * [What are the main differences and improvements over the original Stylish add-on?](#what-are-the-main-differences-and-improvements-over-the-original-stylish-add-on)
+  * [How can I export my user styles from Stylish for Firefox to Stylus?](#how-can-i-export-my-user-styles-from-stylish-for-firefox-to-stylus)
+
+* **Issues**
+  * [Why doesn't my favorite style work in Firefox 57+?](#why-doesnt-my-favorite-style-work-in-firefox-57)
+  * [Why doesn't my favorite style work in Firefox 61+?](#why-doesnt-my-favorite-style-work-in-firefox-61)
+  * [Why did all my styles disappear?](#why-did-all-my-styles-disappear)
+
+* **How to**
+  * [How do I install Stylus from GitHub?](#how-do-i-install-stylus-from-github)
+  * [How do I maintain my local changes?](#how-do-i-maintain-my-local-changes)
+  * [What is the easiest way to duplicate a style (locally)?](#what-is-the-easiest-way-to-duplicate-a-style)
 
 ## Your feedback
 
@@ -95,6 +103,19 @@ The easiest way to do this is to click inside the editor, then:
 * Cut (<kbd>⌘</kbd> or <kbd>Ctrl</kbd> + <kbd>x</kbd>).
 * Paste (<kbd>⌘</kbd> or <kbd>Ctrl</kbd> + <kbd>v</kbd>) the content back into the editor.
 * A “Paste the Mozilla-format code” dialog box will open. Use the “Overwrite style” button.
+
+## Why did all my styles disappear?
+
+We've heard from a few users that their extension database had been purged. In those cases we found it was due to:
+
+* CCleaner/CCEnhancer clears Firefox HTML5 storage - [no longer a problem](https://singularlabs.com/forums/topic/ccenhancer-firefox-with-stylus-addon/) (ref: [#278](https://github.com/openstyles/stylus/issues/278) &amp; [#364](https://github.com/openstyles/stylus/issues/364)).
+* CCleaner with Winapp2 in Chrome - maybe a problem, if not excluded (ref: [#557](https://github.com/openstyles/stylus/issues/557)).
+* Chrome Carany bug - [no longer a problem](https://bugs.chromium.org/p/chromium/issues/detail?id=899446) (ref: [528](https://github.com/openstyles/stylus/issues/528)).
+* Other file cleaning software?
+
+Before this happens to you, please make sure to [[export your styles regularly|Manager#export-styles]]. It saves a JSON to your local drive.
+
+If this happened to you, then recovering the styles may not be possible. Please [open an issue](https://github.com/openstyles/stylus/issues) and let us know your circumstances (OS & version, browser & version and any associated software).
 
 ## How do I install Stylus from GitHub?
 
