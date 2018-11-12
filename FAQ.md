@@ -3,17 +3,14 @@
 * **Intro**
   * [I want to share some feedback!](#your-feedback)
   * [What is new in this version?](#what-is-new-in-this-version)
-
 * **New users**
   * [What is the “Stylus” extension and how does it work?](#what-is-the-stylus-extension-and-how-does-it-work)
   * [What are the main differences and improvements over the original Stylish add-on?](#what-are-the-main-differences-and-improvements-over-the-original-stylish-add-on)
   * [How can I export my user styles from Stylish for Firefox to Stylus?](#how-can-i-export-my-user-styles-from-stylish-for-firefox-to-stylus)
-
 * **Issues**
   * [Why doesn't my favorite style work in Firefox 57+?](#why-doesnt-my-favorite-style-work-in-firefox-57)
   * [Why doesn't my favorite style work in Firefox 61+?](#why-doesnt-my-favorite-style-work-in-firefox-61)
   * [Why did all my styles disappear?](#why-did-all-my-styles-disappear)
-
 * **How to**
   * [How do I install Stylus from GitHub?](#how-do-i-install-stylus-from-github)
   * [How do I maintain my local changes?](#how-do-i-maintain-my-local-changes)
