@@ -6,6 +6,7 @@ You can click the checkmarks for a direct link to the respective extension galle
 
 | Extension                                  | Chrome            | Firefox<br>v57+   | Opera          | Safari | Edge | Users<br>(09/2018) |
 |--------------------------------------------|:-----------------:|:-----------------:|:--------------:|:------:|:----:|:-------:|
+| [Tampermonkey][tampermonkey] :lollipop::muscle:| [✔️][tampermonkey] | [✔️][tampermonkey]| [✔️][tampermonkey]| [✔️][tampermonkey]| [✔️][tampermonkey] | 10,000,000|
 | [Stylus][stylus] :lollipop:                | [✔️][stylus-ch]    | [✔️][stylus-ff]   | [✔️][stylus-op] | ❌    | ❌   | 250,000 |
 | [Magic CSS][magic]                         | [✔️][magic-ch]     | [✔️][magic-ff]    | [✔️][magic-op]  | ❌ | [✔️][magic-ed] | 32,000 |
 | [User CSS][user-css]                       | [✔️][user-css-ch]  | ❌                | :star:         | ❌    | ❌   | 21,000 |
@@ -57,6 +58,8 @@ You can click the checkmarks for a direct link to the respective extension galle
 [supercss-ch]: https://chrome.google.com/webstore/detail/super-css-inject/pcfpmmmjdgngeidaggcahhoncahmpiin
 
 [cascadea]:https://cascadea.app/
+
+[tampermonkey]:http://tampermonkey.net/
 
 :lollipop: Can install styles from userstyles.org<br>
 :pear: Can install styles from freestyler.ws<br>
