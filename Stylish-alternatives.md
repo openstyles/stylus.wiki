@@ -86,22 +86,22 @@ These browser extensions are not a true replacement as they don't allow to inser
 
 You can click the checkmarks for a direct link to the respective extension gallery.
 
-| Extension                               | Chrome               | Firefox<br>v57+      | Opera          | Safari | Edge | Users<br>(09/2018) |
+| Extension                               | Chrome               | Firefox<br>v57+      | Opera          | Safari | Edge | Users<br>(12/2018) |
 |-----------------------------------------|:--------------------:|:--------------------:|:--------------:|:------:|:----:|:-------:|
-| [Dark reader][dreader]                  | [✔️][dreader-ch]      | [✔️][dreader-ff]     | :star:         | ❌     | ❌   | 540,000 |
-| [Dark Mode][dmode]                      | [✔️][dmode-ch]        | [✔️][dmode-ff]       | [✔️][dmode-op]  | ❌     | ❌   | 330,000 |
+| [Dark reader][dreader]                  | [✔️][dreader-ch]      | [✔️][dreader-ff]     | :star:         | ❌     | ❌   | 740,000 |
+| [Dark Mode][dmode]                      | [✔️][dmode-ch]        | [✔️][dmode-ff]       | [✔️][dmode-op]  | ❌     | ❌   | 500,000 |
 | [Night Mode Pro][nmpro]                 | [✔️][nmpro-ch]        | [✔️][nmpro-ff]       | [✔️][nmpro-op]  | ❌     | ❌   | 200,000 |
-| [Dark Background and Light Text][dbalt] | ❌                   | [✔️][dbalt-ff]        | ❌             | ❌     | ❌   | 48,000  |
-| [Dark Night Mode][dnm]                  | [✔️][dnm-ch]          | [✔️][dnm-ff]         | :star:         | ❌     | ❌   | 34,000  |
-| [Midnight Lizard][lizard]               | [✔️][lizard-ch]       | [✔️][lizard-ff]      | :star:         | ❌     | ❌   | 21,000  |
-| [Dark Mode / Night Reader][dmnreader]   | [✔️][dmnreader-ch]    | [✔️][dmnreader-ff]   | :star:         | ❌     | ❌   | 14,000  |
-| [Super Dark Mode][superdm]              | [✔️][superdm-ch]      | [✔️][superdm-ff]     | :star:         | ❌     | ❌   | 12,000  |
-| [Owl][owl]                              | ❌                    | [✔️][owl-ff]         | ❌             | ❌     | ❌   | 5,200   |
-| [Night Eye][nighteye]                   | [✔️][nighteye-ch]     | [✔️][nighteye-ff]    | :star:         | ❌     | [✔️][nighteye-ed] | 3,700 |
-| [Dark View][dview]                      | [✔️][dview-ch]        | [✔️][dview-ff]       | :star:         | ❌     | ❌   | 2,000   |
+| [Dark Background and Light Text][dbalt] | ❌                   | [✔️][dbalt-ff]        | ❌             | ❌     | ❌   | 50,000  |
+| [Dark Night Mode][dnm]                  | [✔️][dnm-ch]          | [✔️][dnm-ff]         | :star:         | ❌     | ❌   | 50,000  |
+| [Midnight Lizard][lizard]               | [✔️][lizard-ch]       | [✔️][lizard-ff]      | :star:         | ❌     | ❌   | 25,000  |
+| [Super Dark Mode][superdm]              | [✔️][superdm-ch]      | [✔️][superdm-ff]     | :star:         | ❌     | ❌   | 22,000  |
+| [Dark Mode / Night Reader][dmnreader]   | [✔️][dmnreader-ch]    | [✔️][dmnreader-ff]   | :star:         | ❌     | ❌   | 21,000  |
+| [Night Eye][nighteye]                   | [✔️][nighteye-ch]     | [✔️][nighteye-ff]    | :star:         | ❌     | [✔️][nighteye-ed] | 20,000 |
+| [Owl][owl]                              | ❌                    | [✔️][owl-ff]         | ❌             | ❌     | ❌   | 5,800   |
+| [Dark View][dview]                      | [✔️][dview-ch]        | [✔️][dview-ff]       | :star:         | ❌     | ❌   | 2,500   |
 | [Night Light Mode][nightlight]          | [✔️][nightlight-ch]   | [✔️][nightlight-ff]  | :star:         | ❌     | ❌   | 1,900   |
-| [Dark Mode Global][dmglobal]            | [✔️][dmglobal-ch]     | [✔️][dmglobal-ff]    | :star:         | ❌     | ❌   | 250     |
-| [Global Dark Style][globalds]           | [✔️][globalds-ch]     | [✔️][globalds-ff]    | :star:         | ❌     | ❌   | 100     |
+| [Global Dark Style][globalds]           | [✔️][globalds-ch]     | [✔️][globalds-ff]    | :star:         | ❌     | ❌   | 400     |
+| [Dark Mode Global][dmglobal]            | [✔️][dmglobal-ch]     | [✔️][dmglobal-ff]    | :star:         | ❌     | ❌   | 350     |
 
 [dreader]: https://darkreader.org/
 [dreader-ch]: https://chrome.google.com/webstore/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh
