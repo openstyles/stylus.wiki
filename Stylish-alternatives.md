@@ -4,15 +4,15 @@
 
 You can click the checkmarks for a direct link to the respective extension gallery.
 
-| Extension                                  | Chrome            | Firefox<br>v57+   | Opera          | Safari | Edge | Users<br>(09/2018) |
+| Extension                                  | Chrome            | Firefox<br>v57+   | Opera          | Safari | Edge | Users<br>(12/2018) |
 |--------------------------------------------|:-----------------:|:-----------------:|:--------------:|:------:|:----:|:-------:|
-| [Stylus][stylus] :lollipop:                | [✔️][stylus-ch]    | [✔️][stylus-ff]   | [✔️][stylus-op] | ❌    | ❌   | 250,000 |
-| [Magic CSS][magic]                         | [✔️][magic-ch]     | [✔️][magic-ff]    | [✔️][magic-op]  | ❌ | [✔️][magic-ed] | 32,000 |
+| [Stylus][stylus] :lollipop:                | [✔️][stylus-ch]    | [✔️][stylus-ff]   | [✔️][stylus-op] | ❌    | ❌   | 350,000 |
+| [Magic CSS][magic]                         | [✔️][magic-ch]     | [✔️][magic-ff]    | [✔️][magic-op]  | ❌ | [✔️][magic-ed] | 36,000 |
 | Styler :muscle:                            | [✔️][styler-ch]    | [✔️][styler-ff]   | :star:         | ❌    | ❌   | 10,000  |
-| [xStyle][xstyle] :pear: :lollipop:         | [✔️][xstyle-ch]    | [✔️][xstyle-ff]   | :star:         | ❌    | ❌   | 3,000   |
+| [xStyle][xstyle] :pear: :lollipop:         | [✔️][xstyle-ch]    | [✔️][xstyle-ff]   | :star:         | ❌    | ❌   | 3,800   |
 | JavaScript Tricks :muscle:                 | [✔️][jstricks1-ch] | ❌                | :star:         | ❌    | ❌   | 700   |
-| [reStyle][resty1] :eyes: :lollipop:        | ❌                 | [✔️][resty1-ff]   | ❌             | ❌    | ❌   | 130     |
-| [Super CSS Inject][supercss]               | [✔️][supercss-ch]  | [✔️][supercss-ff] | :star:         | ❌    | ❌   | 20      |
+| [reStyle][resty1] :eyes: :lollipop:        | ❌                 | [✔️][resty1-ff]   | ❌             | ❌    | ❌   | 150     |
+| [Super CSS Inject][supercss]               | [✔️][supercss-ch]  | [✔️][supercss-ff] | :star:         | ❌    | ❌   | 50      |
 | [Cascadea][cascadea] :lollipop:                      | ❌                 | ❌                | ❌             | [✔️][cascadea]  | ❌ | ? |
 
 [stylus]: https://github.com/openstyles/stylus
