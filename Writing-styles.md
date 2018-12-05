@@ -90,7 +90,7 @@ There are four `@-moz-document` rule types:
 
 `@-moz-document` rules are specified on the "outside" of normal CSS, just like `@media` rules. Quotes around the URL are [recommended](https://www.w3.org/TR/css-values-3/#urls) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png). Backslashes inside [RegExp](#advanced-matching-with-regular-expressions) must be escaped by another backslash for CSS. Make sure not to forget the closing curly bracket at the end.
 
-In all rules, all letters in URLs are case sensitive, without exception.
+In all rules, **all letters in URLs are case sensitive**, without exception.
 
 A rule to turn the background of `https://www.example.com/test.html` green would look like this:
 
