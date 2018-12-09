@@ -45,4 +45,4 @@ To get access:
 
 * Now reload the `addons.mozilla.org` page and the style *should* apply.
 * If the style isn't applying, it may be due to additional restrictions applied to the page by Mozilla. Your last option would be to import the style, in user.css format, into your userContent.css file. When using Firefox you can have two files in your profile.default\chrome directory. userChrome.css and userContent.css. In this case assuming your style is in C:\MyStyles you would add the following line to userContent.css somewhere near the top:
-"@import url("file:///C:/MyStyles/YourMozillaStyleName.user.css");" (without the outer quotes). Restart Firefox and you should have your style applied to addons.mozilla.org. If you need more help please feel free to stop by [Discord](https://discordapp.com/widget?id=379521691774353408) to discuss the issue further.
+`@import url("file:///C:/MyStyles/YourMozillaStyleName.user.css");`. Restart Firefox and you should have your style applied to addons.mozilla.org. If you need more help please feel free to stop by [Discord](https://discordapp.com/widget?id=379521691774353408) to discuss the issue further.
