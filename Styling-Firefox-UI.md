@@ -16,3 +16,32 @@ If you absolutely can't deal with not being able to modify how the Firefox UI lo
     - This extension connects to a server (that you have to install) which automatically saves the `userChrome.css`. The only thing you have to do with this extension is save the CSS, then restart Firefox to see the changes.
 
 A *lot* of excellent information regarding userChrome.css, how you can use it, and some ready-to-use scripts are available in the [CustomCSSforFx Project](https://github.com/Aris-t2/CustomCSSforFx/issues/2#show_issue) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png).
+
+## Styling Restricted Mozilla pages
+
+The following information is *mostly* shown in the popup when on a restricted domain. This entry is to expand on the instructions.
+
+Firefox prevents browser extensions from accessing the following domains:
+
+    accounts-static.cdn.mozilla.net,accounts.firefox.com,addons.cdn.mozilla.net,addons.mozilla.org,api.accounts.firefox.com,content.cdn.mozilla.net,discovery.addons.mozilla.org,input.mozilla.org,install.mozilla.org,oauth.accounts.firefox.com,profile.accounts.firefox.com,support.mozilla.org,sync.services.mozilla.com,testpilot.firefox.com
+
+To get access:
+
+* Open `about:config` page in the browser.
+* Right-click in the list.
+* Choose "New", then "Boolean".
+* Paste `privacy.resistFingerprinting.block_mozAddonManager` into the input and click "OK".
+* Choose `true` as the value.
+* Click "OK"
+* If you're using Firefox 60+:
+  * On the `about:config` page, search for `extensions.webextensions.restrictedDomains`.
+  * Double-click on the entry to edit the value.
+  * Remove `addons.mozilla.org` domain from the list.
+  * You should end up with the following value:
+  
+    ```
+    accounts-static.cdn.mozilla.net,accounts.firefox.com,addons.cdn.mozilla.net,api.accounts.firefox.com,content.cdn.mozilla.net,discovery.addons.mozilla.org,input.mozilla.org,install.mozilla.org,oauth.accounts.firefox.com,profile.accounts.firefox.com,support.mozilla.org,sync.services.mozilla.com,testpilot.firefox.com
+    ```
+
+* Now reload the `addons.mozilla.org` page and the style *should* apply.
+* If the style isn't applying, it may be due to additional restrictions applied to the page by Mozilla. Please join us in [Discord](https://discordapp.com/widget?id=379521691774353408) to discuss the issue.
