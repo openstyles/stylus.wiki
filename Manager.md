@@ -184,21 +184,30 @@ Clicking this button will search userstyles.org for extension themes (https://us
 
 ## Backup
 
-![backup](https://user-images.githubusercontent.com/136959/44524779-6d18f680-a6a4-11e8-9095-8b28ed3bac31.png)
-
 ### Export styles
 
-Click this button to save a [JSON](https://en.wikipedia.org/wiki/JSON) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) formatted file containing all of the installed styles. The file will be saved to your browser's set download location.
+![export](https://user-images.githubusercontent.com/136959/49692024-2fd25a80-fb15-11e8-9a57-8832ab420257.png)
 
-You *cannot choose* which styles you want to export, but you can edit the exported JSON file in a text editor to modify, add or remove styles.
+Hover over the **Export** button to expand the dropdown.
+
+\- Choose **Export styles** to save a [JSON](https://en.wikipedia.org/wiki/JSON) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) formatted file containing all of the installed styles. The file will be saved to your browser's set download location.
+
+\- Choose **Dropbox Export** to save a `stylus.zip` file containing the same JSON formatted file of all the installed styles to the home folder of your Dropbox account. We are discussing adding the ability to rename the zip file &amp; change it's destination folder.
+
+Currently, you *cannot choose* which styles you want to export, but you can edit the locally exported JSON file in a text editor to modify, add or remove styles.
 
 ### Import styles
 
-There are two methods that can be used to import styles:
+![import](https://user-images.githubusercontent.com/136959/49692023-2fd25a80-fb15-11e8-8732-c7c038138188.png)
 
-* Click the **Import styles** button to open the file upload dialog that allows you to choose the file to upload to the extension.
+There are several methods that can be used to import styles:
 
-* Drag the previously exported JSON file into the manager window, then drop it.
+\- Hover over the **Import** button to expand the dropdown:
+
+* Choose the **Import styles** button to open the file upload dialog that allows you to choose the file from your computer to upload to the extension.
+* Choose **Dropbox Import** to download the `stylus.zip` file from the home folder of your Dropbox account. We are discussing adding the ability to choose which stylus zip file to load.
+
+\- Drag the previously exported JSON file into the manager window, then drop it.
 
   <details>
   <summary>Screenshot</summary>
