@@ -160,6 +160,8 @@ You can click the checkmarks for a direct link to the respective extension galle
 [owl]: https://owl.sidhant.io/
 [owl-ff]: https://addons.mozilla.org/firefox/addon/owl/
 
+:star: Load Chrome extension into Opera using [this extension](https://addons.opera.com/en-gb/extensions/details/download-chrome-extension-9/)<br>
+
 
 ## Outdated Global Dark extensions
 
