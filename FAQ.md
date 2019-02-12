@@ -105,9 +105,9 @@ The easiest way to do this is to click inside the editor, then:
 
 We've heard from a few users that their extension database had been purged. In those cases we found it was due to:
 
-* CCleaner/CCEnhancer clears Firefox HTML5 storage - [no longer a problem](https://singularlabs.com/forums/topic/ccenhancer-firefox-with-stylus-addon/) (ref: [#278](https://github.com/openstyles/stylus/issues/278) &amp; [#364](https://github.com/openstyles/stylus/issues/364)).
+* CCleaner/CCEnhancer clears Firefox HTML5 storage - [no longer a problem](https://singularlabs.com/forums/topic/ccenhancer-firefox-with-stylus-addon/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) (ref: [#278](https://github.com/openstyles/stylus/issues/278) &amp; [#364](https://github.com/openstyles/stylus/issues/364)).
 * CCleaner with Winapp2 in Chrome - [no longer a problem](https://github.com/MoscaDotTo/Winapp2/issues/320) (ref: [#557](https://github.com/openstyles/stylus/issues/557)).
-* Chrome Canary bug - [no longer a problem](https://bugs.chromium.org/p/chromium/issues/detail?id=899446) (ref: [#528](https://github.com/openstyles/stylus/issues/528)).
+* Chrome Canary bug - [no longer a problem](https://bugs.chromium.org/p/chromium/issues/detail?id=899446) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) (ref: [#528](https://github.com/openstyles/stylus/issues/528)).
 * Other file cleaning software?
 
 Before this happens to you, please make sure to [[export your styles regularly|Manager#export-styles]]. It saves a JSON to your local drive.
