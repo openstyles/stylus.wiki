@@ -234,7 +234,6 @@ If enabled, the CSS linter will automatically switch to use stylelint. This is b
 When linking to the .user.css file, you'll need to link to the "raw" version of the style.
 
 * [GitHub Repo](https://github.com/): `https://raw.githubusercontent.com/{USER}/{REPO}/master/{NAME}.user.css`
-* [RawGit](http://rawgit.com/): `https://rawgit.com/{USER}/{REPO}/master/{NAME}.user.css`
 * [Raw.GitHack](https://raw.githack.com/): `https://raw.githack.com/{USER}/{REPO}/master/{NAME}.user.css`
 * [GitCDN](https://gitcdn.xyz/): `https://gitcdn.xyz/repo/{USER}/{REPO}/master/{NAME}.user.css`
 * [Bitbucket](https://bitbucket.org/): `https://bitbucket.org/{USER}/{REPO}/raw/HEAD/{NAME}.user.css`
