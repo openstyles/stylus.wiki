@@ -277,7 +277,7 @@ For general help on editing, see [[Writing styles]].
 
 ### `@name`
 
-The name of you UserCSS style. **Mandatory**.<br>
+The name of your UserCSS style. **Mandatory**.<br>
 The combination of `@name` and `@namespace` must be unique for each UserCSS.
 
 Leave `@name` empty to create a template for new UserCSS styles.
