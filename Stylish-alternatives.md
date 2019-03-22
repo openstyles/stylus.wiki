@@ -4,10 +4,11 @@
 
 You can click the checkmarks for a direct link to the respective extension gallery.
 
-| Extension                                  | Chrome            | Firefox<br>v57+   | Opera          | Safari | Edge | Users<br>(12/2018) |
+| Extension                                  | Chrome            | Firefox<br>v57+   | Opera          | Safari | Edge | Users<br>(03/2019) |
 |--------------------------------------------|:-----------------:|:-----------------:|:--------------:|:------:|:----:|:-------:|
-| [Stylus][stylus] :lollipop:                | [✔️][stylus-ch]    | [✔️][stylus-ff]   | [✔️][stylus-op] | ❌    | ❌   | 350,000 |
-| [Magic CSS][magic]                         | [✔️][magic-ch]     | [✔️][magic-ff]    | [✔️][magic-op]  | ❌ | [✔️][magic-ed] | 36,000 |
+| [Stylus][stylus] :lollipop:                | [✔️][stylus-ch]    | [✔️][stylus-ff]   | [✔️][stylus-op] | ❌    | ❌   | 380,000 |
+| [Magic CSS][magic]                         | [✔️][magic-ch]     | [✔️][magic-ff]    | [✔️][magic-op]  | ❌ | [✔️][magic-ed] | 39,000 |
+| User JavaScript and CSS :muscle:           | [✔️][userJSandCSS-ch] | ❌            | :star: | ❌    | ❌   | 29,000 |
 | Styler :muscle:                            | [✔️][styler-ch]    | [✔️][styler-ff]   | :star:         | ❌    | ❌   | 10,000  |
 | [xStyle][xstyle] :pear: :lollipop:         | [✔️][xstyle-ch]    | [✔️][xstyle-ff]   | :star:         | ❌    | ❌   | 3,800   |
 | JavaScript Tricks :muscle:                 | [✔️][jstricks1-ch] | ❌                | :star:         | ❌    | ❌   | 700   |
@@ -25,6 +26,8 @@ You can click the checkmarks for a direct link to the respective extension galle
 [magic-ff]: https://addons.mozilla.org/firefox/addon/live-editor-for-css-and-less/
 [magic-op]: https://addons.opera.com/extensions/details/live-editor-for-css-and-less-magic-css/
 [magic-ed]: https://www.microsoft.com/store/p/live-editor-for-css-and-less-magic-css/9nzmvhmw5md1
+
+[userJSandCSS-ch]: https://chrome.google.com/webstore/detail/user-javascript-and-css/nbhcbdghjpllgmfilhnhkllmkecfmpld
 
 [styler-ch]: https://chrome.google.com/webstore/detail/styler/bogdgcfoocbajfkjjolkmcdcnnellpkb
 [styler-ff]: https://addons.mozilla.org/firefox/addon/sudo-styler/
@@ -58,7 +61,6 @@ You can click the checkmarks for a direct link to the respective extension galle
 Older, possibly unmaintained extensions (showing last update at least older than one year):
 
 
-* User JavaScript and CSS ([Chrome](https://chrome.google.com/webstore/detail/user-javascript-and-css/nbhcbdghjpllgmfilhnhkllmkecfmpld)) - 12/2017
 * [ReStyle](https://gitlab.com/4151/WebExt/ReStyle) :eyes: ([Firefox v57+](https://addons.mozilla.org/en-US/firefox/addon/restyle/)) - 12/2017
 * JScript tricks ([Chrome](https://chrome.google.com/webstore/detail/jscript-tricks/odialddippdmebbfbflcneemfdglimod)) - 11/2017
 * [User CSS](http://dimox.name/user-css-extension-custom-styles-for-web-sites/) ([Chrome](https://chrome.google.com/webstore/detail/user-css/okpjlejfhacmgjkmknjhadmkdbcldfcb)) - 10/2017
