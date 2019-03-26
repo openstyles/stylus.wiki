@@ -43,7 +43,7 @@ Example Mozilla Format code as you would copy and paste it
 ```css
 @-moz-document url("https://asdf.com/index.html"),
                url("https://asdf.com/guestbook.html") {
-  /* This code is for index and guessbook page only */
+  /* This code is for index and guestbook page only */
 }
 
 @-moz-document domain("asdf.com"),
