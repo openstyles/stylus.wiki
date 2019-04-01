@@ -389,7 +389,8 @@ Depending on the HTML you have to deal with, [other](https://css-tricks.com/repl
 
 What is a companion style? It's a style that overrides specific portions of an original style. 
 
-Why? If there are some thing about an existing style that you want to change, it is better *not* to modify the original style. Because if the style is ever updated (manually only), all changes will be overwritten in the update. All your customizations will be gone! Instead, create a new style using the same `@-moz-document` selectors from the section to be modified.
+Why? If there are some things about an existing style that you want to change, it is better *not* to modify the original style. Because if the style is ever updated (manually only), all your changes will be overwritten by the update and are lost.
+<br>Instead, create a new style using the same `@-moz-document` selectors from the section to be modified. This way your separate style can override the original style wihle still being able to auto-update the original style.
 
 Still not clear? Let's explain it with examples:
 
