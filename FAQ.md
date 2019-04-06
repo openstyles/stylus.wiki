@@ -78,7 +78,7 @@ Note that styles concerning the Firefox user interface will not work anymore in 
 
 ## Why doesn't my favorite style work in Firefox 57+?
 
-Since Firefox 57 only [WebExtensions](https://wiki.mozilla.org/WebExtensions/FAQ) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) (new extension format) are allowed. This has multiple advantages regarding speed and security, but also has the disadvantage that extensions can not style Firefox's user interface (UI) or any built-in pages anymore. Only webcontent can be styled by Stylus.
+Since Firefox 57 only [WebExtensions](https://wiki.mozilla.org/WebExtensions/FAQ) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) (new extension format) are allowed. This has multiple advantages regarding speed and security, but also has the disadvantage that extensions can not style Firefox's user interface (UI), other extensions or any built-in pages anymore. Only webcontent can be styled by Stylus.
 
 Learn how to style the Firefox UI in FF57+ from the [[Styling Firefox UI]] wiki page.
 
