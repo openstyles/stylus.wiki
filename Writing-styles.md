@@ -390,11 +390,11 @@ Depending on the HTML you have to deal with, [other](https://css-tricks.com/repl
 What is a companion style? It's a style that overrides specific portions of an original style. 
 
 Why? If there are some things about an existing style that you want to change, it is better *not* to modify the original style. Because if the style is ever updated (manually only), all your changes will be overwritten by the update and are lost.
-<br>Instead, create a new style using the same `@-moz-document` selectors from the section to be modified. This way your separate style can override the original style wihle still being able to auto-update the original style.
+<br>Instead, create a new style using the same `@-moz-document` selectors from the section to be modified. This way your separate style can override the original style while still being able to auto-update the original style.
 
 Still not clear? Let's explain it with examples:
 
-Say you installed the [Google - Fixed search bar](https://openusercss.org/theme/5a2f049bba666f0b00b9c82b) UserCSS. This style fixes the Google search results header.
+Say you installed the [Google - Fixed search bar](https://openusercss.org/theme/5a2f049bba666f0b00b9c82b) UserCSS. This style fixates the Google search results header.
 
 ```css
 /* ==UserStyle==
@@ -426,9 +426,9 @@ Say you installed the [Google - Fixed search bar](https://openusercss.org/theme/
 
 It's nice, but the fixed header is too tall. Now what?
 
-Don't modify the original "Google - Fixed search bar" userstyle, instead [create a new style](Editor#creating-a-new-style) &ndash; create either a regular userstyle or UserCSS, it doesn't matter.
+Don't modify the original "Google - Fixed search bar" userstyle. Instead, [create a new style](Editor#creating-a-new-style) &ndash; create either a regular userstyle or UserCSS, it doesn't matter.
 
-The easiest way to have the companion style target the same pages as the original is to copy the `@-moz-document` block from the original and paste it into the companion. But, if the style has a lot of sections, it might be even easier to [duplicate the style first](FAQ##what-is-the-easiest-way-to-duplicate-a-style) to include all the `@-moz-document` selectors, then remove duplicate CSS definitions &amp; selectors to make the companion style only target the areas you want to customize.
+The easiest way to have the companion style target the same pages as the original is to copy the `@-moz-document` block from the original and paste it into the companion. But if the style has a lot of sections, it might be even easier to [duplicate the whole style first](FAQ##what-is-the-easiest-way-to-duplicate-a-style) to include all the `@-moz-document` selectors, then remove CSS definitions you don't want to change.
 
 We now have the following copied over to the companion style (with some modifications to the meta data):
 
