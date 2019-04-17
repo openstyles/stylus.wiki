@@ -9,6 +9,6 @@ For bug reports, feature requests, pull requests or new translations please chec
 
 ## Userstyles.org
 
-We are not in charge of userstyles.org (USO) or the Stylish extension, but Stylus supports USO as style repository to be installed from.
+We are not in charge of userstyles.org (USO) or the Stylish extension, but Stylus is able to install styles from the USO style repository.
 
 If your question pertains to userstyles.org (USO), please review the [USO help docs](http://userstyles.org/help/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) and search the [USO forums](https://forum.userstyles.org/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) first to check if the question was already asked and answered before.
