@@ -1,5 +1,6 @@
-This article describes installation of Stylus for testing. See [releases](https://github.com/openstyles/stylus#releases) on the main page for permanent installation. BACK UP YOUR STYLES before you begin or
-you may lose them.
+This article describes the installation of Stylus **for testing purpose**. See [releases](https://github.com/openstyles/stylus#releases) on the main page for permanent installation.
+<br>**BACK UP YOUR STYLES before you begin or
+you may lose them.**
 
 ## Contents:
 
