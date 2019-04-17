@@ -95,10 +95,10 @@ To fix this, copy the `@-moz-document` entries into its corresponding “Applies
 | ![before](https://user-images.githubusercontent.com/136959/43366969-1c554ffc-930b-11e8-8d21-b76c8ea30877.png) |  ![after](https://user-images.githubusercontent.com/136959/43366981-4e097e42-930b-11e8-8590-288ac9de78d4.png) |
 
 The easiest way to do this is to click inside the editor, then:
-* **Click the Export button** under "Mozilla Format"
-* Select all content (<kbd>⌘</kbd> or <kbd>Ctrl</kbd> + <kbd>a</kbd>).
-* Cut (<kbd>⌘</kbd> or <kbd>Ctrl</kbd> + <kbd>x</kbd>).
-* Paste (<kbd>⌘</kbd> or <kbd>Ctrl</kbd> + <kbd>v</kbd>) the content back into the editor.
+* Click the **Export** button under "Mozilla Format".
+* Select all content (<kbd>Ctrl</kbd> + <kbd>a</kbd>).
+* Cut (<kbd>Ctrl</kbd> + <kbd>x</kbd>).
+* Paste (<kbd>Ctrl</kbd> + <kbd>v</kbd>) the content back into the editor.
 * A “Paste the Mozilla-format code” dialog box will open. Use the “Overwrite style” button.
 
 ## Why did all my styles disappear?
@@ -128,16 +128,14 @@ To get around this, create a "companion style". Please refer to the [[Writing St
 
 ## What is the easiest way to duplicate a style?
 
-We recommend doing this only for styles that won't ever be updated from the original source.
+Copy and paste the source code into a new style. We recommend doing this only for styles that won't ever be updated from the original source as the copy will be a "local" style only.
 
-1. Open the selected style in the Editor:
-
-* Click the **"Export styles"** button under "Mozilla Format"
-* All content should automatically be selected, if not use (<kbd>⌘</kbd> or <kbd>Ctrl</kbd> + <kbd>a</kbd>), then Copy (<kbd>⌘</kbd> or <kbd>Ctrl</kbd> + <kbd>c</kbd>) the style.
-
-2. From the Manager:
-
-* Click the "Write new style" button to create a new style.
-* Paste (<kbd>⌘</kbd> or <kbd>Ctrl</kbd> + <kbd>v</kbd>) the style into the code block area.
-* A "Paste the Mozilla-format code" dialog box will open. Use the “Overwrite style” button.
-* Name, then save the new style.
+1. Copy the style
+    - Open the selected style in the Editor.
+    - Click the **"Export"** button under "Mozilla Format". If it is a UserCSS style there is no "Mozilla Format" button. You can copy the code directly from the edit window.
+    - If not all content is automatically selected in the popped up window, use (<kbd>Ctrl</kbd> + <kbd>a</kbd>), then Copy (<kbd>Ctrl</kbd> + <kbd>c</kbd>) the style.
+2. Paste into a new style
+    - Click "Write new style" in the [[manager|Manager]].
+    - Paste (<kbd>Ctrl</kbd> + <kbd>v</kbd>) the style into the code block area.
+    - If you created a non-UserCSS style, a "Paste the Mozilla-format code" dialog box will open. Use the "Overwrite style" button.
+    - Give the style a name, then save.
