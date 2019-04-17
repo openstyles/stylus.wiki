@@ -4,7 +4,7 @@
   * [I want to share some feedback!](#your-feedback)
   * [What is new in this version?](#what-is-new-in-this-version)
 * **New users**
-  * [What is the “Stylus” extension and how does it work?](#what-is-the-stylus-extension-and-how-does-it-work)
+  * [What is the "Stylus" extension and how does it work?](#what-is-the-stylus-extension-and-how-does-it-work)
   * [What are the main differences and improvements over the original Stylish add-on?](#what-are-the-main-differences-and-improvements-over-the-original-stylish-add-on)
   * [How can I export my user styles from Stylish for Firefox to Stylus?](#how-can-i-export-my-user-styles-from-stylish-for-firefox-to-stylus)
 * **Issues**
@@ -69,7 +69,7 @@ Before version 3.0.1, Stylish add-on for Firefox does not support exporting. If 
     You can use the following experimental extension to generate a Stylus compatible JSON file:
       * Download [this .xpi](https://github.com/openstyles/firefox-stylish-export/raw/master/stylish-export.xpi).
       * Open `about:debugging` in a browser tab (just enter it in the address bar).
-      * In that tab, point “Load as temporary add-on” to the downloaded .xpi file.
+      * In that tab, point "Load as temporary add-on" to the downloaded .xpi file.
       * Wait for a while until all your styles are converted.
     
     On successful conversion you will get a JSON file on your desktop. This file can be imported to the Stylus add-on (in the styles manager). Stylish add-on needs to be enabled in order for the .xpi to be able to convert styles.
@@ -88,18 +88,18 @@ Firefox v61+ no longer supports [`@-moz-document` ![external link](https://user-
 
 > From version 61: this feature is behind the `layout.css.moz-document.content.enabled` preference (needs to be set to `true`). To change preferences in Firefox, visit `about:config`.
 
-To fix this, copy the `@-moz-document` entries into its corresponding “Applies to” section.
+To fix this, copy the `@-moz-document` entries into its corresponding "Applies to" section.
 
 | Before | After |
 |:------:|:-----:|
 | ![before](https://user-images.githubusercontent.com/136959/43366969-1c554ffc-930b-11e8-8d21-b76c8ea30877.png) |  ![after](https://user-images.githubusercontent.com/136959/43366981-4e097e42-930b-11e8-8590-288ac9de78d4.png) |
 
-The easiest way to do this is to click inside the editor, then:
+The easiest way to do this is to click inside the [[editor|Editor]], then:
 * Click the **Export** button under "Mozilla Format".
 * Select all content (<kbd>Ctrl</kbd> + <kbd>a</kbd>).
 * Cut (<kbd>Ctrl</kbd> + <kbd>x</kbd>).
 * Paste (<kbd>Ctrl</kbd> + <kbd>v</kbd>) the content back into the editor.
-* A “Paste the Mozilla-format code” dialog box will open. Use the “Overwrite style” button.
+* A "Paste the Mozilla-format code" dialog box will open. Use the "Overwrite style" button.
 
 ## Why did all my styles disappear?
 
@@ -122,7 +122,7 @@ Please refer to the [[Install-Stylus-from-GitHub]] wiki page for detailed instru
 
 When a userstyle is installed from a page, Stylus stores the url of that page internally along with the CSS style.
 
-If that userstyle is then modified or even renamed, it will still maintain the original install location. All automatic updates of the modified userstyle will be blocked. A manual update of that userstyle is required to update, but be warned that an update *will* overwrite all changes, i.e. **all modifications will be lost**!
+If that userstyle is then modified or even renamed, it will still maintain the original install location. All automatic updates of the modified userstyle will be blocked. A manual update of that userstyle is required to update, but be warned that an update *will overwrite* all changes, i.e. **all modifications will be lost**!
 
 To get around this, create a "companion style". Please refer to the [[Writing Styles page|Writing-styles#making-a-companion-style]] for more details.
 
