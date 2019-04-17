@@ -40,9 +40,11 @@ Stylus injects its own CSS into targeted pages and therefore makes you able to o
 4. CodeMirror and CSSLint have been updated to their latest versions, respectively. Many false positive editor warnings and errors have been improved via the update, and we've added a few extra exceptions for some other common false positives.
 5. Support for handy [shortcuts in the popup](https://github.com/openstyles/stylus/wiki/Popup#keyboard-shortcuts) in addition to the global shortcuts (open popup, open manager, disable/enable all styles) also working in Firefox.
 6. A new icon state, which indicates when all styles are globally disabled.
-7. Stylus supports the installation of UserCSS styles (see [[Docs|usercss]]):
+7. Stylus supports the installation of UserCSS styles (see [[Docs|UserCSS]]):
    * These files will have a `.user.css` or `.user.styl` extension.
    * These files can be hosted anywhere &ndash; GitHub repo or gist, GitLab, Bitbucket or a personal server.
+   * UserCSS allows using preprocessors like LESS or STYLUS or even using an external editor.
+   * UserCSS supports user-customizable variables which can be live-switched.
 
 ## How can I export my user styles from Stylish for Firefox to Stylus?
 
