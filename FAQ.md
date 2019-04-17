@@ -1,7 +1,7 @@
 ## Contents
 
 * **Intro**
-  * [I want to share some feedback!](#your-feedback)
+  * [I want to share some feedback!](#contact-feedback-support)
   * [What is new in this version?](#what-is-new-in-this-version)
 * **New users**
   * [What is the "Stylus" extension and how does it work?](#what-is-the-stylus-extension-and-how-does-it-work)
@@ -16,10 +16,9 @@
   * [How do I maintain my local changes?](#how-do-i-maintain-my-local-changes)
   * [What is the easiest way to duplicate a style (locally)?](#what-is-the-easiest-way-to-duplicate-a-style)
 
-## Your feedback
+## Contact, Feedback, Support
 
-* Come chat with us on [Discord](https://discordapp.com/invite/tzXVNJz) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png).
-* Add a review or question on [add0n.com](https://add0n.com/stylus.html#reviews) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png).
+See [[Stylus Wiki Home|home#stylus]].
 
 ## What is new in this version?
 
