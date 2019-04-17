@@ -3,7 +3,7 @@
 Do you have a basic question? Please check out the [[FAQ]] page first.<br>
 Furthermore there is lots of helpful advanced information in this wiki, just check out the links at the right sidebar.
 
-If that doesn't help, ask your question in our [discussion section at add0n.com](https://add0n.com/stylus.html#reviews) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) or contact us on [Discord](https://discordapp.com/widget?id=379521691774353408) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png). We'll try to get to your question or comment promptly.
+If that doesn't help, contact us on [Discord](https://discordapp.com/widget?id=379521691774353408) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) or ask your question in our [discussion section at add0n.com](https://add0n.com/stylus.html#reviews) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png). We'll try to get to your question or comment promptly.
 
 For bug reports, feature requests, pull requests or new translations please check our [contributing guide](https://github.com/openstyles/stylus/blob/master/.github/CONTRIBUTING.md). Participation in any form (except money) is encouraged!
 
