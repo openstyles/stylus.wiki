@@ -103,7 +103,6 @@ You can click the checkmarks for a direct link to the respective extension galle
 | [Dark View][dview]                      | [✔️][dview-ch]        | [✔️][dview-ff]       | :star:         | ❌     | ❌   | 3,400   |
 | [Night Light Mode][nightlight]          | [✔️][nightlight-ch]   | [✔️][nightlight-ff]  | :star:         | ❌     | ❌   | 2,100   |
 | [Global Dark Style][globalds]           | [✔️][globalds-ch]     | [✔️][globalds-ff]    | :star:         | ❌     | ❌   | 800     |
-| [Dark Mode Global][dmglobal]            | [✔️][dmglobal-ch]     | [✔️][dmglobal-ff]    | :star:         | ❌     | ❌   | 500     |
 
 [dreader]: https://darkreader.org/
 [dreader-ch]: https://chrome.google.com/webstore/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh
@@ -158,11 +157,6 @@ You can click the checkmarks for a direct link to the respective extension galle
 [globalds-ch]: https://chrome.google.com/webstore/detail/edlgnjpkhngmffcpmnebfkjcbenmbjoj
 [globalds-ff]: https://addons.mozilla.org/firefox/addon/global-dark-style/
 
-[dmglobal]: https://add0n.com/dark-mode-global.html
-[dmglobal-ch]: https://chrome.google.com/webstore/detail/ngfbfmhhkpknjodmiklpkipnlmolabee
-[dmglobal-ff]: https://addons.mozilla.org/firefox/addon/dark-mode-global/
-
-
 :star: Load Chrome extension into Opera using [this extension](https://addons.opera.com/en-gb/extensions/details/download-chrome-extension-9/)<br>
 
 
@@ -172,7 +166,13 @@ Older, possibly unmaintained extensions (showing last update at least older than
 
 | Extension                                  | Chrome               | Firefox v57+         | Opera          | Safari | Edge | Users   |
 |--------------------------------------------|:--------------------:|:--------------------:|:--------------:|:------:|:----:|:-------:|
+| [Dark Mode Global][dmglobal] (02/2018)     | [✔️][dmglobal-ch]     | [✔️][dmglobal-ff]    | :star:         | ❌     | ❌   | 500     |
 | [Dark theme everywhere][dtevery] (06/2016) | [✔️][dtevery-ch]      | ❌                   | :star:         | ❌     | ❌   | 7,000   |
+
+
+[dmglobal]: https://add0n.com/dark-mode-global.html
+[dmglobal-ch]: https://chrome.google.com/webstore/detail/ngfbfmhhkpknjodmiklpkipnlmolabee
+[dmglobal-ff]: https://addons.mozilla.org/firefox/addon/dark-mode-global/
 
 [dtevery]: https://github.com/rileyjshaw/dark-theme-everywhere/
 [dtevery-ch]: https://chrome.google.com/webstore/detail/dark-theme-everywhere/nibjplbnmmklkfnkpecgbffkifmdbjed
