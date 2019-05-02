@@ -490,7 +490,7 @@ The default value for the variable. Having a default value is mandatory.
   * All items but the `default` value are optional.
   * The `default`, `min`, `max` and `step` values *must* be numeric (or `null`), or it will cause a parsing error.
   * Values set to `null` are ignored.
-  * The `units` value may be added in at any position since it's non-numeric; but the `default`, `min`, `max` and `step` values are set in order, e.g. `['px', 5, 0, 10, 1]`, `[5, 0, 'px', 10, 1]` or `[5, 0, 10, 'px', 1]`, etc, *will all* set the default to `5`, min to `0`, max to `10`, step to `1` and the units to `px`.
+  * The `units` value - framed in (double)quotes - may be added in at any position since it's non-numeric; but the `default`, `min`, `max` and `step` values are set in order, e.g. `['px', 5, 0, 10, 1]`, `[5, 0, 'px', 10, 1]` or `[5, 0, 10, 'px', 1]`, etc, *will all* set the default to `5`, min to `0`, max to `10`, step to `1` and the units to `px`.
   * Only the first units value entry will be used, any additional (non numeric) entries will be ignored, e.g. `[5, 0, 10, 1, 'px', 'em']` will only set the units to `px`. The `em` entry is removed.
   * ⚠ because we're parsing the meta data as JSON, all fractional values *must* include an integer value, e.g. `[.5]` will cause a parse error, so use `[0.5]`
   * ⚠ this variable option is not (yet) supported by other userstyle managers, so please make sure your users are aware of this fact.
