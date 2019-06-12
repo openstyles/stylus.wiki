@@ -1,161 +1,8485 @@
-UserCSS authors, please refer to the [[UserCSS authors|UserCSS-authors]] page for more details.
-
-# Contents
-
-* [What is UserCSS?](#what-is-usercss)
-* [How do I install UserCSS?](#how-do-i-install-usercss)
-* [How do I customize UserCSS?](#how-do-i-customize-usercss)
-* [Awesome! Now I want to create my own](#awesome-now-i-want-to-create-my-own)
-
-# What is UserCSS?
-
-UserCSS is essentially a CSS stylesheet with some extra data added to the beginning. We add a `.user.css` extension so you know it's different.
-
-So what's all the **hype** about it?
-
-- **Self-hosting**: UserCSS styles help to *preserve your privacy*. A UserCSS style can be hosted and installed from anywhere, even your own drive. That way you can prevent userstyle repository web sites tracking you. We emphasize *can preserve* as it is dependent on where the UserCSS is hosted.
-- **User-customizable variables**: These style settings (including colorpicker) can be live-switched, are maintained during updates and can be set back to defaults separately.
-- **Preprocessor**: Besides standard CSS, these preprocessors are supported: LESS, Stylus-lang and the USO-format. Furthermore you can utilize whatever you want by using *live-reload* and your own external editor.
-
-# How do I install UserCSS?
-
-## Userstyle manager
-
-First, you need a userstyle manager that supports installing UserCSS.
-
-Currently these two extensions support UserCSS, but the UserCSS is not standardized, so a userstyle may work in one, but not the other.
-
-* Stylus for [Firefox](https://addons.mozilla.org/en-US/firefox/addon/styl-us/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png), [Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) or [Opera](https://addons.opera.com/en-gb/extensions/details/stylus/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) (recommended).
-* xStyle for [Firefox](https://addons.mozilla.org/firefox/addon/xstyle/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) or [Chrome](https://chrome.google.com/webstore/detail/xstyle/hncgkmhphmncjohllpoleelnibpmccpj) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png).
-
-We do work very hard to make sure Stylus supports all existing standards of UserCSS; we're also trying to improve that standard.
-
-## UserCSS file
-
-Now we need to find a style to install.
-
-* All UserCSS files have a `.user.css` ending.
-* Or if you find a style in a blog post or comment, look for `/* ==UserStyle==` at the top of the style.
-
-### Install a file
-
-To install a file, open the file within the browser. The file can be hosted *anywhere* on the web, or on your local drive.
-
-For example, to add a [Quora.com](https://www.quora.com/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) Dark theme, go to [Quora Dark installation instructions](https://github.com/StylishThemes/Quora-Dark#installation) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) (you don't need to be logged in), then click the "Install the usercss" link.
-
-![install the usercss](https://user-images.githubusercontent.com/136959/45229279-0b06e680-b28b-11e8-8f73-4b8ce6ba6cf9.png)
-
-You could also open the `.user.css` file directly if you know the url.
-
-Once the raw `quora-dark.user.css` file is open in the browser, Stylus will open a new tab showing some basic information & options:
-
-![quora dark usercss installation](https://user-images.githubusercontent.com/136959/45228413-bb272000-b288-11e8-87a4-ebc615ca8f0d.png)
-
-* Click on:
-  * "Install style" to initially install the style.
-  * The button will be labeled "Reinstall style" if the style is already installed.
-  * Or, it'll be labeled as "Update style" if the style is already installed, and it needs to be updated.
-* The "Check for updates" checkbox.
-  * Check this box if you want the style to automatically update.
-  * If the UserCSS includes a location, you'll see it below the checkbox label. This is the url where the style manager will look to see if the UserCss needs to be updated. 
-  * If no location is set, the manager will check for updates from where the UserCSS was installed by you.
-  * Uncheck this box if you don't want automatic updates.
-* Review the remaining information as desired.
-
-Once installed, you will be redirected to Stylus' editor page with the newly installed/updated UserCSS loaded. Close this if you don't want or need to modify the style.
-
-### Install from a comment or blog
-
-It is also possible to add a UserCSS style from any text.
-
-Given this simple example:
-
-```css
 /* ==UserStyle==
-@name         Example UserCSS style
-@namespace    github.com/openstyles/stylus
-@version      1.0.0
-@license      unlicense
-@preprocessor default
-@var color link-color "Link Color" red
+@name        GitHub Dark
+@namespace   StylishThemes
+@version     1.22.13
+@homepageURL https://github.com/StylishThemes/GitHub-Dark
+@updateURL   https://stylishthemes.github.io/GitHub-Dark/github-dark.user.css
+@license     CC-BY-SA-4.0
+@author      StylishThemes
+@advanced color base-color "Base color scheme" #4f8cc9
+@advanced dropdown syntax-theme "Github syntax theme" {
+  Twilight "Twilight" <<<EOT
+  /*! GitHub: Twilight *\/:root{--ghd-code-background:#141414;--ghd-code-color:#ccc}.pl-c,.pl-c span{color:#5f5a60!important;font-style:italic!important}.pl-c1{color:#cf6a4c!important}.pl-cce{color:#cf6a4c!important;font-weight:400!important}.pl-cn{color:#cf6a4c!important}.pl-coc{color:#cf6a4c!important}.pl-cos{color:#8f9d6a!important}.pl-e{color:#ac885b!important}.pl-ef{color:#ac885b!important}.pl-en{color:#ac885b!important}.pl-enc{color:#cf6a4c!important}.pl-enf{color:#ac885b!important}.pl-enm{color:#ac885b!important}.pl-ens{color:#cf6a4c!important}.pl-ent{color:#cda869!important}.pl-entc{color:#ac885b!important}.pl-enti{color:#ac885b!important;font-weight:700!important}.pl-entm{color:#7587a6!important}.pl-eoa{color:#cda869!important}.pl-eoac{color:#7587a6!important}.pl-eoac .pl-pde{color:#7587a6!important}.pl-eoai{color:#cda869!important}.pl-eoai .pl-pde{color:#cda869!important}.pl-eoi{color:#ac885b!important}.pl-k{color:#cda869!important}.pl-ko{color:#cda869!important}.pl-kolp{color:#cda869!important}.pl-kos{color:#cf6a4c!important}.pl-kou{color:#cf6a4c!important}.pl-mai .pl-sf{color:#7587a6!important}.pl-mb{color:#8f9d6a!important;font-weight:700!important}.pl-mc{color:#cda869!important}.pl-mh{color:#cf6a4c!important;font-weight:400!important}.pl-mh .pl-pdh{color:#cf6a4c!important}.pl-mi{color:#cda869!important;font-style:italic!important}.pl-ml{color:#8f9d6a!important}.pl-mm{color:#7587a6!important}.pl-mp{color:#c5af75!important}.pl-mp1 .pl-sf{color:#dad085!important}.pl-mq{color:#cf6a4c!important}.pl-mr{color:#cda869!important}.pl-ms{color:#cda869!important}.pl-pdb{color:#8f9d6a!important;font-weight:700!important}.pl-pdc{color:#5f5a60!important;font-style:italic!important}.pl-pdc1{color:#cf6a4c!important}.pl-pde{color:#cf6a4c!important}.pl-pdi{color:#cda869!important;font-style:italic!important}.pl-pds{color:#8f9d6a!important}.pl-pdv{color:#7587a6!important}.pl-pse{color:#cf6a4c!important}.pl-pse .pl-s2{color:#cf6a4c!important}.pl-s{color:#f9ee98!important}.pl-s1{color:#8f9d6a!important}.pl-s2{color:#ccc!important}.pl-mp .pl-s3{color:#cda869!important}.pl-s3{color:#dad085!important}.pl-sc{color:#dad085!important}.pl-scp{color:#cf6a4c!important}.pl-sf{color:#dad085!important}.pl-smc{color:#ac885b!important}.pl-smi{color:#ccc!important}.pl-smp{color:#ccc!important}.pl-sok{color:#cda869!important}.pl-sol{color:#8f9d6a!important}.pl-som{color:#7587a6!important}.pl-sr{color:#7587a6!important}.pl-sra{color:#cda869!important}.pl-src{color:#cda869!important}.pl-sre{color:#cda869!important}.pl-st{color:#cda869!important}.pl-stj{color:#7587a6!important}.pl-stp{color:#9b859d!important}.pl-sv{color:#9b859d!important}.pl-v{color:#9b859d!important}.pl-vi{color:#cf6a4c!important}.pl-vo{color:#ac885b!important}.pl-vpf{color:#7587a6!important}.pl-mi1{color:#55a532!important;background:#020!important}.pl-mdht{color:#55a532!important;background:#020!important}.pl-md{color:#bd2c00!important;background:#200!important}.pl-mdhf{color:#bd2c00!important;background:#200!important}.pl-mdr{color:#cf6a4c!important;font-weight:400!important}.pl-mdh{color:#7587a6!important;font-weight:400!important}.pl-mdi{color:#7587a6!important;font-weight:400!important}.pl-bu,.pl-ii,.pl-ii .pl-cce{background-color:#df5000!important;color:#fff!important}.pl-mo{color:#969896!important}.pl-mri{color:teal!important}.pl-ms1{background-color:#f5f5f5!important}.pl-va{color:teal!important}.pl-vpu{color:teal!important}.pl-entl{color:#ccc!important}.highlight .pl-corl span.x,.pl-corl{color:#f9ee98!important;text-decoration:underline!important}.pl-token.active,.pl-token:hover{background:#ac885b!important;color:#ccc!important} EOT;
+  Ambiance "Ambiance" <<<EOT
+  /*! GitHub: Ambiance *\/:root{--ghd-code-background:#202020;--ghd-code-color:#E6E1DC}.pl-c,.pl-c span{color:#555!important;font-style:italic!important}.pl-c1{color:#cf7ea9!important}.pl-e{color:#aac6e3!important}.pl-en{color:#fa8d6a!important}.pl-ent{color:#aac6e3!important}.pl-k{color:#fa8d6a!important}.pl-mb{color:#cf7ea9!important;font-weight:700!important}.pl-mdh{color:#cda869!important}.pl-mdr{color:#cda869!important}.pl-mh{color:#9b859d!important}.pl-mh .pl-en{color:#9b859d!important;font-weight:700!important}.pl-mi{color:#cda869!important;font-style:italic!important}.pl-ml{color:#cda869!important}.pl-mm{color:#cda869!important}.pl-mo{color:#cda869!important}.pl-mp{color:#cda869!important}.pl-mq{color:#555!important}.pl-mr{color:#cda869!important}.pl-ms{color:#cda869!important}.pl-pds{color:#8f9d6a!important}.pl-s{color:#aac6e3!important}.pl-s1{color:#8f9d6a!important}.pl-s1 .pl-pse .pl-s2{color:#8f9d6a!important}.pl-s1 .pl-s2{color:#99c!important}.pl-s1 .pl-v{color:#cda869!important}.pl-s3{color:#cda869!important}.pl-sc{color:#9b859d!important}.pl-smi,.pl-smp{color:#99c!important}.pl-sr .pl-cce{color:#9b859d!important}.pl-sr,.pl-sr .pl-sra,.pl-sr .pl-sre,.pl-src{color:#dad085!important}.pl-st{color:#aac6e3!important}.pl-stj{color:#99c!important}.pl-sv{color:#cf7ea9!important}.pl-v{color:#aac6e3!important}.pl-vo,.pl-vpf{color:#99c!important}.pl-mdht,.pl-mi1{color:#f8f8f8!important;background:rgba(0,64,0,.5)!important}.pl-md,.pl-mdhf{color:#f8f8f8!important;background:rgba(86,45,86,.75)!important}.pl-bu,.pl-ii{color:#f8f8f8!important;background:rgba(86,45,86,.75)!important}.highlight .pl-corl span.x,.pl-corl{color:#aac6e3!important;text-decoration:underline!important}.pl-token.active,.pl-token:hover{background:#fa8d6a!important;color:#e6e1dc!important} EOT;
+  Chaos "Chaos" <<<EOT
+  /*! GitHub: Chaos *\/:root{--ghd-code-background:#161616;--ghd-code-color:#E6E1DC}.pl-c,.pl-c span{color:#555!important;font-style:italic!important}.pl-c1{color:#fdc251!important}.pl-e{color:#974!important}.pl-en{color:#974!important}.pl-ent{color:#974!important}.pl-k{color:#00698f!important}.pl-mb{color:#1edafb!important;font-weight:700!important}.pl-mdh{color:#00698f!important}.pl-mdr{color:#00698f!important}.pl-mh{color:#fdc251!important}.pl-mh .pl-en{color:#fdc251!important;font-weight:700!important}.pl-mi{color:#00698f!important;font-style:italic!important}.pl-ml{color:#00698f!important}.pl-mm{color:#00698f!important}.pl-mo{color:#00698f!important}.pl-mp{color:#00698f!important}.pl-mq{color:#555!important}.pl-mr{color:#00698f!important}.pl-ms{color:#00698f!important}.pl-pds{color:#58c554!important}.pl-s{color:#974!important}.pl-s1{color:#58c554!important}.pl-s1 .pl-pse .pl-s2{color:#58c554!important}.pl-s1 .pl-s2{color:#1edafb!important}.pl-s1 .pl-v{color:#00698f!important}.pl-s3{color:#00698f!important}.pl-sc{color:#999!important}.pl-smi{color:#be53e6!important}.pl-smp{color:#be53e6!important}.pl-sr{color:#ff308f!important}.pl-sr .pl-cce{color:#fdc251!important}.pl-sr .pl-sra{color:#ff308f!important}.pl-sr .pl-sre{color:#ff308f!important}.pl-src{color:#ff308f!important}.pl-st{color:#e6e1dc!important}.pl-stj{color:#be53e6!important}.pl-sv{color:#1edafb!important}.pl-v{color:#974!important}.pl-vo{color:#be53e6!important}.pl-vpf{color:#974!important}.pl-mi1{color:#fff!important;background:rgba(0,64,0,.5)!important}.pl-mdht{color:#fff!important;background:rgba(0,64,0,.5)!important}.pl-md,.pl-mdhf{color:#fff!important;background:#900!important}.pl-bu,.pl-ii{color:#999!important;background:#900!important}.highlight .pl-corl span.x,.pl-corl{color:#974!important;text-decoration:underline!important}.pl-token.active,.pl-token:hover{background:#974!important;color:#e6e1dc!important} EOT;
+  Clouds_Midnight "Clouds_Midnight" <<<EOT
+  /*! GitHub: Clouds_Midnight *\/:root{--ghd-code-background:#191919;--ghd-code-color:#929292}.pl-c,.pl-c span{color:#3c403b!important;font-style:italic!important}.pl-c1{color:#39946a!important}.pl-e{color:#929292!important}.pl-en{color:#929292!important}.pl-ent{color:#929292!important}.pl-k{color:#927c5d!important}.pl-mb{color:#39946a!important;font-weight:700!important}.pl-mdh{color:#927c5d!important}.pl-mdr{color:#927c5d!important}.pl-mh{color:#366f1a!important}.pl-mh .pl-en{color:#366f1a!important;font-weight:700!important}.pl-mi{color:#927c5d!important;font-style:italic!important}.pl-ml{color:#927c5d!important}.pl-mm{color:#927c5d!important}.pl-mo{color:#927c5d!important}.pl-mp{color:#927c5d!important}.pl-mq{color:#3c403b!important}.pl-mr{color:#927c5d!important}.pl-ms{color:#927c5d!important}.pl-pds{color:#5d90cd!important}.pl-s{color:#e92e2e!important}.pl-s1{color:#5d90cd!important}.pl-s1 .pl-pse .pl-s2{color:#5d90cd!important}.pl-s1 .pl-s2{color:#606060!important}.pl-s1 .pl-v{color:#927c5d!important}.pl-s3{color:#927c5d!important}.pl-sc{color:#366f1a!important}.pl-smi{color:#606060!important}.pl-smp{color:#606060!important}.pl-sr{color:#e92e2e!important}.pl-sr .pl-cce{color:#366f1a!important}.pl-sr .pl-sra{color:#e92e2e!important}.pl-sr .pl-sre{color:#e92e2e!important}.pl-src{color:#e92e2e!important}.pl-st{color:#e92e2e!important}.pl-stj{color:#606060!important}.pl-sv{color:#39946a!important}.pl-v{color:#5d90cd!important}.pl-vo{color:#606060!important}.pl-vpf{color:#606060!important}.pl-mi1{color:#fff!important;background:rgba(0,64,0,.5)!important}.pl-mdht{color:#fff!important;background:rgba(0,64,0,.5)!important}.pl-md,.pl-mdhf{color:#fff!important;background:#e92e2e!important}.pl-bu,.pl-ii{color:#ddd!important;background:#e92e2e!important}.highlight .pl-corl span.x,.pl-corl{color:#e92e2e!important;text-decoration:underline!important}.pl-token.active,.pl-token:hover{background:#929292!important;color:#191919!important} EOT;
+  Cobalt "Cobalt" <<<EOT
+  /*! GitHub: Cobalt *\/:root{--ghd-code-background:#002240;--ghd-code-color:#FFF}.pl-c,.pl-c span{color:#08f!important;font-style:italic!important}.pl-c1{color:#ff628c!important}.pl-e{color:#ff9d00!important}.pl-en{color:#fff!important}.pl-ent{color:#fd0!important}.pl-k{color:#ff9d00!important}.pl-mb{color:#ff628c!important;font-weight:700!important}.pl-mdh{color:#ff9d00!important}.pl-mdr{color:#ff9d00!important}.pl-mh{color:#eb939a!important}.pl-mh .pl-en{color:#eb939a!important;font-weight:700!important}.pl-mi{color:#ff9d00!important;font-style:italic!important}.pl-ml{color:#ff9d00!important}.pl-mm{color:#ff9d00!important}.pl-mo{color:#ff9d00!important}.pl-mp{color:#ff9d00!important}.pl-mq{color:#08f!important}.pl-mr{color:#ff9d00!important}.pl-ms{color:#ff9d00!important}.pl-pds{color:#3ad900!important}.pl-s{color:#3ad900!important}.pl-s1{color:#3ad900!important}.pl-s1 .pl-pse .pl-s2{color:#3ad900!important}.pl-s1 .pl-s2{color:#ccc!important}.pl-s1 .pl-v{color:#3ad900!important}.pl-s3{color:#ffb054!important}.pl-sc{color:#ffb054!important}.pl-smi{color:#ccc!important}.pl-smp{color:#ccc!important}.pl-sr{color:#80ffc2!important}.pl-sr .pl-cce{color:#eb939a!important}.pl-sr .pl-sra{color:#80ffc2!important}.pl-sr .pl-sre{color:#80ffc2!important}.pl-src{color:#80ffc2!important}.pl-st{color:#ff9d00!important}.pl-stj{color:#ccc!important}.pl-sv{color:#ff628c!important}.pl-v{color:#fd0!important}.pl-vo{color:#ccc!important}.pl-vpf{color:#ccc!important}.pl-mi1{color:#f8f8f8!important;background:rgba(0,64,0,.5)!important}.pl-mdht{color:#f8f8f8!important;background:rgba(0,64,0,.5)!important}.pl-md,.pl-mdhf{color:#f8f8f8!important;background:#800f00!important}.pl-bu,.pl-ii{color:#ff628c!important;background:#800f00!important}.highlight .pl-corl span.x,.pl-corl{color:#3ad900!important;text-decoration:underline!important}.highlight-source-js .pl-st{color:#ffee80!important}.highlight-source-css .pl-s3{color:#80ffbb!important}.highlight-text-html-basic .pl-ent{color:#9effff!important}.pl-token.active,.pl-token:hover{background:#fff!important;color:#002240!important} EOT;
+  GitHub Dark "GitHub Dark" <<<EOT
+  /*! GitHub: GitHub Dark *\/:root{--ghd-code-background:#141414;--ghd-code-color:#ccc}/*! * GitHub Dark v0.5.0
+ * Copyright (c) 2012 - 2017 GitHub, Inc.
+ * Licensed under MIT (https://github.com/primer/github-syntax-theme-generator/blob/master/LICENSE)
+ *\/.pl-c{color:#959da5}.pl-c1,.pl-s .pl-v{color:#c8e1ff}.pl-e,.pl-en{color:#b392f0}.pl-s .pl-s1,.pl-smi{color:#f6f8fa}.pl-ent{color:#7bcc72}.pl-k{color:#ea4a5a}.pl-pds,.pl-s,.pl-s .pl-pse .pl-s1,.pl-sr,.pl-sr .pl-cce,.pl-sr .pl-sra,.pl-sr .pl-sre{color:#79b8ff}.pl-ml,.pl-v{color:#fb8532}.pl-bu{color:#d73a49}.pl-ii{color:#fafbfc;background-color:#d73a49}.pl-c2{color:#fafbfc;background-color:#d73a49}.pl-c2::before{content:"^M"}.pl-sr .pl-cce{font-weight:700;color:#7bcc72}.pl-mh,.pl-mh .pl-en,.pl-ms{font-weight:700;color:#0366d6}.pl-mi{font-style:italic;color:#f6f8fa}.pl-mb{font-weight:700;color:#f6f8fa}.pl-md{color:#b31d28;background-color:#ffeef0}.pl-mi1{color:#176f2c;background-color:#f0fff4}.pl-mc{color:#b08800;background-color:#fffdef}.pl-mi2{color:#2f363d;background-color:#959da5}.pl-mdr{font-weight:700;color:#b392f0}.pl-mo{color:#0366d6}.pl-ba{color:#ffeef0}.pl-sg{color:#6a737d}.pl-corl{text-decoration:underline;color:#79b8ff}.pl-token.active,.pl-token:hover{background:#b392f0;color:#141414} EOT;
+  Idle Fingers "Idle Fingers" <<<EOT
+  /*! GitHub: Idle Fingers *\/:root{--ghd-code-background:#323232;--ghd-code-color:#FFF}.pl-c,.pl-c span{color:#bc9458!important;font-style:italic!important}.pl-c1{color:#6c99bb!important}.pl-cce{color:#cc7833!important}.pl-cn{color:#cc7833!important}.pl-coc{color:#cc7833!important}.pl-cos{color:#a5c261!important}.pl-e{color:#ffc66d!important}.pl-ef{color:#b83426!important}.pl-en{color:#ffc66d!important}.pl-enc{color:#cc7833!important}.pl-enf{color:#b83426!important}.pl-enm{color:#b83426!important}.pl-ens{color:#cc7833!important}.pl-ent{color:#ffe5bb!important}.pl-entc{color:#b83426!important}.pl-enti{color:#b83426!important;font-weight:700!important}.pl-entm{color:#b83426!important}.pl-eoa{color:#ffe5bb!important}.pl-eoac{color:#b83426!important}.pl-eoac .pl-pde{color:#b83426!important}.pl-eoai{color:#ffe5bb!important}.pl-eoai .pl-pde{color:#ffe5bb!important}.pl-eoi{color:#b83426!important}.pl-k{color:#cc7833!important}.pl-ko{color:#ffe5bb!important}.pl-kolp{color:#ffe5bb!important}.pl-kos{color:#cc7833!important}.pl-kou{color:#cc7833!important}.pl-mai .pl-sf{color:#b83426!important}.pl-mb{color:#a5c261!important;font-weight:700!important}.pl-mc{color:#ffe5bb!important}.pl-mh .pl-pdh{color:#cc7833!important}.pl-mi{color:#ffe5bb!important;font-style:italic!important}.pl-ml{color:#a5c261!important}.pl-mm{color:#b83426!important}.pl-mp{color:#cc7833!important}.pl-mp1 .pl-sf{color:#cc7833!important}.pl-mq{color:#cc7833!important}.pl-mr{color:#ffe5bb!important}.pl-ms{color:#ffe5bb!important}.pl-pdb{color:#a5c261!important;font-weight:700!important}.pl-pdc{color:#bc9458!important;font-style:italic!important}.pl-pdc1{color:#6c99bb!important}.pl-pde{color:#cc7833!important}.pl-pdi{color:#ffe5bb!important;font-style:italic!important}.pl-pds{color:#a5c261!important}.pl-pdv{color:#b83426!important}.pl-pse{color:#cc7833!important}.pl-pse .pl-s2{color:#cc7833!important}.pl-s{color:#cc7833!important}.pl-s1{color:#a5c261!important}.pl-s2{color:#fff!important}.pl-mp .pl-s3{color:#cc7833!important}.pl-s3{color:#ffe5bb!important}.pl-sc{color:#ffc66d!important}.pl-scp{color:#6c99bb!important}.pl-sf{color:#ffc66d!important}.pl-smc{color:#b83426!important}.pl-smi{color:#ffc66d!important}.pl-smp{color:#ffc66d!important}.pl-sok{color:#ffe5bb!important}.pl-sol{color:#a5c261!important}.pl-som{color:#b83426!important}.pl-sr{color:#b83426!important}.pl-sra{color:#cc3!important}.pl-src{color:#cc3!important}.pl-sre{color:#cc3!important}.pl-st{color:#cc7833!important}.pl-stj{color:#fff!important}.pl-stp{color:#cc7833!important}.pl-sv{color:#cc7833!important}.pl-v{color:#cc7833!important}.pl-vi{color:#cc7833!important}.pl-vo{color:#fff!important}.pl-vpf{color:#cc7833!important}.pl-mi1{color:#a5c261!important;background:rgba(0,64,0,.5)!important}.pl-mdht{color:#a5c261!important;background:rgba(0,64,0,.5)!important}.pl-md{color:#b83426!important;background:rgba(64,0,0,.5)!important}.pl-mdhf{color:#b83426!important;background:rgba(64,0,0,.5)!important}.pl-mdr{color:#cc7833!important;font-weight:400!important}.pl-mdh{color:#ffc66d!important;font-weight:400!important}.pl-mdi{color:#ffc66d!important;font-weight:400!important}.pl-bu,.pl-ii{background-color:#b83426!important;color:#fff!important}.pl-mo{color:#ffc66d!important}.pl-mri{color:#cc7833!important}.pl-ms1{background-color:#ffc66d!important}.pl-va{color:#cc7833!important}.pl-vpu{color:#cc7833!important}.pl-entl{color:#ffc66d!important}.highlight .pl-corl span.x,.pl-corl{color:#cc7833!important;text-decoration:underline!important}.highlight-text-html-basic .pl-ent{color:#cc7833!important}.pl-token.active,.pl-token:hover{background:#ffc66f!important;color:#323232!important} EOT;
+  KR theme "KR theme" <<<EOT
+  /*! GitHub: KR theme *\/:root{--ghd-code-background:#0B0A09;--ghd-code-color:#FCFFE0}.pl-c,.pl-c span{color:#706d5b!important;font-style:italic!important}.pl-c1{color:rgba(210,117,24,.76)!important}.pl-e{color:#fcffe0!important}.pl-en{color:#fcffe0!important}.pl-ent{color:#babd9c!important}.pl-k{color:#949c8b!important}.pl-mb{color:rgba(210,117,24,.76)!important;font-weight:700!important}.pl-mdh{color:#949c8b!important}.pl-mdr{color:#949c8b!important}.pl-mh{color:#9fc28a!important}.pl-mh .pl-en{color:#9fc28a!important;font-weight:700!important}.pl-mi{color:#949c8b!important;font-style:italic!important}.pl-ml{color:#949c8b!important}.pl-mm{color:#949c8b!important}.pl-mo{color:#949c8b!important}.pl-mp{color:#949c8b!important}.pl-mq{color:#706d5b!important}.pl-mr{color:#949c8b!important}.pl-ms{color:#949c8b!important}.pl-pds{color:rgba(164,161,181,.8)!important}.pl-s{color:#949c8b!important}.pl-s1{color:rgba(164,161,181,.8)!important}.pl-s1 .pl-pse .pl-s2{color:rgba(164,161,181,.8)!important}.pl-s1 .pl-s2{color:#babd9c!important}.pl-s1 .pl-v{color:#949c8b!important}.pl-s3{color:#85873a!important}.pl-sc{color:#fcffe0!important}.pl-smi{color:#babd9c!important}.pl-smp{color:#babd9c!important}.pl-sr{color:rgba(125,255,192,.65)!important}.pl-sr .pl-cce{color:#9fc28a!important}.pl-sr .pl-sra{color:rgba(125,255,192,.65)!important}.pl-sr .pl-sre{color:rgba(125,255,192,.65)!important}.pl-src{color:rgba(125,255,192,.65)!important}.pl-st{color:#949c8b!important}.pl-stj{color:#babd9c!important}.pl-sv{color:rgba(210,117,24,.76)!important}.pl-v{color:#fcffe0!important}.pl-vo{color:#d1a796!important}.pl-vpf{color:#d1a796!important}.pl-mi1{color:#f8f8f8!important;background:rgba(0,64,0,.5)!important}.pl-mdht{color:#f8f8f8!important;background:rgba(0,64,0,.5)!important}.pl-md,.pl-mdhf{color:#f8f8f8!important;background:#a41300!important}.pl-bu,.pl-ii{color:#d1a796!important;background:#a41300!important}.highlight .pl-corl span.x,.pl-corl{color:#949c8b!important;text-decoration:underline!important}.highlight-source-js .pl-s3{color:#ff80e1!important}.highlight-source-js .pl-v{color:#ff80e1!important}.highlight-source-js .pl-st{color:#ffee80!important}.pl-token.active,.pl-token:hover{background:#fcffe0!important;color:#0b0a09!important} EOT;
+  Merbivore Soft "Merbivore Soft" <<<EOT
+  /*! GitHub: Merbivore Soft *\/:root{--ghd-code-background:#1C1C1C;--ghd-code-color:#E6E1DC}.pl-c,.pl-c span{color:#ad2ea4!important;font-style:italic!important}.pl-c1{color:#b3e5b4!important}.pl-e{color:#e1c582!important}.pl-en{color:#fc6f09!important}.pl-ent{color:#fc6f09!important;font-style:italic!important}.pl-k{color:#fc6f09!important}.pl-mb{color:#8ec65f!important;font-weight:700!important}.pl-mdh{color:#fc6f09!important}.pl-mdr{color:#fc6f09!important}.pl-mh{color:#8ec65f!important}.pl-mh .pl-en{color:#8ec65f!important;font-weight:700!important}.pl-mi{color:#fc6f09!important;font-style:italic!important}.pl-ml{color:#fc6f09!important}.pl-mm{color:#fc6f09!important}.pl-mo{color:#fc6f09!important}.pl-mp{color:#fc6f09!important}.pl-mq{color:#ad2ea4!important}.pl-mr{color:#fc6f09!important}.pl-ms{color:#fc6f09!important}.pl-pds{color:#8ec65f!important}.pl-s{color:#fc6f09!important}.pl-s1{color:#8ec65f!important}.pl-s1 .pl-pse .pl-s2{color:#8ec65f!important}.pl-s1 .pl-s2{color:#fc6f09!important}.pl-s1 .pl-v{color:#fc6f09!important}.pl-s3{color:#e6e1dc!important}.pl-sc{color:#68c1d8!important}.pl-smi{color:#fc6f09!important}.pl-smp{color:#fc6f09!important}.pl-sr{color:#fc6f09!important}.pl-sr .pl-cce{color:#b3e5b4!important}.pl-sr .pl-sra{color:#e1c582!important}.pl-sr .pl-sre{color:#e1c582!important}.pl-src{color:#e1c582!important}.pl-st{color:#fc6f09!important}.pl-stj{color:#fc6f09!important}.pl-sv{color:#8ec65f!important}.pl-v{color:#fc6f09!important}.pl-vo{color:#e6e1dc!important}.pl-vpf{color:#e6e1dc!important}.pl-mi1{color:#e6e1dc!important;background:rgba(0,64,0,.5)!important}.pl-mdht{color:#e6e1dc!important;background:rgba(0,64,0,.5)!important}.pl-md,.pl-mdhf{color:#e6e1dc!important;background:#fe3838!important}.pl-bu,.pl-ii{color:#fff!important;background:#fe3838!important}.highlight .pl-corl span.x,.pl-corl{color:#fc6f09!important;text-decoration:underline!important}.highlight-source-css .pl-e{color:#e6e1dc!important}.highlight-source-js .pl-c1{color:#e1c582!important}.highlight-source-js .pl-sc{color:#e6e1dc!important}.highlight-text-html-php .pl-s3{color:#fc6f09!important}.highlight-source-css .pl-s3{color:#68c1d8!important}.highlight-source-python .pl-c1{color:#e1c582!important}.pl-token.active,.pl-token:hover{background:#fc6f09!important;color:#e6e1dc!important} EOT;
+  Merbivore "Merbivore" <<<EOT
+  /*! GitHub: Merbivore *\/:root{--ghd-code-background:#161616;--ghd-code-color:#E6E1DC}.pl-c,.pl-c span{color:#ad2ea4!important;font-style:italic!important}.pl-c1{color:#519f50!important}.pl-e{color:#fdc251!important}.pl-en{color:#fc6f09!important}.pl-ent{color:#fc6f09!important}.pl-k{color:#fc6f09!important}.pl-mb{color:#8dff0a!important;font-weight:700!important}.pl-mdh{color:#fc6f09!important}.pl-mdr{color:#fc6f09!important}.pl-mh{color:#8dff0a!important}.pl-mh .pl-en{color:#8dff0a!important;font-weight:700!important}.pl-mi{color:#fc6f09!important;font-style:italic!important}.pl-ml{color:#fc6f09!important}.pl-mm{color:#fc6f09!important}.pl-mo{color:#fc6f09!important}.pl-mp{color:#fc6f09!important}.pl-mq{color:#ad2ea4!important}.pl-mr{color:#fc6f09!important}.pl-ms{color:#fc6f09!important}.pl-pds{color:#8dff0a!important}.pl-s{color:#fc6f09!important}.pl-s1{color:#8dff0a!important}.pl-s1 .pl-pse .pl-s2{color:#8dff0a!important}.pl-s1 .pl-s2{color:#fc6f09!important}.pl-s1 .pl-v{color:#fc6f09!important}.pl-s3{color:#e6e1dc!important}.pl-sc{color:#1edafb!important}.pl-smi{color:#fc6f09!important}.pl-smp{color:#fc6f09!important}.pl-sr{color:#fc6f09!important}.pl-sr .pl-cce{color:#519f50!important}.pl-sr .pl-sra{color:#fdc251!important}.pl-sr .pl-sre{color:#fdc251!important}.pl-src{color:#fdc251!important}.pl-st{color:#fc6f09!important}.pl-stj{color:#fc6f09!important}.pl-sv{color:#8dff0a!important}.pl-v{color:#fc6f09!important}.pl-vo{color:#e6e1dc!important}.pl-vpf{color:#e6e1dc!important}.pl-mi1{color:#e6e1dc!important;background:rgba(0,64,0,.5)!important}.pl-mdht{color:#e6e1dc!important;background:rgba(0,64,0,.5)!important}.pl-md,.pl-mdhf{color:#e6e1dc!important;background:#900!important}.pl-bu,.pl-ii{color:#fff!important;background:#900!important}.highlight .pl-corl span.x,.pl-corl{color:#fc6f09!important;text-decoration:underline!important}.highlight-source-css .pl-e{color:#e6e1dc!important}.highlight-source-js .pl-c1{color:#fdc251!important}.highlight-source-js .pl-sc{color:#e6e1dc!important}.highlight-text-html-php .pl-s3{color:#fc6f09!important}.highlight-source-css .pl-s3{color:#1edafb!important}.highlight-source-python .pl-c1{color:#fdc251!important}.pl-token.active,.pl-token:hover{background:#fc6f09!important;color:#e6e1dc!important} EOT;
+  Mono Industrial clear "Mono Industrial clear" <<<EOT
+  /*! GitHub: Mono Industrial clear *\/:root{--ghd-code-background:#222C28;--ghd-code-color:#FFF}.pl-c,.pl-c span{color:#666c68!important;background-color:#304830!important}.pl-c1{color:#e98800!important}.pl-e{color:#a8b3ab!important}.pl-en{color:#fff!important}.pl-ent{color:#a39e64!important}.pl-k{color:#a39e64!important}.pl-mb{color:#e98800!important;font-weight:700!important}.pl-mdh{color:#a39e64!important}.pl-mdr{color:#a39e64!important}.pl-mh{color:#5778b6!important}.pl-mh .pl-en{color:#5778b6!important;font-weight:700!important}.pl-mi{color:#a39e64!important;font-style:italic!important}.pl-ml{color:#a39e64!important}.pl-mm{color:#a39e64!important}.pl-mo{color:#a39e64!important}.pl-mp{color:#a39e64!important}.pl-mq{color:#666c68!important}.pl-mr{color:#a39e64!important}.pl-ms{color:#a39e64!important}.pl-pds{color:#fff!important}.pl-s{color:#c23b00!important}.pl-s1{color:#fff!important;background-color:#151c19!important}.pl-s1 .pl-pse .pl-s2{color:#fff!important;background-color:#151c19!important}.pl-s1 .pl-s2{color:#c23b00!important}.pl-s1 .pl-v{color:#a39e64!important}.pl-s3{color:#5778b6!important}.pl-sc{color:#fff!important}.pl-smi{color:#c23b00!important}.pl-smp{color:#c23b00!important}.pl-sr{color:#fff!important;background-color:#151c19!important}.pl-sr .pl-cce{color:#5778b6!important}.pl-sr .pl-sra{color:#c23b00!important}.pl-sr .pl-sre{color:#c23b00!important}.pl-src{color:#c23b00!important}.pl-st{color:#c23b00!important}.pl-stj{color:#c23b00!important}.pl-sv{color:#e98800!important}.pl-v{color:#5778b6!important}.pl-vo{color:#a8b3ab!important}.pl-vpf{color:#5778b6!important}.pl-mi1{color:#fff!important;background:rgba(0,150,0,.68)!important}.pl-mdht{color:#fff!important;background:rgba(0,153,0,.68)!important}.pl-md,.pl-mdhf{color:#fff!important;background:rgba(153,0,0,.68)!important}.pl-bu,.pl-ii{color:#fff!important;background:#c23b00!important}.highlight .pl-corl span.x,.pl-corl{color:#c23b00!important;text-decoration:underline!important}.highlight-source-css .pl-ent{color:#e98800!important}.highlight-text-html-php .pl-s{color:#a39e64!important}.highlight-text-html-php .pl-st{color:#a39e64!important}.highlight-text-html-php .pl-s3{color:#588e60!important}.highlight-source-python .pl-st{color:#a39e64!important}.pl-token.active,.pl-token:hover{background:#fff!important;color:#222c28!important} EOT;
+  Mono Industrial "Mono Industrial" <<<EOT
+  /*! GitHub: Mono Industrial *\/:root{--ghd-code-background:#222C28;--ghd-code-color:#FFF}.pl-c,.pl-c span{color:#666c68!important;background-color:#151c19!important}.pl-c1{color:#e98800!important}.pl-e{color:#a8b3ab!important}.pl-en{color:#fff!important}.pl-ent{color:#a39e64!important}.pl-k{color:#a39e64!important}.pl-mb{color:#e98800!important;font-weight:700!important}.pl-mdh{color:#a39e64!important}.pl-mdr{color:#a39e64!important}.pl-mh{color:#5778b6!important}.pl-mh .pl-en{color:#5778b6!important;font-weight:700!important}.pl-mi{color:#a39e64!important;font-style:italic!important}.pl-ml{color:#a39e64!important}.pl-mm{color:#a39e64!important}.pl-mo{color:#a39e64!important}.pl-mp{color:#a39e64!important}.pl-mq{color:#666c68!important}.pl-mr{color:#a39e64!important}.pl-ms{color:#a39e64!important}.pl-pds{color:#fff!important}.pl-s{color:#c23b00!important}.pl-s1{color:#fff!important;background-color:#151c19!important}.pl-s1 .pl-pse .pl-s2{color:#fff!important;background-color:#151c19!important}.pl-s1 .pl-s2{color:#c23b00!important}.pl-s1 .pl-v{color:#a39e64!important}.pl-s3{color:#5778b6!important}.pl-sc{color:#fff!important}.pl-smi{color:#c23b00!important}.pl-smp{color:#c23b00!important}.pl-sr{color:#fff!important;background-color:#151c19!important}.pl-sr .pl-cce{color:#5778b6!important}.pl-sr .pl-sra{color:#c23b00!important}.pl-sr .pl-sre{color:#c23b00!important}.pl-src{color:#c23b00!important}.pl-st{color:#c23b00!important}.pl-stj{color:#c23b00!important}.pl-sv{color:#e98800!important}.pl-v{color:#5778b6!important}.pl-vo{color:#a8b3ab!important}.pl-vpf{color:#5778b6!important}.pl-mi1{color:#fff!important;background:rgba(0,153,0,.68)!important}.pl-mdht{color:#fff!important;background:rgba(0,153,0,.68)!important}.pl-md,.pl-mdhf{color:#fff!important;background:rgba(153,0,0,.68)!important}.pl-bu,.pl-ii{color:#fff!important;background:#c23b00!important}.highlight .pl-corl span.x,.pl-corl{color:#c23b00!important;text-decoration:underline!important}.highlight-source-css .pl-ent{color:#e98800!important}.highlight-text-html-php .pl-s{color:#a39e64!important}.highlight-text-html-php .pl-st{color:#a39e64!important}.highlight-text-html-php .pl-s3{color:#588e60!important}.highlight-source-python .pl-st{color:#a39e64!important}.pl-token.active,.pl-token:hover{background:#fff!important;color:#222c28!important} EOT;
+  Monokai - Spacegray Eighties "Monokai - Spacegray Eighties" <<<EOT
+  /*! GitHub: Monokai - Spacegray Eighties *\/:root{--ghd-code-background:#1C1C1C;--ghd-code-color:#F8F8F8}.pl-c,.pl-c span{color:grey!important}.pl-c1{color:#66d9ef!important}.pl-cce{color:#66d9ef!important}.pl-cn{color:#ae81ff!important}.pl-coc{color:#ae81ff!important}.pl-cos{color:#e6db74!important}.pl-e{color:#f92672!important}.pl-ef{color:#a6e22e!important}.pl-en{color:#a6e22e!important}.pl-enc{color:#66d9ef!important}.pl-enf{color:#a6e22e!important}.pl-enm{color:#a6e22e!important}.pl-ens{color:#66d9ef!important}.pl-ent{color:#f92672!important}.pl-entc{color:#a6e22e!important}.pl-enti{color:#a6e22e!important;font-weight:700!important}.pl-entm{color:#a6e22e!important}.pl-eoa{color:#f92672!important}.pl-eoac{color:#a6e22e!important}.pl-eoac .pl-pde{color:#a6e22e!important}.pl-eoai{color:#f92672!important}.pl-eoai .pl-pde{color:#f92672!important}.pl-eoi{color:#a6e22e!important}.pl-k{color:#f92672!important}.pl-ko{color:#f92672!important}.pl-kolp{color:#f92672!important}.pl-kos{color:#66d9ef!important}.pl-kou{color:#66d9ef!important}.pl-mai .pl-sf{color:#a6e22e!important}.pl-mb{color:#e6db74!important;font-weight:700!important}.pl-mc{color:#f92672!important}.pl-mh .pl-pdh{color:#66d9ef!important}.pl-mi{color:#f92672!important;font-style:italic!important}.pl-ml{color:#e6db74!important}.pl-mm{color:#a6e22e!important}.pl-mp{color:#66d9ef!important}.pl-mp1 .pl-sf{color:#66d9ef!important}.pl-mq{color:#66d9ef!important}.pl-mr{color:#f92672!important}.pl-ms{color:#f92672!important}.pl-pdb{color:#e6db74!important;font-weight:700!important}.pl-pdc{color:#75715e!important;font-style:italic!important}.pl-pdc1{color:#ae81ff!important}.pl-pde{color:#66d9ef!important}.pl-pdi{color:#f92672!important;font-style:italic!important}.pl-pds{color:#f8f8f8!important}.pl-pdv{color:#a6e22e!important}.pl-pse{color:#66d9ef!important}.pl-pse .pl-s2{color:#66d9ef!important}.pl-s{color:#e6db74!important}.pl-s1{color:#e6db74!important}.pl-s2{color:#f8f8f8!important}.pl-mp .pl-s3{color:#66d9ef!important}.pl-s3{color:#f92672!important}.pl-sc{color:#fd971f!important}.pl-scp{color:#ae81ff!important}.pl-sf{color:#fd971f!important}.pl-smc{color:#f92672!important}.pl-smi{color:#fd971f!important}.pl-smp{color:#f92672!important}.pl-sok{color:#f92672!important}.pl-sol{color:#e6db74!important}.pl-som{color:#a6e22e!important}.pl-sr{color:#a6e22e!important}.pl-sra{color:#f92672!important}.pl-src{color:#f92672!important}.pl-sre{color:#f92672!important}.pl-st{color:#66d9ef!important}.pl-stj{color:#f8f8f8!important}.pl-stp{color:#f92672!important}.pl-sv{color:#f92672!important}.pl-v{color:#f92672!important}.pl-vi{color:#f92672!important}.pl-vo{color:#a6e22e!important}.pl-vpf{color:#f92672!important}.pl-mi1{color:#a6e22e!important;background:rgba(0,64,0,.5)!important}.pl-mdht{color:#a6e22e!important;background:rgba(0,64,0,.5)!important}.pl-md{color:#f92672!important;background:rgba(64,0,0,.5)!important}.pl-mdhf{color:#f92672!important;background:rgba(64,0,0,.5)!important}.pl-mdr{color:#66d9ef!important;font-weight:400!important}.pl-mdh{color:#a6e22e!important;font-weight:400!important}.pl-mdi{color:#a6e22e!important;font-weight:400!important}.pl-bu,.pl-ii,.pl-ii .pl-cce{background-color:#f92672!important;color:#272822!important}.pl-mo{color:#fd971f!important}.pl-mri{color:#66d9ef!important}.pl-ms1{background-color:#fd971f!important}.pl-va{color:#66d9ef!important}.pl-vpu{color:#66d9ef!important}.pl-entl{color:#fd971f!important}.highlight .pl-corl span.x,.pl-corl{color:#e6db74!important;text-decoration:underline!important}.pl-token.active,.pl-token:hover{background:#a6e22e!important;color:#1c1c1c!important} EOT;
+  Monokai "Monokai" <<<EOT
+  /*! GitHub: Monokai *\/:root{--ghd-code-background:#272822;--ghd-code-color:#F8F8F2}.pl-c,.pl-c span{color:#75715e!important;font-style:italic!important}.pl-c1{color:#ae81ff!important}.pl-cce{color:#66d9ef!important}.pl-cn{color:#66d9ef!important}.pl-coc{color:#66d9ef!important}.pl-cos{color:#e6db74!important}.pl-e{color:#a6e22e!important}.pl-ef{color:#a6e22e!important}.pl-en{color:#a6e22e!important}.pl-enc{color:#66d9ef!important}.pl-enf{color:#a6e22e!important}.pl-enm{color:#a6e22e!important}.pl-ens{color:#66d9ef!important}.pl-ent{color:#f92672!important}.pl-entc{color:#a6e22e!important}.pl-enti{color:#a6e22e!important;font-weight:700!important}.pl-entm{color:#a6e22e!important}.pl-eoa{color:#f92672!important}.pl-eoac{color:#a6e22e!important}.pl-eoac .pl-pde{color:#a6e22e!important}.pl-eoai{color:#f92672!important}.pl-eoai .pl-pde{color:#f92672!important}.pl-eoi{color:#a6e22e!important}.pl-k{color:#f92672!important}.pl-ko{color:#f92672!important}.pl-kolp{color:#f92672!important}.pl-kos{color:#66d9ef!important}.pl-kou{color:#66d9ef!important}.pl-mai .pl-sf{color:#a6e22e!important}.pl-mb{color:#e6db74!important;font-weight:700!important}.pl-mc{color:#f92672!important}.pl-mh .pl-pdh{color:#66d9ef!important}.pl-mi{color:#f92672!important;font-style:italic!important}.pl-ml{color:#e6db74!important}.pl-mm{color:#a6e22e!important}.pl-mp{color:#66d9ef!important}.pl-mp1 .pl-sf{color:#66d9ef!important}.pl-mq{color:#66d9ef!important}.pl-mr{color:#f92672!important}.pl-ms{color:#f92672!important}.pl-pdb{color:#e6db74!important;font-weight:700!important}.pl-pdc{color:#75715e!important;font-style:italic!important}.pl-pdc1{color:#ae81ff!important}.pl-pde{color:#66d9ef!important}.pl-pdi{color:#f92672!important;font-style:italic!important}.pl-pds{color:#e6db74!important}.pl-pdv{color:#a6e22e!important}.pl-pse{color:#66d9ef!important}.pl-pse .pl-s2{color:#66d9ef!important}.pl-s{color:#e6db74!important}.pl-s1{color:#e6db74!important}.pl-s2{color:#f8f8f2!important}.pl-mp .pl-s3{color:#66d9ef!important}.pl-s3{color:#f92672!important}.pl-sc{color:#fd971f!important}.pl-scp{color:#ae81ff!important}.pl-sf{color:#fd971f!important}.pl-smc{color:#f92672!important}.pl-smi{color:#66d9ef!important}.pl-smp{color:#f92672!important}.pl-sok{color:#f92672!important}.pl-sol{color:#e6db74!important}.pl-som{color:#a6e22e!important}.pl-sr{color:#a6e22e!important}.pl-sra{color:#f92672!important}.pl-src{color:#f92672!important}.pl-sre{color:#f92672!important}.pl-st{color:#66d9ef!important}.pl-stj{color:#f8f8f2!important}.pl-stp{color:#66d9ef!important}.pl-sv{color:#66d9ef!important}.pl-v{color:#66d9ef!important}.pl-vi{color:#66d9ef!important}.pl-vo{color:#a6e22e!important}.pl-vpf{color:#66d9ef!important}.pl-mi1{color:#a6e22e!important;background:rgba(0,64,0,.5)!important}.pl-mdht{color:#a6e22e!important;background:rgba(0,64,0,.5)!important}.pl-md{color:#f92672!important;background:rgba(64,0,0,.5)!important}.pl-mdhf{color:#f92672!important;background:rgba(64,0,0,.5)!important}.pl-mdr{color:#66d9ef!important;font-weight:400!important}.pl-mdh{color:#a6e22e!important;font-weight:400!important}.pl-mdi{color:#a6e22e!important;font-weight:400!important}.pl-bu,.pl-ii,.pl-ii .pl-cce{background-color:#a6e22e!important;color:#272822!important}.pl-mo{color:#fd971f!important}.pl-mri{color:#66d9ef!important}.pl-ms1{background-color:#fd971f!important}.pl-va{color:#66d9ef!important}.pl-vpu{color:#66d9ef!important}.pl-entl{color:#fd971f!important}.highlight .pl-corl span.x,.pl-corl{color:#e6db74!important;text-decoration:underline!important}.pl-token.active,.pl-token:hover{background:#a6e22e!important;color:#272822!important} EOT;
+  Obsidian "Obsidian" <<<EOT
+  /*! GitHub: Obsidian *\/:root{--ghd-code-background:#293134;--ghd-code-color:#E0E2E4}.pl-c,.pl-c span{color:#66747b!important;font-style:italic!important}.pl-c1{color:#ffcd22!important}.pl-e{color:#93c763!important}.pl-en{color:#678cb1!important}.pl-ent{color:#e0e2e4!important}.pl-k{color:#93c763!important}.pl-mb{color:#ec7600!important;font-weight:700!important}.pl-mdh{color:#93c763!important}.pl-mdr{color:#93c763!important}.pl-mh{color:#66747b!important}.pl-mh .pl-en{color:#66747b!important;font-weight:700!important}.pl-mi{color:#93c763!important;font-style:italic!important}.pl-ml{color:#93c763!important}.pl-mm{color:#93c763!important}.pl-mo{color:#93c763!important}.pl-mp{color:#93c763!important}.pl-mq{color:#66747b!important}.pl-mr{color:#93c763!important}.pl-ms{color:#93c763!important}.pl-pds{color:#ec7600!important}.pl-s{color:#ec7600!important}.pl-s1{color:#e0e2e4!important}.pl-s1 .pl-pse .pl-s2{color:#ec7600!important}.pl-s1 .pl-s2{color:#e0e2e4!important}.pl-s1 .pl-v{color:#93c763!important}.pl-s3{color:#93c763!important}.pl-sc{color:#96989a!important}.pl-smi{color:#e0e2e4!important}.pl-smp{color:#e0e2e4!important}.pl-sr{color:#d39745!important}.pl-sr .pl-cce{color:#ffcd22!important}.pl-sr .pl-sra{color:#d39745!important}.pl-sr .pl-sre{color:#d39745!important}.pl-src{color:#d39745!important}.pl-st{color:#da4236!important}.pl-stj{color:#e0e2e4!important}.pl-sv{color:#ec7600!important}.pl-v{color:#678cb1!important}.pl-vo{color:#e0e2e4!important}.pl-vpf{color:#e0e2e4!important}.pl-mi1{color:#e0e2e4!important;background:rgba(0,64,0,.5)!important}.pl-mdht{color:#e0e2e4!important;background:rgba(0,64,0,.5)!important}.pl-md{color:#e0e2e4!important;background:rgba(64,0,0,.5)!important}.pl-mdhf{color:#e0e2e4!important;background:rgba(64,0,0,.5)!important}.pl-bu,.pl-ii{color:#da4236!important;background:rgba(64,0,0,1)!important}.highlight .pl-corl span.x,.pl-corl{color:#ec7600!important;text-decoration:underline!important}.pl-c1>.pl-c1{color:#678cb1!important}.pl-token.active,.pl-token:hover{background:#678cb1!important;color:#e0e2e4!important} EOT;
+  One Dark "One Dark" <<<EOT
+  /*! GitHub: One Dark *\/:root{--ghd-code-background:hsl(0, 0%, 8%);--ghd-code-color:hsl(220,14%,71%)}.pl-c,.pl-c span{color:#5b6270!important;font-style:italic!important}.pl-c1{color:#d19965!important}.pl-sr .pl-cce{color:#56b5c2!important;font-weight:400!important}.pl-cn{color:#d19965!important}.pl-e{color:#d19965!important}.pl-ef{color:#61afef!important}.pl-en{color:#61afef!important}.pl-enc{color:#e4bf7a!important}.pl-enf{color:#61afef!important}.pl-enm{color:#aab1bf!important}.pl-ens{color:#be5046!important}.pl-ent{color:#df6b75!important}.pl-entc{color:#e4bf7a!important}.pl-enti{color:#56b5c2!important}.pl-entm{color:#df6b75!important}.pl-eoa{color:#d19965!important}.pl-eoac{color:#d19965!important}.pl-eoac .pl-pde{color:#d19965!important}.pl-eoai{color:#61afef!important}.pl-eoi{color:#97c279!important}.pl-k{color:#c578dd!important}.pl-ko{color:#aab1bf!important}.pl-kolp{color:#c578dd!important}.pl-kos{color:#61afef!important}.pl-kou{color:#d19965!important}.pl-mai .pl-sf{color:#56b5c2!important}.pl-mb{color:#d19965!important;font-weight:700!important}.pl-mc{color:#c578dd!important}.pl-mh{color:#df6b75!important}.pl-mh .pl-pdh{color:#61afef!important}.pl-mi{color:#c578dd!important;font-style:italic!important}.pl-ml{color:#56b5c2!important}.pl-mm{color:#d19965!important}.pl-mp{color:#818896!important}.pl-mp1 .pl-sf{color:#aab1bf!important}.pl-mq{color:#d19965!important}.pl-mr{color:#61afef!important}.pl-ms{color:#aab1bf!important}.pl-pdb{color:#e4bf7a!important;font-weight:700!important}.pl-pdc{color:#5b6270!important;font-style:italic!important}.pl-pdc1{color:#aab1bf!important}.pl-pde{color:#c578dd!important}.pl-pdi{color:#c578dd!important;font-style:italic!important}.pl-pds{color:#97c279!important}.pl-pdv{color:#df6b75!important}.pl-pse .pl-s1{color:#97c279!important}.pl-pse .pl-s2{color:#e4bf7a!important}.pl-s{color:#97c279!important}.pl-s1{color:#97c279!important}.pl-s2{color:#e4bf7a!important}.pl-mp .pl-s3{color:#d19965!important}.pl-s3{color:#d19965!important}.pl-sc{color:#e4bf7a!important}.pl-scp{color:#aab1bf!important}.pl-sf{color:#56b5c2!important}.pl-smc{color:#aab1bf!important}.pl-smi{color:#df6b75!important}.pl-smp{color:#e4bf7a!important}.pl-sok{color:#d19965!important}.pl-sol{color:#df6b75!important}.pl-som{color:#aab1bf!important}.pl-sr{color:#56b5c2!important}.pl-sr .pl-sra{color:#56b5c2!important}.pl-src{color:#56b5c2!important}.pl-sr .pl-sre{color:#e4bf7a!important}.pl-st{color:#56b5c2!important}.pl-stj{color:#e4bf7a!important}.pl-stp{color:#818896!important}.pl-sv{color:#d19965!important}.pl-v{color:#e4bf7a!important}.pl-vi{color:#be5046!important}.pl-vo{color:#56b5c2!important}.pl-vpf{color:#aab1bf!important}.pl-mi1{color:#97c279!important;background:#020!important}.pl-mdht{color:#97c279!important;background:#020!important}.pl-md{color:#df6b75!important;background:#200!important}.pl-mdhf{color:#df6b75!important;background:#200!important}.pl-mdr{color:#aab1bf!important;font-weight:400!important}.pl-mdh{color:#df6b75!important;font-weight:400!important}.pl-mdi{color:#df6b75!important;font-weight:400!important}.pl-corl{color:#df6b75!important;text-decoration:underline!important}.pl-ib{background-color:#df6b75!important}.pl-bu,.pl-ii{background-color:#e05151!important}.pl-mo{color:#aab1bf!important}.pl-mri{color:#97c279!important}.pl-ms1{color:#aab1bf!important;background-color:#373b41!important}.pl-va{color:#aab1bf!important}.pl-vpu{color:#aab1bf!important}.pl-entl{color:#df6b75!important}.pl-token.active,.pl-token:hover{background:#61afef!important;color:#141414!important} EOT;
+  Pastel on Dark "Pastel on Dark" <<<EOT
+  /*! GitHub: Pastel on Dark *\/:root{--ghd-code-background:#2C2828;--ghd-code-color:#E6E1DC}.pl-c,.pl-c span{color:#a6c6ff!important;font-style:italic!important}.pl-c1{color:#a5c261!important}.pl-cce{color:#afa472!important}.pl-cn{color:#ccc!important}.pl-coc{color:#757ad8!important}.pl-cos{color:#66a968!important}.pl-e{color:#e6e1dc!important}.pl-ef{color:#aeb2f8!important}.pl-en{color:#757ad8!important}.pl-enc{color:#757ad8!important}.pl-enf{color:#aeb2f8!important}.pl-enm{color:#aeb2f8!important}.pl-ens{color:#757ad8!important}.pl-ent{color:#6782d3!important}.pl-entc{color:#aeb2f8!important}.pl-enti{color:#aeb2f8!important;font-weight:700!important}.pl-entm{color:#aeb2f8!important}.pl-eoa{color:#e6e1dc!important}.pl-eoac{color:#aeb2f8!important}.pl-eoac .pl-pde{color:#aeb2f8!important}.pl-eoai{color:#e6e1dc!important}.pl-eoai .pl-pde{color:#e6e1dc!important}.pl-eoi{color:#aeb2f8!important}.pl-k{color:#757ad8!important}.pl-ko{color:#e6e1dc!important}.pl-kolp{color:#e6e1dc!important}.pl-kos{color:#757ad8!important}.pl-kou{color:#757ad8!important}.pl-mai .pl-sf{color:#aeb2f8!important}.pl-mb{color:#66a968!important;font-weight:700!important}.pl-mc{color:#e6e1dc!important}.pl-mh .pl-pdh{color:#757ad8!important}.pl-mi{color:#e6e1dc!important;font-style:italic!important}.pl-ml{color:#66a968!important}.pl-mm{color:#aeb2f8!important}.pl-mp{color:#757ad8!important}.pl-mp1 .pl-sf{color:#757ad8!important}.pl-mq{color:#757ad8!important}.pl-mr{color:#e6e1dc!important}.pl-ms{color:#e6e1dc!important}.pl-pdb{color:#66a968!important;font-weight:700!important}.pl-pdc{color:#a6c6ff!important;font-style:italic!important}.pl-pdc1{color:#4fb7c5!important}.pl-pde{color:#757ad8!important}.pl-pdi{color:#e6e1dc!important;font-style:italic!important}.pl-pds{color:#ad9361!important}.pl-pdv{color:#aeb2f8!important}.pl-pse{color:#757ad8!important}.pl-pse .pl-s2{color:#757ad8!important}.pl-s{color:#757ad8!important}.pl-s1{color:#ad9361!important}.pl-s2{color:#8f938f!important}.pl-mp .pl-s3{color:#757ad8!important}.pl-s3{color:#e6e1dc!important}.pl-sc{color:#757ad8!important}.pl-scp{color:#4fb7c5!important}.pl-sf{color:#bebf55!important}.pl-smc{color:#aeb2f8!important}.pl-smi{color:#bebf55!important}.pl-smp{color:#bebf55!important}.pl-sok{color:#e6e1dc!important}.pl-sol{color:#66a968!important}.pl-som{color:#aeb2f8!important}.pl-sr{color:#aeb2f8!important}.pl-sra{color:#797878!important}.pl-src{color:#e9c062!important}.pl-sre{color:#e9c062!important}.pl-st{color:#a5c261!important}.pl-stj{color:#8f938f!important}.pl-stp{color:#757ad8!important}.pl-sv{color:#757ad8!important}.pl-v{color:#757ad8!important}.pl-vi{color:#757ad8!important}.pl-vo{color:#a5c261!important}.pl-vpf{color:#757ad8!important}.pl-mi1{color:#66a968!important;background:rgba(0,64,0,.5)!important}.pl-mdht{color:#66a968!important;background:rgba(0,64,0,.5)!important}.pl-md{color:#aeb2f8!important;background:rgba(64,0,0,.5)!important}.pl-mdhf{color:#aeb2f8!important;background:rgba(64,0,0,.5)!important}.pl-mdr{color:#757ad8!important;font-weight:400!important}.pl-mdh{color:#bebf55!important;font-weight:400!important}.pl-mdi{color:#bebf55!important;font-weight:400!important}.pl-bu,.pl-ii,.pl-ii .pl-cce{background-color:#aeb2f8!important;color:#fff!important}.pl-mo{color:#bebf55!important}.pl-mri{color:#757ad8!important}.pl-ms1{background-color:#bebf55!important}.pl-va{color:#757ad8!important}.pl-vpu{color:#757ad8!important}.pl-entl{color:#bebf55!important}.highlight .pl-corl span.x,.pl-corl{color:#757ad8!important;text-decoration:underline!important}.highlight-source-css .pl-v{color:#ad9361!important}.highlight-text-html-basic .pl-e{color:#6782d3!important}.highlight-text-tex .pl-s3{color:#757ad8!important}.pl-token.active,.pl-token:hover{background:#757ad8!important;color:#e6e1dc!important} EOT;
+  Railscasts "Railscasts" <<<EOT
+  /*! GitHub: Railscasts *\/:root{--ghd-code-background:#282828;--ghd-code-color:#E6E1DC}.pl-c,.pl-c span{color:#bc9458!important;font-style:italic!important}.pl-c1{color:#6d9cbe!important}.pl-sr .pl-cce{color:#a5c261!important;font-weight:400!important}.pl-cn{color:#a5c261!important}.pl-coc{color:#6d9cbe!important}.pl-cos{color:#cc7833!important}.pl-e{color:#ffc66d!important}.pl-ef{color:#ffc66d!important}.pl-en{color:#ffc66d!important}.pl-enc{color:#fff!important}.pl-enf{color:#ffc66d!important}.pl-enm{color:#ffc66d!important}.pl-ens{color:#fff!important}.pl-ent{color:#fff!important}.pl-entc{color:#ffc66d!important}.pl-enti{color:#ffc66d!important;font-weight:700!important}.pl-entm{color:#ffc66d!important}.pl-eoa{color:#fff!important}.pl-eoac{color:#ffc66d!important}.pl-eoac .pl-pde{color:#ffc66d!important}.pl-eoai{color:#fff!important}.pl-eoai .pl-pde{color:#fff!important}.pl-eoi{color:#ffc66d!important}.pl-k{color:#cc7833!important}.pl-ko{color:#cc7833!important}.pl-kolp{color:#cc7833!important}.pl-kos{color:#6d9cbe!important}.pl-kou{color:#6d9cbe!important}.pl-mai .pl-sf{color:#ffc66d!important}.pl-mb{color:#cc7833!important;font-weight:700!important}.pl-mc{color:#fff!important}.pl-mh{color:#fff!important;font-weight:400!important}.pl-mh .pl-pdh{color:#fff!important}.pl-mi{color:#cc7833!important;font-style:italic!important}.pl-ml{color:#cc7833!important}.pl-mm{color:#ffc66d!important}.pl-mp{color:#fff!important}.pl-mp1 .pl-sf{color:#ffc66d!important}.pl-mq{color:#fff!important}.pl-mr{color:#cc7833!important}.pl-ms{color:#cc7833!important}.pl-pdb{color:#cc7833!important;font-weight:700!important}.pl-pdc{color:#bc9458!important;font-style:italic!important}.pl-pdc1{color:#fff!important}.pl-pde{color:#fff!important}.pl-pdi{color:#cc7833!important;font-style:italic!important}.pl-pds{color:#cc7833!important}.pl-pdv{color:#ffc66d!important}.pl-pse{color:#a5c261!important}.pl-pse .pl-s1{color:#a5c261!important}.pl-pse .pl-s2{color:#e6e1dc!important}.pl-s{color:#a5c261!important}.pl-s1{color:#cc7833!important}.pl-s2{color:#ccc!important}.pl-mp .pl-s3{color:#cc7833!important}.pl-s3{color:#cc7833!important}.pl-sc{color:#cc7833!important}.pl-scp{color:#fff!important}.pl-sf{color:#cc7833!important}.pl-smc{color:#da4939!important}.pl-smi{color:#d0d0ff!important}.pl-smp{color:#ccc!important}.pl-sok{color:#da4939!important}.pl-sol{color:#cc7833!important}.pl-som{color:#ffc66d!important}.pl-sr{color:#ffc66d!important}.pl-sr .pl-sra{color:#da4939!important}.pl-src{color:#da4939!important}.pl-sr .pl-sre{color:#da4939!important}.pl-st{color:#cc7833!important}.pl-stj{color:#ccc!important}.pl-stp{color:#cc7833!important}.pl-sv{color:#cc7833!important}.pl-v{color:#d0d0ff!important}.pl-vi{color:#cc7833!important}.pl-vo{color:#ffc66d!important}.pl-vpf{color:#cc7833!important}.pl-mi1{color:#a6e22e!important;background:#200!important}.pl-mdht{color:#e6e1dc!important;background:#2f33ab!important}.pl-md{color:#f92672!important;background:#200!important}.pl-mdhf{color:#e6e1dc!important;background:#2f33ab!important}.pl-mdr{color:#fff!important;font-weight:400!important}.pl-mdh{color:#ffc66d!important;font-weight:400!important}.pl-mdi{color:#ffc66d!important;font-weight:400!important}.pl-corl{text-decoration:underline!important}.pl-bu,.pl-ii{background-color:#900!important;color:#fff!important}.pl-mo{color:#969896!important}.pl-mri{color:teal!important}.pl-ms1{background-color:#f5f5f5!important}.pl-va{color:teal!important}.pl-vpu{color:teal!important}.pl-entl{color:#ccc!important}.highlight .pl-corl span.x,.pl-corl{color:#a5c261!important;text-decoration:underline!important}.pl-token.active,.pl-token:hover{background:#ffc66d!important;color:#282828!important} EOT;
+  Solarized Dark "Solarized Dark" <<<EOT
+  /*! GitHub: Solarized Dark *\/:root{--ghd-code-background:#002b36;--ghd-code-color:#839496}.pl-c,.pl-c span{color:#586e75!important;font-style:italic!important}.pl-c1{color:#2aa198!important}.pl-e{color:#268bd2!important}.pl-en{color:#268bd2!important}.pl-ent{color:#268bd2!important}.pl-k{color:#859900!important}.pl-mb{color:#2aa198!important;font-weight:700!important}.pl-mdh{color:#859900!important}.pl-mdr{color:#859900!important}.pl-mh{color:#cb4b16!important}.pl-mh .pl-en{color:#cb4b16!important;font-weight:700!important}.pl-mi{color:#859900!important;font-style:italic!important}.pl-ml{color:#859900!important}.pl-mm{color:#859900!important}.pl-mo{color:#859900!important}.pl-mp{color:#859900!important}.pl-mq{color:#586e75!important}.pl-mr{color:#859900!important}.pl-ms{color:#859900!important}.pl-pds{color:#2aa198!important}.pl-s{color:#268bd2!important}.pl-s1{color:#2aa198!important}.pl-s1 .pl-pse .pl-s2{color:#2aa198!important}.pl-s1 .pl-s2{color:#839496!important}.pl-s1 .pl-v{color:#859900!important}.pl-s3{color:#859900!important}.pl-sc{color:#cb4b16!important}.pl-smi{color:#839496!important}.pl-smp{color:#839496!important}.pl-sr{color:#d30102!important}.pl-sr .pl-cce{color:#cb4b16!important}.pl-sr .pl-sra{color:#d30102!important}.pl-sr .pl-sre{color:#d30102!important}.pl-src{color:#d30102!important}.pl-st{color:#dc322f!important}.pl-stj{color:#839496!important}.pl-sv{color:#2aa198!important}.pl-v{color:#268bd2!important}.pl-vo{color:#839496!important}.pl-vpf{color:#839496!important}.pl-mi1{color:#839496!important;background:rgba(0,64,0,.5)!important}.pl-mdht{color:#839496!important;background:rgba(0,64,0,.5)!important}.pl-md{color:#839496!important;background:rgba(64,0,0,.5)!important}.pl-mdhf{color:#839496!important;background:rgba(64,0,0,.5)!important}.pl-bu,.pl-ii{color:#839496!important;background:rgba(64,0,0,1)!important}.highlight .pl-corl span.x,.pl-corl{color:#268bd2!important;text-decoration:underline!important}.highlight-source-css .pl-k{color:#586e75!important}.highlight-source-c\+\+ .pl-s{color:#dc322f!important}.pl-token.active,.pl-token:hover{background:#268bd2!important;color:#002b36!important} EOT;
+  Terminal "Terminal" <<<EOT
+  /*! GitHub: Terminal *\/:root{--ghd-code-background:#000;--ghd-code-color:#DEDEDE}.pl-c,.pl-c span{color:#ff4500!important;font-style:italic!important}.pl-c1{color:#e78c45!important}.pl-e{color:#d54e53!important}.pl-en{color:#dedede!important}.pl-ent{color:tomato!important}.pl-k{color:tomato!important}.pl-mb{color:#e78c45!important;font-weight:700!important}.pl-mdh{color:tomato!important}.pl-mdr{color:tomato!important}.pl-mh{color:#b9ca4a!important}.pl-mh .pl-en{color:#b9ca4a!important;font-weight:700!important}.pl-mi{color:tomato!important;font-style:italic!important}.pl-ml{color:tomato!important}.pl-mm{color:tomato!important}.pl-mo{color:tomato!important}.pl-mp{color:tomato!important}.pl-mq{color:#ff4500!important}.pl-mr{color:tomato!important}.pl-ms{color:tomato!important}.pl-pds{color:#b9ca4a!important}.pl-s{color:tomato!important}.pl-s1{color:#b9ca4a!important}.pl-s1 .pl-pse .pl-s2{color:#e78c45!important}.pl-s1 .pl-s2{color:#7aa6da!important}.pl-s1 .pl-v{color:tomato!important}.pl-s3{color:#d54e53!important}.pl-sc{color:#dedede!important}.pl-smi{color:#7aa6da!important}.pl-smp{color:#7aa6da!important}.pl-sr{color:#d54e53!important}.pl-sr .pl-cce{color:#b9ca4a!important}.pl-sr .pl-sra{color:#d54e53!important}.pl-sr .pl-sre{color:#d54e53!important}.pl-src{color:#d54e53!important}.pl-st{color:tomato!important}.pl-stj{color:#7aa6da!important}.pl-sv{color:#e78c45!important}.pl-v{color:#d54e53!important}.pl-vo{color:#7aa6da!important}.pl-vpf{color:#e78c45!important}.pl-mi1{color:#dedede!important;background:rgba(0,64,0,.5)!important}.pl-mdht{color:#dedede!important;background:rgba(0,64,0,.5)!important}.pl-md{color:#dedede!important;background:red!important}.pl-mdhf{color:#dedede!important;background:red!important}.pl-bu,.pl-ii{color:tomato!important;background:#900!important}.highlight .pl-corl span.x,.pl-corl{color:tomato!important;text-decoration:underline!important}.highlight-source-css .pl-k{color:#dedede!important}.highlight-source-css .pl-s3{color:#e7c547!important}.highlight-source-css .pl-sc{color:#e7c547!important}.highlight-source-css .pl-ent{color:#dedede!important}.highlight-text-html-basic .pl-ent{color:#d54e53!important}.highlight-source-js .pl-k{color:#ff1493!important}.highlight-text-html-php .pl-s3{color:#7aa6da!important}.highlight-text-html-php .pl-vo{color:#d54e53!important}.highlight-source-python .pl-s3{color:#7aa6da!important}.pl-token.active,.pl-token:hover{background:#dedede!important;color:tomato!important} EOT;
+  Tomorrow Night Blue "Tomorrow Night Blue" <<<EOT
+  /*! GitHub: Tomorrow Night Blue *\/:root{--ghd-code-background:#002451;--ghd-code-color:#FFF}.pl-c,.pl-c span{color:#969896!important;font-style:italic!important}.pl-c1{color:#de935f!important}.pl-cce{color:#de935f!important}.pl-cn{color:#de935f!important}.pl-coc{color:#de935f!important}.pl-cos{color:#b5bd68!important}.pl-e{color:#f0c674!important}.pl-ef{color:#f0c674!important}.pl-en{color:#f0c674!important}.pl-enc{color:#de935f!important}.pl-enf{color:#f0c674!important}.pl-enm{color:#f0c674!important}.pl-ens{color:#de935f!important}.pl-ent{color:#b294bb!important}.pl-entc{color:#f0c674!important}.pl-enti{color:#f0c674!important;font-weight:700!important}.pl-entm{color:#c66!important}.pl-eoa{color:#b294bb!important}.pl-eoac{color:#c66!important}.pl-eoac .pl-pde{color:#c66!important}.pl-eoai{color:#b294bb!important}.pl-eoai .pl-pde{color:#b294bb!important}.pl-eoi{color:#f0c674!important}.pl-k{color:#b294bb!important}.pl-ko{color:#b294bb!important}.pl-kolp{color:#b294bb!important}.pl-kos{color:#de935f!important}.pl-kou{color:#de935f!important}.pl-mai .pl-sf{color:#c66!important}.pl-mb{color:#b5bd68!important;font-weight:700!important}.pl-mc{color:#b294bb!important}.pl-mh .pl-pdh{color:#de935f!important}.pl-mi{color:#b294bb!important;font-style:italic!important}.pl-ml{color:#b5bd68!important}.pl-mm{color:#c66!important}.pl-mp{color:#81a2be!important}.pl-mp1 .pl-sf{color:#81a2be!important}.pl-mq{color:#de935f!important}.pl-mr{color:#b294bb!important}.pl-ms{color:#b294bb!important}.pl-pdb{color:#b5bd68!important;font-weight:700!important}.pl-pdc{color:#969896!important;font-style:italic!important}.pl-pdc1{color:#de935f!important}.pl-pde{color:#de935f!important}.pl-pdi{color:#b294bb!important;font-style:italic!important}.pl-pds{color:#b5bd68!important}.pl-pdv{color:#c66!important}.pl-pse{color:#de935f!important}.pl-pse .pl-s2{color:#de935f!important}.pl-s{color:#b294bb!important}.pl-s1{color:#b5bd68!important}.pl-s2{color:#c5c8c6!important}.pl-mp .pl-s3{color:#b294bb!important}.pl-s3{color:#81a2be!important}.pl-sc{color:#c5c8c6!important}.pl-scp{color:#de935f!important}.pl-sf{color:#dad085!important}.pl-smc{color:#f0c674!important}.pl-smi{color:#c5c8c6!important}.pl-smp{color:#c5c8c6!important}.pl-sok{color:#b294bb!important}.pl-sol{color:#b5bd68!important}.pl-som{color:#c66!important}.pl-sr{color:#c66!important}.pl-sra{color:#b294bb!important}.pl-src{color:#b294bb!important}.pl-sre{color:#b294bb!important}.pl-st{color:#b294bb!important}.pl-stj{color:#c5c8c6!important}.pl-stp{color:#de935f!important}.pl-sv{color:#de935f!important}.pl-v{color:#de935f!important}.pl-vi{color:#de935f!important}.pl-vo{color:#c66!important}.pl-vpf{color:#de935f!important}.pl-mi1{color:#8f9d6a!important;background:rgba(0,64,0,.5)!important}.pl-mdht{color:#8f9d6a!important;background:rgba(0,64,0,.5)!important}.pl-md{color:#c66!important;background:rgba(64,0,0,.5)!important}.pl-mdhf{color:#c66!important;background:rgba(64,0,0,.5)!important}.pl-mdr{color:#de935f!important;font-weight:400!important}.pl-mdh{color:#c66!important;font-weight:400!important}.pl-mdi{color:#c66!important;font-weight:400!important}.pl-bu,.pl-ii,.pl-ii .pl-cce{background-color:#c66!important;color:#fff!important}.pl-mo{color:#c5c8c6!important}.pl-mri{color:#de935f!important}.pl-ms1{background-color:#c5c8c6!important}.pl-va{color:#de935f!important}.pl-vpu{color:#de935f!important}.pl-entl{color:#c5c8c6!important}.highlight .pl-corl span.x,.pl-corl{color:#b294bb!important;text-decoration:underline!important}.pl-token.active,.pl-token:hover{background:#f0c674!important;color:#000!important} EOT;
+  Tomorrow Night Bright "Tomorrow Night Bright" <<<EOT
+  /*! GitHub: Tomorrow Night Bright *\/:root{--ghd-code-background:#000;--ghd-code-color:#DEDEDE}.pl-c,.pl-c span{color:#969896!important;font-style:italic!important}.pl-c1{color:#de935f!important}.pl-cce{color:#de935f!important}.pl-cn{color:#de935f!important}.pl-coc{color:#de935f!important}.pl-cos{color:#b5bd68!important}.pl-e{color:#f0c674!important}.pl-ef{color:#f0c674!important}.pl-en{color:#f0c674!important}.pl-enc{color:#de935f!important}.pl-enf{color:#f0c674!important}.pl-enm{color:#f0c674!important}.pl-ens{color:#de935f!important}.pl-ent{color:#b294bb!important}.pl-entc{color:#f0c674!important}.pl-enti{color:#f0c674!important;font-weight:700!important}.pl-entm{color:#c66!important}.pl-eoa{color:#b294bb!important}.pl-eoac{color:#c66!important}.pl-eoac .pl-pde{color:#c66!important}.pl-eoai{color:#b294bb!important}.pl-eoai .pl-pde{color:#b294bb!important}.pl-eoi{color:#f0c674!important}.pl-k{color:#b294bb!important}.pl-ko{color:#b294bb!important}.pl-kolp{color:#b294bb!important}.pl-kos{color:#de935f!important}.pl-kou{color:#de935f!important}.pl-mai .pl-sf{color:#c66!important}.pl-mb{color:#b5bd68!important;font-weight:700!important}.pl-mc{color:#b294bb!important}.pl-mh .pl-pdh{color:#de935f!important}.pl-mi{color:#b294bb!important;font-style:italic!important}.pl-ml{color:#b5bd68!important}.pl-mm{color:#c66!important}.pl-mp{color:#81a2be!important}.pl-mp1 .pl-sf{color:#81a2be!important}.pl-mq{color:#de935f!important}.pl-mr{color:#b294bb!important}.pl-ms{color:#b294bb!important}.pl-pdb{color:#b5bd68!important;font-weight:700!important}.pl-pdc{color:#969896!important;font-style:italic!important}.pl-pdc1{color:#de935f!important}.pl-pde{color:#de935f!important}.pl-pdi{color:#b294bb!important;font-style:italic!important}.pl-pds{color:#b5bd68!important}.pl-pdv{color:#c66!important}.pl-pse{color:#de935f!important}.pl-pse .pl-s2{color:#de935f!important}.pl-s{color:#b294bb!important}.pl-s1{color:#b5bd68!important}.pl-s2{color:#c5c8c6!important}.pl-mp .pl-s3{color:#b294bb!important}.pl-s3{color:#81a2be!important}.pl-sc{color:#c5c8c6!important}.pl-scp{color:#de935f!important}.pl-sf{color:#dad085!important}.pl-smc{color:#f0c674!important}.pl-smi{color:#c5c8c6!important}.pl-smp{color:#c5c8c6!important}.pl-sok{color:#b294bb!important}.pl-sol{color:#b5bd68!important}.pl-som{color:#c66!important}.pl-sr{color:#c66!important}.pl-sra{color:#b294bb!important}.pl-src{color:#b294bb!important}.pl-sre{color:#b294bb!important}.pl-st{color:#b294bb!important}.pl-stj{color:#c5c8c6!important}.pl-stp{color:#de935f!important}.pl-sv{color:#de935f!important}.pl-v{color:#de935f!important}.pl-vi{color:#de935f!important}.pl-vo{color:#c66!important}.pl-vpf{color:#de935f!important}.pl-mi1{color:#8f9d6a!important;background:rgba(0,64,0,.5)!important}.pl-mdht{color:#8f9d6a!important;background:rgba(0,64,0,.5)!important}.pl-md{color:#c66!important;background:rgba(64,0,0,.5)!important}.pl-mdhf{color:#c66!important;background:rgba(64,0,0,.5)!important}.pl-mdr{color:#de935f!important;font-weight:400!important}.pl-mdh{color:#c66!important;font-weight:400!important}.pl-mdi{color:#c66!important;font-weight:400!important}.pl-bu,.pl-ii,.pl-ii .pl-cce{background-color:#c66!important;color:#fff!important}.pl-mo{color:#c5c8c6!important}.pl-mri{color:#de935f!important}.pl-ms1{background-color:#c5c8c6!important}.pl-va{color:#de935f!important}.pl-vpu{color:#de935f!important}.pl-entl{color:#c5c8c6!important}.highlight .pl-corl span.x,.pl-corl{color:#b294bb!important;text-decoration:underline!important}.pl-token.active,.pl-token:hover{background:#f0c674!important;color:#000!important} EOT;
+  Tomorrow Night Eighties "Tomorrow Night Eighties" <<<EOT
+  /*! GitHub: Tomorrow Night Eighties *\/:root{--ghd-code-background:#000;--ghd-code-color:#CCC}.pl-c,.pl-c span{color:#969896!important;font-style:italic!important}.pl-c1{color:#de935f!important}.pl-cce{color:#de935f!important}.pl-cn{color:#de935f!important}.pl-coc{color:#de935f!important}.pl-cos{color:#b5bd68!important}.pl-e{color:#f0c674!important}.pl-ef{color:#f0c674!important}.pl-en{color:#f0c674!important}.pl-enc{color:#de935f!important}.pl-enf{color:#f0c674!important}.pl-enm{color:#f0c674!important}.pl-ens{color:#de935f!important}.pl-ent{color:#b294bb!important}.pl-entc{color:#f0c674!important}.pl-enti{color:#f0c674!important;font-weight:700!important}.pl-entm{color:#c66!important}.pl-eoa{color:#b294bb!important}.pl-eoac{color:#c66!important}.pl-eoac .pl-pde{color:#c66!important}.pl-eoai{color:#b294bb!important}.pl-eoai .pl-pde{color:#b294bb!important}.pl-eoi{color:#f0c674!important}.pl-k{color:#b294bb!important}.pl-ko{color:#b294bb!important}.pl-kolp{color:#b294bb!important}.pl-kos{color:#de935f!important}.pl-kou{color:#de935f!important}.pl-mai .pl-sf{color:#c66!important}.pl-mb{color:#b5bd68!important;font-weight:700!important}.pl-mc{color:#b294bb!important}.pl-mh .pl-pdh{color:#de935f!important}.pl-mi{color:#b294bb!important;font-style:italic!important}.pl-ml{color:#b5bd68!important}.pl-mm{color:#c66!important}.pl-mp{color:#81a2be!important}.pl-mp1 .pl-sf{color:#81a2be!important}.pl-mq{color:#de935f!important}.pl-mr{color:#b294bb!important}.pl-ms{color:#b294bb!important}.pl-pdb{color:#b5bd68!important;font-weight:700!important}.pl-pdc{color:#969896!important;font-style:italic!important}.pl-pdc1{color:#de935f!important}.pl-pde{color:#de935f!important}.pl-pdi{color:#b294bb!important;font-style:italic!important}.pl-pds{color:#b5bd68!important}.pl-pdv{color:#c66!important}.pl-pse{color:#de935f!important}.pl-pse .pl-s2{color:#de935f!important}.pl-s{color:#b294bb!important}.pl-s1{color:#b5bd68!important}.pl-s2{color:#c5c8c6!important}.pl-mp .pl-s3{color:#b294bb!important}.pl-s3{color:#81a2be!important}.pl-sc{color:#c5c8c6!important}.pl-scp{color:#de935f!important}.pl-sf{color:#dad085!important}.pl-smc{color:#f0c674!important}.pl-smi{color:#c5c8c6!important}.pl-smp{color:#c5c8c6!important}.pl-sok{color:#b294bb!important}.pl-sol{color:#b5bd68!important}.pl-som{color:#c66!important}.pl-sr{color:#c66!important}.pl-sra{color:#b294bb!important}.pl-src{color:#b294bb!important}.pl-sre{color:#b294bb!important}.pl-st{color:#b294bb!important}.pl-stj{color:#c5c8c6!important}.pl-stp{color:#de935f!important}.pl-sv{color:#de935f!important}.pl-v{color:#de935f!important}.pl-vi{color:#de935f!important}.pl-vo{color:#c66!important}.pl-vpf{color:#de935f!important}.pl-mi1{color:#8f9d6a!important;background:rgba(0,64,0,.5)!important}.pl-mdht{color:#8f9d6a!important;background:rgba(0,64,0,.5)!important}.pl-md{color:#c66!important;background:rgba(64,0,0,.5)!important}.pl-mdhf{color:#c66!important;background:rgba(64,0,0,.5)!important}.pl-mdr{color:#de935f!important;font-weight:400!important}.pl-mdh{color:#c66!important;font-weight:400!important}.pl-mdi{color:#c66!important;font-weight:400!important}.pl-bu,.pl-ii,.pl-ii .pl-cce{background-color:#c66!important;color:#fff!important}.pl-mo{color:#c5c8c6!important}.pl-mri{color:#de935f!important}.pl-ms1{background-color:#c5c8c6!important}.pl-va{color:#de935f!important}.pl-vpu{color:#de935f!important}.pl-entl{color:#c5c8c6!important}.highlight .pl-corl span.x,.pl-corl{color:#b294bb!important;text-decoration:underline!important}.pl-token.active,.pl-token:hover{background:#f0c674!important;color:#000!important} EOT;
+  Tomorrow Night "Tomorrow Night" <<<EOT
+  /*! GitHub: Tomorrow Night *\/:root{--ghd-code-background:#1D1F21;--ghd-code-color:#C5C8C6}.pl-c,.pl-c span{color:#969896!important;font-style:italic!important}.pl-c1{color:#de935f!important}.pl-cce{color:#de935f!important}.pl-cn{color:#de935f!important}.pl-coc{color:#de935f!important}.pl-cos{color:#b5bd68!important}.pl-e{color:#f0c674!important}.pl-ef{color:#f0c674!important}.pl-en{color:#f0c674!important}.pl-enc{color:#de935f!important}.pl-enf{color:#f0c674!important}.pl-enm{color:#f0c674!important}.pl-ens{color:#de935f!important}.pl-ent{color:#b294bb!important}.pl-entc{color:#f0c674!important}.pl-enti{color:#f0c674!important;font-weight:700!important}.pl-entm{color:#c66!important}.pl-eoa{color:#b294bb!important}.pl-eoac{color:#c66!important}.pl-eoac .pl-pde{color:#c66!important}.pl-eoai{color:#b294bb!important}.pl-eoai .pl-pde{color:#b294bb!important}.pl-eoi{color:#f0c674!important}.pl-k{color:#b294bb!important}.pl-ko{color:#b294bb!important}.pl-kolp{color:#b294bb!important}.pl-kos{color:#de935f!important}.pl-kou{color:#de935f!important}.pl-mai .pl-sf{color:#c66!important}.pl-mb{color:#b5bd68!important;font-weight:700!important}.pl-mc{color:#b294bb!important}.pl-mh .pl-pdh{color:#de935f!important}.pl-mi{color:#b294bb!important;font-style:italic!important}.pl-ml{color:#b5bd68!important}.pl-mm{color:#c66!important}.pl-mp{color:#81a2be!important}.pl-mp1 .pl-sf{color:#81a2be!important}.pl-mq{color:#de935f!important}.pl-mr{color:#b294bb!important}.pl-ms{color:#b294bb!important}.pl-pdb{color:#b5bd68!important;font-weight:700!important}.pl-pdc{color:#969896!important;font-style:italic!important}.pl-pdc1{color:#de935f!important}.pl-pde{color:#de935f!important}.pl-pdi{color:#b294bb!important;font-style:italic!important}.pl-pds{color:#b5bd68!important}.pl-pdv{color:#c66!important}.pl-pse{color:#de935f!important}.pl-pse .pl-s2{color:#de935f!important}.pl-s{color:#b294bb!important}.pl-s1{color:#b5bd68!important}.pl-s2{color:#c5c8c6!important}.pl-mp .pl-s3{color:#b294bb!important}.pl-s3{color:#81a2be!important}.pl-sc{color:#c5c8c6!important}.pl-scp{color:#de935f!important}.pl-sf{color:#dad085!important}.pl-smc{color:#f0c674!important}.pl-smi{color:#c5c8c6!important}.pl-smp{color:#c5c8c6!important}.pl-sok{color:#b294bb!important}.pl-sol{color:#b5bd68!important}.pl-som{color:#c66!important}.pl-sr{color:#c66!important}.pl-sra{color:#b294bb!important}.pl-src{color:#b294bb!important}.pl-sre{color:#b294bb!important}.pl-st{color:#b294bb!important}.pl-stj{color:#c5c8c6!important}.pl-stp{color:#de935f!important}.pl-sv{color:#de935f!important}.pl-v{color:#de935f!important}.pl-vi{color:#de935f!important}.pl-vo{color:#c66!important}.pl-vpf{color:#de935f!important}.pl-mi1{color:#8f9d6a!important;background:rgba(0,64,0,.5)!important}.pl-mdht{color:#8f9d6a!important;background:rgba(0,64,0,.5)!important}.pl-md{color:#c66!important;background:rgba(64,0,0,.5)!important}.pl-mdhf{color:#c66!important;background:rgba(64,0,0,.5)!important}.pl-mdr{color:#de935f!important;font-weight:400!important}.pl-mdh{color:#c66!important;font-weight:400!important}.pl-mdi{color:#c66!important;font-weight:400!important}.pl-bu,.pl-ii,.pl-ii .pl-cce{background-color:#c66!important;color:#fff!important}.pl-mo{color:#c5c8c6!important}.pl-mri{color:#de935f!important}.pl-ms1{background-color:#c5c8c6!important}.pl-va{color:#de935f!important}.pl-vpu{color:#de935f!important}.pl-entl{color:#c5c8c6!important}.highlight .pl-corl span.x,.pl-corl{color:#b294bb!important;text-decoration:underline!important}.pl-token.active,.pl-token:hover{background:#f0c674!important;color:#1d1f21!important} EOT;
+  Vibrant Ink "Vibrant Ink" <<<EOT
+  /*! GitHub: Vibrant Ink *\/:root{--ghd-code-background:#0F0F0F;--ghd-code-color:#FFF}.pl-c,.pl-c span{color:#93c!important;font-style:italic!important}.pl-c1{color:#399!important}.pl-e{color:#f60!important}.pl-en{color:#fff!important}.pl-ent{color:#fc0!important}.pl-k{color:#f60!important}.pl-mb{color:#6f0!important;font-weight:700!important}.pl-mdh{color:#f60!important}.pl-mdr{color:#f60!important}.pl-mh{color:#9c9!important}.pl-mh .pl-en{color:#9c9!important;font-weight:700!important}.pl-mi{color:#f60!important;font-style:italic!important}.pl-ml{color:#f60!important}.pl-mm{color:#f60!important}.pl-mo{color:#f60!important}.pl-mp{color:#f60!important}.pl-mq{color:#93c!important}.pl-mr{color:#f60!important}.pl-ms{color:#f60!important}.pl-pds{color:#6f0!important}.pl-s{color:#fc0!important}.pl-s1{color:#6f0!important}.pl-s1 .pl-pse .pl-s2{color:#6f0!important}.pl-s1 .pl-s2{color:#399!important}.pl-s1 .pl-v{color:#f60!important}.pl-s3{color:#fc0!important}.pl-sc{color:#fff!important}.pl-smi{color:#399!important}.pl-smp{color:#399!important}.pl-sr{color:#44b4cc!important}.pl-sr .pl-cce{color:#9c9!important}.pl-sr .pl-sra{color:#44b4cc!important}.pl-sr .pl-sre{color:#44b4cc!important}.pl-src{color:#6f0!important}.pl-st{color:#f60!important}.pl-stj{color:#399!important}.pl-sv{color:#6f0!important}.pl-v{color:#fc0!important}.pl-vo{color:#399!important}.pl-vpf{color:#fff!important}.pl-mi1{color:#fff!important;background:rgba(0,64,0,.5)!important}.pl-mdht{color:#fff!important;background:rgba(0,64,0,.5)!important}.pl-md{color:#fff!important;background:rgba(64,0,0,.5)!important}.pl-mdhf{color:#fff!important;background:rgba(64,0,0,.5)!important}.pl-bu,.pl-ii{color:#f60!important;background:rgba(64,0,0,1)!important}.highlight .pl-corl span.x,.pl-corl{color:#fc0!important;text-decoration:underline!important}.highlight-source-css .pl-c1{color:#9c9!important}.highlight-source-css .pl-ent{color:#399!important}.highlight-source-css .pl-s3{color:#fff!important}.highlight-source-css .pl-sc{color:#399!important}.highlight-text-html-basic .pl-ent{color:#f60!important}.highlight-text-html-basic .pl-e{color:#9c9!important}.highlight-source-js .pl-vpf{color:#fc0!important}.highlight-text-html-php .pl-s{color:#f60!important}.highlight-text-html-php .pl-s3{color:#f60!important}.highlight-text-html-php .pl-vo{color:#fc0!important}.highlight-source-c\+\+ .pl-s3{color:#fff!important}.pl-token.active,.pl-token:hover{background:#fff!important;color:#f60!important} EOT;
+}
+@advanced dropdown syntax-codemirror "CodeMirror syntax theme" {
+  Twilight "Twilight" <<<EOT
+  /*! CodeMirror: Twilight *\/.cm-comment,.cm-link{font-style:italic!important}.CodeMirror-gutters{background:#222!important;border-right:1px solid #484848!important}.CodeMirror-guttermarker{color:#fff!important}.CodeMirror-guttermarker-subtle,.CodeMirror-linenumber{color:#aaa!important}.CodeMirror-cursor{border-left:1px solid #fff!important}.CodeMirror-activeline-background{background:#27282e!important}.CodeMirror-matchingbracket{outline:grey solid 1px!important;color:#fff!important}.cm-keyword{color:#f9ee98!important}.cm-atom{color:#fc0!important}.cm-number{color:#ca7841!important}.cm-def{color:#8da6ce!important}.cm-variable-2,.cm-variable-3,span.cm-def,span.cm-tag{color:#607392!important}.cm-builtin,.cm-operator{color:#cda869!important}.cm-comment{color:#777!important;font-weight:400!important}.cm-string{color:#8f9d6a!important}.cm-string-2{color:#bd6b18!important}.cm-meta{background-color:#141414!important;color:#f7f7f7!important}.cm-tag{color:#997643!important}.cm-attribute{color:#d6bb6d!important}.cm-header{color:#ff6400!important}.cm-hr{color:#aeaeae!important}.cm-link{color:#ad9361!important;text-decoration:none!important}.cm-error{border-bottom:1px solid red!important} EOT;
+  Ambiance "Ambiance" <<<EOT
+  /*! CodeMirror: Ambiance *\/.cm-header{color:#00f!important}.cm-bracket,.cm-quote{color:#24c2c7!important}.cm-keyword{color:#cda869!important}.cm-atom{color:#cf7ea9!important}.cm-number{color:#78cf8a!important}.cm-def{color:#aac6e3!important}.cm-variable{color:#ffb795!important}.cm-property,.cm-variable-2{color:#eed1b3!important}.cm-variable-3{color:#faded3!important}.cm-operator{color:#fa8d6a!important}.cm-comment{color:#555!important;font-style:italic!important}.cm-string{color:#8f9d6a!important}.cm-string-2{color:#9d937c!important}.cm-meta{color:#d2a8a1!important}.cm-qualifier{color:#ff0!important}.cm-builtin{color:#99c!important}.cm-tag{color:#fee4ff!important}.cm-attribute{color:#9b859d!important}.cm-hr{color:pink!important}.cm-link{color:#f4c20b!important}.cm-special{color:#ff9d00!important}.cm-error{color:#af2018!important}.CodeMirror-matchingbracket{color:#0f0!important}.CodeMirror-nonmatchingbracket{color:#f22!important}.CodeMirror-selected{background:rgba(255,255,255,.15)!important}.CodeMirror-focused div.CodeMirror-selected{background:rgba(255,255,255,.1)!important}.CodeMirror-line::selection,.CodeMirror-line>span::selection,.CodeMirror-line>span>span::selection{background:rgba(255,255,255,.1)!important}.CodeMirror-line::-moz-selection,.CodeMirror-line>span::-moz-selection,.CodeMirror-line>span>span::-moz-selection{background:rgba(255,255,255,.1)!important}.CodeMirror{line-height:1.4em!important;color:#e6e1dc!important;background-color:#202020!important;-webkit-box-shadow:inset 0 0 10px #000!important;-moz-box-shadow:inset 0 0 10px #000!important;box-shadow:inset 0 0 10px #000!important}.CodeMirror-gutters{background:#3d3d3d!important;border-right:1px solid #4d4d4d!important;box-shadow:0 10px 20px #000!important}.CodeMirror-linenumber{text-shadow:0 1px 1px #4d4d4d!important;color:#111!important;padding:0 5px!important}.CodeMirror-guttermarker{color:#aaa!important}.CodeMirror-guttermarker-subtle{color:#111!important}.CodeMirror-cursor{border-left:1px solid #7991e8!important}.CodeMirror-activeline-background{background:rgba(255,255,255,.031)!important} EOT;
+  Base16 Ocean Dark "Base16 Ocean Dark" <<<EOT
+  /*! CodeMirror: Base16 Ocean Dark *\/.CodeMirror{background:#2b303b!important;color:#dfe1e8!important}div.CodeMirror-selected{background:#343d46!important}.CodeMirror-gutters{background:#2b303b!important;border-right:0!important}.CodeMirror-linenumber{color:#65737e!important}.CodeMirror-cursor{border-left:1px solid #a7adba!important}span.cm-comment{color:#ab7967!important}span.cm-atom,span.cm-link,span.cm-number{color:#b48ead!important}span.cm-attribute,span.cm-property,span.cm-variable{color:#a3be8c!important}span.cm-keyword,span.cm-tag{color:#bf616a!important}span.cm-string{color:#ebcb8b!important}span.cm-variable-2{color:#8fa1b3!important}span.cm-def{color:#d08770!important}span.cm-error{background:#bf616a!important;color:#a7adba!important}span.cm-bracket{color:#dfe1e8!important}.CodeMirror-matchingbracket{text-decoration:underline!important;color:#fff!important} EOT;
+  Cobalt "Cobalt" <<<EOT
+  /*! CodeMirror: Cobalt *\/.CodeMirror{background:#002240!important;color:#fff!important}div.CodeMirror-selected{background:#b36539!important}.CodeMirror-line::selection,.CodeMirror-line>span::selection,.CodeMirror-line>span>span::selection{background:rgba(179,101,57,.99)!important}.CodeMirror-line::-moz-selection,.CodeMirror-line>span::-moz-selection,.CodeMirror-line>span>span::-moz-selection{background:rgba(179,101,57,.99)!important}.CodeMirror-gutters{background:#002240!important;border-right:1px solid #aaa!important}.CodeMirror-guttermarker,.cm-keyword{color:#ffee80!important}.CodeMirror-guttermarker-subtle,.CodeMirror-linenumber{color:#d0d0d0!important}.CodeMirror-cursor{border-left:1px solid #fff!important}.cm-comment{color:#08f!important}.cm-atom,.cm-link{color:#845dc4!important}.cm-number,span.cm-attribute{color:#ff80e1!important}.cm-string{color:#3ad900!important}.cm-meta{color:#ff9d00!important}.cm-variable-2,span.cm-tag{color:#9effff!important}.cm-variable-3,span.cm-def{color:#fff!important}.cm-bracket{color:#d8d8d8!important}.cm-builtin,span.cm-special{color:#ff9e59!important}.cm-error{color:#9d1e15!important}.CodeMirror-activeline-background{background:#002d57!important}.CodeMirror-matchingbracket{outline:grey solid 1px!important;color:#fff!important} EOT;
+  Dracula "Dracula" <<<EOT
+  /*! CodeMirror: Dracula *\/.CodeMirror,.CodeMirror-gutters{background-color:#282a36!important;color:#f8f8f2!important;border:none!important}.CodeMirror-activeline-background,.CodeMirror-focused div.CodeMirror-selected{background:rgba(255,255,255,.1)!important}.CodeMirror-gutters{color:#282a36!important}.CodeMirror-cursor{border-left:thin solid #f8f8f0!important}.CodeMirror-linenumber{color:#6d8a88!important}.CodeMirror-line::selection,.CodeMirror-line>span::selection,.CodeMirror-line>span>span::selection{background:rgba(255,255,255,.1)!important}.CodeMirror-line::-moz-selection,.CodeMirror-line>span::-moz-selection,.CodeMirror-line>span>span::-moz-selection{background:rgba(255,255,255,.1)!important}span.cm-comment{color:#6272a4!important}span.cm-string,span.cm-string-2{color:#f1fa8c!important}span.cm-atom,span.cm-number{color:#bd93f9!important}span.cm-attribute,span.cm-builtin,span.cm-qualifier,span.cm-variable,span.cm-variable-3{color:#50fa7b!important}span.cm-variable-2{color:#fff!important}span.cm-def{color:#ffb86c!important}span.cm-keyword,span.cm-operator,span.cm-tag{color:#ff79c6!important}span.cm-meta{color:#f8f8f2!important}span.cm-property{color:#66d9ef!important}.CodeMirror-matchingbracket{text-decoration:underline!important;color:#fff!important} EOT;
+  Material "Material" <<<EOT
+  /*! CodeMirror: Material *\/.CodeMirror{background-color:#263238!important;color:rgba(233,237,237,1)!important}.CodeMirror-guttermarker,.CodeMirror-guttermarker-subtle,.CodeMirror-gutters,.CodeMirror-linenumber{color:#537f7e!important}.CodeMirror-gutters{background:#263238!important;border:none!important}.CodeMirror-cursor{border-left:1px solid #f8f8f0!important}div.CodeMirror-selected{background:rgba(255,255,255,.15)!important}.CodeMirror-focused div.CodeMirror-selected{background:rgba(255,255,255,.1)!important}.CodeMirror-line::selection,.CodeMirror-line>span::selection,.CodeMirror-line>span>span::selection{background:rgba(255,255,255,.1)!important}.CodeMirror-line::-moz-selection,.CodeMirror-line>span::-moz-selection,.CodeMirror-line>span>span::-moz-selection{background:rgba(255,255,255,.1)!important}.CodeMirror-activeline-background{background:rgba(0,0,0,0)!important}.cm-keyword{color:rgba(199,146,234,1)!important}.cm-def,.cm-operator{color:rgba(233,237,237,1)!important}.cm-meta,.cm-string-2,.cm-tag,.cm-variable-2{color:#80cbc4!important}.cm-builtin,.cm-qualifier,.cm-type,.cm-variable-3{color:#decb6b!important}.cm-atom,.cm-number{color:#f77669!important}.cm-string{color:#c3e88d!important}.cm-comment{color:#546e7a!important}.cm-variable{color:#82b1ff!important}.cm-attribute{color:#ffcb6b!important}.cm-property{color:#80cbae!important}.cm-tag{color:rgba(255,83,112,1)!important}.cm-error{color:rgba(255,255,255,1)!important;background-color:#ec5f67!important}.CodeMirror-matchingbracket{text-decoration:underline!important;color:#fff!important} EOT;
+  Monokai - Spacegray Eighties "Monokai - Spacegray Eighties" <<<EOT
+  /*! CodeMirror: Monokai - Spacegray Eighties *\/.CodeMirror{background:#1c1c1c!important;color:#f8f8f8!important}.CodeMirror-selected{background:#3c3c3c!important}.CodeMirror-line::selection,.CodeMirror-line>span::selection,.CodeMirror-line>span>span::selection{background:rgba(44,44,44,.99)!important}.CodeMirror-line::-moz-selection,.CodeMirror-line>span::-moz-selection,.CodeMirror-line>span>span::-moz-selection{background:rgba(44,44,44,.99)!important}.CodeMirror-gutters{background:#1c1c1c!important;border-right:0!important}.CodeMirror-guttermarker{color:#b9b9b9!important}.CodeMirror-guttermarker-subtle,.CodeMirror-linenumber{color:#8a8a8a!important}.CodeMirror-cursor{border-left:1px solid #f8f8f0!important}.cm-comment{color:grey!important}.cm-atom,.cm-header,.cm-link,.cm-number,.cm-variable-3{color:#ae81ff!important}.cm-property,span.cm-attribute{color:#a6e22e!important}.cm-def,.cm-keyword{color:#66d9ef!important;font-style:italic!important}.cm-bracket,.cm-builtin,.cm-variable{color:#f8f8f8!important}.cm-string{color:#e6db74!important}.cm-variable-2{color:#9effff!important}.cm-tag{color:#f92672!important}.cm-error{background:#1e0010!important;color:#960050!important}.CodeMirror-activeline-background{background:#2c2c2c!important}.CodeMirror-matchingbracket{text-decoration:underline!important;color:#f8f8f8!important} EOT;
+  Monokai "Monokai" <<<EOT
+  /*! CodeMirror: Monokai *\/.CodeMirror{background:#272822!important;color:#f8f8f2!important}.CodeMirror-selected{background:#49483e!important}.CodeMirror-line::selection,.CodeMirror-line>span::selection,.CodeMirror-line>span>span::selection{background:rgba(73,72,62,.99)!important}.CodeMirror-line::-moz-selection,.CodeMirror-line>span::-moz-selection,.CodeMirror-line>span>span::-moz-selection{background:rgba(73,72,62,.99)!important}.CodeMirror-gutters{background:#272822!important;border-right:0!important}.CodeMirror-guttermarker{color:#fff!important}.CodeMirror-guttermarker-subtle,.CodeMirror-linenumber{color:#d0d0d0!important}.CodeMirror-cursor{border-left:1px solid #f8f8f0!important}.cm-comment{color:#75715e!important}.cm-atom,.cm-header,.cm-link,.cm-number{color:#ae81ff!important}.cm-property,span.cm-attribute{color:#a6e22e!important}.cm-keyword,.cm-tag{color:#f92672!important}.cm-builtin,.cm-variable-3{color:#66d9ef!important}.cm-string{color:#e6db74!important}.cm-bracket,.cm-variable{color:#f8f8f2!important}.cm-variable-2{color:#9effff!important}.cm-def{color:#fd971f!important}.cm-error{background:#f92672!important;color:#f8f8f0!important}.CodeMirror-activeline-background{background:#373831!important}.CodeMirror-matchingbracket{text-decoration:underline!important;color:#fff!important} EOT;
+  One Dark "One Dark" <<<EOT
+  /*! CodeMirror: One Dark *\/.cm-comment,.cm-header .cm-em,.cm-quote{font-style:italic!important}.CodeMirror,.CodeMirror-scroll{font-weight:300;background-color:#141414!important;color:#aab1bf!important}.CodeMirror-matchingbracket{color:#aab1bf!important;background-color:rgba(204,217,255,.09)!important;border-bottom:1px solid #518bff!important}.CodeMirror-selected{background:rgba(204,217,255,.05)!important}.CodeMirror-focused .CodeMirror-selected{background:rgba(204,217,255,.09)!important}.CodeMirror-lines{padding:4px 0!important}.CodeMirror pre{padding:0 4px!important}.CodeMirror-gutter,.CodeMirror-gutters{white-space:nowrap!important;border:none!important;background:0 0!important}.CodeMirror-linenumber{padding:0 30px!important;min-width:20px!important;text-align:right!important;white-space:nowrap!important;color:#393d46!important}.CodeMirror-gutter-filler,.CodeMirror-scrollbar-filler{background-color:#ccc!important}.CodeMirror-cursor{border-left:2px solid #518bff!important}.CodeMirror-activeline,.cm-punctuation{color:#5b6270!important}.CodeMirror-overwrite .CodeMirror-cursor{border-left:none!important;border-bottom:1px solid #aab1bf!important}.cm-def,.cm-header,.cm-negative,.cm-tag{color:#df6b75!important}.cm-header .cm-em{color:#c678dd!important}.cm-header .cm-strong{color:#d19a66!important;font-weight:700!important}.cm-quote{color:#d19965!important}.cm-keyword{color:#c578dd!important}.cm-atom,.cm-attribute,.cm-meta,.cm-number,.cm-property,.cm-variable-2{color:#d19965!important}.cm-variable{color:#e4bf7a!important}.cm-variable-3{color:#56b5c2!important}.cm-operator{color:#aab1bf!important}.cm-comment{color:#5b6270!important}.cm-positive,.cm-string,.cm-string-2{color:#97c279!important}.cm-qualifier{color:#d19a66!important}.cm-builtin{color:#61afef!important}.cm-bracket{color:#abb2bf!important}.cm-link{color:#df6b75!important;border-bottom:1px solid #df6b75!important;cursor:pointer!important}.cm-em{color:#c578dd!important;font-style:italic}.cm-strong{color:#e4bf7a!important;font-weight:700} EOT;
+  Pastel on Dark "Pastel on Dark" <<<EOT
+  /*! CodeMirror: Pastel on Dark *\/.CodeMirror-selected{background:rgba(221,240,255,.2)!important}.CodeMirror-line::selection,.CodeMirror-line>span::selection,.CodeMirror-line>span>span::selection{background:rgba(221,240,255,.2)!important}.CodeMirror-line::-moz-selection,.CodeMirror-line>span::-moz-selection,.CodeMirror-line>span>span::-moz-selection{background:rgba(221,240,255,.2)!important}.CodeMirror-gutters{background:#34302f!important;border-right:0!important;padding:0 3px!important}.CodeMirror-guttermarker{color:#fff!important}.CodeMirror-guttermarker-subtle,.CodeMirror-linenumber,.cm-property{color:#8f938f!important}.CodeMirror-cursor{border-left:1px solid #a7a7a7!important}.cm-comment{color:#a6c6ff!important}.cm-atom,.cm-variable-3{color:#de8e30!important}.cm-number{color:#ccc!important}.cm-attribute{color:#a6e22e!important}.cm-keyword,.cm-variable{color:#aeb2f8!important}.cm-string{color:#66a968!important}.cm-variable-2{color:#bebf55!important}.cm-def{color:#757ad8!important}.cm-bracket{color:#f8f8f2!important}.cm-qualifier,.cm-tag,span.cm-builtin{color:#c1c144!important}.cm-link{color:#ae81ff!important}.cm-error{background:#757ad8!important;color:#f8f8f0!important}.CodeMirror-activeline-background{background:rgba(255,255,255,.031)!important}.CodeMirror-matchingbracket{border:1px solid rgba(255,255,255,.25)!important;color:#8f938f!important;margin:-1px -1px 0!important} EOT;
+  Railscasts "Railscasts" <<<EOT
+  /*! CodeMirror: Railscasts *\/.CodeMirror{background:#2b2b2b!important;color:#f4f1ed!important}.CodeMirror-selected{background:#272935!important}.CodeMirror-gutters{background:#2b2b2b!important;border-right:0!important}.CodeMirror-linenumber{color:#5a647e!important}.CodeMirror-cursor{border-left:1px solid #d4cfc9!important}.cm-comment{color:#bc9458!important}.cm-atom,.cm-link,.cm-number{color:#b6b3eb!important}.cm-attribute,.cm-property,.cm-variable{color:#a5c261!important}.cm-keyword,.cm-tag{color:#da4939!important}.cm-string{color:#ffc66d!important}.cm-variable-2{color:#6d9cbe!important}.cm-def{color:#cc7833!important}.cm-error{background:#da4939!important;color:#d4cfc9!important}.cm-bracket{color:#f4f1ed!important}.CodeMirror-matchingbracket{text-decoration:underline!important;color:#fff!important}.CodeMirror-activeline-background{background:#303040!important} EOT;
+  Solarized Dark "Solarized Dark" <<<EOT
+  /*! CodeMirror: Solarized Dark *\/.CodeMirror-widget{text-shadow:none!important}.CodeMirror-gutter .CodeMirror-gutter-text,.CodeMirror-guttermarker-subtle,.cm-header{color:#586e75!important}.cm-quote,.cm-tag{color:#93a1a1!important}.cm-bracket,.cm-keyword{color:#cb4b16!important}.cm-atom,.cm-builtin,.cm-number{color:#d33682!important}.cm-attribute,.cm-def,.cm-property{color:#2aa198!important}.cm-variable{color:#839496!important}.cm-qualifier,.cm-string-2,.cm-variable-2{color:#b58900!important}.cm-operator,.cm-special,.cm-variable-3{color:#6c71c4!important}.cm-comment{color:#586e75!important;font-style:italic!important}.CodeMirror-matchingbracket,.cm-meta,.cm-string{color:#859900!important}.CodeMirror-nonmatchingbracket{color:#dc322f!important}.cm-hr{color:transparent!important;border-top:1px solid #586e75!important;display:block!important}.cm-link{color:#93a1a1!important;cursor:pointer!important}.cm-em{color:#999!important;text-decoration:underline!important;text-decoration-style:dotted!important}.cm-strong{color:#eee!important}.cm-error,.cm-invalidchar{color:#586e75!important;border-bottom:1px dotted #dc322f!important}.CodeMirror-selected{background:#073642!important}.cm-s-solarized.cm-s-dark.CodeMirror ::selection{background:rgba(7,54,66,.99)!important}.CodeMirror-line::-moz-selection,.CodeMirror-line>span::-moz-selection,.CodeMirror-line>span>span::-moz-selection{background:rgba(7,54,66,.99)!important}.cm-s-solarized.CodeMirror{-moz-box-shadow:inset 7px 0 12px -6px #000!important;-webkit-box-shadow:inset 7px 0 12px -6px #000!important;box-shadow:inset 7px 0 12px -6px #000!important}.CodeMirror-gutters{border-right:0!important;background-color:#073642!important}.CodeMirror-linenumber{color:#586e75!important;text-shadow:#021014 0 -1px!important;padding:0 5px!important}.CodeMirror-guttermarker{color:#ddd!important}.CodeMirror-cursor{border-left:1px solid #819090!important}.CodeMirror-activeline-background{background:rgba(255,255,255,.06)!important} EOT;
+  Tomorrow Night Bright "Tomorrow Night Bright" <<<EOT
+  /*! CodeMirror: Tomorrow Night Bright *\/.CodeMirror-selected{background:#424242!important}.CodeMirror-gutters{background:#000!important;border-right:0!important}.CodeMirror-guttermarker,.cm-def{color:#e78c45!important}.CodeMirror-guttermarker-subtle{color:#777!important}.CodeMirror-linenumber{color:#424242!important}.CodeMirror-cursor{border-left:1px solid #6a6a6a!important}.cm-comment{color:#d27b53!important}.cm-atom,.cm-link,.cm-number{color:#a16a94!important}.cm-property,span.cm-attribute{color:#9c9!important}.cm-keyword,.cm-tag{color:#d54e53!important}.cm-string{color:#e7c547!important}.cm-variable{color:#b9ca4a!important}.cm-variable-2{color:#7aa6da!important}.cm-bracket{color:#eaeaea!important}.cm-error{background:#d54e53!important;color:#6a6a6a!important}.CodeMirror-activeline-background{background:#2a2a2a!important}.CodeMirror-matchingbracket{text-decoration:underline!important;color:#fff!important} EOT;
+  Tomorrow Night Eighties "Tomorrow Night Eighties" <<<EOT
+  /*! CodeMirror: Tomorrow Night Eighties *\/.CodeMirror-selected{background:#2d2d2d!important}.CodeMirror-line::selection,.CodeMirror-line>span::selection,.CodeMirror-line>span>span::selection{background:rgba(45,45,45,.99)!important}.CodeMirror-line::-moz-selection,.CodeMirror-line>span::-moz-selection,.CodeMirror-line>span>span::-moz-selection{background:rgba(45,45,45,.99)!important}.CodeMirror-gutters{background:#000!important;border-right:0!important}.CodeMirror-guttermarker,.cm-keyword,.cm-tag{color:#f2777a!important}.CodeMirror-guttermarker-subtle{color:#777!important}.CodeMirror-linenumber{color:#515151!important}.CodeMirror-cursor{border-left:1px solid #6a6a6a!important}.cm-comment{color:#d27b53!important}.cm-atom,.cm-link,.cm-number{color:#a16a94!important}.cm-property,.cm-variable,span.cm-attribute{color:#9c9!important}.cm-string{color:#fc6!important}.cm-variable-2{color:#69c!important}.cm-def{color:#f99157!important}.cm-bracket{color:#ccc!important}.cm-error{background:#f2777a!important;color:#6a6a6a!important}.CodeMirror-activeline-background{background:#343600!important}.CodeMirror-matchingbracket{text-decoration:underline!important;color:#fff!important} EOT;
+  Vibrant Ink "Vibrant Ink" <<<EOT
+  /*! CodeMirror: Vibrant Ink *\/.CodeMirror-selected{background:#35493c!important}.CodeMirror-line::selection,.CodeMirror-line>span::selection,.CodeMirror-line>span>span::selection{background:rgba(53,73,60,.99)!important}.CodeMirror-line::-moz-selection,.CodeMirror-line>span::-moz-selection,.CodeMirror-line>span>span::-moz-selection{background:rgba(53,73,60,.99)!important}.CodeMirror-gutters{background:#002240!important;border-right:1px solid #aaa!important}.CodeMirror-guttermarker{color:#fff!important}.CodeMirror-guttermarker-subtle,.CodeMirror-linenumber{color:#d0d0d0!important}.CodeMirror-cursor{border-left:1px solid #fff!important}.cm-keyword{color:#cc7832!important}.cm-atom{color:#fc0!important}.cm-number{color:#ffee98!important}.cm-attribute,.cm-builtin,.cm-def,.cm-tag{color:#8da6ce!important}.cm-s-vibrant span.cm-def,.cm-s-vibrant span.cm-tag,.cm-variable-2,.cm-variable-3{color:#ffc66d!important}.cm-operator{color:#888!important}.cm-comment{color:gray!important;font-weight:700!important}.cm-string{color:#a5c25c!important}.cm-string-2{color:red!important}.cm-meta{color:#d8fa3c!important}.cm-header{color:#ff6400!important}.cm-hr{color:#aeaeae!important}.cm-link{color:#00f!important}.cm-error{border-bottom:1px solid red!important}.CodeMirror-activeline-background{background:#27282e!important}.CodeMirror-matchingbracket{outline:grey solid 1px!important;color:#fff!important} EOT;
+}
+@advanced dropdown syntax-jupyter "Jupyter syntax theme" {
+  Twilight "Twilight" <<<EOT
+  /*! Jupyter: Twilight *\/#notebook div.output_stderr{background:#420e09!important}#notebook .input_area:not(.highlight),#notebook .highlight, body.api .highlight, #notebook .highlight pre, body.api .highlight pre, #notebook .highlight table, body.api .highlight table, body.api pre{background:#141414!important;color:#ccc!important}.highlight code .hll,#notebook .highlight .hll, body.api .highlight .hll {background-color:#ffc!important}.highlight code .err,#notebook .highlight .err, body.api .highlight .err {border:#b22518!important}.highlight code .c,#notebook .highlight .c, body.api .highlight .c {color:#5f5a60!important;font-style:italic!important}.highlight code .k,#notebook .highlight .k, body.api .highlight .k {color:#cda869!important}.highlight code .w,#notebook .highlight .w, body.api .highlight .w {color:#141414!important}.highlight code .cm,#notebook .highlight .cm, body.api .highlight .cm {color:#5f5a60!important;font-style:italic!important}.highlight code .cp,#notebook .highlight .cp, body.api .highlight .cp {color:#5f5a60!important}.highlight code .c1,#notebook .highlight .c1, body.api .highlight .c1 {color:#5f5a60!important;font-style:italic!important}.highlight code .cs,#notebook .highlight .cs, body.api .highlight .cs {color:#5f5a60!important;font-style:italic!important}.highlight code .gd,#notebook .highlight .gd, body.api .highlight .gd {background:#420e09!important}.highlight code .ge,#notebook .highlight .ge, body.api .highlight .ge {font-style:italic!important}.highlight code .gr,#notebook .highlight .gr, body.api .highlight .gr {background:#b22518!important}.highlight code .gh,#notebook .highlight .gh, body.api .highlight .gh {color:navy!important;font-weight:700!important}.highlight code .gi,#notebook .highlight .gi, body.api .highlight .gi {background:#253b22!important}.highlight code .gp,#notebook .highlight .gp, body.api .highlight .gp {font-weight:700!important}.highlight code .gs,#notebook .highlight .gs, body.api .highlight .gs {font-weight:700!important}.highlight code .gu,#notebook .highlight .gu, body.api .highlight .gu {color:purple!important;font-weight:700!important}.highlight code .kd,#notebook .highlight .kd, body.api .highlight .kd {color:#e9df8f!important}.highlight code .kp,#notebook .highlight .kp, body.api .highlight .kp {color:#9b703f!important}.highlight code .na,#notebook .highlight .na, body.api .highlight .na {color:#f9ee98!important}.highlight code .nb,#notebook .highlight .nb, body.api .highlight .nb {color:#cda869!important}.highlight code .nc,#notebook .highlight .nc, body.api .highlight .nc {color:#9b859d!important;font-weight:700!important}.highlight code .no,#notebook .highlight .no, body.api .highlight .no {color:#9b859d!important}.highlight code .nd,#notebook .highlight .nd, body.api .highlight .nd {color:#7587a6!important}.highlight code .ni,#notebook .highlight .ni, body.api .highlight .ni {color:#cf6a4c!important;font-weight:700!important}.highlight code .nf,#notebook .highlight .nf, body.api .highlight .nf {color:#9b703f!important;font-weight:700!important}.highlight code .nn,#notebook .highlight .nn, body.api .highlight .nn {color:#9b859d!important;font-weight:700!important}.highlight code .nt,#notebook .highlight .nt, body.api .highlight .nt {color:#cda869!important;font-weight:700!important}.highlight code .nv,#notebook .highlight .nv, body.api .highlight .nv {color:#7587a6!important}.highlight code .ow,#notebook .highlight .ow, body.api .highlight .ow {color:#a2f!important;font-weight:700!important}.highlight code .mf,#notebook .highlight .mf, body.api .highlight .mf {color:#cf6a4c!important}.highlight code .mh,#notebook .highlight .mh, body.api .highlight .mh {color:#cf6a4c!important}.highlight code .mi,#notebook .highlight .mi, body.api .highlight .mi {color:#cf6a4c!important}.highlight code .mo,#notebook .highlight .mo, body.api .highlight .mo {color:#cf6a4c!important}.highlight code .sb,#notebook .highlight .sb, body.api .highlight .sb {color:#8f9d6a!important}.highlight code .sc,#notebook .highlight .sc, body.api .highlight .sc {color:#8f9d6a!important}.highlight code .sd,#notebook .highlight .sd, body.api .highlight .sd {color:#8f9d6a!important;font-style:italic!important}.highlight code .s2,#notebook .highlight .s2, body.api .highlight .s2 {color:#8f9d6a!important}.highlight code .se,#notebook .highlight .se, body.api .highlight .se {color:#f9ee98!important;font-weight:700!important}.highlight code .sh,#notebook .highlight .sh, body.api .highlight .sh {color:#8f9d6a!important}.highlight code .si,#notebook .highlight .si, body.api .highlight .si {color:#daefa3!important;font-weight:700!important}.highlight code .sx,#notebook .highlight .sx, body.api .highlight .sx {color:#8f9d6a!important}.highlight code .sr,#notebook .highlight .sr, body.api .highlight .sr {color:#e9c062!important}.highlight code .s1,#notebook .highlight .s1, body.api .highlight .s1 {color:#8f9d6a!important}.highlight code .ss,#notebook .highlight .ss, body.api .highlight .ss {color:#cf6a4c!important}.highlight code .bp,#notebook .highlight .bp, body.api .highlight .bp {color:#0aa!important}.highlight code .vc,#notebook .highlight .vc, body.api .highlight .vc {color:#7587a6!important}.highlight code .vg,#notebook .highlight .vg, body.api .highlight .vg {color:#7587a6!important}.highlight code .vi,#notebook .highlight .vi, body.api .highlight .vi {color:#7587a6!important}.highlight code .il,#notebook .highlight .il, body.api .highlight .il {color:#099!important} EOT;
+  Base16 Ocean Dark "Base16 Ocean Dark" <<<EOT
+  /*! Jupyter: Base16 Ocean Dark *\/#notebook div.output_stderr{background:#bf616a!important}#notebook .input_area:not(.highlight),#notebook .highlight, body.api .highlight, #notebook .highlight pre, body.api .highlight pre, #notebook .highlight table, body.api .highlight table, body.api pre{background:#2b303b!important;color:#eff1f5!important}.highlight code .hll,#notebook .highlight .hll, body.api .highlight .hll {background-color:#4f5b66!important}.highlight code .err,#notebook .highlight .err, body.api .highlight .err {color:#bf616a!important}.highlight code .c,#notebook .highlight .c, body.api .highlight .c {color:#65737e!important}.highlight code .k,#notebook .highlight .k, body.api .highlight .k {color:#b48ead!important}.highlight code .l,#notebook .highlight .l, body.api .highlight .l {color:#d08770!important}.highlight code .m,#notebook .highlight .m, body.api .highlight .m {color:#d08770!important}.highlight code .n,#notebook .highlight .n, body.api .highlight .n {color:#eff1f5!important}.highlight code .o,#notebook .highlight .o, body.api .highlight .o {color:#96b5b4!important}.highlight code .p,#notebook .highlight .p, body.api .highlight .p {color:#eff1f5!important}.highlight code .s,#notebook .highlight .s, body.api .highlight .s {color:#a3be8c!important}.highlight code .w,#notebook .highlight .w, body.api .highlight .w {color:#eff1f5!important}.highlight code .cm,#notebook .highlight .cm, body.api .highlight .cm {color:#65737e!important}.highlight code .cp,#notebook .highlight .cp, body.api .highlight .cp {color:#65737e!important}.highlight code .c1,#notebook .highlight .c1, body.api .highlight .c1 {color:#65737e!important}.highlight code .cs,#notebook .highlight .cs, body.api .highlight .cs {color:#65737e!important}.highlight code .gd,#notebook .highlight .gd, body.api .highlight .gd {color:#bf616a!important}.highlight code .ge,#notebook .highlight .ge, body.api .highlight .ge {font-style:italic!important}.highlight code .gh,#notebook .highlight .gh, body.api .highlight .gh {color:#eff1f5!important;font-weight:700!important}.highlight code .gi,#notebook .highlight .gi, body.api .highlight .gi {color:#a3be8c!important}.highlight code .gp,#notebook .highlight .gp, body.api .highlight .gp {color:#65737e!important;font-weight:700!important}.highlight code .gs,#notebook .highlight .gs, body.api .highlight .gs {font-weight:700!important}.highlight code .gu,#notebook .highlight .gu, body.api .highlight .gu {color:#96b5b4!important;font-weight:700!important}.highlight code .kc,#notebook .highlight .kc, body.api .highlight .kc {color:#b48ead!important}.highlight code .kd,#notebook .highlight .kd, body.api .highlight .kd {color:#b48ead!important}.highlight code .kn,#notebook .highlight .kn, body.api .highlight .kn {color:#96b5b4!important}.highlight code .kp,#notebook .highlight .kp, body.api .highlight .kp {color:#b48ead!important}.highlight code .kr,#notebook .highlight .kr, body.api .highlight .kr {color:#b48ead!important}.highlight code .kt,#notebook .highlight .kt, body.api .highlight .kt {color:#ebcb8b!important}.highlight code .ld,#notebook .highlight .ld, body.api .highlight .ld {color:#a3be8c!important}.highlight code .na,#notebook .highlight .na, body.api .highlight .na {color:#8fa1b3!important}.highlight code .nb,#notebook .highlight .nb, body.api .highlight .nb {color:#eff1f5!important}.highlight code .nc,#notebook .highlight .nc, body.api .highlight .nc {color:#ebcb8b!important}.highlight code .no,#notebook .highlight .no, body.api .highlight .no {color:#bf616a!important}.highlight code .nd,#notebook .highlight .nd, body.api .highlight .nd {color:#96b5b4!important}.highlight code .ni,#notebook .highlight .ni, body.api .highlight .ni {color:#eff1f5!important}.highlight code .ne,#notebook .highlight .ne, body.api .highlight .ne {color:#bf616a!important}.highlight code .nf,#notebook .highlight .nf, body.api .highlight .nf {color:#8fa1b3!important}.highlight code .nl,#notebook .highlight .nl, body.api .highlight .nl {color:#eff1f5!important}.highlight code .nn,#notebook .highlight .nn, body.api .highlight .nn {color:#ebcb8b!important}.highlight code .nx,#notebook .highlight .nx, body.api .highlight .nx {color:#8fa1b3!important}.highlight code .py,#notebook .highlight .py, body.api .highlight .py {color:#eff1f5!important}.highlight code .nt,#notebook .highlight .nt, body.api .highlight .nt {color:#96b5b4!important}.highlight code .nv,#notebook .highlight .nv, body.api .highlight .nv {color:#bf616a!important}.highlight code .ow,#notebook .highlight .ow, body.api .highlight .ow {color:#96b5b4!important}.highlight code .mf,#notebook .highlight .mf, body.api .highlight .mf {color:#d08770!important}.highlight code .mh,#notebook .highlight .mh, body.api .highlight .mh {color:#d08770!important}.highlight code .mi,#notebook .highlight .mi, body.api .highlight .mi {color:#d08770!important}.highlight code .mo,#notebook .highlight .mo, body.api .highlight .mo {color:#d08770!important}.highlight code .sb,#notebook .highlight .sb, body.api .highlight .sb {color:#a3be8c!important}.highlight code .sc,#notebook .highlight .sc, body.api .highlight .sc {color:#eff1f5!important}.highlight code .sd,#notebook .highlight .sd, body.api .highlight .sd {color:#65737e!important}.highlight code .s2,#notebook .highlight .s2, body.api .highlight .s2 {color:#a3be8c!important}.highlight code .se,#notebook .highlight .se, body.api .highlight .se {color:#d08770!important}.highlight code .sh,#notebook .highlight .sh, body.api .highlight .sh {color:#a3be8c!important}.highlight code .si,#notebook .highlight .si, body.api .highlight .si {color:#d08770!important}.highlight code .sx,#notebook .highlight .sx, body.api .highlight .sx {color:#a3be8c!important}.highlight code .sr,#notebook .highlight .sr, body.api .highlight .sr {color:#a3be8c!important}.highlight code .s1,#notebook .highlight .s1, body.api .highlight .s1 {color:#a3be8c!important}.highlight code .ss,#notebook .highlight .ss, body.api .highlight .ss {color:#a3be8c!important}.highlight code .bp,#notebook .highlight .bp, body.api .highlight .bp {color:#eff1f5!important}.highlight code .vc,#notebook .highlight .vc, body.api .highlight .vc {color:#bf616a!important}.highlight code .vg,#notebook .highlight .vg, body.api .highlight .vg {color:#bf616a!important}.highlight code .vi,#notebook .highlight .vi, body.api .highlight .vi {color:#bf616a!important}.highlight code .il,#notebook .highlight .il, body.api .highlight .il {color:#d08770!important} EOT;
+  Dracula theme "Dracula theme" <<<EOT
+  /*! Jupyter: Dracula theme *\/#notebook div.output_stderr{background:#8b080b!important}#notebook .input_area:not(.highlight),#notebook .highlight, body.api .highlight, #notebook .highlight pre, body.api .highlight pre, #notebook .highlight table, body.api .highlight table, body.api pre{background:#282a36!important;color:#f8f8f2!important}.highlight code .hll,#notebook .highlight .hll, body.api .highlight .hll {background-color:#ffc!important}.highlight code .err,#notebook .highlight .err, body.api .highlight .err {color:#f8f8f2!important}.highlight code .c,#notebook .highlight .c, body.api .highlight .c {color:#6272a4!important}.highlight code .g,#notebook .highlight .g, body.api .highlight .g {color:#f8f8f2!important}.highlight code .k,#notebook .highlight .k, body.api .highlight .k {color:#ff79c6!important}.highlight code .l,#notebook .highlight .l, body.api .highlight .l {color:#f8f8f2!important}.highlight code .m,#notebook .highlight .m, body.api .highlight .m {color:#bd93f9!important}.highlight code .n,#notebook .highlight .n, body.api .highlight .n {color:#f8f8f2!important}.highlight code .h,#notebook .highlight .h, body.api .highlight .h {color:#f8f8f2!important}.highlight code .o,#notebook .highlight .o, body.api .highlight .o {color:#f8f8f2!important}.highlight code .p,#notebook .highlight .p, body.api .highlight .p {color:#f8f8f2!important}.highlight code .s,#notebook .highlight .s, body.api .highlight .s {color:#f1fa8c!important}.highlight code .w,#notebook .highlight .w, body.api .highlight .w {color:#f8f8f2!important}.highlight code .x,#notebook .highlight .x, body.api .highlight .x {color:#f8f8f2!important}.highlight code .cm,#notebook .highlight .cm, body.api .highlight .cm {color:#6272a4!important}.highlight code .cp,#notebook .highlight .cp, body.api .highlight .cp {color:#ff79c6!important}.highlight code .c1,#notebook .highlight .c1, body.api .highlight .c1 {color:#6272a4!important}.highlight code .cs,#notebook .highlight .cs, body.api .highlight .cs {color:#6272a4!important}.highlight code .gd,#notebook .highlight .gd, body.api .highlight .gd {color:#8b080b!important}.highlight code .ge,#notebook .highlight .ge, body.api .highlight .ge {color:#f8f8f2!important;text-decoration:underline!important}.highlight code .gr,#notebook .highlight .gr, body.api .highlight .gr {color:#f8f8f2!important}.highlight code .gh,#notebook .highlight .gh, body.api .highlight .gh {color:#f8f8f2!important;font-weight:700!important}.highlight code .gi,#notebook .highlight .gi, body.api .highlight .gi {color:#f8f8f2!important;font-weight:700!important;background-color:#468410!important}.highlight code .go,#notebook .highlight .go, body.api .highlight .go {color:#3b3a32!important;background-color:#32343f!important}.highlight code .gp,#notebook .highlight .gp, body.api .highlight .gp {color:#f8f8f2!important}.highlight code .gs,#notebook .highlight .gs, body.api .highlight .gs {color:#f8f8f2!important}.highlight code .gu,#notebook .highlight .gu, body.api .highlight .gu {color:#f8f8f2!important;font-weight:700!important}.highlight code .gt,#notebook .highlight .gt, body.api .highlight .gt {color:#f8f8f0!important;background-color:#ff79c6!important}.highlight code .kc,#notebook .highlight .kc, body.api .highlight .kc {color:#ff79c6!important}.highlight code .kd,#notebook .highlight .kd, body.api .highlight .kd {color:#ff79c6!important}.highlight code .kn,#notebook .highlight .kn, body.api .highlight .kn {color:#ff79c6!important}.highlight code .kp,#notebook .highlight .kp, body.api .highlight .kp {color:#ff79c6!important}.highlight code .kr,#notebook .highlight .kr, body.api .highlight .kr {color:#ff79c6!important}.highlight code .kt,#notebook .highlight .kt, body.api .highlight .kt {color:#f8f8f2!important}.highlight code .ld,#notebook .highlight .ld, body.api .highlight .ld {color:#f8f8f2!important}.highlight code .na,#notebook .highlight .na, body.api .highlight .na {color:#50fa7b!important}.highlight code .nb,#notebook .highlight .nb, body.api .highlight .nb {color:#f8f8f2!important}.highlight code .nb,#notebook .highlight .nc, body.api .highlight .nc {color:#f8f8f2!important}.highlight code .no,#notebook .highlight .no, body.api .highlight .no {color:#f8f8f2!important}.highlight code .nd,#notebook .highlight .nd, body.api .highlight .nd {color:#f8f8f2!important}.highlight code .ni,#notebook .highlight .ni, body.api .highlight .ni {color:#f8f8f2!important}.highlight code .ne,#notebook .highlight .ne, body.api .highlight .ne {color:#f8f8f2!important}.highlight code .nf,#notebook .highlight .nf, body.api .highlight .nf {color:#50fa7b!important}.highlight code .nl,#notebook .highlight .nl, body.api .highlight .nl {color:#f1fa8c!important}.highlight code .nn,#notebook .highlight .nn, body.api .highlight .nn {color:#f8f8f2!important}.highlight code .nx,#notebook .highlight .nx, body.api .highlight .nx {color:#f8f8f2!important}.highlight code .py,#notebook .highlight .py, body.api .highlight .py {color:#f8f8f2!important}.highlight code .nt,#notebook .highlight .nt, body.api .highlight .nt {color:#ff79c6!important}.highlight code .nv,#notebook .highlight .nv, body.api .highlight .nv {color:#8be9fd!important;font-style:italic!important}.highlight code .ow,#notebook .highlight .ow, body.api .highlight .ow {color:#ff79c6!important}.highlight code .mf,#notebook .highlight .mf, body.api .highlight .mf {color:#bd93f9!important}.highlight code .mh,#notebook .highlight .mh, body.api .highlight .mh {color:#bd93f9!important}.highlight code .mi,#notebook .highlight .mi, body.api .highlight .mi {color:#bd93f9!important}.highlight code .mo,#notebook .highlight .mo, body.api .highlight .mo {color:#bd93f9!important}.highlight code .sb,#notebook .highlight .sb, body.api .highlight .sb {color:#f1fa8c!important}.highlight code .sc,#notebook .highlight .sc, body.api .highlight .sc {color:#f1fa8c!important}.highlight code .sd,#notebook .highlight .sd, body.api .highlight .sd {color:#f1fa8c!important}.highlight code .s2,#notebook .highlight .s2, body.api .highlight .s2 {color:#f1fa8c!important}.highlight code .se,#notebook .highlight .se, body.api .highlight .se {color:#f1fa8c!important}.highlight code .sh,#notebook .highlight .sh, body.api .highlight .sh {color:#f1fa8c!important}.highlight code .si,#notebook .highlight .si, body.api .highlight .si {color:#f1fa8c!important}.highlight code .sx,#notebook .highlight .sx, body.api .highlight .sx {color:#f1fa8c!important}.highlight code .sr,#notebook .highlight .sr, body.api .highlight .sr {color:#f1fa8c!important}.highlight code .s1,#notebook .highlight .s1, body.api .highlight .s1 {color:#f1fa8c!important}.highlight code .ss,#notebook .highlight .ss, body.api .highlight .ss {color:#f1fa8c!important}.highlight code .bp,#notebook .highlight .bp, body.api .highlight .bp {color:#f8f8f2!important}.highlight code .vc,#notebook .highlight .vc, body.api .highlight .vc {color:#8be9fd!important;font-style:italic!important}.highlight code .vg,#notebook .highlight .vg, body.api .highlight .vg {color:#8be9fd!important;font-style:italic!important}.highlight code .vi,#notebook .highlight .vi, body.api .highlight .vi {color:#8be9fd!important;font-style:italic!important}.highlight code .il,#notebook .highlight .il, body.api .highlight .il {color:#bd93f9!important} EOT;
+  Github Dark (Native mod) theme "Github Dark (Native mod) theme" <<<EOT
+  /*! Jupyter: Github Dark (Native mod) theme *\/#notebook div.output_stderr{background:#a61717!important}#notebook .input_area:not(.highlight),#notebook .highlight, body.api .highlight, #notebook .highlight pre, body.api .highlight pre, #notebook .highlight table, body.api .highlight table, body.api pre{background:#111!important;color:#d0d0d0!important}.highlight code .hll,#notebook .highlight .hll, body.api .highlight .hll {background-color:#404040!important}.highlight code .err,#notebook .highlight .err, body.api .highlight .err {color:#a61717!important;background-color:#311!important}.highlight code .c,#notebook .highlight .c, body.api .highlight .c {color:#3677a9!important}.highlight code .g,#notebook .highlight .g, body.api .highlight .g {color:#d0d0d0!important}.highlight code .h,#notebook .highlight .h, body.api .highlight .h {color:#ccc!important}.highlight code .k,#notebook .highlight .k, body.api .highlight .k {color:#ccc!important}.highlight code .l,#notebook .highlight .l, body.api .highlight .l {color:#d0d0d0!important}.highlight code .m,#notebook .highlight .m, body.api .highlight .m {color:#cd2828!important}.highlight code .n,#notebook .highlight .n, body.api .highlight .n {color:#ccc!important}.highlight code .o,#notebook .highlight .o, body.api .highlight .o {color:#777!important}.highlight code .p,#notebook .highlight .p, body.api .highlight .p {color:#e9b96e!important}.highlight code .s,#notebook .highlight .s, body.api .highlight .s {color:#d2691e!important}.highlight code .w,#notebook .highlight .w, body.api .highlight .w {color:#666!important}.highlight code .x,#notebook .highlight .x, body.api .highlight .x {color:#d0d0d0!important}.highlight code .cm,#notebook .highlight .cm, body.api .highlight .cm {color:#3677a9!important}.highlight code .cp,#notebook .highlight .cp, body.api .highlight .cp {color:#d2691e!important}.highlight code .c1,#notebook .highlight .c1, body.api .highlight .c1 {color:#3677a9!important}.highlight code .cs,#notebook .highlight .cs, body.api .highlight .cs {color:#e50808!important;background-color:#520000!important}.highlight code .gd,#notebook .highlight .gd, body.api .highlight .gd {color:#d22323!important}.highlight code .ge,#notebook .highlight .ge, body.api .highlight .ge {color:#d0d0d0!important}.highlight code .gr,#notebook .highlight .gr, body.api .highlight .gr {color:#d22323!important}.highlight code .gh,#notebook .highlight .gh, body.api .highlight .gh {color:#fff!important}.highlight code .gi,#notebook .highlight .gi, body.api .highlight .gi {color:#589819!important}.highlight code .go,#notebook .highlight .go, body.api .highlight .go {color:#ccc!important}.highlight code .gp,#notebook .highlight .gp, body.api .highlight .gp {color:#aaa!important}.highlight code .gs,#notebook .highlight .gs, body.api .highlight .gs {color:#d0d0d0!important}.highlight code .gu,#notebook .highlight .gu, body.api .highlight .gu {color:#fff!important}.highlight code .gt,#notebook .highlight .gt, body.api .highlight .gt {color:#d22323!important}.highlight code .kc,#notebook .highlight .kc, body.api .highlight .kc {color:#6ab825!important}.highlight code .kd,#notebook .highlight .kd, body.api .highlight .kd {color:#6ab825!important}.highlight code .kn,#notebook .highlight .kn, body.api .highlight .kn {color:#6ab825!important}.highlight code .kp,#notebook .highlight .kp, body.api .highlight .kp {color:#6ab825!important}.highlight code .kr,#notebook .highlight .kr, body.api .highlight .kr {color:#6ab825!important}.highlight code .kt,#notebook .highlight .kt, body.api .highlight .kt {color:#6ab825!important}.highlight code .ld,#notebook .highlight .ld, body.api .highlight .ld {color:#d0d0d0!important}.highlight code .na,#notebook .highlight .na, body.api .highlight .na {color:#bbb!important}.highlight code .nb,#notebook .highlight .nb, body.api .highlight .nb {color:#24909d!important}.highlight code .nc,#notebook .highlight .nc, body.api .highlight .nc {color:#447fcf!important}.highlight code .no,#notebook .highlight .no, body.api .highlight .no {color:#4ca!important}.highlight code .nd,#notebook .highlight .nd, body.api .highlight .nd {color:orange!important}.highlight code .ni,#notebook .highlight .ni, body.api .highlight .ni {color:#d0d0d0!important}.highlight code .ne,#notebook .highlight .ne, body.api .highlight .ne {color:#bbb!important}.highlight code .nf,#notebook .highlight .nf, body.api .highlight .nf {color:#098!important}.highlight code .nl,#notebook .highlight .nl, body.api .highlight .nl {color:#d0d0d0!important}.highlight code .nn,#notebook .highlight .nn, body.api .highlight .nn {color:#447fcf!important}.highlight code .nx,#notebook .highlight .nx, body.api .highlight .nx {color:#d0d0d0!important}.highlight code .py,#notebook .highlight .py, body.api .highlight .py {color:#d0d0d0!important}.highlight code .nt,#notebook .highlight .nt, body.api .highlight .nt {color:#6ab825!important}.highlight code .nv,#notebook .highlight .nv, body.api .highlight .nv {color:#4ca!important}.highlight code .ow,#notebook .highlight .ow, body.api .highlight .ow {color:#6ab825!important}.highlight code .mf,#notebook .highlight .mf, body.api .highlight .mf {color:#cd2828!important}.highlight code .mh,#notebook .highlight .mh, body.api .highlight .mh {color:#cd2828!important}.highlight code .mi,#notebook .highlight .mi, body.api .highlight .mi {color:#cd2828!important}.highlight code .mo,#notebook .highlight .mo, body.api .highlight .mo {color:#cd2828!important}.highlight code .sb,#notebook .highlight .sb, body.api .highlight .sb {color:#d2691e!important}.highlight code .sc,#notebook .highlight .sc, body.api .highlight .sc {color:#d2691e!important}.highlight code .sd,#notebook .highlight .sd, body.api .highlight .sd {color:#d2691e!important}.highlight code .s2,#notebook .highlight .s2, body.api .highlight .s2 {color:#d2691e!important}.highlight code .se,#notebook .highlight .se, body.api .highlight .se {color:#d2691e!important}.highlight code .sh,#notebook .highlight .sh, body.api .highlight .sh {color:#d2691e!important}.highlight code .si,#notebook .highlight .si, body.api .highlight .si {color:#d2691e!important}.highlight code .sx,#notebook .highlight .sx, body.api .highlight .sx {color:orange!important}.highlight code .sr,#notebook .highlight .sr, body.api .highlight .sr {color:#cd2828!important}.highlight code .s1,#notebook .highlight .s1, body.api .highlight .s1 {color:#d2691e!important}.highlight code .ss,#notebook .highlight .ss, body.api .highlight .ss {color:#d2691e!important}.highlight code .bp,#notebook .highlight .bp, body.api .highlight .bp {color:#24909d!important}.highlight code .vc,#notebook .highlight .vc, body.api .highlight .vc {color:#4ca!important}.highlight code .vg,#notebook .highlight .vg, body.api .highlight .vg {color:#4ca!important}.highlight code .vi,#notebook .highlight .vi, body.api .highlight .vi {color:#4ca!important}.highlight code .il,#notebook .highlight .il, body.api .highlight .il {color:#cd2828!important} EOT;
+  Idle Fingers "Idle Fingers" <<<EOT
+  /*! Jupyter: Idle Fingers *\/#notebook div.output_stderr{background:#cc7833!important}#notebook .input_area:not(.highlight),#notebook .highlight, body.api .highlight, #notebook .highlight pre, body.api .highlight pre, #notebook .highlight table, body.api .highlight table, body.api pre{background:#323232!important;color:#fff!important}.highlight code .hll,#notebook .highlight .hll, body.api .highlight .hll {background:#ffc!important}.highlight code .err,#notebook .highlight .err, body.api .highlight .err {color:#fff!important}.highlight code .c,#notebook .highlight .c, body.api .highlight .c {color:#bc9458!important;font-style:italic!important}.highlight code .g,#notebook .highlight .g, body.api .highlight .g {color:#fff!important}.highlight code .h,#notebook .highlight .h, body.api .highlight .h {color:#fff!important}.highlight code .k,#notebook .highlight .k, body.api .highlight .k {color:#cc7833!important}.highlight code .l,#notebook .highlight .l, body.api .highlight .l {color:#fff!important}.highlight code .m,#notebook .highlight .m, body.api .highlight .m {color:#6c99bb!important}.highlight code .n,#notebook .highlight .n, body.api .highlight .n {color:#fff!important}.highlight code .o,#notebook .highlight .o, body.api .highlight .o {color:#fff!important}.highlight code .p,#notebook .highlight .p, body.api .highlight .p {color:#fff!important}.highlight code .s,#notebook .highlight .s, body.api .highlight .s {color:#a5c261!important}.highlight code .w,#notebook .highlight .w, body.api .highlight .w {color:#fff!important}.highlight code .x,#notebook .highlight .x, body.api .highlight .x {color:#fff!important}.highlight code .cm,#notebook .highlight .cm, body.api .highlight .cm {color:#bc9458!important;font-style:italic!important}.highlight code .cp,#notebook .highlight .cp, body.api .highlight .cp {color:#cc7833!important}.highlight code .c1,#notebook .highlight .c1, body.api .highlight .c1 {color:#bc9458!important;font-style:italic!important}.highlight code .cs,#notebook .highlight .cs, body.api .highlight .cs {color:#bc9458!important;font-style:italic!important}.highlight code .gd,#notebook .highlight .gd, body.api .highlight .gd {color:#fff!important}.highlight code .ge,#notebook .highlight .ge, body.api .highlight .ge {color:#fff!important;text-decoration:underline!important}.highlight code .gr,#notebook .highlight .gr, body.api .highlight .gr {color:#fff!important}.highlight code .gh,#notebook .highlight .gh, body.api .highlight .gh {color:#fff!important;font-weight:700!important}.highlight code .gi,#notebook .highlight .gi, body.api .highlight .gi {color:#fff!important}.highlight code .go,#notebook .highlight .go, body.api .highlight .go {color:#404040!important;background:#353637!important}.highlight code .gp,#notebook .highlight .gp, body.api .highlight .gp {color:#fff!important}.highlight code .gs,#notebook .highlight .gs, body.api .highlight .gs {color:#fff!important}.highlight code .gu,#notebook .highlight .gu, body.api .highlight .gu {color:#fff!important;font-weight:700!important}.highlight code .gt,#notebook .highlight .gt, body.api .highlight .gt {color:#fff!important;background:red!important}.highlight code .kc,#notebook .highlight .kc, body.api .highlight .kc {color:#cc7833!important}.highlight code .kd,#notebook .highlight .kd, body.api .highlight .kd {color:#cc7833!important}.highlight code .kn,#notebook .highlight .kn, body.api .highlight .kn {color:#cc7833!important}.highlight code .kp,#notebook .highlight .kp, body.api .highlight .kp {color:#cc7833!important}.highlight code .kr,#notebook .highlight .kr, body.api .highlight .kr {color:#cc7833!important}.highlight code .kt,#notebook .highlight .kt, body.api .highlight .kt {color:#ffc66d!important}.highlight code .ld,#notebook .highlight .ld, body.api .highlight .ld {color:#fff!important}.highlight code .na,#notebook .highlight .na, body.api .highlight .na {color:#ffc66d!important}.highlight code .nb,#notebook .highlight .nb, body.api .highlight .nb {color:#fff!important}.highlight code .nc,#notebook .highlight .nc, body.api .highlight .nc {color:#fff!important}.highlight code .no,#notebook .highlight .no, body.api .highlight .no {color:#6c99bb!important}.highlight code .nd,#notebook .highlight .nd, body.api .highlight .nd {color:#fff!important}.highlight code .ni,#notebook .highlight .ni, body.api .highlight .ni {color:#fff!important}.highlight code .ne,#notebook .highlight .ne, body.api .highlight .ne {color:#fff!important}.highlight code .nf,#notebook .highlight .nf, body.api .highlight .nf {color:#ffc66d!important}.highlight code .nl,#notebook .highlight .nl, body.api .highlight .nl {color:#a5c261!important}.highlight code .nn,#notebook .highlight .nn, body.api .highlight .nn {color:#fff!important}.highlight code .nx,#notebook .highlight .nx, body.api .highlight .nx {color:#fff!important}.highlight code .py,#notebook .highlight .py, body.api .highlight .py {color:#fff!important}.highlight code .nt,#notebook .highlight .nt, body.api .highlight .nt {color:#cc7833!important}.highlight code .nv,#notebook .highlight .nv, body.api .highlight .nv {color:#fff!important}.highlight code .ow,#notebook .highlight .ow, body.api .highlight .ow {color:#cc7833!important}.highlight code .mf,#notebook .highlight .mf, body.api .highlight .mf {color:#6c99bb!important}.highlight code .mh,#notebook .highlight .mh, body.api .highlight .mh {color:#6c99bb!important}.highlight code .mi,#notebook .highlight .mi, body.api .highlight .mi {color:#6c99bb!important}.highlight code .mo,#notebook .highlight .mo, body.api .highlight .mo {color:#6c99bb!important}.highlight code .sb,#notebook .highlight .sb, body.api .highlight .sb {color:#a5c261!important}.highlight code .sb,#notebook .highlight .sc, body.api .highlight .sc {color:#a5c261!important}.highlight code .sd,#notebook .highlight .sd, body.api .highlight .sd {color:#a5c261!important}.highlight code .s2,#notebook .highlight .s2, body.api .highlight .s2 {color:#a5c261!important}.highlight code .se,#notebook .highlight .se, body.api .highlight .se {color:#a5c261!important}.highlight code .sh,#notebook .highlight .sh, body.api .highlight .sh {color:#a5c261!important}.highlight code .si,#notebook .highlight .si, body.api .highlight .si {color:#a5c261!important}.highlight code .sx,#notebook .highlight .sx, body.api .highlight .sx {color:#a5c261!important}.highlight code .sr,#notebook .highlight .sr, body.api .highlight .sr {color:#a5c261!important}.highlight code .s1,#notebook .highlight .s1, body.api .highlight .s1 {color:#a5c261!important}.highlight code .ss,#notebook .highlight .ss, body.api .highlight .ss {color:#a5c261!important}.highlight code .bp,#notebook .highlight .bp, body.api .highlight .bp {color:#fff!important}.highlight code .vc,#notebook .highlight .vc, body.api .highlight .vc {color:#fff!important}.highlight code .vg,#notebook .highlight .vg, body.api .highlight .vg {color:#fff!important}.highlight code .vi,#notebook .highlight .vi, body.api .highlight .vi {color:#fff!important}.highlight code .il,#notebook .highlight .il, body.api .highlight .il {color:#6c99bb!important} EOT;
+  Monokai - Spacegray Eighties "Monokai - Spacegray Eighties" <<<EOT
+  /*! Jupyter: Monokai - Spacegray Eighties *\/#notebook div.output_stderr{background:#960050!important}#notebook .input_area:not(.highlight),#notebook .highlight, body.api .highlight, #notebook .highlight pre, body.api .highlight pre, #notebook .highlight table, body.api .highlight table, body.api pre{background-color:#1c1c1c!important;color:#f8f8f8!important}.highlight code .hll,#notebook .highlight .hll, body.api .highlight .hll {background-color:#2c2c2c!important}.highlight code .err,#notebook .highlight .err, body.api .highlight .err {color:#960050!important;background-color:#1e0010!important}.highlight code .c,#notebook .highlight .c, body.api .highlight .c {color:grey!important}.highlight code .h,#notebook .highlight .h, body.api .highlight .h {color:#f8f8f8!important}.highlight code .k,#notebook .highlight .k, body.api .highlight .k {color:#66d9ef!important;font-style:italic!important}.highlight code .l,#notebook .highlight .l, body.api .highlight .l {color:#ae81ff!important}.highlight code .m,#notebook .highlight .m, body.api .highlight .m {color:#ae81ff!important}.highlight code .n,#notebook .highlight .n, body.api .highlight .n {color:#f8f8f8!important}.highlight code .o,#notebook .highlight .o, body.api .highlight .o {color:#f92672!important}.highlight code .p,#notebook .highlight .p, body.api .highlight .p {color:#f8f8f8!important}.highlight code .s,#notebook .highlight .s, body.api .highlight .s {color:#e6db74!important}.highlight code .w,#notebook .highlight .w, body.api .highlight .w {color:#f8f8f8!important}.highlight code .cm,#notebook .highlight .cm, body.api .highlight .cm {color:grey!important}.highlight code .cp,#notebook .highlight .cp, body.api .highlight .cp {color:grey!important}.highlight code .c1,#notebook .highlight .c1, body.api .highlight .c1 {color:grey!important}.highlight code .cs,#notebook .highlight .cs, body.api .highlight .cs {color:grey!important}.highlight code .kc,#notebook .highlight .kc, body.api .highlight .kc {color:#ae81ff!important}.highlight code .kd,#notebook .highlight .kd, body.api .highlight .kd {color:#66d9ef!important;font-style:italic!important}.highlight code .kn,#notebook .highlight .kn, body.api .highlight .kn {color:#f92672!important}.highlight code .kp,#notebook .highlight .kp, body.api .highlight .kp {color:#ae81ff!important}.highlight code .kr,#notebook .highlight .kr, body.api .highlight .kr {color:#ae81ff!important}.highlight code .kt,#notebook .highlight .kt, body.api .highlight .kt {color:#66d9ef!important;font-style:italic!important}.highlight code .ld,#notebook .highlight .ld, body.api .highlight .ld {color:#e6db74!important}.highlight code .na,#notebook .highlight .na, body.api .highlight .na {color:#a6e22e!important}.highlight code .nb,#notebook .highlight .nb, body.api .highlight .nb {color:#f8f8f8!important}.highlight code .nc,#notebook .highlight .nc, body.api .highlight .nc {color:#a6e22e!important;font-style:italic!important}.highlight code .no,#notebook .highlight .no, body.api .highlight .no {color:#ae81ff!important}.highlight code .nd,#notebook .highlight .nd, body.api .highlight .nd {color:#a6e22e!important}.highlight code .ni,#notebook .highlight .ni, body.api .highlight .ni {color:#f92672!important}.highlight code .ne,#notebook .highlight .ne, body.api .highlight .ne {color:#a6e22e!important}.highlight code .nf,#notebook .highlight .nf, body.api .highlight .nf {color:#a6e22e!important}.highlight code .nl,#notebook .highlight .nl, body.api .highlight .nl {color:#f8f8f8!important}.highlight code .nn,#notebook .highlight .nn, body.api .highlight .nn {color:#f8f8f8!important}.highlight code .nx,#notebook .highlight .nx, body.api .highlight .nx {color:#f8f8f8!important}.highlight code .py,#notebook .highlight .py, body.api .highlight .py {color:#f92672!important}.highlight code .nt,#notebook .highlight .nt, body.api .highlight .nt {color:#f92672!important}.highlight code .nv,#notebook .highlight .nv, body.api .highlight .nv {color:#f92672!important}.highlight code .ow,#notebook .highlight .ow, body.api .highlight .ow {color:#f92672!important}.highlight code .mf,#notebook .highlight .mf, body.api .highlight .mf {color:#ae81ff!important}.highlight code .mh,#notebook .highlight .mh, body.api .highlight .mh {color:#ae81ff!important}.highlight code .mi,#notebook .highlight .mi, body.api .highlight .mi {color:#ae81ff!important}.highlight code .mo,#notebook .highlight .mo, body.api .highlight .mo {color:#ae81ff!important}.highlight code .sb,#notebook .highlight .sb, body.api .highlight .sb {color:#e6db74!important}.highlight code .sc,#notebook .highlight .sc, body.api .highlight .sc {color:#e6db74!important}.highlight code .sd,#notebook .highlight .sd, body.api .highlight .sd {color:#e6db74!important}.highlight code .s2,#notebook .highlight .s2, body.api .highlight .s2 {color:#e6db74!important}.highlight code .se,#notebook .highlight .se, body.api .highlight .se {color:#ae81ff!important}.highlight code .sh,#notebook .highlight .sh, body.api .highlight .sh {color:#e6db74!important}.highlight code .si,#notebook .highlight .si, body.api .highlight .si {color:#e6db74!important}.highlight code .sx,#notebook .highlight .sx, body.api .highlight .sx {color:#e6db74!important}.highlight code .sr,#notebook .highlight .sr, body.api .highlight .sr {color:#e6db74!important}.highlight code .s1,#notebook .highlight .s1, body.api .highlight .s1 {color:#e6db74!important}.highlight code .ss,#notebook .highlight .ss, body.api .highlight .ss {color:#e6db74!important}.highlight code .bp,#notebook .highlight .bp, body.api .highlight .bp {color:#f92672!important}.highlight code .vc,#notebook .highlight .vc, body.api .highlight .vc {color:#f92672!important}.highlight code .vg,#notebook .highlight .vg, body.api .highlight .vg {color:#f92672!important}.highlight code .vi,#notebook .highlight .vi, body.api .highlight .vi {color:#f92672!important}.highlight code .il,#notebook .highlight .il, body.api .highlight .il {color:#ae81ff!important} EOT;
+  Monokai "Monokai" <<<EOT
+  /*! Jupyter: Monokai *\/#notebook div.output_stderr{background:#960050!important}#notebook .input_area:not(.highlight),#notebook .highlight, body.api .highlight, #notebook .highlight pre, body.api .highlight pre, #notebook .highlight table, body.api .highlight table, body.api pre{background:#272822!important;color:#f8f8f2!important}.highlight code .hll,#notebook .highlight .hll, body.api .highlight .hll {background-color:#49483e!important}.highlight code .err,#notebook .highlight .err, body.api .highlight .err {color:#960050!important;background-color:#1e0010!important}.highlight code .c,#notebook .highlight .c, body.api .highlight .c {color:#75715e!important}.highlight code .h,#notebook .highlight .h, body.api .highlight .h {color:#f8f8f2!important}.highlight code .k,#notebook .highlight .k, body.api .highlight .k {color:#66d9ef!important}.highlight code .l,#notebook .highlight .l, body.api .highlight .l {color:#ae81ff!important}.highlight code .m,#notebook .highlight .m, body.api .highlight .m {color:#ae81ff!important}.highlight code .n,#notebook .highlight .n, body.api .highlight .n {color:#f8f8f2!important}.highlight code .o,#notebook .highlight .o, body.api .highlight .o {color:#f92672!important}.highlight code .p,#notebook .highlight .p, body.api .highlight .p {color:#f8f8f2!important}.highlight code .s,#notebook .highlight .s, body.api .highlight .s {color:#e6db74!important}.highlight code .w,#notebook .highlight .w, body.api .highlight .w {color:#f8f8f2!important}.highlight code .cm,#notebook .highlight .cm, body.api .highlight .cm {color:#75715e!important}.highlight code .cp,#notebook .highlight .cp, body.api .highlight .cp {color:#75715e!important}.highlight code .c1,#notebook .highlight .c1, body.api .highlight .c1 {color:#75715e!important}.highlight code .cs,#notebook .highlight .cs, body.api .highlight .cs {color:#75715e!important}.highlight code .kc,#notebook .highlight .kc, body.api .highlight .kc {color:#66d9ef!important}.highlight code .kd,#notebook .highlight .kd, body.api .highlight .kd {color:#66d9ef!important}.highlight code .kn,#notebook .highlight .kn, body.api .highlight .kn {color:#f92672!important}.highlight code .kp,#notebook .highlight .kp, body.api .highlight .kp {color:#66d9ef!important}.highlight code .kr,#notebook .highlight .kr, body.api .highlight .kr {color:#66d9ef!important}.highlight code .kt,#notebook .highlight .kt, body.api .highlight .kt {color:#66d9ef!important}.highlight code .ld,#notebook .highlight .ld, body.api .highlight .ld {color:#e6db74!important}.highlight code .na,#notebook .highlight .na, body.api .highlight .na {color:#a6e22e!important}.highlight code .nb,#notebook .highlight .nb, body.api .highlight .nb {color:#f8f8f2!important}.highlight code .nc,#notebook .highlight .nc, body.api .highlight .nc {color:#a6e22e!important}.highlight code .no,#notebook .highlight .no, body.api .highlight .no {color:#66d9ef!important}.highlight code .nd,#notebook .highlight .nd, body.api .highlight .nd {color:#a6e22e!important}.highlight code .ni,#notebook .highlight .ni, body.api .highlight .ni {color:#f8f8f2!important}.highlight code .ne,#notebook .highlight .ne, body.api .highlight .ne {color:#a6e22e!important}.highlight code .nf,#notebook .highlight .nf, body.api .highlight .nf {color:#a6e22e!important}.highlight code .nl,#notebook .highlight .nl, body.api .highlight .nl {color:#f8f8f2!important}.highlight code .nn,#notebook .highlight .nn, body.api .highlight .nn {color:#f8f8f2!important}.highlight code .nx,#notebook .highlight .nx, body.api .highlight .nx {color:#a6e22e!important}.highlight code .py,#notebook .highlight .py, body.api .highlight .py {color:#f8f8f2!important}.highlight code .nt,#notebook .highlight .nt, body.api .highlight .nt {color:#f92672!important}.highlight code .nv,#notebook .highlight .nv, body.api .highlight .nv {color:#f8f8f2!important}.highlight code .ow,#notebook .highlight .ow, body.api .highlight .ow {color:#f92672!important}.highlight code .mf,#notebook .highlight .mf, body.api .highlight .mf {color:#ae81ff!important}.highlight code .mh,#notebook .highlight .mh, body.api .highlight .mh {color:#ae81ff!important}.highlight code .mi,#notebook .highlight .mi, body.api .highlight .mi {color:#ae81ff!important}.highlight code .mo,#notebook .highlight .mo, body.api .highlight .mo {color:#ae81ff!important}.highlight code .sb,#notebook .highlight .sb, body.api .highlight .sb {color:#e6db74!important}.highlight code .sc,#notebook .highlight .sc, body.api .highlight .sc {color:#e6db74!important}.highlight code .sd,#notebook .highlight .sd, body.api .highlight .sd {color:#e6db74!important}.highlight code .s2,#notebook .highlight .s2, body.api .highlight .s2 {color:#e6db74!important}.highlight code .se,#notebook .highlight .se, body.api .highlight .se {color:#ae81ff!important}.highlight code .sh,#notebook .highlight .sh, body.api .highlight .sh {color:#e6db74!important}.highlight code .si,#notebook .highlight .si, body.api .highlight .si {color:#e6db74!important}.highlight code .sx,#notebook .highlight .sx, body.api .highlight .sx {color:#e6db74!important}.highlight code .sr,#notebook .highlight .sr, body.api .highlight .sr {color:#e6db74!important}.highlight code .s1,#notebook .highlight .s1, body.api .highlight .s1 {color:#e6db74!important}.highlight code .ss,#notebook .highlight .ss, body.api .highlight .ss {color:#e6db74!important}.highlight code .bp,#notebook .highlight .bp, body.api .highlight .bp {color:#f8f8f2!important}.highlight code .vc,#notebook .highlight .vc, body.api .highlight .vc {color:#f8f8f2!important}.highlight code .vg,#notebook .highlight .vg, body.api .highlight .vg {color:#f8f8f2!important}.highlight code .vi,#notebook .highlight .vi, body.api .highlight .vi {color:#f8f8f2!important}.highlight code .il,#notebook .highlight .il, body.api .highlight .il {color:#ae81ff!important} EOT;
+  Obsidian "Obsidian" <<<EOT
+  /*! Jupyter: Obsidian *\/#notebook div.output_stderr{background:#da4236!important}#notebook .input_area:not(.highlight),#notebook .highlight, body.api .highlight, #notebook .highlight pre, body.api .highlight pre, #notebook .highlight table, body.api .highlight table, body.api pre{background-color:#293134!important;color:#e0e2e4!important}.highlight code .err,#notebook .highlight .err, body.api .highlight .err {color:#e0e2e4!important;background-color:#da4236!important}.highlight code .c,#notebook .highlight .c, body.api .highlight .c {color:#66747b!important}.highlight code .g,#notebook .highlight .g, body.api .highlight .g {color:#e0e2e4!important}.highlight code .h,#notebook .highlight .h, body.api .highlight .h {color:#e0e2e4!important}.highlight code .k,#notebook .highlight .k, body.api .highlight .k {color:#93c763!important}.highlight code .l,#notebook .highlight .l, body.api .highlight .l {color:#e0e2e4!important}.highlight code .m,#notebook .highlight .m, body.api .highlight .m {color:#ec7600!important}.highlight code .n,#notebook .highlight .n, body.api .highlight .n {color:#e0e2e4!important}.highlight code .o,#notebook .highlight .o, body.api .highlight .o {color:#93c763!important}.highlight code .p,#notebook .highlight .p, body.api .highlight .p {color:#e0e2e4!important}.highlight code .s,#notebook .highlight .s, body.api .highlight .s {color:#ec7600!important}.highlight code .x,#notebook .highlight .x, body.api .highlight .x {color:#96989a!important}.highlight code .w,#notebook .highlight .w, body.api .highlight .w {color:#e0e2e4!important}.highlight code .cm,#notebook .highlight .cm, body.api .highlight .cm {color:#66747b!important}.highlight code .cp,#notebook .highlight .cp, body.api .highlight .cp {color:#93c763!important}.highlight code .c1,#notebook .highlight .c1, body.api .highlight .c1 {color:#66747b!important}.highlight code .cs,#notebook .highlight .cs, body.api .highlight .cs {color:#93c763!important}.highlight code .gd,#notebook .highlight .gd, body.api .highlight .gd {color:#ec7600!important}.highlight code .ge,#notebook .highlight .ge, body.api .highlight .ge {color:#e0e2e4!important;font-style:italic!important}.highlight code .gr,#notebook .highlight .gr, body.api .highlight .gr {color:#da4236!important}.highlight code .gh,#notebook .highlight .gh, body.api .highlight .gh {color:#66747b!important}.highlight code .gi,#notebook .highlight .gi, body.api .highlight .gi {color:#93c763!important}.highlight code .go,#notebook .highlight .go, body.api .highlight .go {color:#e0e2e4!important}.highlight code .gp,#notebook .highlight .gp, body.api .highlight .gp {color:#e0e2e4!important}.highlight code .gs,#notebook .highlight .gs, body.api .highlight .gs {color:#e0e2e4!important;font-weight:700!important}.highlight code .gu,#notebook .highlight .gu, body.api .highlight .gu {color:#66747b!important}.highlight code .gt,#notebook .highlight .gt, body.api .highlight .gt {color:#e0e2e4!important}.highlight code .kc,#notebook .highlight .kc, body.api .highlight .kc {color:#96989a!important}.highlight code .kd,#notebook .highlight .kd, body.api .highlight .kd {color:#678cb1!important}.highlight code .kn,#notebook .highlight .kn, body.api .highlight .kn {color:#93c763!important}.highlight code .kp,#notebook .highlight .kp, body.api .highlight .kp {color:#93c763!important}.highlight code .kr,#notebook .highlight .kr, body.api .highlight .kr {color:#678cb1!important}.highlight code .kt,#notebook .highlight .kt, body.api .highlight .kt {color:#da4236!important}.highlight code .ld,#notebook .highlight .ld, body.api .highlight .ld {color:#e0e2e4!important}.highlight code .na,#notebook .highlight .na, body.api .highlight .na {color:#e0e2e4!important}.highlight code .nb,#notebook .highlight .nb, body.api .highlight .nb {color:#93c763!important}.highlight code .nc,#notebook .highlight .nc, body.api .highlight .nc {color:#678cb1!important}.highlight code .no,#notebook .highlight .no, body.api .highlight .no {color:#96989a!important}.highlight code .nd,#notebook .highlight .nd, body.api .highlight .nd {color:#678cb1!important}.highlight code .ni,#notebook .highlight .ni, body.api .highlight .ni {color:#96989a!important}.highlight code .ne,#notebook .highlight .ne, body.api .highlight .ne {color:#96989a!important}.highlight code .nf,#notebook .highlight .nf, body.api .highlight .nf {color:#678cb1!important}.highlight code .nl,#notebook .highlight .nl, body.api .highlight .nl {color:#e0e2e4!important}.highlight code .nn,#notebook .highlight .nn, body.api .highlight .nn {color:#e0e2e4!important}.highlight code .nx,#notebook .highlight .nx, body.api .highlight .nx {color:#e0e2e4!important}.highlight code .py,#notebook .highlight .py, body.api .highlight .py {color:#e0e2e4!important}.highlight code .nt,#notebook .highlight .nt, body.api .highlight .nt {color:#678cb1!important}.highlight code .nv,#notebook .highlight .nv, body.api .highlight .nv {color:#678cb1!important}.highlight code .ow,#notebook .highlight .ow, body.api .highlight .ow {color:#93c763!important}.highlight code .mf,#notebook .highlight .mf, body.api .highlight .mf {color:#ec7600!important}.highlight code .mh,#notebook .highlight .mh, body.api .highlight .mh {color:#ec7600!important}.highlight code .mi,#notebook .highlight .mi, body.api .highlight .mi {color:#ec7600!important}.highlight code .mo,#notebook .highlight .mo, body.api .highlight .mo {color:#ec7600!important}.highlight code .sb,#notebook .highlight .sb, body.api .highlight .sb {color:#66747b!important}.highlight code .sc,#notebook .highlight .sc, body.api .highlight .sc {color:#ec7600!important}.highlight code .sd,#notebook .highlight .sd, body.api .highlight .sd {color:#e0e2e4!important}.highlight code .s2,#notebook .highlight .s2, body.api .highlight .s2 {color:#ec7600!important}.highlight code .se,#notebook .highlight .se, body.api .highlight .se {color:#96989a!important}.highlight code .sh,#notebook .highlight .sh, body.api .highlight .sh {color:#e0e2e4!important}.highlight code .si,#notebook .highlight .si, body.api .highlight .si {color:#ec7600!important}.highlight code .sx,#notebook .highlight .sx, body.api .highlight .sx {color:#ec7600!important}.highlight code .sr,#notebook .highlight .sr, body.api .highlight .sr {color:#d39745!important}.highlight code .s1,#notebook .highlight .s1, body.api .highlight .s1 {color:#ec7600!important}.highlight code .ss,#notebook .highlight .ss, body.api .highlight .ss {color:#ec7600!important}.highlight code .bp,#notebook .highlight .bp, body.api .highlight .bp {color:#678cb1!important}.highlight code .vc,#notebook .highlight .vc, body.api .highlight .vc {color:#678cb1!important}.highlight code .vg,#notebook .highlight .vg, body.api .highlight .vg {color:#678cb1!important}.highlight code .vi,#notebook .highlight .vi, body.api .highlight .vi {color:#678cb1!important}.highlight code .il,#notebook .highlight .il, body.api .highlight .il {color:#ec7600!important} EOT;
+  Pastel on Dark "Pastel on Dark" <<<EOT
+  /*! Jupyter: Pastel on Dark *\/#notebook div.output_stderr{background:#600!important}#notebook .input_area:not(.highlight),#notebook .highlight, body.api .highlight, #notebook .highlight pre, body.api .highlight pre, #notebook .highlight table, body.api .highlight table, body.api pre{background:#2b2b2b!important;color:#e6e1dc!important}.highlight code .hll,#notebook .highlight .hll, body.api .highlight .hll {background:#ffc!important}.highlight code .err,#notebook .highlight .err, body.api .highlight .err {color:#e6e1dc!important}.highlight code .c,#notebook .highlight .c, body.api .highlight .c {color:#555!important}.highlight code .g,#notebook .highlight .g, body.api .highlight .g {color:#e6e1dc!important}.highlight code .k,#notebook .highlight .k, body.api .highlight .k {color:#4d74d0!important}.highlight code .l,#notebook .highlight .l, body.api .highlight .l {color:#e6e1dc!important}.highlight code .m,#notebook .highlight .m, body.api .highlight .m {color:#a5c261!important}.highlight code .n,#notebook .highlight .n, body.api .highlight .n {color:#e6e1dc!important}.highlight code .h,#notebook .highlight .h, body.api .highlight .h {color:#e6e1dc!important}.highlight code .o,#notebook .highlight .o, body.api .highlight .o {color:#e6e1dc!important}.highlight code .p,#notebook .highlight .p, body.api .highlight .p {color:#e6e1dc!important}.highlight code .s,#notebook .highlight .s, body.api .highlight .s {color:#ad9361!important}.highlight code .w,#notebook .highlight .w, body.api .highlight .w {color:#e6e1dc!important}.highlight code .x,#notebook .highlight .x, body.api .highlight .x {color:#e6e1dc!important}.highlight code .cm,#notebook .highlight .cm, body.api .highlight .cm {color:#555!important}.highlight code .cp,#notebook .highlight .cp, body.api .highlight .cp {color:#e6e1dc!important}.highlight code .c1,#notebook .highlight .c1, body.api .highlight .c1 {color:#555!important}.highlight code .cs,#notebook .highlight .cs, body.api .highlight .cs {color:#555!important}.highlight code .gd,#notebook .highlight .gd, body.api .highlight .gd {color:#e6e1dc!important;background:#600!important}.highlight code .ge,#notebook .highlight .ge, body.api .highlight .ge {color:#e6e1dc!important}.highlight code .gr,#notebook .highlight .gr, body.api .highlight .gr {color:#ffc66d!important;background:#900!important}.highlight code .gh,#notebook .highlight .gh, body.api .highlight .gh {color:#fff!important}.highlight code .gi,#notebook .highlight .gi, body.api .highlight .gi {color:#e6e1dc!important;background:#519f50!important}.highlight code .go,#notebook .highlight .go, body.api .highlight .go {color:#e6e1dc!important}.highlight code .gp,#notebook .highlight .gp, body.api .highlight .gp {color:#e6e1dc!important}.highlight code .gs,#notebook .highlight .gs, body.api .highlight .gs {color:#e6e1dc!important}.highlight code .gu,#notebook .highlight .gu, body.api .highlight .gu {color:#fff!important}.highlight code .gt,#notebook .highlight .gt, body.api .highlight .gt {color:#e6e1dc!important}.highlight code .kc,#notebook .highlight .kc, body.api .highlight .kc {color:#4d74d0!important}.highlight code .kd,#notebook .highlight .kd, body.api .highlight .kd {color:#4d74d0!important}.highlight code .kn,#notebook .highlight .kn, body.api .highlight .kn {color:#4d74d0!important}.highlight code .kp,#notebook .highlight .kp, body.api .highlight .kp {color:#4d74d0!important}.highlight code .kr,#notebook .highlight .kr, body.api .highlight .kr {color:#4d74d0!important}.highlight code .kt,#notebook .highlight .kt, body.api .highlight .kt {color:#c1c144!important}.highlight code .ld,#notebook .highlight .ld, body.api .highlight .ld {color:#e6e1dc!important}.highlight code .na,#notebook .highlight .na, body.api .highlight .na {color:#6782d3!important}.highlight code .nb,#notebook .highlight .nb, body.api .highlight .nb {color:#e6e1dc!important}.highlight code .nc,#notebook .highlight .nc, body.api .highlight .nc {color:#e6e1dc!important}.highlight code .no,#notebook .highlight .no, body.api .highlight .no {color:#a1a1ff!important}.highlight code .nd,#notebook .highlight .nd, body.api .highlight .nd {color:#e6e1dc!important}.highlight code .ni,#notebook .highlight .ni, body.api .highlight .ni {color:#47b8d6!important}.highlight code .ne,#notebook .highlight .ne, body.api .highlight .ne {color:#e6e1dc!important}.highlight code .nf,#notebook .highlight .nf, body.api .highlight .nf {color:#6782d3!important}.highlight code .nl,#notebook .highlight .nl, body.api .highlight .nl {color:#e6e1dc!important}.highlight code .nn,#notebook .highlight .nn, body.api .highlight .nn {color:#e6e1dc!important}.highlight code .nx,#notebook .highlight .nx, body.api .highlight .nx {color:#e6e1dc!important}.highlight code .py,#notebook .highlight .py, body.api .highlight .py {color:#e6e1dc!important}.highlight code .nt,#notebook .highlight .nt, body.api .highlight .nt {color:#4d74d0!important}.highlight code .nv,#notebook .highlight .nv, body.api .highlight .nv {color:#c1c144!important}.highlight code .ow,#notebook .highlight .ow, body.api .highlight .ow {color:#e6e1dc!important}.highlight code .mf,#notebook .highlight .mf, body.api .highlight .mf {color:#a5c261!important}.highlight code .mh,#notebook .highlight .mh, body.api .highlight .mh {color:#a5c261!important}.highlight code .mi,#notebook .highlight .mi, body.api .highlight .mi {color:#a5c261!important}.highlight code .mo,#notebook .highlight .mo, body.api .highlight .mo {color:#a5c261!important}.highlight code .sb,#notebook .highlight .sb, body.api .highlight .sb {color:#ad9361!important}.highlight code .sc,#notebook .highlight .sc, body.api .highlight .sc {color:#ad9361!important}.highlight code .sd,#notebook .highlight .sd, body.api .highlight .sd {color:#ad9361!important}.highlight code .s2,#notebook .highlight .s2, body.api .highlight .s2 {color:#ad9361!important}.highlight code .se,#notebook .highlight .se, body.api .highlight .se {color:#ad9361!important}.highlight code .sh,#notebook .highlight .sh, body.api .highlight .sh {color:#ad9361!important}.highlight code .si,#notebook .highlight .si, body.api .highlight .si {color:#ad9361!important}.highlight code .sx,#notebook .highlight .sx, body.api .highlight .sx {color:#ad9361!important}.highlight code .sr,#notebook .highlight .sr, body.api .highlight .sr {color:#ad9361!important}.highlight code .s1,#notebook .highlight .s1, body.api .highlight .s1 {color:#ad9361!important}.highlight code .ss,#notebook .highlight .ss, body.api .highlight .ss {color:#ad9361!important}.highlight code .bp,#notebook .highlight .bp, body.api .highlight .bp {color:#e6e1dc!important}.highlight code .vc,#notebook .highlight .vc, body.api .highlight .vc {color:#c1c144!important}.highlight code .vg,#notebook .highlight .vg, body.api .highlight .vg {color:#c1c144!important}.highlight code .vi,#notebook .highlight .vi, body.api .highlight .vi {color:#c1c144!important}.highlight code .il,#notebook .highlight .il, body.api .highlight .il {color:#a5c261!important} EOT;
+  Railscasts "Railscasts" <<<EOT
+  /*! Jupyter: Railscasts *\/#notebook div.output_stderr{background:#600!important}#notebook .input_area:not(.highlight),#notebook .highlight, body.api .highlight, #notebook .highlight pre, body.api .highlight pre, #notebook .highlight table, body.api .highlight table, body.api pre{background:#2b2b2b!important;color:#e6e1dc!important}.highlight code .hll,#notebook .highlight .hll, body.api .highlight .hll {background-color:#ffc!important}.highlight code .c,#notebook .highlight .c, body.api .highlight .c {color:#bc9458!important;font-style:italic!important}.highlight code .err,#notebook .highlight .err, body.api .highlight .err {color:#e6e1dc!important}.highlight code .g,#notebook .highlight .g, body.api .highlight .g {color:#e6e1dc!important}.highlight code .h,#notebook .highlight .h, body.api .highlight .h {color:#e6e1dc!important}.highlight code .k,#notebook .highlight .k, body.api .highlight .k {color:#cc7833!important}.highlight code .l,#notebook .highlight .l, body.api .highlight .l {color:#e6e1dc!important}.highlight code .m,#notebook .highlight .m, body.api .highlight .m {color:#a5c261!important}.highlight code .n,#notebook .highlight .n, body.api .highlight .n {color:#e6e1dc!important}.highlight code .o,#notebook .highlight .o, body.api .highlight .o {color:#e6e1dc!important}.highlight code .p,#notebook .highlight .p, body.api .highlight .p {color:#e6e1dc!important}.highlight code .s,#notebook .highlight .s, body.api .highlight .s {color:#a5c261!important}.highlight code .w,#notebook .highlight .w, body.api .highlight .w {color:#e6e1dc!important}.highlight code .x,#notebook .highlight .x, body.api .highlight .x {color:#e6e1dc!important}.highlight code .cm,#notebook .highlight .cm, body.api .highlight .cm {color:#bc9458!important;font-style:italic!important}.highlight code .cp,#notebook .highlight .cp, body.api .highlight .cp {color:#cc7833!important}.highlight code .c1,#notebook .highlight .c1, body.api .highlight .c1 {color:#bc9458!important;font-style:italic!important}.highlight code .cs,#notebook .highlight .cs, body.api .highlight .cs {color:#bc9458!important;font-style:italic!important}.highlight code .gd,#notebook .highlight .gd, body.api .highlight .gd {color:#e6e1dc!important;background-color:#600!important}.highlight code .ge,#notebook .highlight .ge, body.api .highlight .ge {color:#e6e1dc!important}.highlight code .gr,#notebook .highlight .gr, body.api .highlight .gr {color:#fff!important;background-color:#900!important}.highlight code .gh,#notebook .highlight .gh, body.api .highlight .gh {color:#fff!important}.highlight code .gi,#notebook .highlight .gi, body.api .highlight .gi {color:#e6e1dc!important;background-color:#144212!important}.highlight code .go,#notebook .highlight .go, body.api .highlight .go {color:#e6e1dc!important}.highlight code .gp,#notebook .highlight .gp, body.api .highlight .gp {color:#e6e1dc!important}.highlight code .gs,#notebook .highlight .gs, body.api .highlight .gs {color:#e6e1dc!important}.highlight code .gu,#notebook .highlight .gu, body.api .highlight .gu {color:#fff!important}.highlight code .gt,#notebook .highlight .gt, body.api .highlight .gt {color:#e6e1dc!important}.highlight code .kc,#notebook .highlight .kc, body.api .highlight .kc {color:#cc7833!important}.highlight code .kd,#notebook .highlight .kd, body.api .highlight .kd {color:#cc7833!important}.highlight code .kn,#notebook .highlight .kn, body.api .highlight .kn {color:#cc7833!important}.highlight code .kp,#notebook .highlight .kp, body.api .highlight .kp {color:#cc7833!important}.highlight code .kr,#notebook .highlight .kr, body.api .highlight .kr {color:#cc7833!important}.highlight code .kt,#notebook .highlight .kt, body.api .highlight .kt {color:#da4939!important}.highlight code .ld,#notebook .highlight .ld, body.api .highlight .ld {color:#e6e1dc!important}.highlight code .na,#notebook .highlight .na, body.api .highlight .na {color:#ffc66d!important}.highlight code .nb,#notebook .highlight .nb, body.api .highlight .nb {color:#e6e1dc!important}.highlight code .nc,#notebook .highlight .nc, body.api .highlight .nc {color:#e6e1dc!important}.highlight code .no,#notebook .highlight .no, body.api .highlight .no {color:#6d9cbe!important}.highlight code .nd,#notebook .highlight .nd, body.api .highlight .nd {color:#e6e1dc!important}.highlight code .ni,#notebook .highlight .ni, body.api .highlight .ni {color:#e6e1dc!important}.highlight code .ne,#notebook .highlight .ne, body.api .highlight .ne {color:#e6e1dc!important}.highlight code .nf,#notebook .highlight .nf, body.api .highlight .nf {color:#ffc66d!important}.highlight code .nl,#notebook .highlight .nl, body.api .highlight .nl {color:#e6e1dc!important}.highlight code .nn,#notebook .highlight .nn, body.api .highlight .nn {color:#e6e1dc!important}.highlight code .nx,#notebook .highlight .nx, body.api .highlight .nx {color:#e6e1dc!important}.highlight code .py,#notebook .highlight .py, body.api .highlight .py {color:#e6e1dc!important}.highlight code .nt,#notebook .highlight .nt, body.api .highlight .nt {color:#cc7833!important}.highlight code .nv,#notebook .highlight .nv, body.api .highlight .nv {color:#d0d0ff!important}.highlight code .ow,#notebook .highlight .ow, body.api .highlight .ow {color:#e6e1dc!important}.highlight code .mf,#notebook .highlight .mf, body.api .highlight .mf {color:#a5c261!important}.highlight code .mh,#notebook .highlight .mh, body.api .highlight .mh {color:#a5c261!important}.highlight code .mi,#notebook .highlight .mi, body.api .highlight .mi {color:#a5c261!important}.highlight code .mo,#notebook .highlight .mo, body.api .highlight .mo {color:#a5c261!important}.highlight code .sb,#notebook .highlight .sb, body.api .highlight .sb {color:#a5c261!important}.highlight code .sc,#notebook .highlight .sc, body.api .highlight .sc {color:#a5c261!important}.highlight code .sd,#notebook .highlight .sd, body.api .highlight .sd {color:#a5c261!important}.highlight code .s2,#notebook .highlight .s2, body.api .highlight .s2 {color:#a5c261!important}.highlight code .se,#notebook .highlight .se, body.api .highlight .se {color:#a5c261!important}.highlight code .sh,#notebook .highlight .sh, body.api .highlight .sh {color:#a5c261!important}.highlight code .si,#notebook .highlight .si, body.api .highlight .si {color:#a5c261!important}.highlight code .sx,#notebook .highlight .sx, body.api .highlight .sx {color:#a5c261!important}.highlight code .sr,#notebook .highlight .sr, body.api .highlight .sr {color:#a5c261!important}.highlight code .s1,#notebook .highlight .s1, body.api .highlight .s1 {color:#a5c261!important}.highlight code .ss,#notebook .highlight .ss, body.api .highlight .ss {color:#a5c261!important}.highlight code .bp,#notebook .highlight .bp, body.api .highlight .bp {color:#e6e1dc!important}.highlight code .vc,#notebook .highlight .vc, body.api .highlight .vc {color:#d0d0ff!important}.highlight code .vg,#notebook .highlight .vg, body.api .highlight .vg {color:#d0d0ff!important}.highlight code .vi,#notebook .highlight .vi, body.api .highlight .vi {color:#d0d0ff!important}.highlight code .il,#notebook .highlight .il, body.api .highlight .il {color:#a5c261!important} EOT;
+  Solariazed Dark "Solariazed Dark" <<<EOT
+  /*! Jupyter: Solariazed Dark *\/#notebook div.output_stderr{background:#dc322f!important}#notebook .input_area:not(.highlight),#notebook .highlight, body.api .highlight, #notebook .highlight pre, body.api .highlight pre, #notebook .highlight table, body.api .highlight table, body.api pre{background-color:#002b36!important;color:#839496!important}.highlight code .hll,#notebook .highlight .hll, body.api .highlight .hll {background-color:#49483e!important}.highlight code .err,#notebook .highlight .err, body.api .highlight .err {color:#dc322f!important;background-color:#fdf6e3!important}.highlight code .c,#notebook .highlight .c, body.api .highlight .c {color:#586e75!important}.highlight code .g,#notebook .highlight .g, body.api .highlight .g {color:#839496!important}.highlight code .h,#notebook .highlight .h, body.api .highlight .h {color:#839496!important}.highlight code .k,#notebook .highlight .k, body.api .highlight .k {color:#859900!important}.highlight code .l,#notebook .highlight .l, body.api .highlight .l {color:#839496!important}.highlight code .m,#notebook .highlight .m, body.api .highlight .m {color:#2aa198!important}.highlight code .n,#notebook .highlight .n, body.api .highlight .n {color:#839496!important}.highlight code .o,#notebook .highlight .o, body.api .highlight .o {color:#859900!important}.highlight code .p,#notebook .highlight .p, body.api .highlight .p {color:#839496!important}.highlight code .s,#notebook .highlight .s, body.api .highlight .s {color:#2aa198!important}.highlight code .w,#notebook .highlight .w, body.api .highlight .w {color:#839496!important}.highlight code .x,#notebook .highlight .x, body.api .highlight .x {color:#cb4b16!important}.highlight code .cm,#notebook .highlight .cm, body.api .highlight .cm {color:#586e75!important}.highlight code .cp,#notebook .highlight .cp, body.api .highlight .cp {color:#859900!important}.highlight code .c1,#notebook .highlight .c1, body.api .highlight .c1 {color:#586e75!important}.highlight code .cs,#notebook .highlight .cs, body.api .highlight .cs {color:#859900!important}.highlight code .gd,#notebook .highlight .gd, body.api .highlight .gd {color:#2aa198!important}.highlight code .ge,#notebook .highlight .ge, body.api .highlight .ge {color:#839496!important;font-style:italic!important}.highlight code .gr,#notebook .highlight .gr, body.api .highlight .gr {color:#dc322f!important}.highlight code .gh,#notebook .highlight .gh, body.api .highlight .gh {color:#cb4b16!important}.highlight code .gi,#notebook .highlight .gi, body.api .highlight .gi {color:#859900!important}.highlight code .go,#notebook .highlight .go, body.api .highlight .go {color:#839496!important}.highlight code .gp,#notebook .highlight .gp, body.api .highlight .gp {color:#839496!important}.highlight code .gs,#notebook .highlight .gs, body.api .highlight .gs {color:#839496!important;font-weight:700!important}.highlight code .gu,#notebook .highlight .gu, body.api .highlight .gu {color:#cb4b16!important}.highlight code .gt,#notebook .highlight .gt, body.api .highlight .gt {color:#839496!important}.highlight code .kc,#notebook .highlight .kc, body.api .highlight .kc {color:#cb4b16!important}.highlight code .kd,#notebook .highlight .kd, body.api .highlight .kd {color:#268bd2!important}.highlight code .kn,#notebook .highlight .kn, body.api .highlight .kn {color:#859900!important}.highlight code .kp,#notebook .highlight .kp, body.api .highlight .kp {color:#859900!important}.highlight code .kr,#notebook .highlight .kr, body.api .highlight .kr {color:#268bd2!important}.highlight code .kt,#notebook .highlight .kt, body.api .highlight .kt {color:#dc322f!important}.highlight code .ld,#notebook .highlight .ld, body.api .highlight .ld {color:#839496!important}.highlight code .na,#notebook .highlight .na, body.api .highlight .na {color:#839496!important}.highlight code .nb,#notebook .highlight .nb, body.api .highlight .nb {color:#b58900!important}.highlight code .nc,#notebook .highlight .nc, body.api .highlight .nc {color:#268bd2!important}.highlight code .no,#notebook .highlight .no, body.api .highlight .no {color:#cb4b16!important}.highlight code .nd,#notebook .highlight .nd, body.api .highlight .nd {color:#268bd2!important}.highlight code .ni,#notebook .highlight .ni, body.api .highlight .ni {color:#cb4b16!important}.highlight code .ne,#notebook .highlight .ne, body.api .highlight .ne {color:#cb4b16!important}.highlight code .nf,#notebook .highlight .nf, body.api .highlight .nf {color:#268bd2!important}.highlight code .nl,#notebook .highlight .nl, body.api .highlight .nl {color:#839496!important}.highlight code .nn,#notebook .highlight .nn, body.api .highlight .nn {color:#839496!important}.highlight code .nx,#notebook .highlight .nx, body.api .highlight .nx {color:#839496!important}.highlight code .py,#notebook .highlight .py, body.api .highlight .py {color:#839496!important}.highlight code .nt,#notebook .highlight .nt, body.api .highlight .nt {color:#268bd2!important}.highlight code .nv,#notebook .highlight .nv, body.api .highlight .nv {color:#268bd2!important}.highlight code .ow,#notebook .highlight .ow, body.api .highlight .ow {color:#859900!important}.highlight code .mf,#notebook .highlight .mf, body.api .highlight .mf {color:#2aa198!important}.highlight code .mh,#notebook .highlight .mh, body.api .highlight .mh {color:#2aa198!important}.highlight code .mi,#notebook .highlight .mi, body.api .highlight .mi {color:#2aa198!important}.highlight code .mo,#notebook .highlight .mo, body.api .highlight .mo {color:#2aa198!important}.highlight code .sb,#notebook .highlight .sb, body.api .highlight .sb {color:#586e75!important}.highlight code .sc,#notebook .highlight .sc, body.api .highlight .sc {color:#2aa198!important}.highlight code .sd,#notebook .highlight .sd, body.api .highlight .sd {color:#839496!important}.highlight code .s2,#notebook .highlight .s2, body.api .highlight .s2 {color:#2aa198!important}.highlight code .se,#notebook .highlight .se, body.api .highlight .se {color:#cb4b16!important}.highlight code .sh,#notebook .highlight .sh, body.api .highlight .sh {color:#839496!important}.highlight code .si,#notebook .highlight .si, body.api .highlight .si {color:#2aa198!important}.highlight code .sx,#notebook .highlight .sx, body.api .highlight .sx {color:#2aa198!important}.highlight code .sr,#notebook .highlight .sr, body.api .highlight .sr {color:#dc322f!important}.highlight code .s1,#notebook .highlight .s1, body.api .highlight .s1 {color:#2aa198!important}.highlight code .ss,#notebook .highlight .ss, body.api .highlight .ss {color:#2aa198!important}.highlight code .bp,#notebook .highlight .bp, body.api .highlight .bp {color:#268bd2!important}.highlight code .vc,#notebook .highlight .vc, body.api .highlight .vc {color:#268bd2!important}.highlight code .vg,#notebook .highlight .vg, body.api .highlight .vg {color:#268bd2!important}.highlight code .vi,#notebook .highlight .vi, body.api .highlight .vi {color:#268bd2!important}.highlight code .il,#notebook .highlight .il, body.api .highlight .il {color:#2aa198!important} EOT;
+  Tomorrow Night Blue "Tomorrow Night Blue" <<<EOT
+  /*! Jupyter: Tomorrow Night Blue *\/#notebook div.output_stderr{background:#002451!important}#notebook .input_area:not(.highlight),#notebook .highlight, body.api .highlight, #notebook .highlight pre, body.api .highlight pre, #notebook .highlight table, body.api .highlight table, body.api pre{background:#002451!important;color:#fff!important}.highlight code .hll,#notebook .highlight .hll, body.api .highlight .hll {background-color:#003f8e!important}.highlight code .err,#notebook .highlight .err, body.api .highlight .err {color:#ff9da4!important}.highlight code .c,#notebook .highlight .c, body.api .highlight .c {color:#7285b7!important}.highlight code .h,#notebook .highlight .h, body.api .highlight .h {color:#fff!important}.highlight code .k,#notebook .highlight .k, body.api .highlight .k {color:#ebbbff!important}.highlight code .l,#notebook .highlight .l, body.api .highlight .l {color:#ffc58f!important}.highlight code .m,#notebook .highlight .m, body.api .highlight .m {color:#ffc58f!important}.highlight code .n,#notebook .highlight .n, body.api .highlight .n {color:#fff!important}.highlight code .o,#notebook .highlight .o, body.api .highlight .o {color:#9ff!important}.highlight code .p,#notebook .highlight .p, body.api .highlight .p {color:#fff!important}.highlight code .s,#notebook .highlight .s, body.api .highlight .s {color:#d1f1a9!important}.highlight code .w,#notebook .highlight .w, body.api .highlight .w {color:#fff!important}.highlight code .cm,#notebook .highlight .cm, body.api .highlight .cm {color:#7285b7!important}.highlight code .cp,#notebook .highlight .cp, body.api .highlight .cp {color:#7285b7!important}.highlight code .c1,#notebook .highlight .c1, body.api .highlight .c1 {color:#7285b7!important}.highlight code .cs,#notebook .highlight .cs, body.api .highlight .cs {color:#7285b7!important}.highlight code .gd,#notebook .highlight .gd, body.api .highlight .gd {color:#ff9da4!important}.highlight code .ge,#notebook .highlight .ge, body.api .highlight .ge {font-style:italic!important}.highlight code .gh,#notebook .highlight .gh, body.api .highlight .gh {color:#fff!important;font-weight:700!important}.highlight code .gi,#notebook .highlight .gi, body.api .highlight .gi {color:#d1f1a9!important}.highlight code .gp,#notebook .highlight .gp, body.api .highlight .gp {color:#7285b7!important;font-weight:700!important}.highlight code .gs,#notebook .highlight .gs, body.api .highlight .gs {font-weight:700!important}.highlight code .gu,#notebook .highlight .gu, body.api .highlight .gu {color:#9ff!important;font-weight:700!important}.highlight code .kc,#notebook .highlight .kc, body.api .highlight .kc {color:#ebbbff!important}.highlight code .kd,#notebook .highlight .kd, body.api .highlight .kd {color:#ebbbff!important}.highlight code .kn,#notebook .highlight .kn, body.api .highlight .kn {color:#9ff!important}.highlight code .kp,#notebook .highlight .kp, body.api .highlight .kp {color:#ebbbff!important}.highlight code .kr,#notebook .highlight .kr, body.api .highlight .kr {color:#ebbbff!important}.highlight code .kt,#notebook .highlight .kt, body.api .highlight .kt {color:#ffeead!important}.highlight code .ld,#notebook .highlight .ld, body.api .highlight .ld {color:#d1f1a9!important}.highlight code .na,#notebook .highlight .na, body.api .highlight .na {color:#bbdaff!important}.highlight code .nb,#notebook .highlight .nb, body.api .highlight .nb {color:#fff!important}.highlight code .nc,#notebook .highlight .nc, body.api .highlight .nc {color:#ffeead!important}.highlight code .no,#notebook .highlight .no, body.api .highlight .no {color:#ff9da4!important}.highlight code .nd,#notebook .highlight .nd, body.api .highlight .nd {color:#9ff!important}.highlight code .ni,#notebook .highlight .ni, body.api .highlight .ni {color:#fff!important}.highlight code .ne,#notebook .highlight .ne, body.api .highlight .ne {color:#ff9da4!important}.highlight code .nf,#notebook .highlight .nf, body.api .highlight .nf {color:#bbdaff!important}.highlight code .nl,#notebook .highlight .nl, body.api .highlight .nl {color:#fff!important}.highlight code .nn,#notebook .highlight .nn, body.api .highlight .nn {color:#ffeead!important}.highlight code .nx,#notebook .highlight .nx, body.api .highlight .nx {color:#bbdaff!important}.highlight code .py,#notebook .highlight .py, body.api .highlight .py {color:#fff!important}.highlight code .nt,#notebook .highlight .nt, body.api .highlight .nt {color:#9ff!important}.highlight code .nv,#notebook .highlight .nv, body.api .highlight .nv {color:#ff9da4!important}.highlight code .ow,#notebook .highlight .ow, body.api .highlight .ow {color:#9ff!important}.highlight code .mf,#notebook .highlight .mf, body.api .highlight .mf {color:#ffc58f!important}.highlight code .mh,#notebook .highlight .mh, body.api .highlight .mh {color:#ffc58f!important}.highlight code .mi,#notebook .highlight .mi, body.api .highlight .mi {color:#ffc58f!important}.highlight code .mo,#notebook .highlight .mo, body.api .highlight .mo {color:#ffc58f!important}.highlight code .sb,#notebook .highlight .sb, body.api .highlight .sb {color:#d1f1a9!important}.highlight code .sc,#notebook .highlight .sc, body.api .highlight .sc {color:#fff!important}.highlight code .sd,#notebook .highlight .sd, body.api .highlight .sd {color:#7285b7!important}.highlight code .s2,#notebook .highlight .s2, body.api .highlight .s2 {color:#d1f1a9!important}.highlight code .se,#notebook .highlight .se, body.api .highlight .se {color:#ffc58f!important}.highlight code .sh,#notebook .highlight .sh, body.api .highlight .sh {color:#d1f1a9!important}.highlight code .si,#notebook .highlight .si, body.api .highlight .si {color:#ffc58f!important}.highlight code .sx,#notebook .highlight .sx, body.api .highlight .sx {color:#d1f1a9!important}.highlight code .sr,#notebook .highlight .sr, body.api .highlight .sr {color:#d1f1a9!important}.highlight code .s1,#notebook .highlight .s1, body.api .highlight .s1 {color:#d1f1a9!important}.highlight code .ss,#notebook .highlight .ss, body.api .highlight .ss {color:#d1f1a9!important}.highlight code .bp,#notebook .highlight .bp, body.api .highlight .bp {color:#fff!important}.highlight code .vc,#notebook .highlight .vc, body.api .highlight .vc {color:#ff9da4!important}.highlight code .vg,#notebook .highlight .vg, body.api .highlight .vg {color:#ff9da4!important}.highlight code .vi,#notebook .highlight .vi, body.api .highlight .vi {color:#ff9da4!important}.highlight code .il,#notebook .highlight .il, body.api .highlight .il {color:#ffc58f!important} EOT;
+  Tomorrow Night Bright "Tomorrow Night Bright" <<<EOT
+  /*! Jupyter: Tomorrow Night Bright *\/#notebook div.output_stderr{background:#d54e53!important}#notebook .input_area:not(.highlight),#notebook .highlight, body.api .highlight, #notebook .highlight pre, body.api .highlight pre, #notebook .highlight table, body.api .highlight table, body.api pre{background:#000!important;color:#eaeaea!important}.highlight code .hll,#notebook .highlight .hll, body.api .highlight .hll {background-color:#424242!important}.highlight code .err,#notebook .highlight .err, body.api .highlight .err {color:#d54e53!important}.highlight code .c,#notebook .highlight .c, body.api .highlight .c {color:#969896!important}.highlight code .h,#notebook .highlight .h, body.api .highlight .h {color:#eaeaea!important}.highlight code .k,#notebook .highlight .k, body.api .highlight .k {color:#c397d8!important}.highlight code .l,#notebook .highlight .l, body.api .highlight .l {color:#e78c45!important}.highlight code .m,#notebook .highlight .m, body.api .highlight .m {color:#e78c45!important}.highlight code .n,#notebook .highlight .n, body.api .highlight .n {color:#eaeaea!important}.highlight code .o,#notebook .highlight .o, body.api .highlight .o {color:#70c0b1!important}.highlight code .p,#notebook .highlight .p, body.api .highlight .p {color:#eaeaea!important}.highlight code .s,#notebook .highlight .s, body.api .highlight .s {color:#b9ca4a!important}.highlight code .cm,#notebook .highlight .cm, body.api .highlight .cm {color:#969896!important}.highlight code .cp,#notebook .highlight .cp, body.api .highlight .cp {color:#969896!important}.highlight code .c1,#notebook .highlight .c1, body.api .highlight .c1 {color:#969896!important}.highlight code .cs,#notebook .highlight .cs, body.api .highlight .cs {color:#969896!important}.highlight code .gd,#notebook .highlight .gd, body.api .highlight .gd {color:#d54e53!important}.highlight code .ge,#notebook .highlight .ge, body.api .highlight .ge {font-style:italic!important}.highlight code .gh,#notebook .highlight .gh, body.api .highlight .gh {color:#eaeaea!important;font-weight:700!important}.highlight code .gi,#notebook .highlight .gi, body.api .highlight .gi {color:#b9ca4a!important}.highlight code .gp,#notebook .highlight .gp, body.api .highlight .gp {color:#969896!important;font-weight:700!important}.highlight code .gs,#notebook .highlight .gs, body.api .highlight .gs {font-weight:700!important}.highlight code .gu,#notebook .highlight .gu, body.api .highlight .gu {color:#70c0b1!important;font-weight:700!important}.highlight code .kc,#notebook .highlight .kc, body.api .highlight .kc {color:#c397d8!important}.highlight code .kd,#notebook .highlight .kd, body.api .highlight .kd {color:#c397d8!important}.highlight code .kn,#notebook .highlight .kn, body.api .highlight .kn {color:#70c0b1!important}.highlight code .kp,#notebook .highlight .kp, body.api .highlight .kp {color:#c397d8!important}.highlight code .kr,#notebook .highlight .kr, body.api .highlight .kr {color:#c397d8!important}.highlight code .kt,#notebook .highlight .kt, body.api .highlight .kt {color:#e7c547!important}.highlight code .ld,#notebook .highlight .ld, body.api .highlight .ld {color:#b9ca4a!important}.highlight code .na,#notebook .highlight .na, body.api .highlight .na {color:#7aa6da!important}.highlight code .nb,#notebook .highlight .nb, body.api .highlight .nb {color:#eaeaea!important}.highlight code .nc,#notebook .highlight .nc, body.api .highlight .nc {color:#e7c547!important}.highlight code .no,#notebook .highlight .no, body.api .highlight .no {color:#d54e53!important}.highlight code .nd,#notebook .highlight .nd, body.api .highlight .nd {color:#70c0b1!important}.highlight code .ni,#notebook .highlight .ni, body.api .highlight .ni {color:#eaeaea!important}.highlight code .ne,#notebook .highlight .ne, body.api .highlight .ne {color:#d54e53!important}.highlight code .nf,#notebook .highlight .nf, body.api .highlight .nf {color:#7aa6da!important}.highlight code .nl,#notebook .highlight .nl, body.api .highlight .nl {color:#eaeaea!important}.highlight code .nn,#notebook .highlight .nn, body.api .highlight .nn {color:#e7c547!important}.highlight code .nx,#notebook .highlight .nx, body.api .highlight .nx {color:#7aa6da!important}.highlight code .py,#notebook .highlight .py, body.api .highlight .py {color:#eaeaea!important}.highlight code .nt,#notebook .highlight .nt, body.api .highlight .nt {color:#70c0b1!important}.highlight code .nv,#notebook .highlight .nv, body.api .highlight .nv {color:#d54e53!important}.highlight code .ow,#notebook .highlight .ow, body.api .highlight .ow {color:#70c0b1!important}.highlight code .w,#notebook .highlight .w, body.api .highlight .w {color:#eaeaea!important}.highlight code .mf,#notebook .highlight .mf, body.api .highlight .mf {color:#e78c45!important}.highlight code .mh,#notebook .highlight .mh, body.api .highlight .mh {color:#e78c45!important}.highlight code .mi,#notebook .highlight .mi, body.api .highlight .mi {color:#e78c45!important}.highlight code .mo,#notebook .highlight .mo, body.api .highlight .mo {color:#e78c45!important}.highlight code .sb,#notebook .highlight .sb, body.api .highlight .sb {color:#b9ca4a!important}.highlight code .sc,#notebook .highlight .sc, body.api .highlight .sc {color:#eaeaea!important}.highlight code .sd,#notebook .highlight .sd, body.api .highlight .sd {color:#969896!important}.highlight code .s2,#notebook .highlight .s2, body.api .highlight .s2 {color:#b9ca4a!important}.highlight code .se,#notebook .highlight .se, body.api .highlight .se {color:#e78c45!important}.highlight code .sh,#notebook .highlight .sh, body.api .highlight .sh {color:#b9ca4a!important}.highlight code .si,#notebook .highlight .si, body.api .highlight .si {color:#e78c45!important}.highlight code .sx,#notebook .highlight .sx, body.api .highlight .sx {color:#b9ca4a!important}.highlight code .sr,#notebook .highlight .sr, body.api .highlight .sr {color:#b9ca4a!important}.highlight code .s1,#notebook .highlight .s1, body.api .highlight .s1 {color:#b9ca4a!important}.highlight code .ss,#notebook .highlight .ss, body.api .highlight .ss {color:#b9ca4a!important}.highlight code .bp,#notebook .highlight .bp, body.api .highlight .bp {color:#eaeaea!important}.highlight code .vc,#notebook .highlight .vc, body.api .highlight .vc {color:#d54e53!important}.highlight code .vg,#notebook .highlight .vg, body.api .highlight .vg {color:#d54e53!important}.highlight code .vi,#notebook .highlight .vi, body.api .highlight .vi {color:#d54e53!important}.highlight code .il,#notebook .highlight .il, body.api .highlight .il {color:#e78c45!important} EOT;
+  Tomorrow Night Eighties "Tomorrow Night Eighties" <<<EOT
+  /*! Jupyter: Tomorrow Night Eighties *\/#notebook div.output_stderr{background:#f2777a!important}#notebook .input_area:not(.highlight),#notebook .highlight, body.api .highlight, #notebook .highlight pre, body.api .highlight pre, #notebook .highlight table, body.api .highlight table, body.api pre{background:#2d2d2d!important;color:#ccc!important}.highlight code .hll,#notebook .highlight .hll, body.api .highlight .hll {background-color:#515151!important}.highlight code .err,#notebook .highlight .err, body.api .highlight .err {color:#f2777a!important}.highlight code .c,#notebook .highlight .c, body.api .highlight .c {color:#999!important}.highlight code .h,#notebook .highlight .h, body.api .highlight .h {color:#ccc!important}.highlight code .k,#notebook .highlight .k, body.api .highlight .k {color:#c9c!important}.highlight code .l,#notebook .highlight .l, body.api .highlight .l {color:#f99157!important}.highlight code .m,#notebook .highlight .m, body.api .highlight .m {color:#f99157!important}.highlight code .n,#notebook .highlight .n, body.api .highlight .n {color:#ccc!important}.highlight code .o,#notebook .highlight .o, body.api .highlight .o {color:#6cc!important}.highlight code .p,#notebook .highlight .p, body.api .highlight .p {color:#ccc!important}.highlight code .s,#notebook .highlight .s, body.api .highlight .s {color:#9c9!important}.highlight code .w,#notebook .highlight .w, body.api .highlight .w {color:#ccc!important}.highlight code .cm,#notebook .highlight .cm, body.api .highlight .cm {color:#999!important}.highlight code .cp,#notebook .highlight .cp, body.api .highlight .cp {color:#999!important}.highlight code .c1,#notebook .highlight .c1, body.api .highlight .c1 {color:#999!important}.highlight code .cs,#notebook .highlight .cs, body.api .highlight .cs {color:#999!important}.highlight code .gd,#notebook .highlight .gd, body.api .highlight .gd {color:#f2777a!important}.highlight code .ge,#notebook .highlight .ge, body.api .highlight .ge {font-style:italic!important}.highlight code .gh,#notebook .highlight .gh, body.api .highlight .gh {color:#ccc!important;font-weight:700!important}.highlight code .gi,#notebook .highlight .gi, body.api .highlight .gi {color:#9c9!important}.highlight code .gp,#notebook .highlight .gp, body.api .highlight .gp {color:#999!important;font-weight:700!important}.highlight code .gs,#notebook .highlight .gs, body.api .highlight .gs {font-weight:700!important}.highlight code .gu,#notebook .highlight .gu, body.api .highlight .gu {color:#6cc!important;font-weight:700!important}.highlight code .kc,#notebook .highlight .kc, body.api .highlight .kc {color:#c9c!important}.highlight code .kd,#notebook .highlight .kd, body.api .highlight .kd {color:#c9c!important}.highlight code .kn,#notebook .highlight .kn, body.api .highlight .kn {color:#6cc!important}.highlight code .kp,#notebook .highlight .kp, body.api .highlight .kp {color:#c9c!important}.highlight code .kr,#notebook .highlight .kr, body.api .highlight .kr {color:#c9c!important}.highlight code .kt,#notebook .highlight .kt, body.api .highlight .kt {color:#fc6!important}.highlight code .ld,#notebook .highlight .ld, body.api .highlight .ld {color:#9c9!important}.highlight code .na,#notebook .highlight .na, body.api .highlight .na {color:#69c!important}.highlight code .nb,#notebook .highlight .nb, body.api .highlight .nb {color:#ccc!important}.highlight code .nc,#notebook .highlight .nc, body.api .highlight .nc {color:#fc6!important}.highlight code .no,#notebook .highlight .no, body.api .highlight .no {color:#f2777a!important}.highlight code .nd,#notebook .highlight .nd, body.api .highlight .nd {color:#6cc!important}.highlight code .ni,#notebook .highlight .ni, body.api .highlight .ni {color:#ccc!important}.highlight code .ne,#notebook .highlight .ne, body.api .highlight .ne {color:#f2777a!important}.highlight code .nf,#notebook .highlight .nf, body.api .highlight .nf {color:#69c!important}.highlight code .nl,#notebook .highlight .nl, body.api .highlight .nl {color:#ccc!important}.highlight code .nn,#notebook .highlight .nn, body.api .highlight .nn {color:#fc6!important}.highlight code .nx,#notebook .highlight .nx, body.api .highlight .nx {color:#69c!important}.highlight code .py,#notebook .highlight .py, body.api .highlight .py {color:#ccc!important}.highlight code .nt,#notebook .highlight .nt, body.api .highlight .nt {color:#6cc!important}.highlight code .nv,#notebook .highlight .nv, body.api .highlight .nv {color:#f2777a!important}.highlight code .ow,#notebook .highlight .ow, body.api .highlight .ow {color:#6cc!important}.highlight code .mf,#notebook .highlight .mf, body.api .highlight .mf {color:#f99157!important}.highlight code .mh,#notebook .highlight .mh, body.api .highlight .mh {color:#f99157!important}.highlight code .mi,#notebook .highlight .mi, body.api .highlight .mi {color:#f99157!important}.highlight code .mo,#notebook .highlight .mo, body.api .highlight .mo {color:#f99157!important}.highlight code .sb,#notebook .highlight .sb, body.api .highlight .sb {color:#9c9!important}.highlight code .sc,#notebook .highlight .sc, body.api .highlight .sc {color:#ccc!important}.highlight code .sd,#notebook .highlight .sd, body.api .highlight .sd {color:#999!important}.highlight code .s2,#notebook .highlight .s2, body.api .highlight .s2 {color:#9c9!important}.highlight code .se,#notebook .highlight .se, body.api .highlight .se {color:#f99157!important}.highlight code .sh,#notebook .highlight .sh, body.api .highlight .sh {color:#9c9!important}.highlight code .si,#notebook .highlight .si, body.api .highlight .si {color:#f99157!important}.highlight code .sx,#notebook .highlight .sx, body.api .highlight .sx {color:#9c9!important}.highlight code .sr,#notebook .highlight .sr, body.api .highlight .sr {color:#9c9!important}.highlight code .s1,#notebook .highlight .s1, body.api .highlight .s1 {color:#9c9!important}.highlight code .ss,#notebook .highlight .ss, body.api .highlight .ss {color:#9c9!important}.highlight code .bp,#notebook .highlight .bp, body.api .highlight .bp {color:#ccc!important}.highlight code .vc,#notebook .highlight .vc, body.api .highlight .vc {color:#f2777a!important}.highlight code .vg,#notebook .highlight .vg, body.api .highlight .vg {color:#f2777a!important}.highlight code .vi,#notebook .highlight .vi, body.api .highlight .vi {color:#f2777a!important}.highlight code .il,#notebook .highlight .il, body.api .highlight .il {color:#f99157!important} EOT;
+  Tomorrow Night "Tomorrow Night" <<<EOT
+  /*! Jupyter: Tomorrow Night *\/#notebook div.output_stderr{background:#c66!important}#notebook .input_area:not(.highlight),#notebook .highlight, body.api .highlight, #notebook .highlight pre, body.api .highlight pre, #notebook .highlight table, body.api .highlight table, body.api pre{background:#1d1f21!important;color:#c5c8c6!important}.highlight code .hll,#notebook .highlight .hll, body.api .highlight .hll {background-color:#373b41!important}.highlight code .err,#notebook .highlight .err, body.api .highlight .err {color:#c66!important}.highlight code .c,#notebook .highlight .c, body.api .highlight .c {color:#969896!important}.highlight code .h,#notebook .highlight .h, body.api .highlight .h {color:#c5c8c6!important}.highlight code .k,#notebook .highlight .k, body.api .highlight .k {color:#b294bb!important}.highlight code .l,#notebook .highlight .l, body.api .highlight .l {color:#de935f!important}.highlight code .m,#notebook .highlight .m, body.api .highlight .m {color:#de935f!important}.highlight code .n,#notebook .highlight .n, body.api .highlight .n {color:#c5c8c6!important}.highlight code .o,#notebook .highlight .o, body.api .highlight .o {color:#8abeb7!important}.highlight code .p,#notebook .highlight .p, body.api .highlight .p {color:#c5c8c6!important}.highlight code .cm,#notebook .highlight .cm, body.api .highlight .cm {color:#969896!important}.highlight code .cp,#notebook .highlight .cp, body.api .highlight .cp {color:#969896!important}.highlight code .c1,#notebook .highlight .c1, body.api .highlight .c1 {color:#969896!important}.highlight code .cs,#notebook .highlight .cs, body.api .highlight .cs {color:#969896!important}.highlight code .gd,#notebook .highlight .gd, body.api .highlight .gd {color:#c66!important}.highlight code .ge,#notebook .highlight .ge, body.api .highlight .ge {font-style:italic!important}.highlight code .gh,#notebook .highlight .gh, body.api .highlight .gh {color:#c5c8c6!important;font-weight:700!important}.highlight code .gi,#notebook .highlight .gi, body.api .highlight .gi {color:#b5bd68!important}.highlight code .gp,#notebook .highlight .gp, body.api .highlight .gp {color:#969896!important;font-weight:700!important}.highlight code .gs,#notebook .highlight .gs, body.api .highlight .gs {font-weight:700!important}.highlight code .gu,#notebook .highlight .gu, body.api .highlight .gu {color:#8abeb7!important;font-weight:700!important}.highlight code .kc,#notebook .highlight .kc, body.api .highlight .kc {color:#b294bb!important}.highlight code .kd,#notebook .highlight .kd, body.api .highlight .kd {color:#b294bb!important}.highlight code .kn,#notebook .highlight .kn, body.api .highlight .kn {color:#8abeb7!important}.highlight code .kp,#notebook .highlight .kp, body.api .highlight .kp {color:#b294bb!important}.highlight code .kr,#notebook .highlight .kr, body.api .highlight .kr {color:#b294bb!important}.highlight code .kt,#notebook .highlight .kt, body.api .highlight .kt {color:#f0c674!important}.highlight code .ld,#notebook .highlight .ld, body.api .highlight .ld {color:#b5bd68!important}.highlight code .na,#notebook .highlight .na, body.api .highlight .na {color:#81a2be!important}.highlight code .nb,#notebook .highlight .nb, body.api .highlight .nb {color:#c5c8c6!important}.highlight code .nc,#notebook .highlight .nc, body.api .highlight .nc {color:#f0c674!important}.highlight code .no,#notebook .highlight .no, body.api .highlight .no {color:#c66!important}.highlight code .nd,#notebook .highlight .nd, body.api .highlight .nd {color:#8abeb7!important}.highlight code .ni,#notebook .highlight .ni, body.api .highlight .ni {color:#c5c8c6!important}.highlight code .ne,#notebook .highlight .ne, body.api .highlight .ne {color:#c66!important}.highlight code .nf,#notebook .highlight .nf, body.api .highlight .nf {color:#81a2be!important}.highlight code .nl,#notebook .highlight .nl, body.api .highlight .nl {color:#c5c8c6!important}.highlight code .nn,#notebook .highlight .nn, body.api .highlight .nn {color:#f0c674!important}.highlight code .nx,#notebook .highlight .nx, body.api .highlight .nx {color:#81a2be!important}.highlight code .py,#notebook .highlight .py, body.api .highlight .py {color:#c5c8c6!important}.highlight code .nt,#notebook .highlight .nt, body.api .highlight .nt {color:#8abeb7!important}.highlight code .nv,#notebook .highlight .nv, body.api .highlight .nv {color:#c66!important}.highlight code .ow,#notebook .highlight .ow, body.api .highlight .ow {color:#8abeb7!important}.highlight code .mf,#notebook .highlight .mf, body.api .highlight .mf {color:#de935f!important}.highlight code .mh,#notebook .highlight .mh, body.api .highlight .mh {color:#de935f!important}.highlight code .mi,#notebook .highlight .mi, body.api .highlight .mi {color:#de935f!important}.highlight code .mo,#notebook .highlight .mo, body.api .highlight .mo {color:#de935f!important}.highlight code .sb,#notebook .highlight .sb, body.api .highlight .sb {color:#b5bd68!important}.highlight code .sc,#notebook .highlight .sc, body.api .highlight .sc {color:#c5c8c6!important}.highlight code .sd,#notebook .highlight .sd, body.api .highlight .sd {color:#969896!important}.highlight code .s2,#notebook .highlight .s2, body.api .highlight .s2 {color:#b5bd68!important}.highlight code .se,#notebook .highlight .se, body.api .highlight .se {color:#de935f!important}.highlight code .sh,#notebook .highlight .sh, body.api .highlight .sh {color:#b5bd68!important}.highlight code .si,#notebook .highlight .si, body.api .highlight .si {color:#de935f!important}.highlight code .sx,#notebook .highlight .sx, body.api .highlight .sx {color:#b5bd68!important}.highlight code .sr,#notebook .highlight .sr, body.api .highlight .sr {color:#b5bd68!important}.highlight code .s2,#notebook .highlight .s1, body.api .highlight .s1 {color:#b5bd68!important}.highlight code .ss,#notebook .highlight .ss, body.api .highlight .ss {color:#b5bd68!important}.highlight code .bp,#notebook .highlight .bp, body.api .highlight .bp {color:#c5c8c6!important}.highlight code .vc,#notebook .highlight .vc, body.api .highlight .vc {color:#c66!important}.highlight code .vg,#notebook .highlight .vg, body.api .highlight .vg {color:#c66!important}.highlight code .vi,#notebook .highlight .vi, body.api .highlight .vi {color:#c66!important}.highlight code .il,#notebook .highlight .il, body.api .highlight .il {color:#de935f!important} EOT;
+}
+@advanced dropdown bg-choice "Background" {
+  crosshatch "Cross-Hatch" <<<EOT
+  url(https://camo.githubusercontent.com/5b8e4cd1a5ce69b6affa17ebd8e4aee00c147618/68747470733a2f2f7374796c6973687468656d65732e6769746875622e696f2f4769744875622d4461726b2f696d616765732f6261636b67726f756e64732f62672d63726f737368617463682e706e67) EOT;
+  uniform "Uniform Tile" <<<EOT
+  url(https://camo.githubusercontent.com/f83a9a60a2c64be0c88833ccb436e32a458cd2ce/68747470733a2f2f7374796c6973687468656d65732e6769746875622e696f2f4769744875622d4461726b2f696d616765732f6261636b67726f756e64732f62672d74696c652d756e69666f726d2e706e67) EOT;
+  random "Random Tile" <<<EOT
+  url(https://camo.githubusercontent.com/3beb850d8069e424480199a09899030c9e58e85f/68747470733a2f2f7374796c6973687468656d65732e6769746875622e696f2f4769744875622d4461726b2f696d616765732f6261636b67726f756e64732f62672d74696c65312e706e67) EOT;
+  custom "Custom" <<<EOT
+  var(--bg-custom) EOT;
+  none "None" <<<EOT
+  none EOT;
+}
+@advanced text bg-custom "Custom Background" "url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEYAAABGCAAAAABURb1YAAAFnklEQVR4AWWXCY4cwXbE6h4JMhCvMPc/ov+3Ox9QsLCGpKlFHILd+UQ559AGDkBSFXWmomonqkL/XuUcIPUcONjHCJyE36KaqNiaRnVCG9TGpgIU9hIfohCBVGj24ammo04lU3Fy0NZDAyZi5AElHjgEGlRbG1WjraIt7TmADQkAaoEHsOXAAaeqat9RVTqjosyEH5W+DQCQt8BzIJMfXJI3e5tGRefSlRn3NrO3scnvNl26FN5RITGNfjm3GM/+FhQgnlQeImC+dEm8rzHVTNGL9EADVsTAIfGJBziRy7RlmcZU1IYpHIj+4JrWym8/XSwzompmFNVOFdTOAAfs61KZ6eXcp57fykQUOxNBmTesz2HpCnCg3UV/bA7VRpWGNqKtrYLTs0ilCjgxiZxjeLC5dDPBFn4Pn2ja6BRUL10DTgET4Focq8rn8casxV4E5tIlZvytqtfivCOKZrqc38G7egnkXecyPZdzubc57VtUnbfL+a0u3b1N3d9Mci7cKocHoh3xihLQ6fXUlgTOOfVkXSUFINoWHhqxE23RTmCqtoEJaITkIrUCkU9fnqpqm+40VSXS3CLaSzfGBb4rPuOSfN0ylLve6/jpcrbL2dTlnOdv5AamKjLvLN1XruMNS/cul/hx8twKpKYRaE2DOp8+c+lW7uVXVQ7Vx0x1G3HXjNocsHCac7NbWc6egwJVHu2kRTVNC2pqv2U4XNsv5/yWJlV9+NJ1C7xluInlcr7rK+Kg+qy7onQqgnbi7UHcS3qXjdw3bO5tumycYlVssMI5EXXpRnatPK362KodtVU60cm+eQT10sVLFwJYlVaf7UGSoi5dQF3DvnTX3UvXTPO8quKH7jsXhm/PxfKWZXqBM5sS33kmKtC31Q05fI095i5IPpyzRXqSy1Sr17p1F7NE8vMtnNbLpVVtk8c0OrfF0sKxHnIpYgHW4puMomTz8mgmrSjpvrxhX97l7LqLpl7bW9BH9/MNzF8XwRqL8/m7c30eFYV5VX3QTquK06XbLt16F4ks+8Z9m6gPtpcuk3OvibCekng4lzMHi9MoqZmKj9tdbQCbc7bcEA+oEJduRNNL1waf1tuI9MDBUK8t3k9uFz3rrqadO9Ln9TL/ezlwDvky3TW7ZmXfpc77TN0yhOXnP939LvVDV9s+tgLTm0TqYd1lea3PRFuVjLa562HdPbCfascGrvO3DMeIATVqVRO8vfHrbupdfo1dzlXUdkVLZsS1mLPG3rWcl+4B1l1537h0VXzU1tyLG7cCu+LSrSqo06hocy3WCcil65qHDbuEYzQN2HpT3jFt9LEFvHTP1nxbXOEkbhkKmd+6BTfVZ/I143z/Fyz6Za92o0I7I6gzfeYAHPwy/Rb43L9TLtMt8CtwW1xvQvbR1g9n7qJRNN1kdxcdH7cM58Szxq679MdLOhE72t6VNEpHHkzwRyjBcGth+dE99pIkVbWaEWmvnQ8Yl7Mp59zpRWXdNo6odrO754Zzvxf/010nP7onb1TR+bgbVPB9PcADJvH/043Kvk0UzLRxQ6UiaeTAcyxYl2lyrrvZv8v2wE7U1uVcST0821jJeIDKWuyxiqnuko7q3+zJYXJ46nV3D67EyL+lQ9F2qkr+3kUafQpwYE8T329p6y7OX1TF97fQv/c+l87zj7Hsgpig4qRLd9fMPs74rLGyCzRbhmVqpy7nqvPmTD1gvKe7b2U8u1QzmtuDuEtbgT3c8QBJveo6cueFkUwv59nVmfFw1jl4/unuOT9qERV76ers8n23z/c8/Xy7a4lwwLplmGusbRp33Up13+ZDN3KPxNVMhY62vUQyRTse6+cKHtZYjIfDh260Cjbb3Vy6R8H8SMBzqSwrsB1UTacoknlnOb8V4JD9Njfpwz/fHjpBUeevcAtcl65sqXPX9D87RUTLc/dfOgAAAABJRU5ErkJggg==)"
+@advanced dropdown bg-options "Background image type" {
+  Tiled "Tiled" <<<EOT
+  background-repeat: repeat !important;
+  background-size: auto !important;
+  background-position: left top !important; EOT;
+  Fit window size "Fit window size" <<<EOT
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
+  background-position: center top !important; EOT;
+}
+@advanced dropdown bg-attachment "Background image attachment" {
+  Scroll "Scroll" <<<EOT
+  scroll EOT;
+  Fixed "Fixed" <<<EOT
+  fixed EOT;
+}
+@advanced dropdown tab-size "Code Tab size" {
+  2 "2" <<<EOT
+  pre, .highlight, .diff-table, .tab-size {
+    tab-size: 2 !important;
+    -moz-tab-size: 2 !important;
+  } EOT;
+  3 "3" <<<EOT
+  pre, .highlight, .diff-table, .tab-size {
+    tab-size: 3 !important;
+    -moz-tab-size: 3 !important;
+  } EOT;
+  4 "4" <<<EOT
+  pre, .highlight, .diff-table, .tab-size {
+    tab-size: 4 !important;
+    -moz-tab-size: 4 !important;
+  } EOT;
+  5 "5" <<<EOT
+  pre, .highlight, .diff-table, .tab-size {
+    tab-size: 5 !important;
+    -moz-tab-size: 5 !important;
+  } EOT;
+  6 "6" <<<EOT
+  pre, .highlight, .diff-table, .tab-size {
+    tab-size: 6 !important;
+    -moz-tab-size: 6 !important;
+  } EOT;
+  7 "7" <<<EOT
+  pre, .highlight, .diff-table, .tab-size {
+    tab-size: 7 !important;
+    -moz-tab-size: 7 !important;
+  } EOT;
+  8 "8" <<<EOT
+  pre, .highlight, .diff-table, .tab-size {
+    tab-size: 8 !important;
+    -moz-tab-size: 8 !important;
+  } EOT;
+}
+@advanced text font-choice "Code Font" "Menlo"
+@advanced text font-size-choice "Code Font Size" "default (eg 10px)"
+@advanced dropdown code-wrap "Code Wrap" {
+  nowrap "No Wrap" <<<EOT
+  EOT;
+  wrap "Wrap" <<<EOT
+  /* GitHub Bug: Enable wrapping of long code lines *\/
+  body:not(.nowrap) .blob-code-inner,
+  body:not(.nowrap) .markdown-body pre > code,
+  body:not(.nowrap) .markdown-body .highlight > pre {
+    white-space: pre-wrap !important;
+    word-break: break-all !important;
+    overflow-wrap: break-word !important;
+    display: block !important;
+  }
+  body:not(.nowrap) td.blob-code-inner {
+    display: table-cell !important;
+  } EOT;
+}
 ==/UserStyle== */
-
-@-moz-document domain("example.com") {
-  a {
-    color: var(--link-color);
+@-moz-document regexp("^https?://((gist|guides|help|launch-editor|raw|resources|status|developer)\\.)?github\\.com/((?!generated_pages/preview).)*$"), domain("githubusercontent.com"), domain("graphql-explorer.githubapp.com") {
+/*! Github Dark v1.22.13 (2019-06-12) */
+/*! Repository: https://github.com/StylishThemes/GitHub-Dark    */
+/*! License:    https://creativecommons.org/licenses/by-sa/4.0/ */
+  :root {
+    --bg-custom: /*[[bg-custom]]*/;
+    --bg-img: /*[[bg-choice]]*/;
+  }
+  button {
+    color: #b5b5b5;
+  }
+  .Popover-message:before {
+    border-bottom-color: #343434;
+  }
+  .Popover-message:after {
+    border-bottom-color: #181818;
+  }
+  .alert {
+    background: #182030;
+    border: 1px solid #246;
+  }
+  .CircleBadge {
+    background: #181818;
+  }
+  body[class="page-responsive"] .list-options .list-item > .octicon {
+    color: #181818;
+  }
+  /* begin auto-generated rules - use tools/generate.js to generate them */
+  /* auto-generated rule for "background: #fff" */
+  image-crop .handle:before, .pagination a, .pagination em, .pagination span,
+  .action-card:after, .action-card-controls:before, .actions-bg-mask,
+  .AvatarStack-body, .blankslate code, .markdown-body .csv-data .blob-num,
+  .ajax-pagination-form .ajax-pagination-btn, .autocomplete-results, .suggester,
+  .boxed-group-inner, .commit-group-title .octicon-git-commit,
+  .full-commit .commit-meta, .conversation-list-heading .inner,
+  .details-overlay[open] > .dropdown-item:hover,
+  .discussion-timeline.team-discussion-timeline .blankslate,
+  .not-found-octocat-wrapper:after, ul.comparison-list, .tint-box.transparent,
+  .dashboard-notice .coupon, .topic-tag-outline,
+  .MarketplaceEdit-body .menu-item.selected, .oauth-org-access-details,
+  .oauth-org-access-details .oauth-org-item.revoked, .manage-repo-access-icon,
+  table.files, .qr-code-table .white, .gist-quicksearch-results,
+  .nav-desktop-productDropdown, .nav-desktop-langDropdown,
+  header #search-results-container, html[prefix] .btn-primary .counter,
+  html[prefix] .blankslate code, html[prefix] .markdown-body .csv-data .blob-num,
+  html[prefix] .card, html[prefix] .pagination a, html[prefix] .pagination em,
+  html[prefix] .pagination > span,
+  body[class="page-responsive"] .markdown-body .csv-data .blob-num,
+  body[class="page-responsive"] .ajax-pagination-form .ajax-pagination-btn,
+  body[class="page-responsive"] .details-overlay[open] > .dropdown-item:hover,
+  body[class="page-responsive"] .bubble,
+  body[class="page-responsive"] .discussion-header,
+  body[class="page-responsive"] .discussion-comment,
+  body[class="page-responsive"] .latest-commit .commit-author,
+  body[class="page-responsive"] .user-bar-graph,
+  body[data-render-url] .click-for-more,
+  html.refined-github .rgh-reactions-near-limit,
+  body.zhio .zh-form-control:focus, body.zhio .zh-form-control-small:focus,
+  body.zhio .zh-toggle-button, body.zhio .zh-pipeline-issue-content,
+  body.zhio .search-query:focus, body.zhio .zh-issuecard-container,
+  body.zhio .zh-reload-update-prompt-container,
+  body.zhio .zh-epic-creator-page-visible .zh-epic-creator-container--fullscreen,
+  body.zhio .zh-epic-creator-tab.selected, body.zhio .zh-epic-form-control:focus,
+  body.zhio .zh-epic-form-control-small:focus,
+  body.zhio .zh-webapp.zh-epic-creator-page-visible .search-query:focus,
+  body.zhio .CalendarDay--outside:active,
+  body.zhio .CalendarDay--blocked-minimum-nights,
+  body.zhio .CalendarDay--blocked-minimum-nights:active,
+  body.zhio .CalendarDay--blocked-out-of-range,
+  body.zhio .CalendarDay--blocked-out-of-range:active,
+  body.zhio .CalendarMonthGrid, body.zhio .DayPicker,
+  body.zhio .DayPicker--horizontal, body.zhio .DayPickerNavigation--vertical,
+  body.zhio .DayPickerKeyboardShortcuts__panel, body.zhio .DateInput,
+  body.zhio .zhc-account-details__section,
+  body.zhio .zhc-date-selector .DayPicker,
+  body.zhio .zhc-date-selector .DayPicker--horizontal,
+  body.zhio .zhc-feature-announcement, body.zhio .zhc-issue-card,
+  body.zhio .zhc-edit-comment__file-upload,
+  body.zhio .zhc-reports-date-range .DateRangePickerInput,
+  body.zhio .zhc-shortcut-indicator {
+    background: #181818;
+  }
+  /* auto-generated rule for "background-color: #fff" */
+  body, .Box, .btn-primary .Counter, .btn-purple .Counter, .btn-blue .Counter,
+  .btn-outline, .btn-outline.selected .Counter, .btn-outline:active .Counter,
+  .btn-outline:hover .Counter, [open] > .btn-outline .Counter,
+  .btn-outline.disabled, .btn-outline:disabled, .social-count, .form-control,
+  .form-select, .input-contrast:focus, .form-group .form-control:focus, .menu,
+  .menu-item.selected, .tabnav-tab.selected, .tabnav-tab[aria-selected=true],
+  .auth-form-body, .page-responsive .HeaderMenu--logged-out,
+  .btn-transparent:active, .btn-transparent:hover, .Tile:hover, .avatar-child,
+  .AvatarStack-body .avatar, .markdown-body table tr, .markdown-body img,
+  .Box--overlay, .btn-invisible, .commit-icon .octicon, .gh-header,
+  .gh-header .gh-header-sticky.is-stuck + .gh-header-shadow,
+  .gh-header-edit .edit-issue-title:focus, .timeline-comment,
+  .new-discussion-timeline .composer .comment-form-head.tabnav,
+  .discussion-timeline-actions, .pagination-loader-container, .dropdown-menu,
+  .pagehead-tabs-item.selected, .reponav-item.selected, .steps li.current,
+  .select-menu-modal, .select-menu-tabs .select-menu-tab-nav.selected,
+  .select-menu-tabs .select-menu-tab-nav[aria-selected=true],
+  .select-menu-tabs a.selected, .select-menu-tabs a[aria-selected=true],
+  .btn-blurple .Counter, .advisory-form .form-actions,
+  .advisory-form .form-control, .advisory-form .previewable-comment-form,
+  .credit-card.normal .signature, .billing-addon-items tr.total-row,
+  .billing-credit-card .javascript-disabled-overlay, .plan-choice.open,
+  .plan-choice.selected, .branch-action-body, .CheckRun-toolbar input:focus,
+  .CheckRun-toolbar input:not(:placeholder-shown), .select-menu-item,
+  .coupons .coupon-form-body, .dashboards-overview-cards .blankslate,
+  .file .image .border-wrap, .MarketplaceSideNav, .news .alert .gravatar,
+  .news .commits li img, .thread-subscription-status,
+  .auto-search-group .spinner, .manage-repo-access-group,
+  .manage-memberships-tabs-item.selected, .theme-picker, .theme-picker-spinner,
+  .page-preview, .project-header,
+  .projects-comment-form .comment-form-head .toolbar-commenting,
+  .user-profile-sticky-bar:after, .user-profile-nav, .pr-toolbar, .diffbar,
+  .review-comment .is-comment-editing, .review-thread-reply .inline-comment-form,
+  .review-summary-form-wrapper, .is-bad-file .repo-file-upload-errors,
+  .is-empty .repo-file-upload-errors, .is-failed .repo-file-upload-errors,
+  .is-hidden-file .repo-file-upload-errors, .is-too-big .repo-file-upload-errors,
+  .is-too-many .repo-file-upload-errors, .setup-info-module,
+  .orgs-help-item-octicon, .business-sso .business-sso-panel,
+  .business-sso .org-sso-panel, .org-sso .business-sso-panel,
+  .org-sso .org-sso-panel, .ais-SearchBox-input,
+  .form-group .ais-SearchBox-input:focus, html[prefix] .Box,
+  html[prefix] .btn-outline, html[prefix] .btn-outline.selected .counter,
+  html[prefix] .btn-outline.zeroclipboard-is-active .counter,
+  html[prefix] .btn-outline.zeroclipboard-is-hover .counter,
+  html[prefix] .btn-outline:active .counter,
+  html[prefix] .btn-outline:hover .counter, html[prefix] .btn-outline.disabled,
+  html[prefix] .btn-outline.disabled:hover, html[prefix] .btn-outline:disabled,
+  html[prefix] .btn-outline:disabled:hover, html[prefix] .social-count,
+  html[prefix] .form-control, html[prefix] .form-select,
+  html[prefix] .input-contrast:focus,
+  html[prefix] .form-group .form-control:focus,
+  html[prefix] .tabnav-tab.selected, html[prefix] .avatar-child,
+  html[prefix] .avatar-stack .avatar, html[prefix] .markdown-body table tr,
+  html[prefix] .markdown-body img, html[prefix] .card, html[prefix] body,
+  html[prefix] [class*=btn-outline].disabled,
+  html[prefix] [class*=btn-outline].disabled:hover,
+  html[prefix] [class*=btn-outline]:disabled,
+  html[prefix] [class*=btn-outline]:disabled:hover,
+  html[prefix] .btn-outline-white:active, html[prefix] .btn-outline-white:hover,
+  html[prefix] .menu, html[prefix] .menu-item.selected,
+  html[prefix] .site-header-nav .dropdown-menu, html[prefix] .homepage-jumbotron,
+  html[prefix] .libraries-jumbotron, html[prefix] .sidebar-menu,
+  html[prefix] .content table tr, body[class="page-responsive"] .form-control,
+  body[class="page-responsive"] .form-select,
+  body[class="page-responsive"] .input-contrast:focus,
+  body[class="page-responsive"] .form-group .form-control:focus,
+  body[class="page-responsive"] .avatar-child,
+  body[class="page-responsive"] .markdown-body table tr,
+  body[class="page-responsive"] .markdown-body img,
+  body[class="page-responsive"] .Box,
+  body[class="page-responsive"] .Box--overlay,
+  body[class="page-responsive"] .dropdown-menu,
+  body[class="page-responsive"] .advisory-form .form-actions,
+  body[class="page-responsive"] .advisory-form .form-control,
+  body[class="page-responsive"] .advisory-form .previewable-comment-form,
+  body[class="page-responsive"] .list,
+  body[class="page-responsive"] .btn-primary .Counter,
+  body[class="page-responsive"] .commit-authorship,
+  body[class="page-responsive"] .diff-view .file .file-code,
+  body[class="page-responsive"] .mobile-toc,
+  body[class="page-responsive"] .discussion-labels,
+  body[class="page-responsive"] .discussion-projects,
+  body[class="page-responsive"] .discussion-block-title,
+  body[class="page-responsive"] .timeline-review-container .inline-comment-form,
+  body[class="page-responsive"] .discussion-reply,
+  body[class="page-responsive"] .thread-subscription-status,
+  body[class="page-responsive"] .tabs > a.selected,
+  body[class="page-responsive"] .issues-reset-query-wrapper,
+  body[class="page-responsive"] .branch-action,
+  body[class="page-responsive"] .blob-file-content,
+  body[class="page-responsive"] .profile-timeline-wrapper,
+  body[class="page-responsive"] .profile-timeline .profile-timeline-month-line,
+  body[class="page-responsive"] .inbox-unavailable,
+  body[class="page-responsive"] .inbox-zero,
+  html.refined-github .dashboard .js-all-activity-header + div,
+  body.zhio .zh-app--board-visible .zh-app--is-fullscreen,
+  body.zhio .zh-issue-event-item-icon .zh-icon-issue-added,
+  body.zhio .zh-issue-event-item-icon .zh-icon-issue-removed,
+  body.zhio .zh-pipeline-issue-action, body.zhio .zh-pipeline-action,
+  body.zhio .zh-overlay, body.zhio .new-pipeline-column,
+  body.zhio .zh-board-menu-item .btn.disabled,
+  body.zhio .zh-board-menu-item .btn.disabled:hover,
+  body.zhio .zh-overlay-loading-board, body.zhio .zh-board-loading-message,
+  body.zhio .zh-milestone-dates .milestone-start-calendar-container,
+  body.zhio .zh-repo-switcher .zh-repo-switcher-btn:hover,
+  body.zhio .zh-repo-switcher .zh-repo-switcher-btn.selected,
+  body.zhio .zh-timeline-comment, body.zhio .zh-collapse-control:hover,
+  body.zhio .zh-collapse-control__main-icon,
+  body.zhio .zh-mergetool-pipelines-dialog,
+  body.zhio .zh-mergetool-pipelines-dialog .zh-miniboard-wrapper .zh-miniboard-pipeline,
+  body.zhio .zh-mergetool-pipelines-dialog .zh-miniboard-wrapper .zh-miniboard-pipeline-target.zh-miniboard-new-pipeline,
+  body.zhio .zh-mergetool-pipelines-dialog .zh-miniboard-source-pipeline-placeholder,
+  body.zhio .btn.zh-multi-repo-show-all-btn:hover,
+  body.zhio .btn.zh-multi-repo-show-one-btn:hover,
+  body.zhio .zh-select-menu-modal-body .zh-select-menu-modal,
+  body.zhio .zh-onboarding-highlighted,
+  body.zhio .zhe .zh-onboarding-highlighted, body.zhio .zh-select-menu-modal,
+  body.zhio .zh-progress-bar__completed, body.zhio .zh-epic-issue-list-item-sm,
+  body.zhio .zh-epic-issue-list-item-md, body.zhio .zh-epic-issue-list-item-lg,
+  body.zhio .zh-epic-creator-title input,
+  body.zhio .zh-epic-picker-issue-placeholder:hover,
+  body.zhio .DayPickerNavigation__prev--default,
+  body.zhio .DayPickerNavigation__next--default,
+  body.zhio .DateRangePicker__picker,
+  body.zhio .DateRangePicker__picker--full-screen-portal,
+  body.zhio .DateRangePickerInput, body.zhio .SingleDatePicker__picker,
+  body.zhio .SingleDatePicker__picker--full-screen-portal,
+  body.zhio .SingleDatePickerInput, body.zhio .zhc-markdown table tr,
+  body.zhio .zhc-markdown img, body.zhio .zhc-btn, body.zhio .zhc-btn[disabled],
+  body.zhio .zhc-btn.zhc-btn--disabled,
+  body.zhio .zhc-btn[disabled].zhc-btn--is-active,
+  body.zhio .zhc-btn.zhc-btn--disabled.zhc-btn--is-active,
+  body.zhio .zhc-btn[disabled]:active,
+  body.zhio .zhc-btn.zhc-btn--disabled:active,
+  body.zhio .zhc-btn[disabled]:focus, body.zhio .zhc-btn.zhc-btn--disabled:focus,
+  body.zhio .zhc-btn[disabled]:hover, body.zhio .zhc-btn.zhc-btn--disabled:hover,
+  body.zhio .zhc-btn.zhc-btn--is-active, body.zhio .zhc-btn:active,
+  body.zhio .zhc-btn:focus, body.zhio .zhc-btn:hover,
+  body.zhio .zhc-btn--default, body.zhio .zhc-btn--default[disabled],
+  body.zhio .zhc-btn--default.zhc-btn--disabled,
+  body.zhio .zhc-btn--default[disabled].zhc-btn--is-active,
+  body.zhio .zhc-btn--default.zhc-btn--disabled.zhc-btn--is-active,
+  body.zhio .zhc-btn--default[disabled]:active,
+  body.zhio .zhc-btn--default.zhc-btn--disabled:active,
+  body.zhio .zhc-btn--default[disabled]:focus,
+  body.zhio .zhc-btn--default.zhc-btn--disabled:focus,
+  body.zhio .zhc-btn--default[disabled]:hover,
+  body.zhio .zhc-btn--default.zhc-btn--disabled:hover,
+  body.zhio .zhc-btn--default.zhc-btn--is-active,
+  body.zhio .zhc-btn--default:active, body.zhio .zhc-btn--default:focus,
+  body.zhio .zhc-btn--default:hover, body.zhio .zhc-btn--danger-bordered,
+  body.zhio .zhc-btn--danger-bordered.zhc-btn--is-active,
+  body.zhio .zhc-btn--danger-bordered:active,
+  body.zhio .zhc-btn--danger-bordered:focus,
+  body.zhio .zhc-btn--danger-bordered:hover,
+  body.zhio .zhc-btn--danger-bordered[disabled],
+  body.zhio .zhc-btn--danger-bordered.zhc-btn--disabled,
+  body.zhio .zhc-btn--danger-bordered[disabled].zhc-btn--is-active,
+  body.zhio .zhc-btn--danger-bordered.zhc-btn--disabled.zhc-btn--is-active,
+  body.zhio .zhc-btn--danger-bordered[disabled]:active,
+  body.zhio .zhc-btn--danger-bordered.zhc-btn--disabled:active,
+  body.zhio .zhc-btn--danger-bordered[disabled]:focus,
+  body.zhio .zhc-btn--danger-bordered.zhc-btn--disabled:focus,
+  body.zhio .zhc-btn--danger-bordered[disabled]:hover,
+  body.zhio .zhc-btn--danger-bordered.zhc-btn--disabled:hover,
+  body.zhio .zhc-btn--primary-bordered,
+  body.zhio .zhc-btn--primary-bordered[disabled],
+  body.zhio .zhc-btn--primary-bordered.zhc-btn--disabled,
+  body.zhio .zhc-btn--primary-bordered[disabled].zhc-btn--is-active,
+  body.zhio .zhc-btn--primary-bordered.zhc-btn--disabled.zhc-btn--is-active,
+  body.zhio .zhc-btn--primary-bordered[disabled]:active,
+  body.zhio .zhc-btn--primary-bordered.zhc-btn--disabled:active,
+  body.zhio .zhc-btn--primary-bordered[disabled]:focus,
+  body.zhio .zhc-btn--primary-bordered.zhc-btn--disabled:focus,
+  body.zhio .zhc-btn--primary-bordered[disabled]:hover,
+  body.zhio .zhc-btn--primary-bordered.zhc-btn--disabled:hover,
+  body.zhio .zhc-btn--primary-bordered.zhc-btn--is-active,
+  body.zhio .zhc-btn--primary-bordered:active,
+  body.zhio .zhc-btn--primary-bordered:focus,
+  body.zhio .zhc-btn--primary-bordered:hover,
+  body.zhio .zhc-btn--secondary-bordered,
+  body.zhio .zhc-btn--secondary-bordered[disabled],
+  body.zhio .zhc-btn--secondary-bordered.zhc-btn--disabled,
+  body.zhio .zhc-btn--secondary-bordered[disabled].zhc-btn--is-active,
+  body.zhio .zhc-btn--secondary-bordered.zhc-btn--disabled.zhc-btn--is-active,
+  body.zhio .zhc-btn--secondary-bordered[disabled]:active,
+  body.zhio .zhc-btn--secondary-bordered.zhc-btn--disabled:active,
+  body.zhio .zhc-btn--secondary-bordered[disabled]:focus,
+  body.zhio .zhc-btn--secondary-bordered.zhc-btn--disabled:focus,
+  body.zhio .zhc-btn--secondary-bordered[disabled]:hover,
+  body.zhio .zhc-btn--secondary-bordered.zhc-btn--disabled:hover,
+  body.zhio .zhc-btn--secondary-bordered.zhc-btn--is-active,
+  body.zhio .zhc-btn--secondary-bordered:active,
+  body.zhio .zhc-btn--secondary-bordered:focus,
+  body.zhio .zhc-btn--secondary-bordered:hover,
+  body.zhio .zhc-btn--border-hover-only:hover,
+  body.zhio .zhc-btn--border-hover-only.zhc-btn--is-active,
+  body.zhio .zhc-btn--border-hover-only:active,
+  body.zhio .zhc-btn--border-hover-only:focus, body.zhio .zhc-confirm-dialog,
+  body.zhio .zhc-input, body.zhio .zhu-panel, body.zhio .zhc-cancel-subscription,
+  body.zhio .zhc-remove-licenses, body.zhio .zhc-account-settings__section,
+  body.zhio .zhc-avatar, body.zhio .zhc-banner--neutral,
+  body.zhio .zhc-board-loading__message,
+  body.zhio .zhc-burndown-chart__placeholder,
+  body.zhio .zhc-burndown-chart__placeholder__message,
+  body.zhio .zhc-chart-container,
+  body.zhio .zhc-chart-legend .zhc-dropdown .zhc-selection-button,
+  body.zhio .zhc-chart-legend-icon--disabled,
+  body.zhio .zhc-checkbox-toggle:after,
+  body.zhio .zhc-choose-organization__org-list,
+  body.zhio .zhc-collapsible-control:hover.zhc-collapsible-control--border,
+  body.zhio .zhc-confirmation-modal, body.zhio .zhc-consent-form,
+  body.zhio .zhc-billing, body.zhio .zhc-dashboard-topbar,
+  body.zhio .zhc-dependency-issue-selector__issues__container,
+  body.zhio .zhc-dependency, body.zhio .zhc-dependency-type-dropdown__list,
+  body.zhio .zhc-epic-list, body.zhio .zhc-filter-expand-button,
+  body.zhio .zhc-info-alert,
+  body.zhio .zhc-integration-repo-selector__repos__container,
+  body.zhio .zhc-integrations .zhc-integrations-section,
+  body.zhio .zhc-invite-link-modal, body.zhio .zhc-invite-your-team,
+  body.zhio .zhc-issue-card__actions__btn, body.zhio .zhc-add-comment,
+  body.zhio .zhc-comment, body.zhio .zhc-edit-comment__textarea,
+  body.zhio .zhc-edit-comment__preview,
+  body.zhio .zhc-modal__body.zhc-issue-modal__body--extension,
+  body.zhio .zhc-new-issue-body__title-input, body.zhio .zhc-issues-list-item,
+  body.zhio .zhc-item-table, body.zhio .zhc-manage-plan__summary,
+  body.zhio .zhc-manage-plan__team-members,
+  body.zhio .zhc-menu-container__modal--is-open .zhc-menu-bar-item:not(.zhc-menu-bar-item--filter-tags) .zhc-btn:not(.zhc-btn--action),
+  body.zhio .zhc-menu-container__modal--is-open .zhc-menu-bar-item:not(.zhc-menu-bar-item--filter-tags) .zhc-btn:not(.zhc-btn--action):hover,
+  body.zhio .zhc-menu-container__header,
+  body.zhio .zhc-merge-repo-finder__container,
+  body.zhio .zhc-merging-tool-pipeline--add__input,
+  body.zhio .zhc-merging-tool-pipeline-card__issue-count,
+  body.zhio .zhc-merging-tool-pipeline-card__buttons,
+  body.zhio .zhc-milestone-modal__info input, body.zhio .zhc-modal__header,
+  body.zhio .zhc-multi-action-footer, body.zhio .zhc-app-notification,
+  body.zhio .zhc-notifications-body__manage,
+  body.zhio .zhc-repo-notifications__load-more,
+  body.zhio .zh-onboarding-banner__progress-dot,
+  body.zhio .zhc-pipeline--add__input,
+  body.zhio .zhc-release-create__form .zhc-release-report-form__title input,
+  body.zhio .zhc-release-create__form .zhc-release-report-form__desc input,
+  body.zhio .zhc-release-create__form .zhc-release-report-form__title textarea,
+  body.zhio .zhc-release-create__form .zhc-release-report-form__desc textarea,
+  body.zhio .zhc-repo-overlay, body.zhio .zhc-report-card,
+  body.zhio .zhc-report-tabs, body.zhio .zhc-search,
+  body.zhio .zhc-search-bar__input, body.zhio .zhc-selection-filter,
+  body.zhio .zhc-selection-list__body,
+  body.zhio .zhc-shortcuts-guide__shortcuts-list,
+  body.zhio .zhc-sidebar-nav-item__action:hover,
+  body.zhio .zhc-sidebar-nav-item__action--is-active,
+  body.zhio .zhc-sidebar-profile, body.zhio .zhc-sidebar__container,
+  body.zhio .zhc-sidebar__container__inner,
+  body.zhio .zhc-spinner:not(.zhc-spinner--no-outline),
+  body.zhio .zhc-table .zhc-table__cell,
+  body.zhio .zhc-table-expand-button .zhc-btn:active,
+  body.zhio .zhc-tabs--dropdown .zhc-tabs__nav-item--active,
+  body.zhio .zhc-tabs--dropdown .zhc-tabs__nav-item--active:hover,
+  body.zhio .zhc-team-members__content,
+  body.zhio .zhc-tooltip--info-tip .zhc-tooltip__content, body.zhio .zhc-topbar,
+  body.zhio .zhc-tutorial-card,
+  body.zhio .zhc-tutorial-checklist-modal__dropdown .zhc-btn,
+  body.zhio .zhc-tutorial-checklist-modal__description input,
+  body.zhio .zhc-workspace-form, body.zhio .zhc-workspace-form__footer,
+  body.zhio .zhc-workspace-switcher__header, body.zhio .zhc-workspace-switcher,
+  html.ghh-theme-classic .ghh-readme a[href^="https://saucelabs.com/"] img,
+  html.ghh-theme-classic .ghh-issue-body a[href^="https://saucelabs.com/"] img,
+  .ghh-theme-github .ghh-readme tr, .ghh-theme-github .ghh-issue-body tr,
+  html.ghh-theme-classic .ghh-avatar, html.ghh-theme-classic .ghh-overlay form,
+  .ghh-theme-github .tooltipster-box .tooltipster-content,
+  .ghh-theme-github .ghh .ghh-state-verified {
+    background-color: #181818;
+  }
+  /* auto-generated rule for "background-color: #fff !important" */
+  .checks-index-item:hover, .checks-index-item.selected,
+  .dreamlifter-checks-index-item:hover, .tree-browser-result[aria-selected=true] {
+    background-color: #181818 !important;
+  }
+  /* auto-generated rule for "background: #ffe" */
+  .oauth-org-access-details :hover {
+    background: #242424;
+  }
+  /* auto-generated rule for "background-color: #fdfdfd" */
+  html[prefix] .headlines li:hover, html[prefix] .sidebar-module h3 a:hover {
+    background-color: #1c1c1c;
+  }
+  /* auto-generated rule for "background: #fafbfc" */
+  ul.comparison-list > li.title, .discussion-post .timeline-inline-comments,
+  .discussion-post .reply-comment .review-comment.is-comment-editing,
+  .MarketplaceEdit-body .menu-item, .MarketplaceBackground-buffer {
+    background: #181818;
+  }
+  /* auto-generated rule for "background-color: #fafbfc" */
+  .Box-row.navigation-focus.sortable-chosen, .btn-danger, .input-contrast,
+  .form-group .form-control, .drag-and-drop, .pagination .disabled,
+  .pagination .disabled:hover, .pagination .gap, .pagination .gap:hover,
+  .jump-to-field-active, .bg-hero-dots-gray:before,
+  .illflow-item:not(.selected):hover, .blankslate, .markdown-body kbd,
+  .boxed-group-table th, .blob-expanded .blob-code, .blob-expanded .blob-num,
+  .file-diff-split .empty-cell, .gh-header-edit .edit-issue-title,
+  .discussion-item-review .file-header, kbd, .list-group-item.closed,
+  .repohead.experiment-repo-nav, .steps li, .listgroup-item.disabled,
+  .billing-addon-items tr:nth-child(2n), .plan-choice, .linejump .linejump-input,
+  .merge-status-item, .branch-action-body .merge-branch-form,
+  .branch-action-body .merge-message, .range-editor, .dashboard-notice,
+  .newsletter-frequency-choice h3, .file-header, .select-menu-item-disabled,
+  .select-menu-item-disabled:hover, .orghead, .manage-repo-access-not-active,
+  .new-label, .filter-bar, .branch-infobar, .oauth-pending-deletion-list-item,
+  .oauth-pending-deletion-list-item:hover,
+  .protected-branch-orgs-and-repo-admins, .team-listing .is-open.root-team,
+  table.capped-list tr:nth-child(2n), .form-group .ais-SearchBox-input,
+  body[class="page-responsive"] .input-contrast,
+  body[class="page-responsive"] .form-group .form-control,
+  body[class="page-responsive"] .markdown-body kbd,
+  body[class="page-responsive"] .Box-row.navigation-focus.sortable-chosen,
+  body[class="page-responsive"] kbd,
+  body[class="page-responsive"] .jump-to-field-active, body,
+  body[class="page-responsive"] .list-item.read,
+  body[class="page-responsive"] .btn-danger,
+  body[class="page-responsive"] .diff-view .inline-comments,
+  body[class="page-responsive"] .inline-comment-form,
+  body[class="page-responsive"] .pagination {
+    background-color: #181818;
+  }
+  /* auto-generated rule for "background-color: #fafbfc !important" */
+  .bg-gray-light, .bg-gray-0, body[class="page-responsive"] .bg-gray-light,
+  body[class="page-responsive"] .bg-gray-0 {
+    background-color: #181818 !important;
+  }
+  /* auto-generated rule for "background: #f8f8f8" */
+  html[prefix] .markdown-body .csv-data th, body.zhio .zh-select-menu-filters,
+  body.zhio .hljs, body.zhio .zhc-chart-info__wrapper,
+  body.zhio .DateRangePickerInput, body.zhio .zhc-feature-announcement__image,
+  body.zhio .zhc-app-notification:hover,
+  body.zhio .zhc-workspace-form-section__tip {
+    background: #202020;
+  }
+  /* auto-generated rule for "background-color: #f8f8f8" */
+  .manage-repo-access-title, html[prefix] .markdown-body table tr:nth-child(2n),
+  body.zhio .zh-milestone-dates,
+  body.zhio .zhc-btn--secondary-bordered.zhc-btn--is-active,
+  body.zhio .zhc-btn--secondary-bordered:active,
+  body.zhio .zhc-btn--secondary-bordered:focus,
+  body.zhio .zhc-btn--secondary-bordered:hover,
+  body.zhio .zhc-board-onboarding--mobile,
+  body.zhio .zhc-breadcrumbs--default .zhc-breadcrumbs__button:hover,
+  body.zhio .zhc-breadcrumbs--default .zhc-breadcrumbs__button--active,
+  body.zhio .zhc-breadcrumbs--extension-topbar .zhc-breadcrumbs__button--active,
+  body.zhio .zhc-chart-legend__labels--notselected,
+  body.zhio .zhc-consent-form__checkbox,
+  body.zhio .zhc-issue-card__connected-pull-request,
+  body.zhio .zhc-issues-list-item:hover, body.zhio .zhc-item-table__row--closed,
+  body.zhio .zhc-team-member__options-icon-wrapper--active,
+  body.zhio .zhc-team-member__options-icon-wrapper:hover,
+  body.zhio .zhc-merging-tool, body.zhio .zhc-merging-tool__buttons,
+  body.zhio .zhc-merging-tool-pipeline--is-new,
+  body.zhio .zhc-merging-tool-pipeline-card__body,
+  body.zhio .zhc-modal__header--no-title, body.zhio .zhc-modal__body,
+  body.zhio .zhc-release--no-issues, body.zhio .zhc-report-tabs__filters,
+  body.zhio .zhc-sidebar-nav-item:hover,
+  body.zhio .zhc-sidebar-nav-item--is-active,
+  body.zhio .zhc-workspace-header:hover,
+  body.zhio .zhc-table .zhc-table__cell--header,
+  body.zhio .zhc-tabs--dropdown .zhc-tabs__nav,
+  body.zhio .zhc-team-members__searchbar,
+  body.zhio .zhc-team-members__searchbar input,
+  body.zhio .zhc-tutorial-checklist-modal,
+  body.zhio .zhc-workspace-form-input__text-input,
+  body.zhio .zhc-workspace-form__load-info,
+  body.zhio .zhc-workspace-switcher-search__input,
+  body.zhio .zhc-workspace-switcher-item:hover {
+    background-color: #202020;
+  }
+  /* auto-generated rule for "background: #f6f8fa" */
+  .action-card:after, .action-card:before, .action-card-header:before,
+  .avatar.avatar-more, .AvatarStack--right .avatar.avatar-more:after,
+  .markdown-body .csv-data th, .capped-card-content,
+  .new-discussion-timeline .previewable-comment-form .comment-form-head.tabnav,
+  .select-menu-divider, .select-menu-header, .payment-history .failed,
+  .payment-history .refunded,
+  .search-autocomplete-dropdown .autocomplete-keyword-only, .tint-box,
+  .MarketplaceEdit-body .menu-item:hover, table.files tr.navigation-focus td,
+  table.files tr[aria-selected=true] td, .team-member-ellipsis:hover,
+  table.capped-list th, .gistsearch-aside .filter-list li span.bar,
+  .gist-quicksearch-results .gist-quicksearch-result-header,
+  body[class="page-responsive"] .markdown-body .csv-data th,
+  body[class="page-responsive"] .bubble-disabled,
+  body[class="page-responsive"] .diff-view .file .meta span.icon,
+  body[class="page-responsive"] .y-axis-bar {
+    background: #202020;
+  }
+  /* auto-generated rule for "background-color: #f6f8fa" */
+  .Box-header, .Box-row.navigation-focus.sortable-ghost,
+  .Box-row--focus-gray.navigation-focus, .Box-row--hover-gray:hover,
+  .Box-row--gray, .menu-item:hover, .subnav-item:focus, .subnav-item:hover,
+  .Tile, .markdown-body table tr:nth-child(2n), .table-list-header,
+  .ajax-pagination-form .ajax-pagination-btn:focus,
+  .ajax-pagination-form .ajax-pagination-btn:hover,
+  .ajax-pagination-form.loading .ajax-pagination-btn, .boxed-group .heading,
+  .boxed-group > h3, .commit-sha, .signed-commit-header,
+  .select-menu-item + .semantic-toc-file:after,
+  .semantic-toc-symbol:not(.last-visible):after, .copyable-terminal,
+  .timeline-comment-header, .protip code, .render-notice, .select-menu-filters,
+  .select-menu-item.excluded, .advisory-form,
+  .TagsearchPopover-list .TagsearchPopover-list-item:hover,
+  .community-checklist .progress,
+  .team-discussion-new-post .review-thread-reply-button:disabled,
+  .related-issue-item.navigation-focus, .similar-issue-item.navigation-focus,
+  .MarketplaceSideNav, .ScreenshotCarousel-navitem.selected,
+  .notifications .read.list-group-item,
+  .notifications-v2 .notifications-list-item:hover, .sortable-ghost,
+  .review-comment-loader:after, .review-comment.is-comment-editing:after,
+  .review-comment:after, .review-thread-reply,
+  body[class="page-responsive"] .subnav-item:focus,
+  body[class="page-responsive"] .subnav-item:hover,
+  body[class="page-responsive"] .markdown-body table tr:nth-child(2n),
+  body[class="page-responsive"] .Box-header,
+  body[class="page-responsive"] .Box-row.navigation-focus.sortable-ghost,
+  body[class="page-responsive"] .Box-row--focus-gray.navigation-focus,
+  body[class="page-responsive"] .Box-row--hover-gray:hover,
+  body[class="page-responsive"] .Box-row--gray,
+  body[class="page-responsive"] .ajax-pagination-form .ajax-pagination-btn:focus,
+  body[class="page-responsive"] .ajax-pagination-form .ajax-pagination-btn:hover,
+  body[class="page-responsive"] .ajax-pagination-form.loading .ajax-pagination-btn,
+  body[class="page-responsive"] .advisory-form,
+  body[class="page-responsive"] .list-heading,
+  body[class="page-responsive"] .bubble.auth-form-container .bubble-title,
+  body[class="page-responsive"] .discussion-block-header,
+  body[class="page-responsive"] .cross-reference .bubble-title,
+  body[class="page-responsive"] .timeline-review-container .file-header,
+  body[class="page-responsive"] .branch-action-expandable .list-items-overflow,
+  body[class="page-responsive"] .profile-timeline .timeline-item-icon,
+  body[class="page-responsive"] .profile-timeline .profile-timeline-month-line:after,
+  body[class="page-responsive"] .profile-timeline .profile-timeline-line:before,
+  body[class="page-responsive"] .render-notice,
+  html.refined-github .rgh-split-issue-pr-combined.selected:hover,
+  body.zhio .zh-epic-creator-issue-list .zh-epic-creator-issue-list-not-in-workspace,
+  body.zhio .zh-webapp.zh-epic-creator-page-visible .table-list-header,
+  .ghh-theme-github .ghh-readme tr:nth-child(2n),
+  .ghh-theme-github .ghh-issue-body tr:nth-child(2n) {
+    background-color: #202020;
+  }
+  /* auto-generated rule for "background-color: #f6f8fa !important" */
+  .bg-gray, .bg-gray-1, body[class="page-responsive"] .bg-gray,
+  body[class="page-responsive"] .bg-gray-1 {
+    background-color: #202020 !important;
+  }
+  /* auto-generated rule for "background: #f4f5f5" */
+  body.zhio .zh-pipeline-heading-container, body.zhio .zh-select-menu-header {
+    background: #242424;
+  }
+  body.zhio .horizontal-scrollbar::-webkit-scrollbar-track {
+    background: #242424;
+  }
+  /* auto-generated rule for "background: #f4f5f5 !important" */
+  body.zhio .zh-boxie-modal {
+    background: #242424 !important;
+  }
+  /* auto-generated rule for "background-color: #f4f5f5" */
+  body.zhio .zh-epic-issue-list-item-md:hover,
+  body.zhio .zh-epic-issue-list-item-lg:hover {
+    background-color: #242424;
+  }
+  /* auto-generated rule for "background: #f4f4f4" */
+  body.zhio .zhc-account-details__item--edit input,
+  body.zhio .zhc-integrations .zhc-integrations-section input,
+  body.zhio .zhc-pipeline-header, body.zhio .zhc-search--with-icon,
+  body.zhio .zhc-stripe-billing .StripeElement,
+  body.zhio .zhc-stripe-billing input {
+    background: #242424;
+  }
+  body.zhio .zhc-issue-cards::-webkit-scrollbar-track {
+    background: #242424;
+  }
+  /* auto-generated rule for "background-color: #f4f4f4" */
+  .label-select-menu .select-menu-item.navigation-focus,
+  .label-select-menu .select-menu-item:focus,
+  .label-select-menu .select-menu-item:hover,
+  .label-select-menu .select-menu-item[aria-selected=true],
+  html[prefix] .js-current .standalone a,
+  html[prefix] .sidebar-module .disable > a, html[prefix] .highlight-headers,
+  body.zhio .zh-board-menu-itemgroup .zh-select-menu-item.navigation-focus,
+  body.zhio .zh-board-menu-itemgroup .zh-select-menu-item.navigation-focus.selected,
+  body.zhio .zh-pipeline-badge-light,
+  body.zhio .zh-webapp.zh-epic-creator-page-visible .zh-board-menu-itemgroup .zh-select-menu-item.navigation-focus,
+  body.zhio .zh-webapp.zh-epic-creator-page-visible .zh-board-menu-itemgroup .zh-select-menu-item.navigation-focus.selected,
+  body.zhio .zhc-btn.zhc-btn--is-active, body.zhio .zhc-btn:active,
+  body.zhio .zhc-btn--default.zhc-btn--is-active,
+  body.zhio .zhc-btn--default:active, body.zhio .zhc-btn--secondary,
+  body.zhio .zhc-btn--secondary[disabled],
+  body.zhio .zhc-btn--secondary.zhc-btn--disabled,
+  body.zhio .zhc-btn--secondary[disabled].zhc-btn--is-active,
+  body.zhio .zhc-btn--secondary.zhc-btn--disabled.zhc-btn--is-active,
+  body.zhio .zhc-btn--secondary[disabled]:active,
+  body.zhio .zhc-btn--secondary.zhc-btn--disabled:active,
+  body.zhio .zhc-btn--secondary[disabled]:focus,
+  body.zhio .zhc-btn--secondary.zhc-btn--disabled:focus,
+  body.zhio .zhc-btn--secondary[disabled]:hover,
+  body.zhio .zhc-btn--secondary.zhc-btn--disabled:hover,
+  body.zhio .zhc-btn--secondary-bordered.zhc-btn--is-active,
+  body.zhio .zhc-btn--secondary-bordered:active,
+  body.zhio .zhc-btn--topbar:hover, body.zhio .zhu-blankslate,
+  body.zhio .zhc-board-loading__pipeline-section,
+  body.zhio .zhc-breadcrumbs--extension-topbar .zhc-breadcrumbs__button:hover,
+  body.zhio .zhc-chart-container__header,
+  body.zhio .zhc-checkout-box__plan--active, body.zhio .zhc-collapsible__content,
+  body.zhio .zhc-dashboard-nav .zhc-org-dropdown__toggle-button:hover,
+  body.zhio .zhc-issues-list__header, body.zhio .zhc-item-table__header,
+  body.zhio .zhc-merge-repo-finder-input__text-input,
+  body.zhio .zhc-merging-tool-pipeline,
+  body.zhio .zhc-merging-tool-repo-dropdown .zhc-selection-list__list .zhc-tooltip-wrapper .zhc-selection-item:hover,
+  body.zhio .zhc-merging-tool-repo-dropdown .zhc-selection-button:disabled,
+  body.zhio .zhc-subscription-menu__item:hover,
+  body.zhio .zhc-repo-notifications__header, body.zhio .zhc-pipeline,
+  body.zhio .zhc-pipeline-sorted-placeholder,
+  body.zhio .zhc-release-add-repos-dropdown__repo-item:hover,
+  body.zhio .zhc-report-tabs__nav, body.zhio .zhc-selection-item--is-active,
+  body.zhio .zhc-selection-list--simple .zhc-selection-list-item:hover:not(.zhc-selection-item--is-disabled),
+  body.zhio .zhc-selection-list:not(.zhc-selection-list--has-search) .zhc-selection-list-item:hover:not(.zhc-selection-item--is-disabled),
+  body.zhio .zhc-selection-list:not(.zhc-selection-list--has-search) .zhc-selectable-selection-item:hover:not(.zhc-selection-item--is-disabled),
+  body.zhio .zhc-selection-list__list-container--items-underlined .zhc-selection-item--is-active,
+  body.zhio .zhc-selection-list__footer--items-underlined .zhc-selection-item--is-active,
+  body.zhio .zhc-board-settings-item:hover,
+  body.zhio .zhc-sidebar-profile--is-active .zhc-sidebar-profile__toggle,
+  body.zhio .zhc-sidebar-profile__toggle:hover,
+  body.zhio .zhc-sidebar-profile__item:hover,
+  body.zhio .zhc-tabs__nav-item:hover,
+  body.zhio .zhc-workspace-form__close:hover,
+  body.zhio .zhc-workspace-switcher__x:hover,
+  body.zhio .zhc-workspace-switcher__header .zhc-org-dropdown:hover,
+  body.zhio .zhc-workspace-switcher__close:hover {
+    background-color: #242424;
+  }
+  /* auto-generated rule for "background-color: #eff3f6" */
+  .btn, .btn.disabled, .btn:disabled, .btn-danger.disabled, .btn-danger:disabled,
+  .filter-item .bar, .pagination a:focus, .pagination a:hover,
+  .pagination em:focus, .pagination em:hover, .pagination span:focus,
+  .pagination span:hover, body[class="page-responsive"] .btn,
+  body[class="page-responsive"] .btn.disabled,
+  body[class="page-responsive"] .btn:disabled,
+  body[class="page-responsive"] .btn-danger.disabled,
+  body[class="page-responsive"] .btn-danger:disabled,
+  body.zhio .zh-webapp.zh-epic-creator-page-visible .btn {
+    background-color: #343434;
+  }
+  /* auto-generated rule for "background: #eaecef" */
+  .branch-a-b-count .bar-ahead.even, .branch-a-b-count .bar-behind.even {
+    background: #343434;
+  }
+  /* auto-generated rule for "background-color: #eaecef" */
+  .filter-item:hover, .Label--gray,
+  .timeline-commits .hidden-text-expander .ellipsis-expander, .progress-bar,
+  .profile-timeline.discussion-timeline .profile-timeline-month-heading:after,
+  .profile-timeline.discussion-timeline:before,
+  body[class="page-responsive"] .Label--gray,
+  body[class="page-responsive"] .progress-bar {
+    background-color: #343434;
+  }
+  /* auto-generated rule for "background: #e6ebf1" */
+  .new-discussion-timeline .closed-banner, .MarketplaceEdit-body .CircleIcon {
+    background: #444;
+  }
+  /* auto-generated rule for "background-color: #e6ebf1" */
+  .btn.hover, .btn:hover, .discussion-timeline:before, .discussion-item-icon,
+  body[class="page-responsive"] .btn.hover,
+  body[class="page-responsive"] .btn:hover,
+  body.zhio .zh-webapp.zh-epic-creator-page-visible .btn:hover,
+  body.zhio .zhc-discussion-events__icon--grey {
+    background-color: #444;
+  }
+  /* auto-generated rule for "background-color: #e6ebf1 !important" */
+  .discussion-item-icon-gray {
+    background-color: #444 !important;
+  }
+  /* auto-generated rule for "background: #e1e4e8" */
+  .avatar.avatar-more:before, body[class="page-responsive"] hr {
+    background: #343434;
+  }
+  /* auto-generated rule for "background-color: #e1e4e8" */
+  .sponsors-discussion:after, .apps-quadrangle .CircleBadge:after,
+  .markdown-body hr, .Progress,
+  .discussion-timeline.team-discussion-timeline:before,
+  .reverse-progress-container, .reverse-progress-bar, .CheckStep .ansibg-w,
+  .search-autocomplete-dropdown .autocomplete-category-heading:after,
+  .discussion-post .reply-comments-holder:before,
+  .marketplace-product-callout .branch-action-item-icon,
+  .release-timeline-tags .tag-timeline-date:after,
+  body[class="page-responsive"] .markdown-body hr,
+  body[class="page-responsive"] .reverse-progress-container,
+  body[class="page-responsive"] .reverse-progress-bar {
+    background-color: #343434;
+  }
+  /* auto-generated rule for "background-color: #e1e4e8 !important" */
+  .bg-gray-2, body[class="page-responsive"] .bg-gray-2 {
+    background-color: #343434 !important;
+  }
+  /* auto-generated rule for "background: #e9e9e9" */
+  body.zhio .zhc-chart-legend::after, body.zhio .zhc-sidebar-divider__bar {
+    background: #343434;
+  }
+  /* auto-generated rule for "background-color: #e9e9e9" */
+  body.zhio .zhc-markdown hr, body.zhio .zhc-btn--action[disabled],
+  body.zhio .zhc-btn--action.zhc-btn--disabled,
+  body.zhio .zhc-btn--action[disabled].zhc-btn--is-active,
+  body.zhio .zhc-btn--action.zhc-btn--disabled.zhc-btn--is-active,
+  body.zhio .zhc-btn--action[disabled]:active,
+  body.zhio .zhc-btn--action.zhc-btn--disabled:active,
+  body.zhio .zhc-btn--action[disabled]:focus,
+  body.zhio .zhc-btn--action.zhc-btn--disabled:focus,
+  body.zhio .zhc-btn--action[disabled]:hover,
+  body.zhio .zhc-btn--action.zhc-btn--disabled:hover,
+  body.zhio .zhc-btn--secondary.zhc-btn--is-active,
+  body.zhio .zhc-btn--secondary:active, body.zhio .zhc-btn--secondary:focus,
+  body.zhio .zhc-btn--secondary:hover, body.zhio .zhu-tag-default,
+  body.zhio .zhc-chart-legend__labels-label-item:hover,
+  body.zhio .zhc-epic-list__epic-icon, body.zhio .zhc-issue-card--is-dragging,
+  body.zhio .zhc-merging-tool-pipeline-card--is-dragging .zhc-merging-tool-pipeline-card__body,
+  body.zhio .zhc-notifications-sidebar__item:hover, body.zhio .zhc-progress-bar,
+  body.zhio .zhc-shortcuts-guide__nav-item:hover,
+  body.zhio .zhc-collapse-toggle--is-active:hover,
+  body.zhio .zhc-tutorial-checklist-modal__left {
+    background-color: #343434;
+  }
+  /* auto-generated rule for "background: #dfe2e5" */
+  .ellipsis-expander, .hidden-text-expander a,
+  .email-format .email-hidden-toggle a, .render-container,
+  body[class="page-responsive"] .render-container {
+    background: #383838;
+  }
+  /* auto-generated rule for "background-color: #dfe2e5" */
+  table.files tr.up-tree a:hover {
+    background-color: #383838;
+  }
+  /* auto-generated rule for "background-color: #d6e2f1" */
+  .branches-tag-list li .ellipsis-expander:hover {
+    background-color: #444;
+  }
+  /* auto-generated rule for "background-color: #d3e2f4" */
+  .branches-tag-list li .ellipsis-expander {
+    background-color: #383838;
+  }
+  /* auto-generated rule for "background: #d1d5da" */
+  .avatar.avatar-more:after, .AvatarStack--right .avatar.avatar-more {
+    background: #404040;
+  }
+  /* auto-generated rule for "background-color: #d1d5da" */
+  .block-diff-neutral, body[class="page-responsive"] .block-diff-neutral {
+    background-color: #404040;
+  }
+  /* auto-generated rule for "background-color: #d1d5da !important" */
+  .bg-gray-3, body[class="page-responsive"] .bg-gray-3 {
+    background-color: #404040 !important;
+  }
+  /* auto-generated rule for "background-color: #c6cbd1" */
+  .ellipsis-expander:hover, .hidden-text-expander a:hover,
+  .email-format .email-hidden-toggle a:hover, .branch-a-b-count .meter {
+    background-color: #484848;
+  }
+  /* auto-generated rule for "background: #6a737d" */
+  .workflow-card, .workflow-card:after, .workflow-card-controls:before,
+  .action-card-header:after {
+    background: #303030;
+  }
+  /* auto-generated rule for "background-color: #6a737d" */
+  .Label--gray-darker, .state, .State, .Counter--gray,
+  .discussion-item-head_ref_deleted .discussion-item-icon,
+  .branch-action-state-closed-dirty .branch-action-icon,
+  .branch-action-state-dirty .branch-action-icon,
+  .is-rebasing .branch-action-state-dirty-if-rebasing .branch-action-icon,
+  .completeness-indicator-problem, .check-annotation-notice:after,
+  .issues-reset-query-icon, .projects-reset-query-icon,
+  body[class="page-responsive"] .Label--gray-darker,
+  body[class="page-responsive"] .state, body[class="page-responsive"] .State,
+  body[class="page-responsive"] .Counter--gray,
+  body[class="page-responsive"] .pagination .current,
+  body[class="page-responsive"] .check-annotation-notice:after,
+  body.zhio .zhc-discussion-events__icon--grey-dark,
+  html.ghh-theme-classic .ghh .ghh-state-draft,
+  html.ghh-theme-classic .ghh-pull-meta .ghh-reviews .ghh-state-icon-problem,
+  .ghh-theme-github .ghh-reviews .ghh-state-icon-problem {
+    background-color: #303030;
+  }
+  /* auto-generated rule for "background-color: #6a737d !important" */
+  .bg-gray-5, body[class="page-responsive"] .bg-gray-5 {
+    background-color: #303030 !important;
+  }
+  /* auto-generated rule for "background: #24292e" */
+  .jumbotron-netneutrality, .DeveloperVideo-data,
+  body[class="page-responsive"] .server-stats {
+    background: #181818;
+  }
+  /* auto-generated rule for "background-color: #24292e" */
+  .Header-old, .Header, .discussion-item-locked .discussion-item-icon,
+  .discussion-item-unlocked .discussion-item-icon, .reponav-wrapper, .CheckRun,
+  .CheckStep .ansibg-b, .CheckStep .ansibg-bl,
+  .project-full-screen .project-header,
+  body[class="page-responsive"] .Header-old,
+  body[class="page-responsive"] .reponav-wrapper,
+  body[class="page-responsive"] .Header,
+  html.refined-github .rgh-recently-pushed-branches .RecentBranches,
+  body.zhio .zhc-discussion-events__icon--grey-darker {
+    background-color: #181818;
+  }
+  /* auto-generated rule for "background-color: #24292e !important" */
+  .bg-gray-dark, .bg-gray-9, body[class="page-responsive"] .bg-gray-dark,
+  body[class="page-responsive"] .bg-gray-9 {
+    background-color: #181818 !important;
+  }
+  /* auto-generated rule for "background: #f9f9f9" */
+  .billing-manager-banner,
+  .manage-repo-access-not-active .manage-repo-access-icon,
+  .uploaded-files > li.delete, .setup-info-module .setup-info-note {
+    background: #181818;
+  }
+  /* auto-generated rule for "background-color: #f9f9f9" */
+  .session-authentication, .paypal-container,
+  html[prefix] .sidebar-module ul ul li,
+  html[prefix] .content .sectionbody .dlist dt,
+  html[prefix] .content .verseblock-content, html[prefix] .content dl code,
+  html[prefix] .content h2 code, html[prefix] .content h3 code,
+  html[prefix] .content h4 code, html[prefix] .content ol code,
+  html[prefix] .content p > tt, html[prefix] .content table code,
+  html[prefix] .content ul code, html[prefix] p code {
+    background-color: #181818;
+  }
+  /* auto-generated rule for "background-color: #4183C4" */
+  html[prefix] .ellipsis-expander:active,
+  html[prefix] .hidden-text-expander a:active,
+  html[prefix] .site-header-nav .dropdown-menu a:hover {
+    background-color: /*[[base-color]]*/;
+  }
+  /* auto-generated rule for "background-color: hsla(0,0%,100%,.125)" */
+  .header-search-wrapper, .project-full-screen .card-filter-input,
+  body[class="page-responsive"] .header-search-wrapper {
+    background-color: hsla(0, 0%, 100%, .05);
+  }
+  /* auto-generated rule for "background-color: hsla(0,0%,100%,.175)" */
+  .header-search-wrapper.focus, .project-full-screen .card-filter-input:focus,
+  body[class="page-responsive"] .header-search-wrapper.focus {
+    background-color: hsla(0, 0%, 100%, .1);
+  }
+  /* auto-generated rule for "background: linear-gradient(180deg,rgba(242,248,254,0),rgba(242,248,254,.47))" */
+  .code-navigation-banner {
+    background: linear-gradient(180deg, #181818, #181818);
+  }
+  /* auto-generated rule for "border: solid transparent" */
+  .form-group.errored .error:after, .form-group.errored .error:before,
+  .form-group.errored .warning:after, .form-group.errored .warning:before,
+  .form-group.warn .error:after, .form-group.warn .error:before,
+  .form-group.warn .warning:after, .form-group.warn .warning:before,
+  .org-insights-svg-tip:after, .org-insights-svg-tip:before,
+  .form-group.warn .warning::after, .form-group.warn .warning::before,
+  .form-group.warn .error::after, .form-group.warn .error::before,
+  .form-group.errored .warning::after, .form-group.errored .warning::before,
+  .form-group.errored .error::after, .form-group.errored .error::before,
+  html[prefix] .form-group.errored .error::after,
+  html[prefix] .form-group.errored .error::before,
+  html[prefix] .form-group.errored .warning::after,
+  html[prefix] .form-group.errored .warning::before,
+  html[prefix] .form-group.warn .error::after,
+  html[prefix] .form-group.warn .error::before,
+  html[prefix] .form-group.warn .warning::after,
+  html[prefix] .form-group.warn .warning::before,
+  body[class="page-responsive"] .form-group.errored .error:after,
+  body[class="page-responsive"] .form-group.errored .error:before,
+  body[class="page-responsive"] .form-group.errored .warning:after,
+  body[class="page-responsive"] .form-group.errored .warning:before,
+  body[class="page-responsive"] .form-group.warn .error:after,
+  body[class="page-responsive"] .form-group.warn .error:before,
+  body[class="page-responsive"] .form-group.warn .warning:after,
+  body[class="page-responsive"] .form-group.warn .warning:before,
+  body.zhio .zhc-feature-alert--new-workspace:after {
+    border-color: transparent;
+  }
+  /* auto-generated rule for "border: 1px solid transparent" */
+  .tabnav-tab, .gpr-cli-tab-nav, .summarylink-btn, .pagehead-tabs-item,
+  .reponav-item, .add-reactions-options-item, .select-menu-loading-overlay,
+  .select-menu-tabs .select-menu-tab-nav, .select-menu-tabs a,
+  .reaction-sort-item, .manage-memberships-tabs-item,
+  .protected-branch-admin-permission,
+  .reorderable-task-lists .markdown-body .task-list-item,
+  html[prefix] .tabnav-tab,
+  body[class="page-responsive"] .reorderable-task-lists .markdown-body .task-list-item,
+  body.zhio .zh-repo-switcher .zh-repo-switcher-btn,
+  body.zhio .zh-repo-switcher .zh-repo-switcher-btn:hover,
+  body.zhio .zh-collapse-control,
+  body.zhio .zhc-breadcrumbs--default .zhc-breadcrumbs__button,
+  body.zhio .zhc-breadcrumbs--extension-topbar,
+  body.zhio .zhc-breadcrumbs--extension-topbar .zhc-breadcrumbs__button,
+  body.zhio .zhc-breadcrumbs--extension-topbar .zhc-breadcrumbs__button.zhc-breadcrumbs__button--untitled-workspace:hover,
+  body.zhio .zhc-collapsible-control, body.zhio .zhc-search__display,
+  body.zhio .zhc-selection-item, body.zhio .zhc-board-settings-item,
+  body.zhio .zhc-sidebar-nav-item__action,
+  body.zhio .zhc-sidebar-profile__toggle, body.zhio .zhc-sidebar-profile__item,
+  body.zhio .zhc-tabs--dropdown .zhc-tabs__nav-item,
+  body.zhio .zhc-workspace-form__close, body.zhio .zhc-workspace-switcher__x,
+  body.zhio .zhc-workspace-switcher__header .zhc-org-dropdown,
+  body.zhio .zhc-workspace-switcher__close {
+    border-color: transparent;
+  }
+  /* auto-generated rule for "border: 5px solid transparent" */
+  .coupon-label:after, .svg-tip:after, html[prefix] .tooltipped::before,
+  body.zhio .zh-tooltip:before, body.zhio .zhc-tooltip__content::before {
+    border-color: transparent;
+  }
+  /* auto-generated rule for "border-color: transparent" */
+  .timeline-comment-wrapper > .timeline-comment:after,
+  .timeline-comment-wrapper > .timeline-comment:before,
+  .timeline-new-comment .timeline-comment:after,
+  .timeline-new-comment .timeline-comment:before,
+  .timeline-comment-wrapper .timeline-comment.current-user:after,
+  .timeline-comment-wrapper .timeline-comment.current-user:before,
+  .timeline-comment-wrapper .timeline-comment.is-internal:after,
+  .timeline-comment-wrapper .timeline-comment.is-internal:before,
+  .timeline-comment-wrapper .timeline-comment.unread-item:after,
+  .timeline-comment-wrapper .timeline-comment.unread-item:before,
+  .composer.composer-responsive .timeline-comment:after,
+  .composer.composer-responsive .timeline-comment:before,
+  .pull-request-review-body-wrapper .timeline-comment-group .timeline-comment:after,
+  .pull-request-review-body-wrapper .timeline-comment-group .timeline-comment:before,
+  .commit-form:after, .commit-form:before, .branch-action-body:after,
+  .branch-action-body:before, .notifications-v2 .timeline-comment-wrapper,
+  body[class="page-responsive"] hr, body.zhio .zhc-btn--minimal,
+  body.zhio .zhc-btn--minimal[disabled],
+  body.zhio .zhc-btn--minimal.zhc-btn--disabled,
+  body.zhio .zhc-btn--minimal[disabled].zhc-btn--is-active,
+  body.zhio .zhc-btn--minimal.zhc-btn--disabled.zhc-btn--is-active,
+  body.zhio .zhc-btn--minimal[disabled]:active,
+  body.zhio .zhc-btn--minimal.zhc-btn--disabled:active,
+  body.zhio .zhc-btn--minimal[disabled]:focus,
+  body.zhio .zhc-btn--minimal.zhc-btn--disabled:focus,
+  body.zhio .zhc-btn--minimal[disabled]:hover,
+  body.zhio .zhc-btn--minimal.zhc-btn--disabled:hover,
+  body.zhio .zhc-btn--minimal.zhc-btn--is-active,
+  body.zhio .zhc-btn--minimal:active, body.zhio .zhc-btn--minimal:focus,
+  body.zhio .zhc-btn--minimal:hover, body.zhio .zhc-btn--topbar,
+  body.zhio .zhc-btn--text.zhc-btn--is-active, body.zhio .zhc-btn--text:active,
+  body.zhio .zhc-btn--text:focus, body.zhio .zhc-btn--text:hover,
+  body.zhio .zhc-btn--border-hover-only,
+  body.zhio .zhc-breadcrumbs--workspace-phase-3-off.zhc-breadcrumbs--extension-topbar .zhc-breadcrumbs__button:hover,
+  body.zhio .zhc-issue-card-actions-content .zhc-dependency-items .zhc-selection-item,
+  body.zhio .zhc-pr-issue-connector__info::before,
+  body.zhio .zhc-pr-issue-connector__info::after,
+  body.zhio .zhc-selection-item--is-disabled,
+  body.zhio .zhc-selection-item:disabled,
+  body.zhio .zhc-selection-item--is-disabled:hover,
+  body.zhio .zhc-selection-item:disabled:hover,
+  body.zhio .zhc-selection-item--is-disabled.zhc-selection-item--is-active,
+  body.zhio .zhc-selection-item:disabled.zhc-selection-item--is-active,
+  body.zhio .zhc-selection-list__list-container--items-underlined .zhc-selection-item,
+  body.zhio .zhc-selection-list__list-container--items-underlined .zhc-selection-item--is-disabled,
+  body.zhio .zhc-selection-list__list-container--items-underlined .zhc-selection-item:disabled,
+  body.zhio .zhc-selection-list__list-container--items-underlined .zhc-selection-item--is-disabled:hover,
+  body.zhio .zhc-selection-list__list-container--items-underlined .zhc-selection-item:disabled:hover,
+  body.zhio .zhc-selection-list__list-container--items-underlined .zhc-selection-item--is-disabled.zhc-selection-item--is-active,
+  body.zhio .zhc-selection-list__list-container--items-underlined .zhc-selection-item:disabled.zhc-selection-item--is-active,
+  body.zhio .zhc-selection-list__list .zhc-selection-list__header,
+  body.zhio .zhc-selection-list__footer--items-underlined .zhc-selection-item,
+  body.zhio .zhc-selection-list__footer--items-underlined .zhc-selection-item--is-disabled,
+  body.zhio .zhc-selection-list__footer--items-underlined .zhc-selection-item:disabled,
+  body.zhio .zhc-selection-list__footer--items-underlined .zhc-selection-item--is-disabled:hover,
+  body.zhio .zhc-selection-list__footer--items-underlined .zhc-selection-item:disabled:hover,
+  body.zhio .zhc-selection-list__footer--items-underlined .zhc-selection-item--is-disabled.zhc-selection-item--is-active,
+  body.zhio .zhc-selection-list__footer--items-underlined .zhc-selection-item:disabled.zhc-selection-item--is-active,
+  body.zhio .zhc-collapse-toggle--is-active,
+  body.zhio .zhc-table-expand-button .zhc-btn:not(:hover) {
+    border-color: transparent;
+  }
+  /* auto-generated rule for "border-top: 1px solid transparent" */
+  body.zhio .zhc-release-add-repos-dropdown__repo-item:first-child,
+  body.zhio .zhc-sidebar__footer {
+    border-top-color: transparent;
+  }
+  /* auto-generated rule for "border-bottom: 1px solid transparent" */
+  body.zhio .zhc-release-add-repos-dropdown__repo-item:last-child,
+  body.zhio .zhc-release-connected-repos-dropdown__repo-item:last-child,
+  body.zhio .zhc-workspace-switcher-item:last-child {
+    border-bottom-color: transparent;
+  }
+  /* auto-generated rule for "border-left: 1px solid transparent" */
+  body.zhio .zhc-release-add-repos-dropdown__repo-item {
+    border-left-color: transparent;
+  }
+  /* auto-generated rule for "border-right: 1px solid transparent" */
+  body.zhio .zhc-release-add-repos-dropdown__repo-item {
+    border-right-color: transparent;
+  }
+  /* auto-generated rule for "border-bottom: 2px solid transparent" */
+  .UnderlineNav-item, .subnav-link,
+  body[class="page-responsive"] .user-status-emoji-tab {
+    border-bottom-color: transparent;
+  }
+  /* auto-generated rule for "border-left: 2px solid transparent" */
+  body.zhio .zhc-sidebar-link-item {
+    border-left-color: transparent;
+  }
+  /* auto-generated rule for "border-top-color: transparent" */
+  .Box-row:first-of-type, html[prefix] .Box-row:first-of-type,
+  body[class="page-responsive"] .Box-row:first-of-type,
+  body.zhio .zhc-merging-tool-repo-dropdown .zhc-selection-list__list .zhc-tooltip-wrapper .zhc-selection-item:hover,
+  body.zhio .zhc-selection-list__list-container--items-underlined .zhc-selection-item--is-active,
+  body.zhio .zhc-selection-list__list-container--items-underlined .zhc-selection-item--is-disabled:hover:not(:first-child),
+  body.zhio .zhc-selection-list__list-container--items-underlined .zhc-selection-item:disabled:hover:not(:first-child),
+  body.zhio .zhc-selection-list__list-container--items-underlined .zhc-selection-item--is-disabled.zhc-selection-item--is-active:not(:first-child),
+  body.zhio .zhc-selection-list__list-container--items-underlined .zhc-selection-item:disabled.zhc-selection-item--is-active:not(:first-child),
+  body.zhio .zhc-selection-list__footer--items-underlined .zhc-selection-item--is-active,
+  body.zhio .zhc-selection-list__footer--items-underlined .zhc-selection-item--is-disabled:hover:not(:first-child),
+  body.zhio .zhc-selection-list__footer--items-underlined .zhc-selection-item:disabled:hover:not(:first-child),
+  body.zhio .zhc-selection-list__footer--items-underlined .zhc-selection-item--is-disabled.zhc-selection-item--is-active:not(:first-child),
+  body.zhio .zhc-selection-list__footer--items-underlined .zhc-selection-item:disabled.zhc-selection-item--is-active:not(:first-child) {
+    border-top-color: transparent;
+  }
+  /* auto-generated rule for "border-bottom-color: transparent" */
+  .sponsors-popover:after, .sponsors-popover:before, .subnav-btn:hover,
+  .subnav-primary, .subnav-primary:hover, .subnav-primary.selected,
+  .Popover-message--bottom-left:after, .Popover-message--bottom-left:before,
+  .Popover-message--bottom-right:after, .Popover-message--bottom-right:before,
+  .Popover-message--bottom:after, .Popover-message--bottom:before,
+  .Popover-message--left-bottom:after, .Popover-message--left-bottom:before,
+  .Popover-message--left-top:after, .Popover-message--left-top:before,
+  .Popover-message--left:after, .Popover-message--left:before,
+  .Popover-message--right-bottom:after, .Popover-message--right-bottom:before,
+  .Popover-message--right-top:after, .Popover-message--right-top:before,
+  .Popover-message--right:after, .Popover-message--right:before,
+  .dropdown-signed-commit .dropdown-menu-w:after,
+  body.zhio .zhc-merging-tool-repo-dropdown .zhc-selection-list__list .zhc-tooltip-wrapper:last-child .zhc-selection-item,
+  body.zhio .zhc-selection-list__list-container--items-underlined .zhc-selection-item:last-child,
+  body.zhio .zhc-selection-list__footer--items-underlined .zhc-selection-item:last-child {
+    border-bottom-color: transparent;
+  }
+  /* auto-generated rule for "border-left-color: transparent" */
+  body.zhio .zhc-sidebar-nav-item--is-secondary-active {
+    border-left-color: transparent;
+  }
+  /* auto-generated rule for "border-right-color: transparent" */
+  .pull-request-review-body-wrapper .timeline-comment-group .timeline-comment:after,
+  .pull-request-review-body-wrapper .timeline-comment-group .timeline-comment:before {
+    border-right-color: transparent;
+  }
+  /* auto-generated rule for "border: 1px solid rgba(27,31,35,.1)" */
+  .timeline-comment-label {
+    border-color: rgba(200, 200, 200, .1);
+  }
+  /* auto-generated rule for "border: 1px solid rgba(27,31,35,.15)" */
+  .flash, .Label--outline, .boxed-group .heading, .boxed-group > h3,
+  .comment-form-error, .full-commit, .dropdown-menu, .select-menu-modal,
+  .RecentBranches, .pull-request-review-menu,
+  .pull-request-suggested-changes-menu, .shelf-dismiss .close-button,
+  html[prefix] .site-header-nav .dropdown-menu,
+  body[class="page-responsive"] .Label--outline,
+  body[class="page-responsive"] .dropdown-menu {
+    border-color: rgba(200, 200, 200, .15);
+  }
+  /* auto-generated rule for "border-color: rgba(27,31,35,.15)" */
+  .btn-outline.disabled, .btn-outline:disabled, .flash-error, .flash-warn,
+  .flash-success, .boxed-group-warning, .full-commit .btn-outline,
+  .full-commit .btn-outline:disabled, .render-notice,
+  body[class="page-responsive"] .flash.flash-warn,
+  body[class="page-responsive"] .flash.flash-error,
+  body[class="page-responsive"] .render-notice {
+    border-color: rgba(200, 200, 200, .15);
+  }
+  /* auto-generated rule for "border-color: rgba(27,31,35,.15) !important" */
+  .border-black-fade, body[class="page-responsive"] .border-black-fade {
+    border-color: rgba(200, 200, 200, .15) !important;
+  }
+  /* auto-generated rule for "border-top: 1px solid rgba(27,31,35,.15)" */
+  .commit-desc + .commit-branches, .full-commit .commit-meta {
+    border-top-color: rgba(200, 200, 200, .15);
+  }
+  /* auto-generated rule for "border-bottom: 1px solid rgba(27,31,35,.15)" */
+  body[class="page-responsive"] .mobile.commit,
+  body[class="page-responsive"] .flash {
+    border-bottom-color: rgba(200, 200, 200, .15);
+  }
+  /* auto-generated rule for "border-top-color: rgba(27,31,35,.15)" */
+  .sponsors-popover:before, .Popover-message--bottom-left:before,
+  .Popover-message--bottom-right:before, .Popover-message--bottom:before {
+    border-top-color: rgba(200, 200, 200, .15);
+  }
+  /* auto-generated rule for "border-bottom-color: rgba(27,31,35,.15)" */
+  .dropdown-menu:before, .diffbar-range-menu .in-range:not(.is-range-selected),
+  html[prefix] .site-header-nav .dropdown-menu::before,
+  body[class="page-responsive"] .dropdown-menu:before {
+    border-bottom-color: rgba(200, 200, 200, .15);
+  }
+  /* auto-generated rule for "border-left-color: rgba(27,31,35,.15)" */
+  .Popover-message--right-bottom:before, .Popover-message--right-top:before,
+  .Popover-message--right:before, .topic-tag-contrast .delete-topic-link {
+    border-left-color: rgba(200, 200, 200, .15);
+  }
+  /* auto-generated rule for "border-right-color: rgba(27,31,35,.15)" */
+  .Popover-message--left-bottom:before, .Popover-message--left-top:before,
+  .Popover-message--left:before {
+    border-right-color: rgba(200, 200, 200, .15);
+  }
+  /* auto-generated rule for "border: 1px solid #959da5" */
+  .form-group:hover .form-field-hover, .placeholder-box {
+    border-color: #484848;
+  }
+  /* auto-generated rule for "border-color: #959da5 !important" */
+  .new-project-column {
+    border-color: #484848 !important;
+  }
+  /* auto-generated rule for "border-bottom: 1px solid #959da5" */
+  .hook-delivery-container h4.remote-call-header {
+    border-bottom-color: #484848;
+  }
+  /* auto-generated rule for "border-left: 1px solid #959da5" */
+  .branch-a-b-count .count-half:last-child {
+    border-left-color: #484848;
+  }
+  /* auto-generated rule for "border-bottom-color: #959da5" */
+  .markdown-body kbd, body[class="page-responsive"] .markdown-body kbd,
+  body.zhio .zhc-markdown kbd {
+    border-bottom-color: #484848;
+  }
+  /* auto-generated rule for "border: 1px solid #c3c8cf" */
+  .drag-and-drop, .previewable-comment-form .comment {
+    border-color: #484848;
+  }
+  /* auto-generated rule for "border: solid #dfe2e5" */
+  .branch-infobar, body[class="page-responsive"] .line-comments {
+    border-color: #343434;
+  }
+  /* auto-generated rule for "border: 1px solid #dfe2e5" */
+  .markdown-body table td, .markdown-body table th,
+  .markdown-body span.frame > span, .suggester, .capped-card, .commit-form,
+  .inline-comment-form, .gollum-editor .comment-form-head.tabnav, .steps,
+  .select-menu-text-filter input, ul.comparison-list, .overall-summary,
+  .file-wrap, .prereceive-feedback,
+  body[class="page-responsive"] .markdown-body table td,
+  body[class="page-responsive"] .markdown-body table th,
+  body[class="page-responsive"] .markdown-body span.frame > span,
+  .ghh-theme-github .ghh-readme th, .ghh-theme-github .ghh-issue-body th,
+  .ghh-theme-github .ghh-readme td, .ghh-theme-github .ghh-issue-body td {
+    border-color: #343434;
+  }
+  /* auto-generated rule for "border-top: 1px solid #dfe2e5" */
+  .boxed-group-inner .help, .boxed-group-inner .tabnav-tab.selected,
+  .boxed-group-list > li:first-child, .traffic-graph-stats,
+  body[class="page-responsive"] .files-list + .files-list,
+  body[class="page-responsive"] .discussion-block-header,
+  body[class="page-responsive"] .discussion-reply,
+  body[class="page-responsive"] .thread-subscription-status,
+  body[class="page-responsive"] .gist-mobile-blob {
+    border-top-color: #343434;
+  }
+  /* auto-generated rule for "border-bottom: 1px solid #dfe2e5" */
+  .rule, hr, .suggester li, .conversation-list-heading,
+  .select-menu-text-filter:first-child:last-child, .select-menu-tabs,
+  table.capped-list th,
+  body[class="page-responsive"] .timeline-inline-comments .inline-comment-form-container:last-child,
+  body[class="page-responsive"] .discussion-comment,
+  body[class="page-responsive"] .line-comment-info,
+  body[class="page-responsive"] .breadcrumb,
+  body[class="page-responsive"] .tabs > a,
+  body[class="page-responsive"] .file-browser-header,
+  body[class="page-responsive"] p.history-link,
+  .ghh-theme-github .ghh-markdown-separator,
+  .ghh-theme-github .ghh .ghh-more-separator {
+    border-bottom-color: #343434;
+  }
+  /* auto-generated rule for "border-left: 1px solid #dfe2e5" */
+  .steps li, body[class="page-responsive"] .tabs > a.selected,
+  .ghh-theme-github .ghh .ghh-stats > a + a {
+    border-left-color: #343434;
+  }
+  /* auto-generated rule for "border-right: 1px solid #dfe2e5" */
+  body[class="page-responsive"] .tabs > a.selected,
+  body[class="page-responsive"] .file-browser-header > .TableObject-item:first-child {
+    border-right-color: #343434;
+  }
+  /* auto-generated rule for "border-bottom: 1px dashed #dfe2e5" */
+  .upload-enabled textarea {
+    border-bottom-color: #343434;
+  }
+  /* auto-generated rule for "border-bottom: 5px solid #dfe2e5" */
+  body[class="page-responsive"] .closed-event {
+    border-bottom-color: #343434;
+  }
+  /* auto-generated rule for "border-top-color: #dfe2e5" */
+  body[class="page-responsive"] .discussion-block-header + .branch-action,
+  body[class="page-responsive"] .discussion-block-header + .branch-action-expandable {
+    border-top-color: #343434;
+  }
+  /* auto-generated rule for "border-left-color: #dfe2e5" */
+  .prose-diff > .markdown-body td.changed,
+  .prose-diff > .markdown-body th.changed {
+    border-left-color: #343434;
+  }
+  /* auto-generated rule for "border-right-color: #dfe2e5" */
+  .commit-form:before {
+    border-right-color: #343434;
+  }
+  /* auto-generated rule for "border: 1px solid #d1d5da" */
+  .Box, .Box-header, .form-control, .form-select, .menu, .boxed-group-inner,
+  .timeline-comment, .composer.composer-responsive .timeline-comment,
+  .discussion-item-merged.open .discussion-item-details, kbd, .radio-label,
+  .branch-action-body, .dashboard-notice, .setup-form .setup-plans,
+  .business-sso .sso-recovery-callout, .org-sso .sso-recovery-callout,
+  .gist-quicksearch-results, .ais-SearchBox-input,
+  body[class="page-responsive"] .form-control,
+  body[class="page-responsive"] .form-select, body[class="page-responsive"] .Box,
+  body[class="page-responsive"] .Box-header, body[class="page-responsive"] kbd,
+  body[class="page-responsive"] .bubble,
+  body[class="page-responsive"] .pagination a,
+  body[class="page-responsive"] .pagination em,
+  body[class="page-responsive"] .pagination span,
+  html.refined-github .dashboard .js-all-activity-header + div,
+  .ghh-theme-github .tooltipster-box .tooltipster-content {
+    border-color: #404040;
+  }
+  /* auto-generated rule for "border: 2px solid #d1d5da" */
+  .workflow-string {
+    border-color: #404040;
+  }
+  /* auto-generated rule for "border-color: #d1d5da" */
+  .tabnav-tab.selected, .tabnav-tab[aria-selected=true],
+  .summarylink:active .summarylink-btn, .summarylink:hover .summarylink-btn,
+  .ajax-pagination-form.loading .ajax-pagination-btn,
+  .plan-choice--experiment.open, .plan-choice--experiment.selected,
+  .branch-action-state-closed-dirty .branch-action-body,
+  .branch-action-state-dirty .branch-action-body,
+  .is-rebasing .branch-action-state-dirty-if-rebasing .branch-action-body,
+  .Box-header,
+  body[class="page-responsive"] .ajax-pagination-form.loading .ajax-pagination-btn,
+  body[class="page-responsive"] .bubble-disabled {
+    border-color: #404040;
+  }
+  /* auto-generated rule for "border-color: #d1d5da !important" */
+  .border-gray-dark, .marketplace-product-callout, .project-card:hover,
+  body[class="page-responsive"] .border-gray-dark {
+    border-color: #404040 !important;
+  }
+  /* auto-generated rule for "border-top: 1px solid #d1d5da" */
+  .discussion-item-merged.open .discussion-item-details-header, .merge-pr,
+  .notification-thread-subscription:first-child,
+  .projects-comment-form .comment-form-head .toolbar-commenting,
+  .projects-comment-form .preview-content, .mini-repo-list-item,
+  .orgs-help-shelf-content .orgs-help-divider,
+  .gist-quicksearch-results .gist-quicksearch-result-group,
+  body[class="page-responsive"] footer,
+  body[class="page-responsive"] .bubble-content + .bubble-actions,
+  body[class="page-responsive"] .repo-list + .bubble-actions,
+  body[class="page-responsive"] .diff-view .file,
+  body[class="page-responsive"] .timeline-review-container .file-header {
+    border-top-color: #404040;
+  }
+  /* auto-generated rule for "border-bottom: 1px solid #d1d5da" */
+  .tabnav, .timeline-comment-header, .discussion-item-review .file-header,
+  .user-profile-sticky-bar:after, .user-profile-nav,
+  body[class="page-responsive"] .bubble-title,
+  body[class="page-responsive"] .diff-view .file,
+  body[class="page-responsive"] .diff-view .file .meta {
+    border-bottom-color: #404040;
+  }
+  /* auto-generated rule for "border-left: 1px solid #d1d5da" */
+  body[class="page-responsive"] .bubble-action + .bubble-action,
+  body[class="page-responsive"] .bubble-action + .bubble-action-form,
+  body[class="page-responsive"] .bubble-action-form + .bubble-action,
+  body[class="page-responsive"] .bubble-action-form + .bubble-action-form {
+    border-left-color: #404040;
+  }
+  /* auto-generated rule for "border-right: 1px solid #d1d5da" */
+  .gist-quicksearch-results .gist-quicksearch-result-header,
+  body[class="page-responsive"] .diff-view table .discussion-block,
+  body[class="page-responsive"] .diff-view .inline-comment-form-container {
+    border-right-color: #404040;
+  }
+  /* auto-generated rule for "border-top-color: #d1d5da" */
+  .discussion-item-merged.open .merge-status-list,
+  .ghh-theme-github .tooltipster-top .tooltipster-arrow-border {
+    border-top-color: #404040;
+  }
+  /* auto-generated rule for "border-bottom-color: #d1d5da" */
+  .UnderlineNav-item:focus, .UnderlineNav-item:hover,
+  .pull-request-review-body-wrapper .timeline-comment-group .timeline-comment:before,
+  .review-summary:before,
+  .ghh-theme-github .tooltipster-bottom .tooltipster-arrow-border {
+    border-bottom-color: #404040;
+  }
+  /* auto-generated rule for "border-left-color: #d1d5da" */
+  .ghh-theme-github .tooltipster-left .tooltipster-arrow-border {
+    border-left-color: #404040;
+  }
+  /* auto-generated rule for "border-right-color: #d1d5da" */
+  .timeline-comment-wrapper > .timeline-comment:before,
+  .timeline-new-comment .timeline-comment:before,
+  .composer.composer-responsive .timeline-comment:before,
+  .pull-request-review-body-wrapper .timeline-comment-group .timeline-comment:before,
+  .branch-action-body:before,
+  .branch-action-state-closed-dirty .branch-action-body:before,
+  .branch-action-state-dirty .branch-action-body:before,
+  .is-rebasing .branch-action-state-dirty-if-rebasing .branch-action-body:before,
+  .ghh-theme-github .tooltipster-right .tooltipster-arrow-border {
+    border-right-color: #404040;
+  }
+  /* auto-generated rule for "border: 1px solid #ddd" */
+  .file, .repository-lang-stats-graph, .manage-repo-access-group,
+  .manage-repo-access-teams-group, .theme-selector-thumbnail, .user-key-badge,
+  .user-key-email, .user-key-email-unverified, .saved-reply-form,
+  .github-access-banner, html[prefix] .Box, html[prefix] .social-count,
+  html[prefix] .form-control, html[prefix] .form-select,
+  html[prefix] .markdown-body table td, html[prefix] .markdown-body table th,
+  html[prefix] .markdown-body span.frame > span, html[prefix] .sidebar-module,
+  html[prefix] .app-container img, html[prefix] .content ol > li img,
+  html[prefix] .content table th, html[prefix] .content table td,
+  html[prefix] iframe#graphiql, body[data-render-url] .is-embedded .render-shell,
+  body.zhio .zh-form-control, body.zhio .zh-form-control-small,
+  body.zhio .zh-login-status, body.zhio .zh-board-loading-message,
+  body.zhio .zh-milestone-dates .milestone-start-calendar-container,
+  body.zhio .zh-select-menu-text-filter input, body.zhio .zh-epic-form-control,
+  body.zhio .zh-epic-form-control-small, body.zhio .zhc-markdown table th,
+  body.zhio .zhc-markdown table tr, body.zhio .zhc-markdown table td,
+  body.zhio .zhc-burndown-chart__placeholder__message,
+  body.zhio .zhc-issue-card--is-dragging,
+  body.zhio .zhc-merging-tool-pipeline-card--is-dragging .zhc-merging-tool-pipeline-card__body,
+  body.zhio .zhc-search__input, body.zhio .zhc-search--with-icon {
+    border-color: #343434;
+  }
+  /* auto-generated rule for "border: 1px solid #ddd !important" */
+  .braintree-paypal-loggedin {
+    border-color: #343434 !important;
+  }
+  /* auto-generated rule for "border-color: #ddd" */
+  html[prefix] .Box-header, html[prefix] .tabnav-tab.selected,
+  body.zhio .zh-estimate-badge--epic-points {
+    border-color: #343434;
+  }
+  /* auto-generated rule for "border-color: #ddd !important" */
+  html[prefix] .border-gray-dark {
+    border-color: #343434 !important;
+  }
+  /* auto-generated rule for "border-top: 1px solid #ddd" */
+  .merge-branch-manually, .manage-access-remove-footer, .url-box, .sms-or-app,
+  .access-form-wrapper, body[data-render-url] .render-bar,
+  body[data-render-url] .pdf-page, body[data-render-url] .click-for-more {
+    border-top-color: #343434;
+  }
+  /* auto-generated rule for "border-bottom: 1px solid #ddd" */
+  .early-access-thanks-wrapper, .manage-repo-access-title,
+  .notification-center .overview, .two-factor-settings-group, .setup-header,
+  .setup-info-module h2, html[prefix] .rule, html[prefix] hr,
+  html[prefix] .tabnav, html[prefix] .sub-nav, html[prefix] .libraries-jumbotron,
+  body[data-render-url] .pdf-page, body.zhio .zh-select-menu-text-filter,
+  body.zhio .zh-epic-creator-nav, body.zhio .zhc-markdown h1,
+  body.zhio .zhc-markdown h2 {
+    border-bottom-color: #343434;
+  }
+  /* auto-generated rule for "border-left: 1px solid #ddd" */
+  html[prefix] .sub-nav ul {
+    border-left-color: #343434;
+  }
+  /* auto-generated rule for "border-right: 1px solid #ddd" */
+  html[prefix] ol > li:before {
+    border-right-color: #343434;
+  }
+  /* auto-generated rule for "border-bottom: 1px dashed #ddd" */
+  html[prefix] .upload-enabled textarea {
+    border-bottom-color: #343434;
+  }
+  /* auto-generated rule for "border-top-color: #ddd" */
+  html[prefix] .highlight-headers + pre {
+    border-top-color: #343434;
+  }
+  /* auto-generated rule for "border-right-color: #ddd" */
+  .commit-form:before {
+    border-right-color: #343434;
+  }
+  /* auto-generated rule for "border: solid #e1e4e8" */
+  .merge-status-list {
+    border-color: #343434;
+  }
+  /* auto-generated rule for "border: 1px solid #e1e4e8" */
+  .subnav-item, .pagination a, .pagination em, .pagination span,
+  .pricing-matrix-table td, .pricing-matrix-table th, .blankslate,
+  .table-list-header, .ajax-pagination-form .ajax-pagination-btn,
+  .signed-commit-badge, .deployment-status-label, .list-group-item,
+  .progress-bar-inline .progress-bar, .range-editor, .code-list .file-box,
+  .ScreenshotCarousel, .conflict-resolver.loading,
+  .review-comment .is-comment-editing, .review-summary-form-wrapper,
+  .orgs-help-item-octicon, .business-sso .business-sso-panel,
+  .business-sso .org-sso-panel, .org-sso .business-sso-panel,
+  .org-sso .org-sso-panel, .avatar-before-user-status,
+  body[class="page-responsive"] .subnav-item,
+  body[class="page-responsive"] .ajax-pagination-form .ajax-pagination-btn,
+  body[class="page-responsive"] .progress-bar-inline .progress-bar,
+  body[class="page-responsive"] .avatar-before-user-status,
+  body.zhio .zh-webapp.zh-epic-creator-page-visible .table-list-header,
+  .ghh-theme-github .ghh .ghh-state-verified {
+    border-color: #343434;
+  }
+  /* auto-generated rule for "border: 1px solid #e1e4e8 !important" */
+  .border, .border-sm, .border-md, .border-lg,
+  body[class="page-responsive"] .border,
+  body[class="page-responsive"] .border-sm,
+  body[class="page-responsive"] .border-md,
+  body[class="page-responsive"] .border-lg {
+    border-color: #343434 !important;
+  }
+  /* auto-generated rule for "border-color: #e1e4e8" */
+  .pagination a:focus, .pagination a:hover, .pagination em:focus,
+  .pagination em:hover, .pagination span:focus, .pagination span:hover,
+  .select-menu-item + .semantic-toc-file:after,
+  .semantic-toc-symbol:not(.last-visible):after, .tabnav-pr,
+  .tabnav-pr .tabnav-tab.selected {
+    border-color: #343434;
+  }
+  /* auto-generated rule for "border-top: 1px solid #e1e4e8" */
+  .Box-row, .Box-footer, .commits-list-item + .commits-list-item,
+  .diff-table .line-comments, .diff-table tr:not(:last-child) .line-comments,
+  .timeline-comment .comment + .comment, .dropdown-divider,
+  .comment-reactions.has-reactions, .select-menu-divider, .advisory-form,
+  .branch-action-body .merge-branch-form, .branch-action-body .merge-message,
+  .branch-action-item + .branch-action-item,
+  .branch-action-item + .mergeability-details,
+  .codesearch-results .repo-list-item + .repo-list-item,
+  .dashboard-rollup-items > .dashboard-rollup-item,
+  .topic-list .topic-list-item + .topic-list-item,
+  .discussion-post .reply-comment:first-child,
+  .issue-list-item + .issue-list-item, .review-thread-reply,
+  .file-navigation .get-repo-btn, .user-list-item + .user-list-item,
+  body[class="page-responsive"] .Box-row,
+  body[class="page-responsive"] .Box-footer,
+  body[class="page-responsive"] .dropdown-divider,
+  body[class="page-responsive"] .advisory-form,
+  body[class="page-responsive"] .timeline-truncation-container + .discussion-block,
+  body[class="page-responsive"] .discussion-block + .discussion-block,
+  body[class="page-responsive"] .discussion-block + .discussion-event,
+  body[class="page-responsive"] .discussion-block + .timeline-commits-container,
+  body[class="page-responsive"] .discussion-event + .discussion-block,
+  body[class="page-responsive"] .discussion-event + .discussion-event,
+  body[class="page-responsive"] .discussion-event + .timeline-commits-container,
+  body[class="page-responsive"] .timeline-commits-container + .discussion-block,
+  body[class="page-responsive"] .timeline-commits-container + .discussion-event,
+  body[class="page-responsive"] .timeline-commits-container + .timeline-commits-container,
+  body[class="page-responsive"] .branch-action,
+  body[class="page-responsive"] .branch-action-expandable,
+  body[class="page-responsive"] .branch-action-expandable .list-items-overflow,
+  body[class="page-responsive"] .inbox-unavailable,
+  body[class="page-responsive"] .inbox-zero,
+  html.refined-github .dashboard-rollup-items .body {
+    border-top-color: #343434;
+  }
+  /* auto-generated rule for "border-top: 1px solid #e1e4e8 !important" */
+  .border-y, .border-top, .border-sm-top, .border-md-top, .border-lg-top,
+  body[class="page-responsive"] .border-y,
+  body[class="page-responsive"] .border-top,
+  body[class="page-responsive"] .border-sm-top,
+  body[class="page-responsive"] .border-md-top,
+  body[class="page-responsive"] .border-lg-top {
+    border-top-color: #343434 !important;
+  }
+  /* auto-generated rule for "border-bottom: 1px solid #e1e4e8" */
+  .Box-body, .menu-item, .menu-heading, .UnderlineNav,
+  .jump-to-suggestions-results-container .navigation-item,
+  .pricing-table thead th, .Subhead, .table-list, .boxed-group-list > li,
+  .signed-commit-header, .diff-table tr:not(:last-child) .line-comments,
+  .timeline-new-comment .previewable-comment-form .comment-body,
+  .new-discussion-timeline .previewable-comment-form .comment-body,
+  .discussion-item-review-comment, .pagehead, .select-menu-divider,
+  .select-menu-header, .merge-status-item,
+  body.full-width-p-0 .new-discussion-timeline, .file-header,
+  .discussion-item-body .outdated-comment[open] .file-header, .release-entry,
+  body[class="page-responsive"] .Box-body,
+  body[class="page-responsive"] .jump-to-suggestions-results-container .navigation-item,
+  body[class="page-responsive"] .discussion-block-title,
+  body[class="page-responsive"] .cross-reference .bubble-title,
+  body[class="page-responsive"] .issues-reset-query-wrapper {
+    border-bottom-color: #343434;
+  }
+  /* auto-generated rule for "border-bottom: 1px solid #e1e4e8 !important" */
+  .border-y, .border-bottom, .border-sm-bottom, .border-md-bottom,
+  .border-lg-bottom, .preview-selected .tabnav--responsive,
+  body[class="page-responsive"] .border-y,
+  body[class="page-responsive"] .border-bottom,
+  body[class="page-responsive"] .border-sm-bottom,
+  body[class="page-responsive"] .border-md-bottom,
+  body[class="page-responsive"] .border-lg-bottom {
+    border-bottom-color: #343434 !important;
+  }
+  /* auto-generated rule for "border-left: 1px solid #e1e4e8" */
+  .summary-stats li {
+    border-left-color: #343434;
+  }
+  /* auto-generated rule for "border-left: 1px solid #e1e4e8 !important" */
+  .border-x, .border-left, .border-sm-left, .border-md-left, .border-lg-left,
+  body[class="page-responsive"] .border-x,
+  body[class="page-responsive"] .border-left,
+  body[class="page-responsive"] .border-sm-left,
+  body[class="page-responsive"] .border-md-left,
+  body[class="page-responsive"] .border-lg-left {
+    border-left-color: #343434 !important;
+  }
+  /* auto-generated rule for "border-right: 1px solid #e1e4e8" */
+  .reaction-summary-item, .MarketplaceSideNav, .ScreenshotCarousel-navitem,
+  .file-navigation .get-repo-btn:first-child {
+    border-right-color: #343434;
+  }
+  /* auto-generated rule for "border-right: 1px solid #e1e4e8 !important" */
+  .border-x, .border-right, .border-sm-right, .border-md-right, .border-lg-right,
+  body[class="page-responsive"] .border-x,
+  body[class="page-responsive"] .border-right,
+  body[class="page-responsive"] .border-sm-right,
+  body[class="page-responsive"] .border-md-right,
+  body[class="page-responsive"] .border-lg-right {
+    border-right-color: #343434 !important;
+  }
+  /* auto-generated rule for "border-left: 2px solid #e1e4e8" */
+  .release-main-section {
+    border-left-color: #343434;
+  }
+  /* auto-generated rule for "border-bottom: 2px dashed #e1e4e8" */
+  .DashedConnection:before {
+    border-bottom-color: #343434;
+  }
+  /* auto-generated rule for "border-bottom-color: #e1e4e8" */
+  .subnav-link:hover, .subnav-primary:hover {
+    border-bottom-color: #343434;
+  }
+  /* auto-generated rule for "border-right-color: #e1e4e8" */
+  .merge-branch-form .commit-form:before {
+    border-right-color: #343434;
+  }
+  /* auto-generated rule for "border-top: 1px solid #e6ebf1" */
+  .discussion-sidebar-item + .discussion-sidebar-item,
+  .discussion-item + .discussion-item,
+  .discussion-item-review + .discussion-item,
+  .discussion-item + .discussion-item-review, .discussion-item-deployed {
+    border-top-color: #343434;
+  }
+  /* auto-generated rule for "border-bottom: 1px solid #e6ebf1" */
+  .gh-header-meta,
+  body.zhio .zh-collapse-manager-container--isExpanded .discussion-item:last-child {
+    border-bottom-color: #343434;
+  }
+  /* auto-generated rule for "border-top: 2px solid #e6ebf1" */
+  .discussion-timeline-actions {
+    border-top-color: #343434;
+  }
+  /* auto-generated rule for "border-bottom: 2px solid #e6ebf1" */
+  .deployments-timeline {
+    border-bottom-color: #343434;
+  }
+  /* auto-generated rule for "border-left: 2px solid #e6ebf1" */
+  .deployments-timeline-item {
+    border-left-color: #343434;
+  }
+  /* auto-generated rule for "border: 1px solid #e9e9e9" */
+  body.zhio .zh-repo-switcher .zh-repo-switcher-btn:hover,
+  body.zhio .zh-repo-switcher .zh-repo-switcher-btn.selected,
+  body.zhio .zh-collapse-control__main-icon, body.zhio .zhc-input,
+  body.zhio .zhu-blankslate, body.zhio .zhu-checkbox, body.zhio .zhu-panel,
+  body.zhio .zhc-account-details__section,
+  body.zhio .zhc-remove-licenses__quantity,
+  body.zhio .zhc-badge--estimate-average,
+  body.zhio .zhc-board-loading__pipeline-section,
+  body.zhio .zhc-board-loading__message,
+  body.zhio .zhc-breadcrumbs--default .zhc-breadcrumbs__button:hover,
+  body.zhio .zhc-breadcrumbs--default .zhc-breadcrumbs__button--active,
+  body.zhio .zhc-breadcrumbs--extension-topbar .zhc-breadcrumbs__button:hover,
+  body.zhio .zhc-breadcrumbs--extension-topbar .zhc-breadcrumbs__button--active,
+  body.zhio .zhc-chart-container, body.zhio .zhc-checkout-box__input,
+  body.zhio .zhc-organization-item__content .zhc-avatar,
+  body.zhio .zhc-collapsible__content,
+  body.zhio .zhc-collapsible-control__main-icon, body.zhio .DateRangePickerInput,
+  body.zhio .DateRangePicker__picker,
+  body.zhio .DayPicker--horizontal .DayPicker__nav--prev,
+  body.zhio .DayPicker--horizontal .DayPicker__nav--next, body.zhio .CalendarDay,
+  body.zhio .zhc-dependency, body.zhio .zhc-dependency-type-dropdown__control,
+  body.zhio .zhc-dependency-type-dropdown__list__item, body.zhio .zhc-epic-list,
+  body.zhio .zhc-filter-expand-button,
+  body.zhio .zhc-integrations .zhc-integrations-section,
+  body.zhio .zhc-invite-link-modal__sharing-link,
+  body.zhio .zhc-invite-your-team__controls,
+  body.zhio .zhc-invite-your-team-item--toggle-text, body.zhio .zhc-issue-card,
+  body.zhio .zhc-issue-card__assignees .zhc-avatar,
+  body.zhio .zhc-issue-card__assignees .zhc-issue-card__multiple-assignees,
+  body.zhio .zhc-issue-card__actions__btn,
+  body.zhio .zhc-issue-card__connected-pull-request, body.zhio .zhc-add-comment,
+  body.zhio .zhc-comment, body.zhio .zhc-edit-comment__textarea,
+  body.zhio .zhc-edit-comment__preview, body.zhio .zhc-edit-comment__file-upload,
+  body.zhio .zhc-edit-comment__tag-loading,
+  body.zhio .zhc-discussion-events__icon,
+  body.zhio .zhc-new-issue-body__title-input, body.zhio .zhc-issues-list,
+  body.zhio .zhc-item-table, body.zhio .zhc-manage-plan__summary,
+  body.zhio .zhc-manage-plan__team-members-header,
+  body.zhio .zhc-manage-plan__licensed-members,
+  body.zhio .zhc-team-member__options-icon-wrapper--active,
+  body.zhio .zhc-team-member__options-icon-wrapper:hover,
+  body.zhio .zhc-merge-repo-finder__container,
+  body.zhio .zhc-merge-repo-finder-input__text-input,
+  body.zhio .zhc-merging-tool-pipeline,
+  body.zhio .zhc-merging-tool-pipeline--add__input,
+  body.zhio .zhc-merging-tool-pipeline-card__body,
+  body.zhio .zhc-merging-tool-pipeline-card__issue-count,
+  body.zhio .zhc-merging-tool-repo-dropdown .zhc-selection-list__list .zhc-tooltip-wrapper .zhc-selection-item:hover,
+  body.zhio .zhc-milestone-modal__info input,
+  body.zhio .zhc-milestone-modal__info textarea,
+  body.zhio .zhc-notifications-body__manage, body.zhio .zhc-repo-notifications,
+  body.zhio .zhc-repo-notifications--single-repo .zhc-repo-notifications__notification-list,
+  body.zhio .zhc-repo-notifications--single-repo .zhc-repo-notifications__load-more,
+  body.zhio .zhc-pipeline, body.zhio .zhc-pipeline--add__input,
+  body.zhio .zhc-pipeline-form__input, body.zhio .zhc-pipeline-form__text-area,
+  body.zhio .zhc-release-add-repos-dropdown__repo-item:hover,
+  body.zhio .zhc-release-issues .zhc-release-issues__info-alert,
+  body.zhio .zhc-release-create__form .zhc-release-report-form__title input,
+  body.zhio .zhc-release-create__form .zhc-release-report-form__desc input,
+  body.zhio .zhc-release-create__form .zhc-release-report-form__title textarea,
+  body.zhio .zhc-release-create__form .zhc-release-report-form__desc textarea,
+  body.zhio .zhc-repo-item__default-tag, body.zhio .zhc-report-card,
+  body.zhio .zhc-report-tabs, body.zhio .zhc-search-bar__input,
+  body.zhio .zhc-selection-filter__input, body.zhio .zhc-selection-list__body,
+  body.zhio .zhc-selection-list__list-container--items-underlined .zhc-selection-item--is-active:not(:first-child)::before,
+  body.zhio .zhc-selection-list__list-container--items-underlined .zhc-selection-item--is-active:not(:first-child)::after,
+  body.zhio .zhc-shortcut-indicator,
+  body.zhio .zhc-shortcuts-guide__shortcuts-list,
+  body.zhio .zhc-stripe-billing .StripeElement,
+  body.zhio .zhc-stripe-billing input, body.zhio .zhc-table-expand-button,
+  body.zhio .zhc-tabs__nav-item, body.zhio .zhc-tag,
+  body.zhio .zhc-team-members__content, body.zhio .zhc-team-members__searchbar,
+  body.zhio .zhc-tutorial-checklist-modal__description input,
+  body.zhio .zhc-tutorial-checklist-modal__description textarea,
+  body.zhio .zhc-workspace-form-input__text-input,
+  body.zhio .zhc-workspace-form-section--connected-repos,
+  body.zhio .zhc-workspace-form__load-info,
+  body.zhio .zhc-workspace-switcher-search__input,
+  body.zhio .zhc-workspace-switcher-item:hover {
+    border-color: #343434;
+  }
+  /* auto-generated rule for "border: 2px dashed #e9e9e9" */
+  body.zhio .zhc-merging-tool-pipeline--is-new {
+    border-color: #343434;
+  }
+  /* auto-generated rule for "border-color: #e9e9e9" */
+  body.zhio .zh-collapse-control:hover, body.zhio .zhc-btn,
+  body.zhio .zhc-btn[disabled], body.zhio .zhc-btn.zhc-btn--disabled,
+  body.zhio .zhc-btn[disabled].zhc-btn--is-active,
+  body.zhio .zhc-btn.zhc-btn--disabled.zhc-btn--is-active,
+  body.zhio .zhc-btn[disabled]:active,
+  body.zhio .zhc-btn.zhc-btn--disabled:active,
+  body.zhio .zhc-btn[disabled]:focus, body.zhio .zhc-btn.zhc-btn--disabled:focus,
+  body.zhio .zhc-btn[disabled]:hover, body.zhio .zhc-btn.zhc-btn--disabled:hover,
+  body.zhio .zhc-btn.zhc-btn--is-active, body.zhio .zhc-btn:active,
+  body.zhio .zhc-btn--default, body.zhio .zhc-btn--default[disabled],
+  body.zhio .zhc-btn--default.zhc-btn--disabled,
+  body.zhio .zhc-btn--default[disabled].zhc-btn--is-active,
+  body.zhio .zhc-btn--default.zhc-btn--disabled.zhc-btn--is-active,
+  body.zhio .zhc-btn--default[disabled]:active,
+  body.zhio .zhc-btn--default.zhc-btn--disabled:active,
+  body.zhio .zhc-btn--default[disabled]:focus,
+  body.zhio .zhc-btn--default.zhc-btn--disabled:focus,
+  body.zhio .zhc-btn--default[disabled]:hover,
+  body.zhio .zhc-btn--default.zhc-btn--disabled:hover,
+  body.zhio .zhc-btn--default.zhc-btn--is-active,
+  body.zhio .zhc-btn--default:active, body.zhio .zhc-btn--primary[disabled],
+  body.zhio .zhc-btn--primary.zhc-btn--disabled,
+  body.zhio .zhc-btn--primary[disabled].zhc-btn--is-active,
+  body.zhio .zhc-btn--primary.zhc-btn--disabled.zhc-btn--is-active,
+  body.zhio .zhc-btn--primary[disabled]:active,
+  body.zhio .zhc-btn--primary.zhc-btn--disabled:active,
+  body.zhio .zhc-btn--primary[disabled]:focus,
+  body.zhio .zhc-btn--primary.zhc-btn--disabled:focus,
+  body.zhio .zhc-btn--primary[disabled]:hover,
+  body.zhio .zhc-btn--primary.zhc-btn--disabled:hover,
+  body.zhio .zhc-btn--secondary, body.zhio .zhc-btn--secondary[disabled],
+  body.zhio .zhc-btn--secondary.zhc-btn--disabled,
+  body.zhio .zhc-btn--secondary[disabled].zhc-btn--is-active,
+  body.zhio .zhc-btn--secondary.zhc-btn--disabled.zhc-btn--is-active,
+  body.zhio .zhc-btn--secondary[disabled]:active,
+  body.zhio .zhc-btn--secondary.zhc-btn--disabled:active,
+  body.zhio .zhc-btn--secondary[disabled]:focus,
+  body.zhio .zhc-btn--secondary.zhc-btn--disabled:focus,
+  body.zhio .zhc-btn--secondary[disabled]:hover,
+  body.zhio .zhc-btn--secondary.zhc-btn--disabled:hover,
+  body.zhio .zhc-btn--secondary-bordered,
+  body.zhio .zhc-btn--secondary-bordered[disabled],
+  body.zhio .zhc-btn--secondary-bordered.zhc-btn--disabled,
+  body.zhio .zhc-btn--secondary-bordered[disabled].zhc-btn--is-active,
+  body.zhio .zhc-btn--secondary-bordered.zhc-btn--disabled.zhc-btn--is-active,
+  body.zhio .zhc-btn--secondary-bordered[disabled]:active,
+  body.zhio .zhc-btn--secondary-bordered.zhc-btn--disabled:active,
+  body.zhio .zhc-btn--secondary-bordered[disabled]:focus,
+  body.zhio .zhc-btn--secondary-bordered.zhc-btn--disabled:focus,
+  body.zhio .zhc-btn--secondary-bordered[disabled]:hover,
+  body.zhio .zhc-btn--secondary-bordered.zhc-btn--disabled:hover,
+  body.zhio .zhc-btn--secondary-bordered.zhc-btn--is-active,
+  body.zhio .zhc-btn--secondary-bordered:active,
+  body.zhio .zhc-btn--topbar:hover, body.zhio .zhc-btn--text[disabled],
+  body.zhio .zhc-btn--text.zhc-btn--disabled,
+  body.zhio .zhc-btn--text[disabled].zhc-btn--is-active,
+  body.zhio .zhc-btn--text.zhc-btn--disabled.zhc-btn--is-active,
+  body.zhio .zhc-btn--text[disabled]:active,
+  body.zhio .zhc-btn--text.zhc-btn--disabled:active,
+  body.zhio .zhc-btn--text[disabled]:focus,
+  body.zhio .zhc-btn--text.zhc-btn--disabled:focus,
+  body.zhio .zhc-btn--text[disabled]:hover,
+  body.zhio .zhc-btn--text.zhc-btn--disabled:hover,
+  body.zhio .zhc-banner--neutral,
+  body.zhio .zhc-collapsible-control:hover.zhc-collapsible-control--border,
+  body.zhio .zhc-dashboard-nav .zhc-org-dropdown__toggle-button:hover,
+  body.zhio .zhc-issue-card-actions-content .zhc-dependency-items .zhc-selection-item:hover,
+  body.zhio .zhc-selection-item--is-active,
+  body.zhio .zhc-selection-list--simple .zhc-selection-list-item:hover:not(.zhc-selection-item--is-disabled),
+  body.zhio .zhc-selection-list:not(.zhc-selection-list--has-search) .zhc-selection-list-item:hover:not(.zhc-selection-item--is-disabled),
+  body.zhio .zhc-selection-list:not(.zhc-selection-list--has-search) .zhc-selectable-selection-item:hover:not(.zhc-selection-item--is-disabled),
+  body.zhio .zhc-selection-list__list-container--items-underlined .zhc-selection-item--is-active,
+  body.zhio .zhc-board-settings-item:hover,
+  body.zhio .zhc-sidebar-nav-item__action:hover,
+  body.zhio .zhc-sidebar-nav-item__action--is-active,
+  body.zhio .zhc-sidebar-profile__item:hover,
+  body.zhio .zhc-tabs--dropdown .zhc-tabs__nav-item--active,
+  body.zhio .zhc-tabs--dropdown .zhc-tabs__nav-item--active:hover,
+  body.zhio .zhc-workspace-form__close:hover,
+  body.zhio .zhc-workspace-switcher__x:hover,
+  body.zhio .zhc-workspace-switcher__header .zhc-org-dropdown:hover,
+  body.zhio .zhc-workspace-switcher__close:hover {
+    border-color: #343434;
+  }
+  /* auto-generated rule for "border-top: 1px solid #e9e9e9" */
+  body.zhio .zh-epic-creator-issue-list .zh-epic-creator-issue-list-not-in-workspace,
+  body.zhio .zhc-confirm-dialog__footer,
+  body.zhio .zhc-cancel-subscription__controls,
+  body.zhio .zhc-account-settings__link .zhu-panel,
+  body.zhio .zhc-chart-container__footer, body.zhio .zhc-footer__wrapper,
+  body.zhio .zhc-issue-card__action-notification,
+  body.zhio .zhc-issue-card__meta, body.zhio .zhc-issues-list-item,
+  body.zhio .zhc-repo-notifications__load-more, body.zhio .zhc-pipeline-body,
+  body.zhio .zhc-pipeline-sort-status,
+  body.zhio .zhc-release-add-repos-dropdown__repo-item:hover:first-child,
+  body.zhio .zhc-release-progress__header,
+  body.zhio .zhc-release-progress__stats,
+  body.zhio .zhc-selection-list--issue-card-actions .zhc-issue-card__actions__quick-action-section,
+  body.zhio .zhc-selection-list__footer,
+  body.zhio .zhc-selection-list__footer:not(.zhc-selection-list__footer--items-underlined) .zhc-issue-card__action-notification,
+  body.zhio .zhc-sidebar:not(.zhc-sidebar--is-wide-screen):hover .zhc-sidebar__footer,
+  body.zhio .zhc-sidebar--is-wide-screen .zhc-sidebar__footer,
+  body.zhio .zhc-table, body.zhio .zhc-workspace-form-repo-item,
+  body.zhio .zhc-workspace-form__footer__actions {
+    border-top-color: #343434;
+  }
+  /* auto-generated rule for "border-bottom: 1px solid #e9e9e9" */
+  body.zhio .zh-epic-creator-issue-list .zh-epic-creator-issue-list-not-in-workspace,
+  body.zhio .zhc-account-details__item, body.zhio .zhc-billing-history__item,
+  body.zhio .zhc-remove-licenses__section,
+  body.zhio .zhc-organization-admin-item, body.zhio .zhc-chart-container__header,
+  body.zhio .zhc-chart-legend__item, body.zhio .zhc-chart-info__wrapper,
+  body.zhio .zhc-chart-legend .zhc-dropdown,
+  body.zhio .zhc-chart-legend display flex, body.zhio .zhc-chart-legend__labels,
+  body.zhio .zhc-dashboard-nav__section, body.zhio .zhc-dashboard-topbar,
+  body.zhio .zhc-integrations-item, body.zhio .zhc-integrations-list__header,
+  body.zhio .zhc-invite-your-team-item, body.zhio .zhc-invitees-list,
+  body.zhio .zhc-edit-issue__title-input, body.zhio .zhc-issue-meta,
+  body.zhio .zhc-issue-sidebar .zhc-sidebar-selector,
+  body.zhio .zhc-issues-list__header, body.zhio .zhc-item-table__column-title,
+  body.zhio .zhc-item-table__cell, body.zhio .zhc-merging-tool-pipeline__header,
+  body.zhio .zhc-merging-tool-pipeline__header--is-edit,
+  body.zhio .zhc-modal__header, body.zhio .zhc-app-notification,
+  body.zhio .zhc-notifications-manager__item,
+  body.zhio .zhc-subscription-menu__item,
+  body.zhio .zhc-notifications-sidebar__header,
+  body.zhio .zhc-repo-notifications__header,
+  body.zhio .zhc-pipeline--is-collapsed .zhc-pipeline-header__collapsed-actions,
+  body.zhio .zhc-pipeline-form,
+  body.zhio .zhc-release-add-repos-dropdown__repo-item,
+  body.zhio .zhc-release-add-repos-dropdown__repo-item:hover:last-child,
+  body.zhio .zhc-release-connected-repos-dropdown__repo-item,
+  body.zhio .zhc-release-event, body.zhio .zhc-remove-filter-item,
+  body.zhio .zhc-report-tabs__nav, body.zhio .zhc-report-tabs__filters,
+  body.zhio .zhc-selection-list--issue-card-actions .zhc-issue-card__actions__dependency-section,
+  body.zhio .zhc-sidebar-profile__header, body.zhio .zhc-table .zhc-table__cell,
+  body.zhio .zhc-tabs--dropdown .zhc-tabs__nav, body.zhio .zhc-team-member,
+  body.zhio .zhc-topbar, body.zhio .zhc-workspace-form-section__tip,
+  body.zhio .zhc-workspace-form-section__title {
+    border-bottom-color: #343434;
+  }
+  /* auto-generated rule for "border-left: 1px solid #e9e9e9" */
+  body.zhio .zhc-burndown-chart__stats, body.zhio .zhc-table .zhc-table__cell {
+    border-left-color: #343434;
+  }
+  /* auto-generated rule for "border-right: 1px solid #e9e9e9" */
+  body.zhio .zhc-chart-legend__item:not(:nth-child(5n)),
+  body.zhio .zhc-chart-stats__stat,
+  body.zhio .zhc-chart-legend .zhc-dropdown:not(:nth-child(5n)),
+  body.zhio .zhc-chart-legend display flex:not(:nth-child(5n)),
+  body.zhio .zhc-chart-legend__labels:not(:nth-child(5n)),
+  body.zhio .zhc-release-progress__section,
+  body.zhio .zhc-sidebar--is-dropdown-open .zhc-sidebar__container__inner,
+  body.zhio .zhc-sidebar--is-full-width .zhc-sidebar__container__inner,
+  body.zhio .zhc-sidebar .zhc-sidebar__container:hover .zhc-sidebar__container__inner,
+  body.zhio .zhc-sidebar__container, body.zhio .zhc-sidebar__footer-left,
+  body.zhio .zhc-table, body.zhio .zhc-topbar__sidebar-toggle {
+    border-right-color: #343434;
+  }
+  /* auto-generated rule for "border-bottom: 2px solid #e9e9e9" */
+  body.zhio .zhc-choose-organization__section {
+    border-bottom-color: #343434;
+  }
+  /* auto-generated rule for "border-right: 2px solid #e9e9e9" */
+  body.zhio .zhc-merging-tool-repo-dropdown::after {
+    border-right-color: #343434;
+  }
+  /* auto-generated rule for "border-top-color: #e9e9e9" */
+  body.zhio .zhc-merging-tool-repo-dropdown .zhc-selection-list__list .zhc-tooltip-wrapper:first-child .zhc-selection-item:hover,
+  body.zhio .zhc-selection-list__list-container--items-underlined .zhc-selection-item--is-active:first-child,
+  body.zhio .zhc-selection-list__footer--items-underlined .zhc-selection-item--is-active:first-child,
+  body.zhio .zhc-selection-list__footer:not(.zhc-selection-list__footer--items-underlined) .zhc-dependency-banner + .zhc-selection-item--is-active:nth-child(2),
+  body.zhio .zhc-selection-list__footer:not(.zhc-selection-list__footer--items-underlined) .zhc-dependency-banner + .zhc-selection-item:hover:nth-child(2) {
+    border-top-color: #343434;
+  }
+  /* auto-generated rule for "border-bottom-color: #e9e9e9" */
+  body.zhio .zhc-merging-tool-repo-dropdown .zhc-selection-list__list .zhc-tooltip-wrapper .zhc-selection-item,
+  body.zhio .zhc-merging-tool-repo-dropdown .zhc-selection-list__list .zhc-tooltip-wrapper:last-child .zhc-selection-item:hover,
+  body.zhio .zhc-selection-list__list-container--items-underlined .zhc-selection-item,
+  body.zhio .zhc-selection-list__list-container--items-underlined .zhc-selection-item--is-active:last-child,
+  body.zhio .zhc-selection-list__footer--items-underlined .zhc-selection-item {
+    border-bottom-color: #343434;
+  }
+  /* auto-generated rule for "border-left-color: #e9e9e9" */
+  body.zhio .zhc-selection-list__list-container--items-underlined .zhc-selection-item--is-active,
+  body.zhio .zhc-selection-list__footer--items-underlined .zhc-selection-item--is-active {
+    border-left-color: #343434;
+  }
+  /* auto-generated rule for "border-right-color: #e9e9e9" */
+  body.zhio .zhc-selection-list__list-container--items-underlined .zhc-selection-item--is-active,
+  body.zhio .zhc-selection-list__footer--items-underlined .zhc-selection-item--is-active {
+    border-right-color: #343434;
+  }
+  /* auto-generated rule for "border: 1px solid #eaecef" */
+  .page-responsive .HeaderMenu--logged-out .header-search-wrapper,
+  .blankslate code, .commit-sha, .protip-callout {
+    border-color: #343434;
+  }
+  /* auto-generated rule for "border-color: #eaecef !important" */
+  .border-gray-light, body[class="page-responsive"] .border-gray-light {
+    border-color: #343434 !important;
+  }
+  /* auto-generated rule for "border-top: 1px solid #eaecef" */
+  .table-list-cell, .table-of-contents li + li,
+  .blob-expanded + tr:not(.blob-expanded) .blob-code,
+  .blob-expanded + tr:not(.blob-expanded) .blob-num,
+  .blob-expanded .blob-num-hunk,
+  tr:not(.blob-expanded) + .blob-expanded .blob-code,
+  tr:not(.blob-expanded) + .blob-expanded .blob-num, ul.comparison-list > li,
+  .profile-rollup-wrapper + .profile-rollup-wrapper,
+  .profile-rollup-summarized + .profile-rollup-summarized, table.files td,
+  table.files tr.up-tree,
+  body[class="page-responsive"] .list-heading + .list-item,
+  body[class="page-responsive"] .list-item + .list-heading,
+  body[class="page-responsive"] .list-item + .list-item,
+  body[class="page-responsive"] .list-heading {
+    border-top-color: #343434;
+  }
+  /* auto-generated rule for "border-bottom: 1px solid #eaecef" */
+  .subnav-bordered, .pricing-table td, .markdown-body h1, .markdown-body h2,
+  .boxed-group-table th, .boxed-group-table td, .capped-card h3,
+  .capped-card > p, .select-menu-item, table.files tr.up-tree,
+  table.capped-list td, body[class="page-responsive"] .subnav-bordered,
+  body[class="page-responsive"] .markdown-body h1,
+  body[class="page-responsive"] .markdown-body h2,
+  body[class="page-responsive"] .discussion-item-review-comment,
+  .ghh-theme-github .ghh-readme h1, .ghh-theme-github .ghh-issue-body h1,
+  .ghh-theme-github .ghh-readme h2, .ghh-theme-github .ghh-issue-body h2 {
+    border-bottom-color: #343434;
+  }
+  /* auto-generated rule for "border-left: 1px solid #eaecef" */
+  .pricing-table td + td, .table-list-bordered .table-list-cell:first-child,
+  .empty-cell + .line-comments, .line-comments + .line-comments {
+    border-left-color: #343434;
+  }
+  /* auto-generated rule for "border-right: 1px solid #eaecef" */
+  .pricing-table td + td, .table-list-bordered .table-list-cell:last-child {
+    border-right-color: #343434;
+  }
+  /* auto-generated rule for "border-bottom-color: #eaecef" */
+  .table-list-bordered {
+    border-bottom-color: #343434;
+  }
+  /* auto-generated rule for "border-right-color: #eaecef" */
+  .file-diff-split .empty-cell {
+    border-right-color: #343434;
+  }
+  /* auto-generated rule for "border: 1px solid #eee" */
+  .newsletter-frequency-choice, .thread-subscription-status, .two-factor-steps,
+  .qr-code-table, html[prefix] .blankslate code,
+  body[data-render-url] .render-info .message {
+    border-color: #343434;
+  }
+  /* auto-generated rule for "border: 2px solid #eee" */
+  .procedural-image-wrapper img {
+    border-color: #343434;
+  }
+  /* auto-generated rule for "border-color: #eee !important" */
+  html[prefix] .border-gray-light {
+    border-color: #343434 !important;
+  }
+  /* auto-generated rule for "border-top: 1px solid #eee" */
+  .plan-notice, .code-list .code-list-item + .code-list-item, .team-stats,
+  .manage-repo-access-team-item, .diffbar .table-of-contents li,
+  .email-preference-exceptions .exception, .features-list .list-divider,
+  .setup-form .setup-organization-next, .setup-form .tos-info,
+  .showcase-page-repo-list, html[prefix] .Box-row,
+  html[prefix] .sidebar-module ul li:last-child ul li:first-child,
+  body.zhio #new_issue .discussion-sidebar h3 {
+    border-top-color: #343434;
+  }
+  /* auto-generated rule for "border-bottom: 1px solid #eee" */
+  .billing-addon-items tr, .billing-manager-banner,
+  .newsletter-frequency-choice h3, .orghead, .member-row, .org-list .list-item,
+  .invited .team-member-list .list-item, .theme-picker-thumbs, .repo-list-item,
+  .saved-reply-form .comment-body,
+  .email-preference-exceptions .exception:last-child,
+  .setup-form .setup-organization-next, .setup-form .tos-info,
+  html[prefix] .menu-heading, html[prefix] .subnav-bordered,
+  html[prefix] .markdown-body h1, html[prefix] .markdown-body h2,
+  html[prefix] .headlines > li, html[prefix] .sidebar-module ul h3,
+  html[prefix] .sidebar-module ul ul li, body.zhio .zh-select-menu-item,
+  body.zhio .zh-board-menu, html.ghh-theme-classic .ghh-overlay form h3 {
+    border-bottom-color: #343434;
+  }
+  /* auto-generated rule for "border-right: 1px solid #eee" */
+  .subnav .btn + .issues-search, .stats-group-stat:first-child {
+    border-right-color: #343434;
+  }
+  /* auto-generated rule for "border-bottom-color: #eee" */
+  hr {
+    border-bottom-color: #343434;
+  }
+  /* auto-generated rule for "border-top: 1px solid #f6f8fa" */
+  .simple-conversation-list > li,
+  body[class="page-responsive"] .profile-rollup-wrapper + .profile-rollup-wrapper {
+    border-top-color: #202020;
+  }
+  /* auto-generated rule for "border-bottom: 1px solid #f6f8fa" */
+  .gist-quicksearch-results .select-menu-item {
+    border-bottom-color: #202020;
+  }
+  /* auto-generated rule for "border-left: 1px solid #f6f8fa" */
+  .file-diff-split .blob-code + .blob-num {
+    border-left-color: #202020;
+  }
+  /* auto-generated rule for "border-bottom-color: #f6f8fa" */
+  .dropdown-signed-commit .dropdown-menu:after,
+  .pull-request-review-body-wrapper .timeline-comment-group .timeline-comment:after {
+    border-bottom-color: #202020;
+  }
+  /* auto-generated rule for "border-left-color: #f6f8fa" */
+  .dropdown-signed-commit .dropdown-menu-w:after {
+    border-left-color: #202020;
+  }
+  /* auto-generated rule for "border-right-color: #f6f8fa" */
+  .timeline-comment-wrapper > .timeline-comment:after,
+  .timeline-new-comment .timeline-comment:after,
+  .composer.composer-responsive .timeline-comment:after,
+  .pull-request-review-body-wrapper .timeline-comment-group .timeline-comment:after {
+    border-right-color: #202020;
+  }
+  /* auto-generated rule for "border: 1px solid #f8f8f8" */
+  body.zhio .zhc-dashboard-nav .zhc-org-dropdown__toggle-button {
+    border-color: #343434;
+  }
+  /* auto-generated rule for "border-bottom: 1px solid #f8f8f8" */
+  .u2f-registration {
+    border-bottom-color: #343434;
+  }
+  /* auto-generated rule for "border: solid #fff" */
+  .konami .key.complete, body.zhio .zhc-chart-legend-icon--check:after {
+    border-color: #181818;
+  }
+  /* auto-generated rule for "border: 1px solid #fff" */
+  .kb-konami-dialog .Box-btn-octicon, .file .image canvas, .file .image img,
+  .theme-selector-thumbnail.selected .theme-selector-img,
+  body.zhio .zhc-icon--has-notification:after {
+    border-color: #181818;
+  }
+  /* auto-generated rule for "border: 1px dashed #fff" */
+  image-crop .crop-box {
+    border-color: #181818;
+  }
+  /* auto-generated rule for "border: 2px solid #fff" */
+  .discussion-item-icon, .page-new-repo .internal-repo-avatar,
+  .org-insights-cards .repository-lang-stats-graph .language-color,
+  .pending-cards-status, .release-timeline-tags .tag-timeline-date:after,
+  body[class="page-responsive"] .profile-timeline .timeline-item-icon,
+  body.zhio .zhc-epic-list__epic-icon {
+    border-color: #181818;
+  }
+  .integrations-select-repos::-webkit-scrollbar-thumb {
+    border-color: #181818;
+  }
+  /* auto-generated rule for "border-color: #fff" */
+  .btn-transparent:active, .btn-transparent:hover,
+  .filter-item.selected .Label--outline-white,
+  .MarketplaceAnnouncement .btn-outline-mktg:hover,
+  html[prefix] .btn-outline-white, html[prefix] .btn-outline-white:active,
+  html[prefix] .btn-outline-white:hover {
+    border-color: #181818;
+  }
+  /* auto-generated rule for "border-left: 1px solid #fff" */
+  .AvatarStack--right .avatar,
+  .repository-lang-stats-graph .language-color:not(:first-child) {
+    border-left-color: #181818;
+  }
+  /* auto-generated rule for "border-right: 1px solid #fff" */
+  .AvatarStack-body .avatar, .BarChart-bar, html[prefix] .avatar-stack .avatar {
+    border-right-color: #181818;
+  }
+  /* auto-generated rule for "border-top: 2px solid #fff" */
+  .timeline-comment-wrapper, .profile-timeline-card-wrapper,
+  body[class="page-responsive"] .profile-timeline .profile-timeline-card-wrapper {
+    border-top-color: #181818;
+  }
+  /* auto-generated rule for "border-bottom: 2px solid #fff" */
+  .timeline-comment-wrapper, .profile-timeline-card-wrapper,
+  body[class="page-responsive"] .profile-timeline .profile-timeline-card-wrapper {
+    border-bottom-color: #181818;
+  }
+  /* auto-generated rule for "border-top-color: #fff" */
+  .sponsors-popover:after, .Popover-message--bottom-left:after,
+  .Popover-message--bottom-right:after, .Popover-message--bottom:after,
+  .select-menu-button.primary:after,
+  html[prefix] .site-header-nav .dropdown-button .enterprise-mode .dropdown-caret,
+  body.zhio .zhc-tooltip--info-tip.zhc-tooltip--top .zhc-tooltip__content::before,
+  .ghh-theme-github .tooltipster-top .tooltipster-arrow-background {
+    border-top-color: #181818;
+  }
+  /* auto-generated rule for "border-bottom-color: #fff" */
+  .review-summary:after, .review-summary:before, .dropdown-menu:after,
+  .gist-banner, html[prefix] .site-header-nav .dropdown-menu::after,
+  body[class="page-responsive"] .dropdown-menu:after,
+  body[class="page-responsive"] .tabs > a.selected,
+  body.zhio .zh-epic-creator-tab.selected,
+  body.zhio .DateInput--with-caret::after,
+  body.zhio .zhc-tabs--dropdown .zhc-tabs__nav-item--active,
+  body.zhio .zhc-tabs--dropdown .zhc-tabs__nav-item--active:hover,
+  body.zhio .zhc-tooltip--info-tip.zhc-tooltip--bottom .zhc-tooltip__content::before,
+  .ghh-theme-github .tooltipster-bottom .tooltipster-arrow-background {
+    border-bottom-color: #181818;
+  }
+  /* auto-generated rule for "border-left-color: #fff" */
+  .Popover-message--right-bottom:after, .Popover-message--right-top:after,
+  .Popover-message--right:after,
+  .boxed-group .tabnav.heading li:first-child .selected,
+  body[class="page-responsive"] .pagination a,
+  body[class="page-responsive"] .pagination em,
+  body[class="page-responsive"] .pagination span,
+  body.zhio .zhc-tooltip--info-tip.zhc-tooltip--left .zhc-tooltip__content::before,
+  .ghh-theme-github .tooltipster-left .tooltipster-arrow-background {
+    border-left-color: #181818;
+  }
+  /* auto-generated rule for "border-right-color: #fff" */
+  .Popover-message--left-bottom:after, .Popover-message--left-top:after,
+  .Popover-message--left:after,
+  .new-discussion-timeline .composer .timeline-comment:after, .commit-form:after,
+  .branch-action-body:after, body.zhio .zhc-pr-issue-connector__info::after,
+  body.zhio .zhc-tooltip--info-tip.zhc-tooltip--right .zhc-tooltip__content::before,
+  .ghh-theme-github .tooltipster-right .tooltipster-arrow-background {
+    border-right-color: #181818;
+  }
+  /* auto-generated rule for "border-top: 8px solid rgba(27,31,35,.15)" */
+  .dropdown-menu-ne:before,
+  body[class="page-responsive"] .dropdown-menu-ne:before {
+    border-top-color: rgba(200, 200, 200, .15);
+  }
+  /* auto-generated rule for "border-bottom-color: #e36209" */
+  .UnderlineNav-item.selected,
+  .org-insights-cards [role=tab][aria-selected=true],
+  .user-status-emoji-tab[role=tab][aria-selected=true],
+  body[class="page-responsive"] .user-status-emoji-tab[role=tab][aria-selected=true] {
+    border-bottom-color: #eee;
+  }
+  /* auto-generated rule for "border: 1px solid" */
+  .uploaded-files.is-populated, body.zhio .zhc-color-square,
+  body.zhio .zhc-workspace-switcher-item {
+    border-color: #181818;
+  }
+  /* auto-generated rule for "border-top: 7px solid #fff" */
+  .dropdown-menu-ne:after, body[class="page-responsive"] .dropdown-menu-ne:after,
+  body[class="page-responsive"] .line-comment-info:after {
+    border-top-color: #181818;
+  }
+  /* auto-generated rule for "border-color: #dfe2e5 #dfe2e5 #fff" */
+  .select-menu-tabs .select-menu-tab-nav.selected,
+  .select-menu-tabs .select-menu-tab-nav[aria-selected=true],
+  .select-menu-tabs a.selected, .select-menu-tabs a[aria-selected=true] {
+    border-color: #343434 #343434 #181818;
+  }
+  /* auto-generated rule for "box-shadow: 0 0 0 .2em rgba(3,102,214,.3)" */
+  .btn.focus, .btn:focus, .btn-mktg:focus, .project-column:focus,
+  .project-column.moving, body[class="page-responsive"] .btn.focus,
+  body[class="page-responsive"] .btn:focus {
+    box-shadow: 0 0 0 2px rgba(79, 140, 201, .3);
+    box-shadow: 0 0 0 2px rgba(/*[[base-color-rgb]]*/, .3);
+  }
+  /* auto-generated rule for "box-shadow: 0 0 0 .2em rgba(3,102,214,.3) !important" */
+  .project-card:focus, .project-card.moving {
+    box-shadow: 0 0 0 2px rgba(79, 140, 201, .3) !important;
+    box-shadow: 0 0 0 2px rgba(/*[[base-color-rgb]]*/, .3) !important;
+  }
+  /* auto-generated rule for "box-shadow: 0 0 0 .2em #c8e1ff" */
+  .timeline-comment-group:target .timeline-comment, .review-comment:target,
+  .timeline-comment:target .review-summary,
+  .timeline-comment:target .pull-request-review-body-wrapper .timeline-comment-group .timeline-comment {
+    box-shadow: 0 0 0 2px rgba(79, 140, 201, .3);
+    box-shadow: 0 0 0 2px rgba(/*[[base-color-rgb]]*/, .3);
+  }
+  /* auto-generated rule for "box-shadow: inset 0 1px 2px rgba(27,31,35,.075),0 0 0 .2em rgba(3,102,214,.3)" */
+  .form-control.focus, .form-control:focus, .form-select.focus,
+  .form-select:focus, .upload-enabled.focused, .focus.ais-SearchBox-input,
+  .ais-SearchBox-input:focus, body[class="page-responsive"] .form-control.focus,
+  body[class="page-responsive"] .form-control:focus,
+  body[class="page-responsive"] .form-select.focus,
+  body[class="page-responsive"] .form-select:focus {
+    box-shadow: 0 0 0 2px rgba(79, 140, 201, .3);
+    box-shadow: 0 0 0 2px rgba(/*[[base-color-rgb]]*/, .3);
+  }
+  /* auto-generated rule for "box-shadow: 0 1px 0 0 rgba(16,116,231,.5)" */
+  .link-mktg {
+    box-shadow: 0 1px 0 0 rgba(79, 140, 201, .5);
+    box-shadow: 0 1px 0 0 rgba(/*[[base-color-rgb]]*/, .5);
+  }
+  /* auto-generated rule for "box-shadow: 0 1px 0 0 #1074e7" */
+  .link-mktg:hover {
+    box-shadow: 0 1px 0 0 #4f8cc9;
+    box-shadow: 0 1px 0 0 /*[[base-color]]*/;
+  }
+  /* auto-generated rule for "box-shadow: 0 0 0 .2em rgba(203,36,49,.4)" */
+  .btn-danger:focus, body[class="page-responsive"] .btn-danger:focus {
+    box-shadow: 0 0 0 .2em rgba(255, 68, 68, .4);
+  }
+  /* auto-generated rule for "box-shadow: 0 1px 5px rgba(27,31,35,.15) !important" */
+  .box-shadow-medium, body[class="page-responsive"] .box-shadow-medium {
+    box-shadow: 0 1px 5px #000 !important;
+  }
+  /* auto-generated rule for "box-shadow: inset 0 0 0 1px #e1e4e8,0 2px 4px rgba(0,0,0,.15)" */
+  .action-card, .action-card:after, .action-card--code {
+    box-shadow: inset 0 0 0 1px #555;
+  }
+  /* auto-generated rule for "box-shadow: inset 0 0 0 1px #e1e4e8" */
+  .action-card-header, .action-card-controls {
+    box-shadow: inset 0 0 0 1px #555;
+  }
+  /* auto-generated rule for "box-shadow: inset 0 1px 0 0 #e1e4e8" */
+  .action-card-header, .action-card-controls {
+    box-shadow: inset 0 1px 0 0 #555;
+  }
+  /* auto-generated rule for "box-shadow: inset 0 -1px 0 #c6cbd1" */
+  kbd, body[class="page-responsive"] kbd {
+    box-shadow: inset 0 -2px 0 #343434;
+  }
+  /* auto-generated rule for "box-shadow: inset 0 -1px 0 #959da5" */
+  .markdown-body kbd, body[class="page-responsive"] .markdown-body kbd,
+  body.zhio .zhc-markdown kbd {
+    box-shadow: inset 0 -2px 0 #343434;
+  }
+  /* auto-generated rule for "box-shadow: 0 1px 0 0 #0058a2" */
+  html[prefix] .link-mono:hover {
+    box-shadow: 0 1px 0 0 /*[[base-color]]*/;
+  }
+  /* auto-generated rule for "fill: currentColor" */
+  .octicon, html[prefix] .octicon, body[class="page-responsive"] .octicon,
+  body.zhio .ReactVirtualized__Table__sortableHeaderIcon,
+  html.ghh-theme-classic .ghh .octicon {
+    fill: currentColor;
+  }
+  /* auto-generated rule for "color: #05264c" */
+  .full-commit p.commit-title, body[class="page-responsive"] .mobile.commit {
+    color: #bebebe;
+  }
+  /* auto-generated rule for "color: #05264c !important" */
+  .color-blue-9, body[class="page-responsive"] .color-blue-9 {
+    color: #bebebe !important;
+  }
+  /* auto-generated rule for "color: #333" */
+  .session-authentication .header-logo,
+  .session-authentication .auth-form-header, .intgrs-lstng-item-header,
+  .listgroup-item.disabled .listgroup-item-title, .billing-plans .name,
+  .billing-section .section-content, .lfs-data-icon.dark,
+  .milestone-title-link a, .org-name, .member-row,
+  .reinstate-org-member .reinstate-title,
+  .stats-group-stat.no-link:hover .stat-number, .stat-number,
+  .org-user-notice-content strong, .manage-memberships-tabs-item:hover,
+  .diffstat-summary strong, .clone-url-button > .clone-url-link,
+  .clone-url-button.selected > .clone-url-link,
+  .clone-url-button.selected > .clone-url-link:hover,
+  .oauth-app-info-container dl.keys dd, .protected-branch-pusher,
+  .typeahead-result, html[prefix] .text-emphasized, html[prefix] .Box-row-link,
+  html[prefix] .social-count, html[prefix] .form-control,
+  html[prefix] .form-select, html[prefix] p.explain strong,
+  html[prefix] .Counter--gray-light, html[prefix] .menu-item .octicon,
+  html[prefix] .tabnav-tab.selected,
+  html[prefix] .markdown-body span.frame span span,
+  html[prefix] .site-header-nav-item:hover,
+  html[prefix] .site-header-nav-item.active, html[prefix] .sub-nav h2 a,
+  html[prefix] .highlight-module .mega-octicon,
+  html[prefix] .octokit-language span, html[prefix] .headlines > li > a,
+  html[prefix] .js-current .standalone a,
+  html[prefix] .sidebar-module .disable > a, html[prefix] .content .anchor,
+  html[prefix] #markdown-toc li a, body[data-render-url] .click-for-more .button,
+  body.zhio .zh-form-control, body.zhio .zh-form-control-small,
+  body.zhio .zh-issue-event-dark, body.zhio .zh-connect-repository-container a,
+  body.zhio .zh-power .zh-pipeline-options, body.zhio .zh-board-menu-item .btn,
+  body.zhio .zh-reports .btn, body.zhio .zh-reports .btn:hover,
+  body.zhio .zh-mergetool-pipelines-dialog .zh-mergetool-info,
+  body.zhio .zh-mergetool-pipelines-dialog .zh-miniboard-wrapper .zh-miniboard-pipeline,
+  body.zhio .zh-epic-issue-header strong, body.zhio .zh-epic-issue-header-title,
+  body.zhio .zh-epic-issue-progress-text strong,
+  body.zhio .zh-select-menu-header .zh-select-menu-title,
+  body.zhio .zh-epic-header .zh-pipeline-is,
+  body.zhio .zh-epic-header .zh-pipeline-was,
+  body.zhio .zh-epic-header .zh-estimate-is,
+  body.zhio .zh-epic-header .zh-estimate-was,
+  body.zhio .zh-epic-header .zh-issue,
+  body.zhio .zh-epic-issue-list-item-title-link,
+  body.zhio .zh-epic-creator-issue-list .zh-epic-creator-issue-list-not-in-workspace,
+  body.zhio .zh-epic-form-control, body.zhio .zh-epic-form-control-small,
+  body.zhio .hljs, body.zhio .hljs-keyword, body.zhio .hljs-selector-tag,
+  body.zhio .hljs-subst, body.zhio .zhc-btn, body.zhio .zhu-text-important,
+  body.zhio .zhc-account-settings__section h3,
+  body.zhio .zhc-account-settings__section strong,
+  body.zhio .zhc-organization-admin-item__username, body.zhio .zhc-banner strong,
+  body.zhio .zhc-burndown-chart__stats__detail strong,
+  body.zhio .zhc-choose-organization__title,
+  body.zhio .zhc-choose-organization__section-title,
+  body.zhio .zhc-organization-item__name,
+  body.zhio .zhc-collapsible-control:hover.zhc-collapsible-control--grey:not(.zhc-collapsible-control--border),
+  body.zhio .zhc-control-chart-report__chart_stat .zhc-chart-emphasis,
+  body.zhio .zhc-add-dependency__error-message .zhu-font-bold,
+  body.zhio .zhc-empty-state h1, body.zhio .zhc-epic-pipeline-list--item__title,
+  body.zhio .zhc-error-page__header__title,
+  body.zhio .zhc-error-page__header__description,
+  body.zhio .zhc-integrations-item .zhc-integrations__repo,
+  body.zhio .zhc-integrations-item .zhc-integrations__service,
+  body.zhio .zhc-integrations-item .zhc-integrations__hook:first-child:not(:last-child),
+  body.zhio .zhc-issue-card__issue-title,
+  body.zhio .zhc-issue-card__heading__main,
+  body.zhio .zhc-issue-card__epic-filter,
+  body.zhio .zhc-issue-card-actions-content .zhc-dependency-items__header,
+  body.zhio .zhc-add-comment__username, body.zhio .zhc-comment__username,
+  body.zhio .zhc-issue-description, body.zhio .zhc-issue-meta__username,
+  body.zhio .zhc-new-issue-body__username, body.zhio .zhc-issue-item__title,
+  body.zhio .zhc-sidebar-assign-yourself--read-only:hover,
+  body.zhio .zhc-sidebar-epic-selector .zhc-sidebar-active-epics a,
+  body.zhio .zhc-sidebar-pipeline-selector__label,
+  body.zhio .zhc-sidebar-active-pipeline__name,
+  body.zhio .zhc-sidebar-pipeline-selector__button,
+  body.zhio .zhc-sidebar-pipeline-selector__button.zhc-sidebar-pipeline-selector__button--disabled:active,
+  body.zhio .zhc-sidebar-pipeline-selector__button.zhc-sidebar-pipeline-selector__button--disabled:focus,
+  body.zhio .zhc-sidebar-pipeline-selector__button.zhc-sidebar-pipeline-selector__button--disabled:hover,
+  body.zhio .zhc-sidebar-pipeline-selector__button.zhc-sidebar-pipeline-selector__button--disabled:active .zhc-sidebar-active-pipeline__name,
+  body.zhio .zhc-sidebar-pipeline-selector__button.zhc-sidebar-pipeline-selector__button--disabled:focus .zhc-sidebar-active-pipeline__name,
+  body.zhio .zhc-sidebar-pipeline-selector__button.zhc-sidebar-pipeline-selector__button--disabled:hover .zhc-sidebar-active-pipeline__name,
+  body.zhio .zhc-sidebar-selector-button,
+  body.zhio .zhc-sidebar-selector-button--no-hover:active .zhc-sidebar-selector-button__heading,
+  body.zhio .zhc-sidebar-selector-button--no-hover:focus .zhc-sidebar-selector-button__heading,
+  body.zhio .zhc-sidebar-selector-button--no-hover:hover .zhc-sidebar-selector-button__heading,
+  body.zhio .zhc-issues-list-item__title a,
+  body.zhio .zhc-issues-list-item__issue_number, body.zhio .zhc-login__content,
+  body.zhio .zhc-manage-plan__renewal-date strong,
+  body.zhio .zhc-merge-repo-finder__header,
+  body.zhio .zhc-merge-repo-finder__header__text,
+  body.zhio .zhc-merge-repo-finder-input__label,
+  body.zhio .zhc-merging-tool-pipeline-card__repo-name,
+  body.zhio .zhc-merging-tool-pipeline-card--all-issues .zhc-merging-tool-pipeline-card__issue-count,
+  body.zhio .zhc-merging-tool-repo-dropdown .zhc-selection-button,
+  body.zhio .zhc-merging-tool-repo-dropdown__repo-name,
+  body.zhio .zhc-milestone-panel__title,
+  body.zhio .zhc-milestone-start-date__date,
+  body.zhio .zhc-multi-action-placeholder__primary-text,
+  body.zhio .zhc-app-notification__title,
+  body.zhio .zhc-notifications-body__header__title,
+  body.zhio .zhc-notifications-manager__item-name,
+  body.zhio .zhc-notifications-manager__header,
+  body.zhio .zhc-pipeline-form__input, body.zhio .zhc-pipeline-form__text-area,
+  body.zhio .zhc-pr-issue-connector__issue__title a,
+  body.zhio .zhc-release-connected-repos-dropdown__repo-item,
+  body.zhio .zhc-release-event__item.zhc-release-event__item--author,
+  body.zhio .zhc-release-event__item.zhc-release-event__item--scope,
+  body.zhio .zhc-release-event__item--date--highlighted,
+  body.zhio .zhc-release-event-link a,
+  body.zhio .zhc-release--no-issues__content h2,
+  body.zhio .zhc-release-report__date .zhc-release-report__date__value,
+  body.zhio .zhc-release-report__date .zhc-due-date,
+  body.zhio .zhc-reports-date-range .zhc-reports-date-range__date-range,
+  body.zhio .zhc-reports-date-range .zhc-dropdown--reports-dates .zhc-selection-button__title .zhc-reports-date-range__date-range,
+  body.zhio .zhc-reports-date-range .DateRangePickerInput .DateInput .DateInput__display-text,
+  body.zhio .zhc-reports-date-range .CalendarMonth__caption,
+  body.zhio .zhc-reports-date-range .DayPicker__week-header,
+  body.zhio .zhc-report-card__title,
+  body.zhio .zhc-report-tabs__nav .zhc-report-tabs__nav__item:hover,
+  body.zhio .zhc-report-tabs__nav .zhc-report-tabs__nav__item--active,
+  body.zhio .zhc-request-license-text, body.zhio .zhc-selection-list__header,
+  body.zhio .zhc-selection-list__header__text,
+  body.zhio .zhc-shortcuts-guide__section h2, body.zhio .zhc-sidebar-nav-item,
+  body.zhio .zhc-sidebar-nav-item__link,
+  body.zhio .zhc-sidebar-nav-item__sub-item:hover,
+  body.zhio .zhc-sidebar-profile__name,
+  body.zhio .zhc-tabs--dropdown .zhc-tabs__nav-item--active,
+  body.zhio .zhc-tabs--dropdown .zhc-tabs__nav-item--active:hover,
+  body.zhio .zhc-tutorial-card__title, body.zhio .zhc-username,
+  body.zhio .zhc-workspace-switcher-empty__title,
+  body.zhio .zhc-workspace-switcher-item,
+  body.zhio .zhc-workspace-switcher-item__search-terms {
+    color: #bebebe;
+  }
+  /* auto-generated rule for "color: #333 !important" */
+  html[prefix] .link-gray-dark, body.zhio .zhu-color-text {
+    color: #bebebe !important;
+  }
+  /* auto-generated rule for "color: #3c4146" */
+  html[prefix] .text-alpha, html[prefix] .text-beta, html[prefix] .text-delta,
+  html[prefix] .text-gamma, html[prefix] h1, html[prefix] h2, html[prefix] h3,
+  html[prefix] h4, html[prefix] h5, html[prefix] .link-muted:hover,
+  html[prefix] .menu-item.selected, html[prefix] .header-enterprise-version {
+    color: #bebebe;
+  }
+  /* auto-generated rule for "color: #3c4146 !important" */
+  html[prefix] .text-black {
+    color: #bebebe !important;
+  }
+  /* auto-generated rule for "color: #444d56" */
+  .ellipsis-expander, .hidden-text-expander a, .subnav-search-context .btn,
+  .page-responsive .HeaderMenu-link, .illflow-item .illflow-item-heading,
+  .action-card-syntax, .SegmentedNav .gpr-testimonial-nav-link.selected,
+  .markdown-body kbd, .email-format .email-hidden-toggle a,
+  .commit .commit-title, .commit .commit-title a, .commit-tease-sha,
+  .timeline-commits .author, .timeline-commits .commit-message > code a,
+  .full-commit .branches-list li, .full-commit .sha-block > .sha,
+  .full-commit .sha-block > a, .branches-tag-list li:first-child, kbd,
+  .pagehead-tabs-item .Counter, .reponav-item .Counter, .protip-callout,
+  .render-notice, .select-menu-header .close-button:hover,
+  .select-menu-header .octicon:hover, .select-menu-action,
+  table.capped-list .octicon, .keyboard-mappings,
+  body[class="page-responsive"] .subnav-search-context .btn,
+  body[class="page-responsive"] .markdown-body kbd,
+  body[class="page-responsive"] kbd,
+  body[class="page-responsive"] .list-item .byline strong,
+  body[class="page-responsive"] .list-options .selected > .octicon,
+  body[class="page-responsive"] .diff-view .file .meta,
+  body[class="page-responsive"] .diff-view .file .empty,
+  body[class="page-responsive"] .discussion-block-title .username,
+  body[class="page-responsive"] .discussion-block-meta .editor,
+  body[class="page-responsive"] .bubble .commit-message,
+  body[class="page-responsive"] .discussion-event .branch,
+  body[class="page-responsive"] .issue-event strong,
+  body[class="page-responsive"] .cross-reference .bubble-content a,
+  body[class="page-responsive"] .breadcrumb strong,
+  body[class="page-responsive"] .tabs > a.selected,
+  body[class="page-responsive"] .pagination a,
+  body[class="page-responsive"] .pagination em,
+  body[class="page-responsive"] .pagination span,
+  body[class="page-responsive"] .latest-commit .bubble-content strong,
+  body[class="page-responsive"] .render-notice, body.zhio .zhc-markdown kbd {
+    color: #afafaf;
+  }
+  /* auto-generated rule for "color: #444d56 !important" */
+  .color-gray-7, body[class="page-responsive"] .color-gray-7 {
+    color: #afafaf !important;
+  }
+  /* auto-generated rule for "color: #1b1f23" */
+  .tooltipped:before, .jump-to-suggestions-path, .MarketingBody ol strong,
+  .MarketingBody ul strong, .markdown-body h1 .octicon-link,
+  .markdown-body h2 .octicon-link, .markdown-body h3 .octicon-link,
+  .markdown-body h4 .octicon-link, .markdown-body h5 .octicon-link,
+  .markdown-body h6 .octicon-link, .tooltipped::before,
+  body[class="page-responsive"] .markdown-body h1 .octicon-link,
+  body[class="page-responsive"] .markdown-body h2 .octicon-link,
+  body[class="page-responsive"] .markdown-body h3 .octicon-link,
+  body[class="page-responsive"] .markdown-body h4 .octicon-link,
+  body[class="page-responsive"] .markdown-body h5 .octicon-link,
+  body[class="page-responsive"] .markdown-body h6 .octicon-link,
+  body[class="page-responsive"] .jump-to-suggestions-path {
+    color: #afafaf;
+  }
+  /* auto-generated rule for "color: #1b1f23 !important" */
+  .subnav-link.selected {
+    color: #afafaf !important;
+  }
+  /* auto-generated rule for "color: #666" */
+  .billing-addon-items .discounted-original-price, .developer-thanks .hook,
+  .notifications-list .confirmation, .repo-subscription-container .intro,
+  .subscriptions-content .repo-icon, .orghead, .vcard-username, .pulse-section,
+  .repo-file-upload-target, .repo-file-upload-tree-target,
+  .repo-file-upload-file-wrap .remove-file:hover,
+  .mini-repo-list-item .repo-icon, .edit-profile-avatar .drag-and-drop,
+  .user-key-email-unverified, .email-preference-exceptions h5,
+  .collaborators .collab-info, html[prefix] .btn .counter,
+  html[prefix] .form-checkbox .note, html[prefix] .hfields .form-group dt label,
+  html[prefix] h2.account, html[prefix] p.explain, html[prefix] .counter,
+  html[prefix] .tabnav-tab, html[prefix] .tabnav-extra,
+  html[prefix] .subnav-item, html[prefix] .headlines > li,
+  html[prefix] .sidebar-module ul h3, html[prefix] .sidebar-module ul ul li,
+  html[prefix] h2 span.step, html[prefix] .content dt,
+  html[prefix] .content .full-image:hover .octicon,
+  html[prefix] .full-image:hover .mini-icon,
+  body[data-render-url] .render-message a,
+  body[data-render-url] .render-view-modes li,
+  html.refined-github body > .footer li a, body.zhio .burndown-chart-tip,
+  body.zhio .zh-issue-list .table-list-header, body.zhio .zh-select-menu-modal,
+  body.zhio .zh-epic-creator-placeholder-bottom a, body.zhio .zhc-btn--secondary,
+  body.zhio .zhc-btn--secondary-bordered,
+  body.zhio .zhc-btn--text-secondary-dark,
+  body.zhio .zhc-confirm-dialog__actions .zhc-btn--text,
+  body.zhio .zhc-confirm-dialog__footer,
+  body.zhio .zhc-account-details__item--edit__info-message,
+  body.zhio .zhc-billing-history__item:first-child,
+  body.zhio .zhc-cancel-subscription__warning,
+  body.zhio .zhc-remove-licenses__subtext,
+  body.zhio .zhc-account-settings__section,
+  body.zhio .zhc-account-settings__link, body.zhio .zhc-banner,
+  body.zhio .zhc-board-loading__message,
+  body.zhio .zhc-board-onboarding--mobile .zhc-board-onboarding__content__text__description,
+  body.zhio .zhc-checkout-box__input-button, body.zhio .zhc-checkout-box__meta,
+  body.zhio .zhc-checkout-box__card-number, body.zhio .zhc-checkout-box__cancel,
+  body.zhio .zhc-organization-item__personal, body.zhio .zhc-billing__period,
+  body.zhio .zhc-billing__title, body.zhio .zhc-dashboard-nav__item--secondary,
+  body.zhio .DateRangePickerInput__arrow:after, body.zhio .DateInput,
+  body.zhio .DateInput__display-text--has-input,
+  body.zhio .DayPicker--horizontal .DayPicker__nav--prev,
+  body.zhio .DayPicker--horizontal .DayPicker__nav--next,
+  body.zhio .CalendarMonth__caption, body.zhio .CalendarDay,
+  body.zhio .DayPicker__week-header, body.zhio .zhc-dependency-color-grey,
+  body.zhio .zhc-dependency-list__issue--completed .zhc-dependency-list__issue__title a,
+  body.zhio .zhc-dependency-type-dropdown, body.zhio .zhc-export-to-csv,
+  body.zhio .zhc-filter-tags__options, body.zhio .zhc-footer__wrapper,
+  body.zhio .zhc-footer__terms a, body.zhio .zhc-info-alert,
+  body.zhio .zhc-integrations-section .zhc-integrations-section__form-label,
+  body.zhio .zhc-integrations-list__header, body.zhio .zhc-issue-card__main,
+  body.zhio .zhc-comment__timestamp, body.zhio .zhc-comment__timestamp a,
+  body.zhio .zhc-issue-notification-banner,
+  body.zhio .zhc-item-table__meta-title, body.zhio .zhc-manage-plan__subtitle,
+  body.zhio .zhc-manage-plan__renewal-date, body.zhio .zhc-merge-repo-finder,
+  body.zhio .zhc-merging-tool__warning,
+  body.zhio .zhc-merging-tool-repo-dropdown__org-name,
+  body.zhio .zhc-milestone-modal__characters-left,
+  body.zhio .zhc-milestone-panel, body.zhio .zhc-milestone-title__description,
+  body.zhio .zhc-multi-action-status, body.zhio .zhc-my-info__gh-info-text,
+  body.zhio .zhc-my-info__terms, body.zhio .zhc-my-info__delete p,
+  body.zhio .zhc-notifications-manager__item-status,
+  body.zhio .zhc-subscription-menu__item-title,
+  body.zhio .zhc-subscription-menu-item__title,
+  body.zhio .zhc-notifications-sidebar__item,
+  body.zhio .zhc-pipeline-header__meta, body.zhio .zhc-release-event,
+  body.zhio .zhc-release-progress--diff,
+  body.zhio .zhc-release-progress--no-prediction,
+  body.zhio .zhc-release-report__date,
+  body.zhio .zhc-release-report__description,
+  body.zhio .zhc-release-report-create__info,
+  body.zhio .zhc-report-loading__title,
+  body.zhio .zhc-reports-date-range .zhc-dropdown--reports-dates .zhc-selection-list .zhc-reports-date-range__date-range,
+  body.zhio .zhc-report-card__section, body.zhio .zhc-report-card__secondary-cta,
+  body.zhio .zhc-report-tabs__nav,
+  body.zhio .zhc-report-tabs__nav .zhc-report-tabs__nav__item--active:hover,
+  body.zhio .zhc-report-tabs__filters, body.zhio .zhc-selection-list,
+  body.zhio .zhc-shortcut-indicators, body.zhio .zhc-shortcuts-guide__nav-item,
+  body.zhio .zhc-shortcuts-guide__section, body.zhio .zhc-board-settings-item,
+  body.zhio .zhc-sidebar-profile__item, body.zhio .zhc-tabs__nav-item,
+  body.zhio .zhc-tag__text, body.zhio .zhc-tutorial-checklist-modal__navigation,
+  body.zhio .zhc-upgrade-to-growth__subtext,
+  body.zhio .zhc-upgrade-to-growth__list,
+  body.zhio .zhc-workspace-form-loading__header,
+  body.zhio .zhc-workspace-form-section__tip,
+  body.zhio .zhc-workspace-form__subtext,
+  body.zhio .zhc-current-workspace__description,
+  body.zhio .zhc-workspace-switcher-query-info,
+  body.zhio .zhc-workspace-switcher-search-results__no-results__header,
+  body.zhio .zhc-workspace-switcher-empty__body,
+  body.zhio .zhc-workspace-switcher-item__subtitle {
+    color: #8e8e8e;
+  }
+  /* auto-generated rule for "color: #666 !important" */
+  body.zhio .zhu-color-text-secondary-dark, body.zhio .zhu-text-secondary-dark {
+    color: #8e8e8e !important;
+  }
+  /* auto-generated rule for "color: #6a737d" */
+  ::placeholder, .UnderlineNav-item:focus .UnderlineNav-octicon,
+  .UnderlineNav-item:hover .UnderlineNav-octicon,
+  .UnderlineNav-item.selected .UnderlineNav-octicon,
+  .jump-to-suggestions-path .jump-to-octicon, .subnav-link,
+  .home-hero-signup .form-control-note,
+  .SegmentedNav .gpr-testimonial-nav-link:hover, .markdown-body blockquote,
+  .markdown-body h6, .table-list, .autocomplete-item .organization-member,
+  .full-commit .branches-list li.loading,
+  .full-commit .branches-list li.pull-request, .branches-tag-list li.loading,
+  .commit-branches, .table-of-contents .octicon-diff-renamed,
+  .toc-select .select-menu-item-icon.octicon-diff-renamed,
+  .conversation-list-heading, .simple-conversation-list,
+  .simple-conversation-list > li .num, .deployment-status-label,
+  .list-group-item .list-group-item-summary a.quiet, .draft.octicon,
+  .select-menu-tabs .select-menu-tab-nav, .select-menu-tabs a,
+  .select-menu-item.disabled, .select-menu-item.disabled.selected,
+  .select-menu-item[aria-disabled=true], .select-menu-item[disabled],
+  .select-menu-item.disabled .description,
+  .select-menu-item.disabled.selected .description,
+  .select-menu-item[aria-disabled=true] .description,
+  .select-menu-item[disabled] .description,
+  .select-menu-item .octicon-circle-slash, .billing-addon-items .addon-cost,
+  .payment-history .refunded .status, .plan-choice-exp,
+  .blame-commit-date[data-heat="10"], .blame-hunk:hover .reblame-link,
+  ul.comparison-list > li.title, .admin-options-block .disabled,
+  .admin-options-block .disabled .note, .business-menu .business-sub-menu-item,
+  .check-annotation-notice .annotation-title, .code-list .full-path a,
+  .deployments-timeline-icon.is-inactive, .graphs .dir, .delete-topic-button,
+  .delete-topic-link, .topic-tag-action .add-topic-button,
+  .topic-tag-action .remove-topic-button, .hook-item .description,
+  .hook-item.inactive .icon-for-inactive, .hook-item.mute .icon-for-mute,
+  .hook-item.pending .icon-for-pending,
+  .hook-deliveries-list .item-status.pending, .hook-delivery-time,
+  .label-select-menu .selected .octicon-circle-slash,
+  .repository-lang-stats ol.repository-lang-stats-numbers li > a,
+  .repository-lang-stats ol.repository-lang-stats-numbers li > span,
+  .select-menu-item-disabled, .select-menu-item-disabled:hover .octicon,
+  .page-new-repo .form-checkbox.disabled,
+  .oauth-permissions-details.default:not(.delete) .access-details,
+  .oauth-permissions-details.default:not(.delete) .permission-title,
+  .oauth-permissions-details.none .access-details,
+  .oauth-permissions-details.none .permission-title,
+  .oauth-application-whitelist .edit-link, .oauth-application-info .app-info,
+  .developer-app-item .developer-app-list-meta,
+  .org-insights-cards [role=tab][aria-selected=true] .UnderlineNav-octicon,
+  .export-actions a, .project-card blockquote, .vcard-detail .octicon,
+  .profile-timeline-card .issue-meta-section .octicon, .profile-rollup-toggle,
+  .mini-repo-list-item .stars, .numbers-summary .octicon,
+  table.files td .simplified-path, table.files td.message,
+  table.files td.message a, table.files td.age,
+  .settings-email .email-actions .settings-remove-email.settings-disabled-remove-email,
+  .setup-creditcard-form .form-group select:invalid,
+  .user-status-emoji-tab[role=tab][aria-selected=true] .UnderlineNav-octicon,
+  .gist-quicksearch-results .gist-quicksearch-result-header,
+  .gist-quicksearch-results .select-menu-item h4,
+  .gist-quicksearch-results .select-menu-item span,
+  body[class="page-responsive"] ::placeholder,
+  body[class="page-responsive"] .markdown-body blockquote,
+  body[class="page-responsive"] .markdown-body h6,
+  body[class="page-responsive"] .jump-to-suggestions-path .jump-to-octicon,
+  body[class="page-responsive"] .list-item .meta,
+  body[class="page-responsive"] .files-list .simplified-path,
+  body[class="page-responsive"] .mobile-toc .switcher-option .octicon-diff-renamed,
+  body[class="page-responsive"] .cross-reference .bubble-title,
+  body[class="page-responsive"] .cross-reference .bubble-title a,
+  body[class="page-responsive"] .timeline-review-icon .octicon,
+  body[class="page-responsive"] .check-annotation-notice .annotation-title,
+  body[class="page-responsive"] .user-status-emoji-tab[role=tab][aria-selected=true] .UnderlineNav-octicon,
+  html.ghh-theme-classic .ghh-readme blockquote,
+  html.ghh-theme-classic .ghh-issue-body blockquote {
+    color: #8e8e8e;
+  }
+  body[class="page-responsive"] ::-webkit-input-placeholder {
+    color: #8e8e8e;
+  }
+  :-ms-input-placeholder, ::-ms-input-placeholder {
+    color: #8e8e8e;
+  }
+  /* auto-generated rule for "color: #6a737d !important" */
+  .color-gray-5, .text-gray-light,
+  .select-menu-item.selected .octicon-circle-slash.select-menu-item-icon,
+  .select-menu-item-disabled:hover, body[class="page-responsive"] .color-gray-5,
+  body[class="page-responsive"] .text-gray-light {
+    color: #8e8e8e !important;
+  }
+  /* auto-generated rule for "color: #959da5" */
+  p.explain .octicon, .UnderlineNav-octicon,
+  .home-hero-signup .form-control-note .notice-highlight, .btn-octicon.disabled,
+  .btn-octicon.disabled:hover, .commit-id,
+  .signed-commit-header .octicon-unverified, .footer-octicon:hover,
+  .repohead h1 .octicon, .license-summary-octicon, .neutral-check,
+  .CheckStep-line .CheckStep-line-number,
+  .CheckStep-line .CheckStep-line-timestamp, .CheckStep .log-line-info,
+  .CheckStep .log-line-verbose, .CheckStep .ansifg-gr,
+  .dashboard-notice .dismiss, .svg-tip, .page-new-repo .octicon-repo,
+  .news .alert .octicon, .news .alert .time, .news .alert .title .subtle,
+  .org-insights-cards .org-insights-card-legend, .team-member-list .invite-icon,
+  .team-member-list-avatar .octicon, .branch-infobar .muted-link .octicon,
+  .shelf-dismiss, .email-suggestion .octicon-mail,
+  .gist-quicksearch-results .gist-quicksearch-no-results,
+  body[class="page-responsive"] footer li,
+  body[class="page-responsive"] .discussion-header .branches,
+  body[class="page-responsive"] .discussion-starting-comment .discussion-title .num,
+  body[class="page-responsive"] .issue-event-icon,
+  body[class="page-responsive"] .timeline-review-comment-thread-container.dead .octicon,
+  body[class="page-responsive"] .timeline-commits-container .octicon-repo-push,
+  body[class="page-responsive"] .commit-meta a {
+    color: #757575;
+  }
+  /* auto-generated rule for "color: #959da5 !important" */
+  .color-gray-4, body[class="page-responsive"] .color-gray-4 {
+    color: #757575 !important;
+  }
+  /* auto-generated rule for "color: #767676" */
+  .link-small, .credit-card.normal .signature,
+  .org-creation-questions .question-title i,
+  .user-identification-questions .question-title i,
+  html[prefix] .btn-outline.disabled, html[prefix] .btn-outline.disabled:hover,
+  html[prefix] .btn-outline:disabled, html[prefix] .btn-outline:disabled:hover,
+  html[prefix] .note, html[prefix] .drag-and-drop,
+  html[prefix] .drag-and-drop-error-info,
+  html[prefix] .filter-list.pjax-active .filter-item, html[prefix] .filter-item,
+  html[prefix] .subnav-search-input, html[prefix] .pullquote, html[prefix] body,
+  html[prefix] .lead, html[prefix] .link-muted, html[prefix] .btn,
+  html[prefix] .sub-nav ul a, html[prefix] a.card.bg-gray-light,
+  body.zhio .zh-markdown-body,
+  body.zhio .zh-reports .stats-item--issues .zh-estimate-badge-closed,
+  body.zhio .zh-reports .stats-item--issues strong,
+  body.zhio .zh-timeline-comment-header,
+  body.zhio .zh-merge-repository-body .zh-open-cross-organization-btn,
+  body.zhio .zh-epic-issue-header, body.zhio .zh-epic-issue-progress-text,
+  body.zhio .zh-discussion-sidebar-heading,
+  body.zhio .zh-reload-update-prompt-content,
+  body.zhio .zh-epic-issue-list-item-number,
+  body.zhio .zh-epic-issue-list-item-status,
+  body.zhio .zh-epic-creator-header-label, body.zhio .zh-progress-title,
+  body.zhio .zh-epic-creator-empty span,
+  body.zhio .zh-epic-pipeline-selector-name,
+  body.zhio .zh-epic-issue-list-empty span {
+    color: #767676;
+  }
+  html[prefix] #searchfield::-moz-placeholder,
+  html[prefix] #searchfield:-moz-placeholder {
+    color: #767676;
+  }
+  html[prefix] #searchfield::-webkit-input-placeholder {
+    color: #767676;
+  }
+  html[prefix] #searchfield:-ms-input-placeholder {
+    color: #767676;
+  }
+  /* auto-generated rule for "color: #767676 !important" */
+  html[prefix] .text-gray, html[prefix] .link-gray, html[prefix] .muted-link,
+  html[prefix] .text-default, body.zhio .zh-muted-link, body.zhio .zh-text-muted {
+    color: #767676 !important;
+  }
+  /* auto-generated rule for "color: #a3aab1" */
+  .blankslate-icon, .gh-header-number,
+  .select-menu-text-filter input::placeholder, ul.comparison-list > li .octicon,
+  .team-project-suggestion-number, body[class="page-responsive"] footer .octicon,
+  body[class="page-responsive"] .diff-view .file .meta .octicon-file {
+    color: #757575;
+  }
+  .select-menu-text-filter input:-ms-input-placeholder,
+  .select-menu-text-filter input::-ms-input-placeholder {
+    color: #757575;
+  }
+  /* auto-generated rule for "color: #c3c8cf" */
+  .discussion-sidebar-item .muted-icon, .discussion-sidebar-toggle .octicon,
+  .deployment-meta .octicon {
+    color: #5a5a5a;
+  }
+  /* auto-generated rule for "color: #c6cbd1" */
+  .subnav-search-icon, .locked-conversation .preview-tab,
+  .locked-conversation .write-tab, .commit-group-title .octicon-git-commit,
+  .table-of-contents .toc-diff-stats .octicon, .footer-octicon, .steps li,
+  .select-menu-header .close-button, .select-menu-header .octicon,
+  body[class="page-responsive"] .subnav-search-icon,
+  body[class="page-responsive"] .list-action-form > .btn-link,
+  body[class="page-responsive"] .mobile-toc .switcher-option .octicon,
+  body[class="page-responsive"] .thread-subscription-status .octicon-radio-tower,
+  body[class="page-responsive"] .pagination .disabled,
+  body[class="page-responsive"] .pagination .gap {
+    color: #5a5a5a;
+  }
+  /* auto-generated rule for "color: #d1d5da" */
+  .pagination .disabled, .pagination .disabled:hover, .pagination .gap,
+  .pagination .gap:hover, .action-card-syntax:before,
+  .SegmentedNav .gpr-testimonial-nav-link, .commit-icon,
+  .prose-diff.collapsed .rich-diff-level-zero.expandable .octicon,
+  .prose-diff.collapsed .rich-diff-level-zero.expandable:only-child:before,
+  .prose-diff > .markdown-body li.added.moved-down .octicon,
+  .prose-diff > .markdown-body li.added.moved-up .octicon, .reblame-link,
+  .topic-box .unstarred, .notification-actions .unsaved-notification {
+    color: #404040;
+  }
+  /* auto-generated rule for "color: #d1d5da !important" */
+  .color-gray-3, body[class="page-responsive"] .color-gray-3 {
+    color: #404040 !important;
+  }
+  /* auto-generated rule for "color: #4183C4" */
+  html[prefix] .site-header-nav .dropdown-menu a, html[prefix] a,
+  body[data-render-url] .render-info .message a,
+  body.zhio .zhc-milestone-modal__connected-repos__select-repos,
+  body.zhio .zhc-pipeline__load-more {
+    color: rgba(79, 140, 201, .9);
+    color: rgba(/*[[base-color-rgb]]*/, .9);
+  }
+  /* auto-generated rule for "color: #4183C4 !important" */
+  body.zhio .zh-pipeline-issue-toggler:hover {
+    color: rgba(79, 140, 201, .9) !important;
+    color: rgba(/*[[base-color-rgb]]*/, .9) !important;
+  }
+  /* auto-generated rule for "color: #005b9e" */
+  html[prefix] .sub-nav ul a:hover,
+  html[prefix] .sidebar-module ul ul li a:hover, html[prefix] a:active,
+  html[prefix] a:hover {
+    color: rgba(79, 140, 201, 1);
+    color: rgba(/*[[base-color-rgb]]*/, 1);
+  }
+  /* auto-generated rule for "color: rgba(27,31,35,.6)" */
+  .branch-name, .blob-num:hover {
+    color: #9daccc;
+  }
+  /* auto-generated rule for "color: rgba(27,31,35,.85)" */
+  .boxed-group-warning, .intro-shelf {
+    color: rgba(230, 230, 230, .85);
+  }
+  /* auto-generated rule for "color: rgba(27,31,35,.7)" */
+  .blob-code-hunk, .blob-num-expandable, .blob-num-hunk,
+  .discussion-item-private, .integrations-install-target .octicon-lock,
+  .code-list-item-private .blob-num a,
+  .code-list-item-private .divider .blob-code,
+  .code-list-item-private .divider .blob-num, .project-pane-close:hover,
+  .private .mini-repo-list-item .repo-icon, .shelf-dismiss .close-button,
+  .intro-shelf .shelf-lead,
+  body[class="page-responsive"] .repo-list .octicon-lock,
+  body[class="page-responsive"] .cross-reference .bubble-title .octicon-lock {
+    color: rgba(230, 230, 230, .7);
+  }
+  /* auto-generated rule for "color: rgba(27,31,35,.3)" */
+  .btn-outline.disabled, .btn-outline:disabled, .commit .commit-title.blank,
+  .commit .commit-title.blank a, .blob-num, .blob-num.non-expandable:hover,
+  .pagehead-tabs-item .octicon, .reponav-item .octicon,
+  .blame-commit-message .message.blank, .pinned-gist-blob-num:hover,
+  .gist-quicksearch-results .select-menu-item .octicon-gist,
+  body[class="page-responsive"] .diff-view .file .blob-num {
+    color: rgba(230, 230, 230, .3);
+  }
+  /* auto-generated rule for "color: hsla(0,0%,100%,.5)" */
+  .select-menu-item.navigation-focus.disabled, .select-menu-item:hover.disabled,
+  .select-menu-item[aria-disabled=true]:hover,
+  .select-menu-item[aria-selected=true].disabled,
+  .select-menu-item[disabled]:hover {
+    color: hsla(0, 0%, 100%, .5);
+  }
+  /* auto-generated rule for "color: hsla(0,0%,100%,.6)" */
+  .jumbotron-codelines, .select-menu-item.navigation-focus.disabled .description,
+  .select-menu-item:hover.disabled .description,
+  .select-menu-item[aria-disabled=true]:hover .description,
+  .select-menu-item[aria-selected=true].disabled .description,
+  .select-menu-item[disabled]:hover .description {
+    color: hsla(0, 0%, 100%, .6);
+  }
+  /* auto-generated rule for "color: hsla(0,0%,100%,.75)" */
+  .btn-primary.disabled, .btn-primary:disabled, .btn-purple.disabled,
+  .btn-purple:disabled, .btn-blue.disabled, .btn-blue:disabled,
+  .page-responsive .HeaderMenu-link:hover,
+  .page-responsive .HeaderMenu-details[open] .HeaderMenu-link,
+  .HeaderMenu-link:hover, .HeaderMenu-details[open] .HeaderMenu-link,
+  .header-search-input::placeholder, .reponav-wrapper .reponav,
+  .reponav-wrapper .reponav-item, .btn-blurple.disabled, .btn-blurple:disabled,
+  .project-full-screen .project-header,
+  body[class="page-responsive"] .HeaderMenu-link:hover,
+  body[class="page-responsive"] .HeaderMenu-details[open] .HeaderMenu-link,
+  body[class="page-responsive"] .header-search-input::placeholder,
+  body[class="page-responsive"] .btn-primary.disabled,
+  body[class="page-responsive"] .btn-primary:disabled,
+  body[class="page-responsive"] .reponav,
+  body[class="page-responsive"] .reponav-item {
+    color: hsla(0, 0%, 100%, .75);
+  }
+  body[class="page-responsive"] .header-search-input::-webkit-input-placeholder {
+    color: hsla(0, 0%, 100%, .75);
+  }
+  .header-search-input:-ms-input-placeholder,
+  .header-search-input::-ms-input-placeholder {
+    color: hsla(0, 0%, 100%, .75);
+  }
+  /* auto-generated rule for "color: hsla(0,0%,100%,.75) !important" */
+  .HeaderMenu--logged-out .header-search-input::placeholder,
+  .page-responsive .HeaderMenu--logged-out .header-search-input::placeholder,
+  .project-full-screen .project-header .project-header-link,
+  body[class="page-responsive"] .HeaderMenu--logged-out .header-search-input::placeholder {
+    color: hsla(0, 0%, 100%, .75) !important;
+  }
+  body[class="page-responsive"] .HeaderMenu--logged-out .header-search-input::-webkit-input-placeholder,
+  .page-responsive .HeaderMenu--logged-out .header-search-input::-webkit-input-placeholder {
+    color: hsla(0, 0%, 100%, .75) !important;
+  }
+  .HeaderMenu--logged-out .header-search-input:-ms-input-placeholder,
+  .HeaderMenu--logged-out .header-search-input::-ms-input-placeholder,
+  .page-responsive .HeaderMenu--logged-out .header-search-input:-ms-input-placeholder,
+  .page-responsive .HeaderMenu--logged-out .header-search-input::-ms-input-placeholder {
+    color: hsla(0, 0%, 100%, .75) !important;
+  }
+  /* auto-generated rule for "fill: #959da5" */
+  .activity-overview-percentage, .contrib-person .midlabel,
+  .donut-chart > .neutral, .org-insights-graph-canvas .axis text {
+    fill: #757575;
+  }
+  /* auto-generated rule for "color: #0366d6" */
+  .template-previews .discussion-sidebar-heading:hover, .zeroclipboard-link, a,
+  .Box-row.navigation-focus .Box-row--drag-button, .Box-row-link:hover,
+  .btn-blue .Counter, .btn-outline, .btn-outline.selected .Counter,
+  .btn-outline:active .Counter, .btn-outline:hover .Counter,
+  [open] > .btn-outline .Counter, .social-count:hover, .btn-link,
+  .drag-and-drop-error-info a, a.tabnav-extra:hover, .pagination a,
+  .pagination em, .pagination span, .btn-outline-mktg:hover, .link-mktg:hover,
+  .illflow-blue .illflow-item .illflow-item-heading, .MarketingBody-lead a:hover,
+  a.branch-name, .ajax-pagination-form .ajax-pagination-btn, .btn-invisible,
+  .btn-invisible.selected, .btn-invisible.zeroclipboard-is-active,
+  .btn-invisible.zeroclipboard-is-hover, .btn-invisible:active,
+  .btn-invisible:focus, .btn-invisible:hover, .btn-octicon:hover,
+  .commit .commit-title .issue-link, .commit-link,
+  .timeline-commits .commit-message > code a:hover, .commit-id:hover,
+  .discussion-sidebar-item .muted-icon:hover, .discussion-sidebar-toggle:hover,
+  .milestone-name:hover, .sidebar-assignee .assignee:hover,
+  .participation a:hover, .timeline-comment-action:focus,
+  .timeline-comment-action:hover, .discussion-item-link:hover,
+  .discussion-item-entity:hover, .discussion-item-ref-title .title-link:hover,
+  .discussion-item-help:hover, .steps li.current .octicon,
+  .prose-diff .show-rich-diff, .select-menu-action:hover,
+  .select-menu-new-item-form .octicon, .marketing-hero-octicon .octicon,
+  .intgrs-lstng-item-link:hover .intgrs-lstng-item-header,
+  .intgr-admin-link:hover .octicon, .listgroup-item:hover .link-small,
+  .rule-type-conditions, .code-list .blob-num a:hover, .coupon-icon,
+  .dashboard-notice .octicon-organization,
+  .dashboards-overview-cards .summary-stats .metric-1,
+  .exploregrid-item:hover .exploregrid-item-title, .issues-reset-query:hover,
+  .milestone-title-link a:hover, .milestone-description .expand-more,
+  a.task-progress:hover, .notifications .notifications-more > a,
+  .notifications-sso-prompt em, .notification-actions .btn-link:hover,
+  .oauth-application-whitelist .edit-link:hover,
+  .developer-app-item .developer-app-name:hover,
+  .org-insights-card-legend .metric-0, .export-actions a:hover,
+  .member-row a:hover, .invite-team-member-list .team-link,
+  .stats-group-stat:hover, .stats-group-stat:hover .stat-number,
+  .ldap-memberships-list .edit,
+  .project-comment-body-hover .octicon-pencil:hover,
+  .project-comment-title-hover .octicon-pencil:hover,
+  .profile-rollup-toggle:hover, .numbers-summary a:hover,
+  table.files td.message a:hover, .session-details:hover .octicon,
+  .setup-header .lead a:hover, .shelf-dismiss:hover,
+  .orgs-help-item-octicon .octicon, .orgs-help-dismiss:hover,
+  .team-member-ellipsis:hover,
+  .tree-browser-result[aria-selected=true] .octicon-chevron-right,
+  .tree-browser-result mark, .toolbar-commenting .dropdown-item:hover,
+  .toolbar-commenting .dropdown-item:focus, .toolbar-item .menu-target:hover,
+  .toolbar-item:hover, .toolbar-item .menu-target:focus, .toolbar-item:focus,
+  .toggle-user-status-edit:focus .user-status-message-wrapper,
+  .toggle-user-status-edit:hover .user-status-message-wrapper,
+  .search-result-title .ais-Highlight-highlighted,
+  body[class="page-responsive"] .Box-row.navigation-focus .Box-row--drag-button,
+  body[class="page-responsive"] .Box-row-link:hover,
+  body[class="page-responsive"] .ajax-pagination-form .ajax-pagination-btn,
+  body[class="page-responsive"] a, body[class="page-responsive"] .bubble-action,
+  body[class="page-responsive"] .list-item-title,
+  body[class="page-responsive"] .btn-link,
+  body[class="page-responsive"] .timeline-truncation-container .switch-to-desktop,
+  body[class="page-responsive"] .toggle-user-status-edit:focus .user-status-message-wrapper,
+  body[class="page-responsive"] .toggle-user-status-edit:hover .user-status-message-wrapper,
+  .ghh-theme-github .ghh .ghh-readme a, .ghh-theme-github .ghh .ghh-issue-body a,
+  .ghh-theme-github .ghh a:hover {
+    color: /*[[base-color]]*/;
+  }
+  /* auto-generated rule for "color: #0366d6 !important" */
+  .color-blue-5, .text-blue, .link-gray:hover, .link-gray-dark:hover,
+  .link-hover-blue:hover, .muted-link:hover, .text-blue-mktg,
+  body[class="page-responsive"] .color-blue-5,
+  body[class="page-responsive"] .text-blue,
+  body[class="page-responsive"] .link-gray:hover,
+  body[class="page-responsive"] .link-gray-dark:hover,
+  body[class="page-responsive"] .link-hover-blue:hover,
+  body[class="page-responsive"] .muted-link:hover {
+    color: /*[[base-color]]*/ !important;
+  }
+  /* auto-generated rule for "color: #1074e7" */
+  .btn-outline-mktg, .link-mktg, .MarketingBody blockquote,
+  .MarketingBody-lead a {
+    color: /*[[base-color]]*/;
+  }
+  /* auto-generated rule for "color: #1074e7 !important" */
+  .text-blue-mktg {
+    color: /*[[base-color]]*/ !important;
+  }
+  /* auto-generated rule for "color: rgba(88,96,105,.5)" */
+  .btn-link:disabled, .btn-link:disabled:hover {
+    color: rgba(148, 148, 148, .5);
+  }
+  /* auto-generated rule for "color: #24292e" */
+  .template-previews .discussion-sidebar-heading, body, .Box-row-link, .btn,
+  .social-count, .form-control, .form-select, p.explain strong,
+  .menu-item.selected, .menu-item .octicon, .tabnav-tab.selected,
+  .tabnav-tab[aria-selected=true], .tabnav-tab:focus, .tabnav-tab:hover,
+  .UnderlineNav-item:focus, .UnderlineNav-item:hover,
+  .UnderlineNav-item.selected, .text-emphasized,
+  .page-responsive .HeaderMenu--logged-out .header-search-input,
+  .page-responsive .HeaderMenu-link:hover,
+  .page-responsive .HeaderMenu-details[open] .HeaderMenu-link,
+  .header-nav-current-user .user-profile-link, .subnav-link:hover,
+  .site-subnav-nav .selected, .illflow-item.selected .illflow-item-heading,
+  .home-hero-signup .form-control-lg::placeholder, .Counter--gray-light,
+  .markdown-body span.frame span span, .table-list-header-toggle .btn-link:hover,
+  .table-list-header-toggle .btn-link.selected,
+  .table-list-header-toggle .btn-link.selected:hover,
+  .table-list-header-toggle .select-menu-button.selected,
+  .table-list-header-toggle .select-menu-button.selected:hover,
+  .table-list-header-toggle .select-menu-button:hover,
+  .breadcrumb strong.final-path, .commit-author-section,
+  .commits-list-item .commit-title, .signed-commit-signer-name .signer,
+  .toc-select .select-menu-item-heading, .toc-select .select-menu-item-text,
+  .blob-code-inner, .blob-code-addition .x, .blob-code-deletion .x,
+  .tabnav-pr .tabnav-tab.selected, .discussion-item-entity,
+  .discussion-item-ref-title .title-link, .pull-request-integrations-title,
+  .discussion-item .renamed-is, .discussion-item .renamed-was, .dropdown-item,
+  .konami .key.active, .konami .enter-link, .list-group-item-link, .team-mention,
+  .user-mention, .pagehead-actions > li, .pagehead-tabs-item:hover,
+  .pagehead-tabs-item.selected, .reponav-item:focus, .reponav-item:hover,
+  .reponav-item.selected, .steps li.current,
+  .prose-diff.collapsed .rich-diff-level-zero.expandable:hover .octicon,
+  .prose-diff.collapsed .rich-diff-level-zero.expandable:only-child:hover:before,
+  .radio-label, .select-menu-divider, .select-menu-header .select-menu-title,
+  .select-menu-tabs .select-menu-tab-nav:hover, .select-menu-tabs a:hover,
+  .select-menu-tabs .select-menu-tab-nav.selected,
+  .select-menu-tabs .select-menu-tab-nav[aria-selected=true],
+  .select-menu-tabs a.selected, .select-menu-tabs a[aria-selected=true],
+  .select-menu-blankslate h3, .select-menu-item.selected,
+  details-menu .select-menu-item[aria-checked=true],
+  details-menu .select-menu-item[aria-selected=true],
+  .select-menu-item.selected > .octicon,
+  details-menu .select-menu-item[aria-checked=true] > .octicon,
+  details-menu .select-menu-item[aria-selected=true] > .octicon,
+  .select-menu-item-parent.navigation-focus,
+  .select-menu-item-parent.navigation-focus.selected,
+  .select-menu-item-parent[aria-selected=true],
+  .select-menu-item-parent[aria-selected=true].selected,
+  .select-menu-item-parent.navigation-focus .octicon-check,
+  .select-menu-item-parent.navigation-focus.selected .octicon-check,
+  .select-menu-item-parent[aria-selected=true] .octicon-check,
+  .select-menu-item-parent[aria-selected=true].selected .octicon-check,
+  .business-menu .business-sub-menu-item.selected,
+  .business-menu .business-sub-menu-item:hover, .selected .checks-index-label,
+  .CheckStep-line .dt-fm, .CheckStep .ansifg-b,
+  .search-autocomplete-dropdown .autocomplete-text, .CommunityTemplate-highlight,
+  .dashboard-notice h2, .exploregrid-item-title,
+  .select-menu-item.navigation-focus > .octicon.label-options-icon,
+  .select-menu-item[aria-selected=true] > .octicon.label-options-icon,
+  .repository-lang-stats ol.repository-lang-stats-numbers li .lang,
+  .marketplace-plan-emphasis, .topic-tag-contrast .delete-topic-link,
+  .merge-branch-heading, .oauth-org-access-details .oauth-org-item.on strong,
+  .oauth-application-whitelist .request-info strong,
+  .oauth-application-info .application-title,
+  .developer-app-item .developer-app-name,
+  .org-insights-cards [role=tab][aria-selected=true],
+  .manage-repo-access-not-active, .manage-memberships-tabs-item.selected,
+  .pinned-item-checkbox:checked + .pinned-item-name,
+  .access-token .token-description, .token-scope,
+  .shelf-dismiss .close-button:hover,
+  .user-status-emoji-tab[role=tab][aria-selected=true],
+  .user-status-message-wrapper, .gisthead .pagehead-actions .octicon-mute,
+  .keyboard-mappings th, .ais-SearchBox-input, .directory-toc h3 a,
+  .markdown-body .lead-mktg p,
+  html[prefix] .site-header-nav .dropdown-menu a.active,
+  body[class="page-responsive"] .text-emphasized,
+  body[class="page-responsive"] .form-control,
+  body[class="page-responsive"] .form-select,
+  body[class="page-responsive"] .Counter--gray-light,
+  body[class="page-responsive"] .markdown-body span.frame span span,
+  body[class="page-responsive"] .Box-row-link,
+  body[class="page-responsive"] .dropdown-item,
+  body[class="page-responsive"] .header-nav-current-user .user-profile-link,
+  body[class="page-responsive"] .color-icons .octicon-comment-discussion,
+  body[class="page-responsive"] .list-options .selected .list-item-title,
+  body[class="page-responsive"] .bubble.auth-form-container .bubble-title,
+  body[class="page-responsive"] .btn,
+  body[class="page-responsive"] .commit-list .message,
+  body[class="page-responsive"] .diff-view .file .blob-code-inner,
+  body[class="page-responsive"] .issue-event-icon-locked,
+  body[class="page-responsive"] .team-mention,
+  body[class="page-responsive"] .user-mention,
+  body[class="page-responsive"] .branch-action-heading,
+  body[class="page-responsive"] .merge-options,
+  body[class="page-responsive"] .user-bar,
+  body[class="page-responsive"] .profile-header h1,
+  body[class="page-responsive"] .user-status-emoji-tab[role=tab][aria-selected=true],
+  body[class="page-responsive"] .user-status-message-wrapper,
+  body.zhio .zh-discussion-item .zh-pipeline-is,
+  body.zhio .zh-discussion-item .zh-pipeline-was,
+  body.zhio .zh-discussion-item .zh-estimate-is,
+  body.zhio .zh-discussion-item .zh-estimate-was,
+  body.zhio .zh-discussion-item .zh-issue,
+  body.zhio .zh-discussion-item .zh-release,
+  body.zhio .zh-discussion-item .zh-issue-event-workspace-name,
+  body.zhio .zh-webapp.zh-epic-creator-page-visible .btn,
+  body.zhio .zhc-issue-badge--pr-draft,
+  .ghh-theme-github .ghh .ghh-readme .user-mention,
+  .ghh-theme-github .ghh .ghh-issue-body .user-mention, .ghh-theme-github .ghh a,
+  .ghh-theme-github .ghh .ghh-stats span {
+    color: #d2d2d2;
+  }
+  .home-hero-signup .form-control-lg:-ms-input-placeholder,
+  .home-hero-signup .form-control-lg::-ms-input-placeholder {
+    color: #d2d2d2;
+  }
+  /* auto-generated rule for "color: #24292e !important" */
+  .color-gray-9, .link-gray-dark, .jump-to-field-active,
+  body[class="page-responsive"] .color-gray-9,
+  body[class="page-responsive"] .link-gray-dark,
+  body[class="page-responsive"] .jump-to-field-active {
+    color: #d2d2d2 !important;
+  }
+  /* auto-generated rule for "color: #2f363d" */
+  .btn-transparent:active, .btn-transparent:hover, .graph-canvas .activity,
+  .org-insights-graph-canvas .activity, .pinned-item-name,
+  body[class="page-responsive"] .bubble-title {
+    color: #bebebe;
+  }
+  /* auto-generated rule for "color: #2f363d !important" */
+  .color-gray-8, .MarketingBody-lead > p:first-child,
+  body[class="page-responsive"] .color-gray-8 {
+    color: #bebebe !important;
+  }
+  /* auto-generated rule for "color: #264c72" */
+  html[prefix] .alert, html[prefix] .preview-notice {
+    color: #9daccc;
+  }
+  /* auto-generated rule for "color: #032f62" */
+  .flash, body[class="page-responsive"] .flash {
+    color: #9daccc;
+  }
+  /* auto-generated rule for "color: #032f62 !important" */
+  .color-blue-8, body[class="page-responsive"] .color-blue-8 {
+    color: #9daccc !important;
+  }
+  /* auto-generated rule for "background: #f1f8ff" */
+  .commit-tease .AvatarStack-body, .ais-Hits-item:hover, .ais-Hits-item.active {
+    background: #182030;
+  }
+  /* auto-generated rule for "background-color: #f1f8ff" */
+  .Box-row--focus-blue.navigation-focus, .Box-row--hover-blue:hover,
+  .Box--blue .Box-header, .Box-header--blue, .Box-row--blue,
+  .illflow-blue .selected, .commit-tease, .blob-code-hunk,
+  .timeline-comment.current-user .timeline-comment-header,
+  .timeline-comment.current-user .previewable-comment-form .comment-form-head.tabnav,
+  .list-group-item.navigation-focus, .list-group-item[aria-selected=true],
+  .comment-reactions .user-has-reacted,
+  .select-menu-item-parent.navigation-focus,
+  .select-menu-item-parent.navigation-focus.selected,
+  .select-menu-item-parent[aria-selected=true],
+  .select-menu-item-parent[aria-selected=true].selected, .topic-tag,
+  .delete-topic-button, .delete-topic-link, .topic-tag-action,
+  .topic-tag-action .add-topic-button, .topic-tag-action .remove-topic-button,
+  .pinned-issue-item.is-dragging, .pinned-issue-item.sortable-ghost,
+  .reaction-sort-item[aria-checked=true],
+  .pinned-item-checkbox:checked + .pinned-item-name,
+  .pinned-item-list-item.is-dragging, .pinned-item-list-item.sortable-ghost,
+  .diffbar-range-menu .in-range:not(.is-range-selected),
+  .setup-form .setup-plans tr.selected,
+  body[class="page-responsive"] .Box-row--focus-blue.navigation-focus,
+  body[class="page-responsive"] .Box-row--hover-blue:hover,
+  body[class="page-responsive"] .Box--blue .Box-header,
+  body[class="page-responsive"] .Box-header--blue,
+  body[class="page-responsive"] .Box-row--blue,
+  body[class="page-responsive"] .mobile.commit,
+  body[class="page-responsive"] .subset-files-tab {
+    background-color: #182030;
+  }
+  /* auto-generated rule for "background-color: #f1f8ff !important" */
+  .bg-blue-light, .bg-blue-0, .notifications-v2 .notifications-list-item.active,
+  .project-column.moving, .project-card.moving,
+  body[class="page-responsive"] .bg-blue-light,
+  body[class="page-responsive"] .bg-blue-0 {
+    background-color: #182030 !important;
+  }
+  /* auto-generated rule for "background: #032f62" */
+  .gpr-cli-tab.selected {
+    background: #182030;
+  }
+  /* auto-generated rule for "background-color: #032f62" */
+  .pricing-matrix-table .pricing-matrix-table-dark {
+    background-color: #182030;
+  }
+  /* auto-generated rule for "background-color: #032f62 !important" */
+  .bg-blue-8, .bg-blue-dark, body[class="page-responsive"] .bg-blue-8 {
+    background-color: #182030 !important;
+  }
+  /* auto-generated rule for "background-color: #dbedff" */
+  .flash, a.commit-ref:hover, .blob-num-expandable, .blob-num-hunk,
+  .add-reactions-options-item:active, body[class="page-responsive"] .flash {
+    background-color: #182030;
+  }
+  /* auto-generated rule for "background-color: #dbedff !important" */
+  .bg-blue-1, body[class="page-responsive"] .bg-blue-1 {
+    background-color: #182030 !important;
+  }
+  /* auto-generated rule for "border-bottom-color: #f1f8ff" */
+  .pull-request-review-body-wrapper .timeline-comment-group .timeline-comment.current-user:after {
+    border-bottom-color: #182030;
+  }
+  /* auto-generated rule for "border-right-color: #f1f8ff" */
+  .timeline-comment-wrapper .timeline-comment.current-user:after {
+    border-right-color: #182030;
+  }
+  /* auto-generated rule for "color: #c0d3eb" */
+  .timeline-comment.current-user .previewable-comment-form .comment-form-head.tabnav {
+    color: #246;
+  }
+  /* auto-generated rule for "border: 1px solid #c8e1ff" */
+  .commit-tease {
+    border-color: #246;
+  }
+  /* auto-generated rule for "border-color: #c8e1ff" */
+  .Box--blue, .Box--blue .Box-header, .Box--blue .Box-body,
+  .Box--blue .Box-footer, .Box--blue .Box-row, .Box-header--blue,
+  body[class="page-responsive"] .Box--blue,
+  body[class="page-responsive"] .Box--blue .Box-header,
+  body[class="page-responsive"] .Box--blue .Box-body,
+  body[class="page-responsive"] .Box--blue .Box-footer,
+  body[class="page-responsive"] .Box--blue .Box-row,
+  body[class="page-responsive"] .Box-header--blue {
+    border-color: #246;
+  }
+  /* auto-generated rule for "border-color: #c8e1ff !important" */
+  .border-blue-light, body[class="page-responsive"] .border-blue-light {
+    border-color: #246 !important;
+  }
+  /* auto-generated rule for "border-color: #c0d3eb" */
+  .timeline-comment.current-user,
+  .timeline-comment.current-user .timeline-comment-label {
+    border-color: #246;
+  }
+  /* auto-generated rule for "border-bottom-color: #c0d3eb" */
+  .timeline-comment.current-user .timeline-comment-header,
+  .timeline-comment.current-user .previewable-comment-form .comment-form-head.tabnav,
+  .pull-request-review-body-wrapper .timeline-comment-group .timeline-comment.current-user:before {
+    border-bottom-color: #246;
+  }
+  /* auto-generated rule for "border-right-color: #c0d3eb" */
+  .timeline-comment-wrapper .timeline-comment.current-user:before {
+    border-right-color: #246;
+  }
+  /* auto-generated rule for "background-color: #0361cc" */
+  .btn-blue {
+    background-color: #182030;
+  }
+  /* auto-generated rule for "background-image: linear-gradient(-180deg,#0679fc,#0361cc 90%)" */
+  .btn-blue {
+    background-image: linear-gradient(to bottom, #283040, #182030);
+  }
+  /* auto-generated rule for "color: #327fc7" */
+  html[prefix] .headlines > li > a:hover,
+  html[prefix] .sidebar-module h3 a:hover, html[prefix] .api-status a:hover,
+  html[prefix] #markdown-toc li a:hover {
+    color: /*[[base-color]]*/;
+  }
+  /* auto-generated rule for "color: #b4d6fe" */
+  html.ghh-theme-classic .ghh a {
+    color: /*[[base-color]]*/;
+  }
+  /* auto-generated rule for "background: #0366d6" */
+  .jump-to-suggestions-results-container .navigation-focus .jump-to-suggestions-path,
+  .jump-to-suggestions-results-container [aria-selected=true] .jump-to-suggestions-path,
+  .subnav-btn:hover, .action-card-icon, .action-card-controls:after,
+  .suggester li.navigation-focus, .suggester li:hover,
+  .suggester li[aria-selected=true],
+  body[class="page-responsive"] .jump-to-suggestions-results-container .navigation-focus .jump-to-suggestions-path,
+  body[class="page-responsive"] .jump-to-suggestions-results-container [aria-selected=true] .jump-to-suggestions-path,
+  html.refined-github .js-expandable-line:hover .blob-num:not(:hover) .directional-expander:first-child,
+  html.refined-github .js-expandable-line:hover .blob-num:not(:hover) + .blob-code {
+    background: /*[[base-color]]*/;
+    color: #fff;
+  }
+  /* auto-generated rule for "background-color: #0366d6" */
+  .btn-outline.selected, .btn-outline:active, .btn-outline:hover,
+  [open] > .btn-outline, .filter-list.pjax-active .filter-item.pjax-active,
+  .filter-item.selected, .subnav-item.selected, .subnav-item.selected:focus,
+  .subnav-item.selected:hover, .pagination .current, .pagination .current:hover,
+  .notification-indicator:hover .mail-status, .btn-mktg:hover,
+  .autocomplete-item.navigation-focus, .autocomplete-item.selected,
+  .autocomplete-item:hover, .autocomplete-item[aria-selected=true],
+  .email-format .email-hidden-toggle a:active,
+  .timeline-commits .hidden-text-expander .ellipsis-expander:hover,
+  .blob-num-expandable .diff-expander:hover,
+  .blob-num-expandable .directional-expander:hover, .add-line-comment,
+  .discussion-item-changes-marker .discussion-item-icon,
+  .dropdown-item.zeroclipboard-is-hover, .dropdown-item:focus,
+  .dropdown-item:hover, .select-menu-item.navigation-focus,
+  .select-menu-item.navigation-focus .description-inline,
+  .select-menu-item.navigation-focus.select-menu-action,
+  .select-menu-item.navigation-focus.selected, .select-menu-item:focus,
+  .select-menu-item:focus .description-inline,
+  .select-menu-item:focus.select-menu-action, .select-menu-item:focus.selected,
+  .select-menu-item:hover, .select-menu-item:hover .description-inline,
+  .select-menu-item:hover.select-menu-action, .select-menu-item:hover.selected,
+  .select-menu-item[aria-checked=true]:focus,
+  .select-menu-item[aria-checked=true]:hover,
+  .select-menu-item[aria-selected=true] .description-inline,
+  .select-menu-item[aria-selected=true].select-menu-action,
+  .select-menu-item[aria-selected=true]:focus,
+  .select-menu-item[aria-selected=true]:hover,
+  .plan-choice--experiment.plan-choice--blue.open .plan-choice-icon,
+  .plan-choice--experiment.plan-choice--blue.selected .plan-choice-icon,
+  .search-autocomplete-dropdown .navigation-item.navigation-focus,
+  .search-autocomplete-dropdown .navigation-item[aria-selected=true],
+  .CommunityTemplate-highlight--focus, .newsletter-frequency-choice:hover h3,
+  .issues-reset-query:hover .issues-reset-query-icon,
+  a.task-progress:hover .progress-bar .progress, .reaction-sort-item:focus,
+  .reaction-sort-item:hover, .org-insights-graph-canvas .metric-0 circle,
+  .org-insights-graph-canvas path.metric-0,
+  .org-insights-svg-tip .metric-0 .legend, .theme-selector-thumbnail.selected,
+  .card-filter-autocomplete-dropdown .navigation-focus,
+  .card-filter-autocomplete-dropdown [aria-selected=true],
+  .projects-reset-query:hover .projects-reset-query-icon,
+  .diffbar-range-menu .in-range:focus:not(.is-range-selected),
+  .diffbar-range-menu .in-range:hover:not(.is-range-selected),
+  .typeahead-result.navigation-focus, .typeahead-result:hover,
+  .typeahead-result[aria-selected=true], .selected-emoji,
+  .user-status-org-button.selected, .gist-snippet .link-overlay .link,
+  body[class="page-responsive"] .subnav-item.selected,
+  body[class="page-responsive"] .subnav-item.selected:focus,
+  body[class="page-responsive"] .subnav-item.selected:hover,
+  body[class="page-responsive"] .dropdown-item.zeroclipboard-is-hover,
+  body[class="page-responsive"] .dropdown-item:focus,
+  body[class="page-responsive"] .dropdown-item:hover,
+  body[class="page-responsive"] .notification-indicator:hover .mail-status,
+  body[class="page-responsive"] .selected-emoji,
+  body[class="page-responsive"] .user-status-org-button.selected,
+  html.ghh-theme-classic .ghh button.ghh-primary:hover {
+    background-color: /*[[base-color]]*/;
+    color: #fff;
+  }
+  /* auto-generated rule for "background-color: #0366d6 !important" */
+  .bg-blue, .bg-blue-5, .dreamlifter-checks-index-item.selected,
+  body[class="page-responsive"] .bg-blue,
+  body[class="page-responsive"] .bg-blue-5 {
+    background-color: /*[[base-color]]*/ !important;
+    color: #fff !important;
+  }
+  /* auto-generated rule for "border: 1px solid #0366d6" */
+  .comment-form-textarea.dragover, .directory-link-box:hover .Box,
+  .directory-link-box.Box:hover {
+    border-color: /*[[base-color]]*/;
+  }
+  /* auto-generated rule for "border-color: #0366d6" */
+  .btn-outline.selected, .btn-outline:active, .btn-outline:hover,
+  [open] > .btn-outline, .btn-outline:focus, .subnav-item.selected,
+  .subnav-item.selected:focus, .subnav-item.selected:hover, .pagination .current,
+  .pagination .current:hover, .btn-mktg:hover,
+  .blob-num-expandable .diff-expander:hover,
+  .blob-num-expandable .directional-expander:hover, :checked + .radio-label,
+  .newsletter-frequency-choice:hover, .newsletter-frequency-choice:hover h3,
+  .reaction-sort-item[aria-checked=true], .gist-snippet .file-box:hover .file,
+  body[class="page-responsive"] .subnav-item.selected,
+  body[class="page-responsive"] .subnav-item.selected:focus,
+  body[class="page-responsive"] .subnav-item.selected:hover,
+  html.refined-github .js-expandable-line:hover .blob-num:not(:hover) .directional-expander:first-child,
+  html.refined-github .js-expandable-line:hover .blob-num:not(:hover) + .blob-code {
+    border-color: /*[[base-color]]*/;
+  }
+  /* auto-generated rule for "border-color: #0366d6 !important" */
+  .border-blue, .signup-prompt .btn-link:hover,
+  body[class="page-responsive"] .border-blue {
+    border-color: /*[[base-color]]*/ !important;
+  }
+  /* auto-generated rule for "border-bottom: 1px solid #0366d6" */
+  .search-result-intro .ais-Highlight-highlighted {
+    border-bottom-color: /*[[base-color]]*/;
+  }
+  /* auto-generated rule for "border: 1px solid #1074e7" */
+  .btn-mktg {
+    border-color: /*[[base-color]]*/;
+  }
+  /* auto-generated rule for "border-color: #1074e7" */
+  .btn-outline-mktg:hover {
+    border-color: /*[[base-color]]*/;
+  }
+  /* auto-generated rule for "border-bottom-color: #1074e7" */
+  .subnav-link.selected, .subnav-primary.selected {
+    border-bottom-color: /*[[base-color]]*/;
+  }
+  /* auto-generated rule for "filter: drop-shadow(-.25em 0 0 #c8e1ff)" */
+  .timeline-comment-group:target .timeline-comment:before {
+    filter: drop-shadow(-.25em 0 0 rgba(79, 140, 201, .3));
+    filter: drop-shadow(-.25em 0 0 rgba(/*[[base-color-rgb]]*/, .3));
+  }
+  /* auto-generated rule for "filter: drop-shadow(0 -.28em 0 #c8e1ff)" */
+  .timeline-comment:target .review-summary:before,
+  .timeline-comment:target .pull-request-review-body-wrapper .timeline-comment-group .timeline-comment:before {
+    filter: drop-shadow(0 -.28em 0 rgba(79, 140, 201, .3));
+    filter: drop-shadow(0 -.28em 0 rgba(/*[[base-color-rgb]]*/, .3));
+  }
+  /* auto-generated rule for "border: 1px solid #2188ff" */
+  .review-comment:target, .timeline-comment:target .review-summary .comment-body {
+    border-color: /*[[base-color]]*/;
+  }
+  /* auto-generated rule for "border-color: #2188ff" */
+  .form-control.focus, .form-control:focus, .form-select.focus,
+  .form-select:focus, .timeline-comment-group:target .timeline-comment,
+  .timeline-comment:target .pull-request-review-body-wrapper .timeline-comment-group .timeline-comment,
+  .plan-choice--experiment.plan-choice--blue.open,
+  .plan-choice--experiment.plan-choice--blue.selected,
+  .focus.ais-SearchBox-input, .ais-SearchBox-input:focus,
+  body[class="page-responsive"] .form-control.focus,
+  body[class="page-responsive"] .form-control:focus,
+  body[class="page-responsive"] .form-select.focus,
+  body[class="page-responsive"] .form-select:focus {
+    border-color: /*[[base-color]]*/;
+  }
+  /* auto-generated rule for "border-color: #2188ff !important" */
+  .project-column:focus, .project-card:focus {
+    border-color: /*[[base-color]]*/ !important;
+  }
+  /* auto-generated rule for "border-bottom-color: #2188ff" */
+  .timeline-comment:target .review-summary:before,
+  .timeline-comment:target .pull-request-review-body-wrapper .timeline-comment-group .timeline-comment:before {
+    border-bottom-color: /*[[base-color]]*/;
+  }
+  /* auto-generated rule for "border-right-color: #2188ff" */
+  .timeline-comment-group:target .timeline-comment:before {
+    border-right-color: /*[[base-color]]*/;
+  }
+  /* auto-generated rule for "background-image: linear-gradient(#54a3ff,#006eed)" */
+  .notification-indicator .mail-status, .pending-cards-status,
+  body[class="page-responsive"] .notification-indicator .mail-status {
+    background-image: linear-gradient(/*[[base-color]]*/, /*[[base-color]]*/);
+  }
+  /* auto-generated rule for "color: #cb2431" */
+  .btn-danger, .form-group dd h4.is-error, .form-group.required dt label:after,
+  .form-group.errored label, .status-indicator-failed .octicon-x,
+  .drag-and-drop .error, .menu-item.alert .Counter, .markdown-body .absent,
+  .Subhead-heading--danger, .btn-octicon-danger:hover,
+  .commit-loader .loader-error, .table-of-contents .octicon-diff-removed,
+  .toc-select .select-menu-item-icon.octicon-diff-removed,
+  .submodule-diff-stats .octicon-diff-removed, .timeline-comment-label-spammy,
+  .deployment-status-label.is-error, .deployment-status-label.is-failure,
+  .closed.octicon, .reverted.octicon, .pagehead-actions .octicon-mute,
+  .prose-diff .changed .removed, .prose-diff .changed .removed > div,
+  .prose-diff .changed .removed code, .prose-diff .changed del,
+  .prose-diff .changed del > div, .prose-diff .changed del code,
+  .prose-diff > .markdown-body li ul.removed,
+  .prose-diff > .markdown-body li:not(.moved).removed,
+  .select-menu-item-text .description-warning, .hanging-icon-list .octicon-x,
+  .billing-addon-items tr.total-row, .payment-history .failed .status, .cdel,
+  span.no-nl-marker, .dashboards-overview-cards .octicon-arrow-down,
+  .deployments-timeline-icon.is-error, .deployments-timeline-icon.is-failure,
+  .hook-item.failure .icon-for-failure, .hook-item .hook-error-message,
+  .hook-deliveries-list .item-status.failure, .issue-list .title .closed.octicon,
+  .new-label-color-input:invalid, .type-icon-state-closed,
+  .oauth-delete-repo-permissions .octicon-alert,
+  .oauth-org-access-details .oauth-org-item.revoked .octicon-x,
+  .oauth-org-access-details .octicon-x.org-access-denied,
+  .oauth-application-whitelist .denied-request, .audit-type .oauth_access,
+  .delete-owners-button:hover, .menu-item-danger, .menu-item-danger.selected,
+  .confirm-removal-container .deleting-private-forks-warning .octicon,
+  .member-two-factor-disabled, .blocked-user-notice,
+  .authors-and-code .deletions, .summary-stats li .octicon-issue-closed,
+  .Label--draft, .unverified-user-key, .unverified-user-key-notice,
+  .logo-upload a.delete:hover, .logo-upload span.delete:hover,
+  .settings-email .email-actions .settings-remove-email,
+  .two-factor-steps .error-icon, .two-factor-settings-group > h3 .octicon,
+  .github-access-banner .octicon,
+  .collaborators .collab-remove .remove-link:hover,
+  .repository-merge-features .form-group.errored .error,
+  .setup-form .octicon-alert, .form-group.required dt label::after,
+  body[class="page-responsive"] .form-group dd h4.is-error,
+  body[class="page-responsive"] .form-group.required dt label:after,
+  body[class="page-responsive"] .form-group.errored label,
+  body[class="page-responsive"] .markdown-body .absent,
+  body[class="page-responsive"] .color-icons .octicon-issue-closed,
+  body[class="page-responsive"] .color-icons .closed,
+  body[class="page-responsive"] .btn-danger,
+  body[class="page-responsive"] .diff-view + .js-comments-holder span.no-nl-marker,
+  body[class="page-responsive"] .diff-view .file span.no-nl-marker,
+  body[class="page-responsive"] .mobile-toc .switcher-option .octicon-diff-removed,
+  body[class="page-responsive"] .issue-event-icon-closed,
+  body[class="page-responsive"] .commit-meta .octicon-x,
+  body[class="page-responsive"] .oauth-delete-repo-permissions .octicon-alert,
+  body[class="page-responsive"] .profile-timeline .closed.octicon,
+  body[class="page-responsive"] .profile-timeline .reverted.octicon,
+  .ghh-theme-github .ghh-reviews .ghh-state-alert {
+    color: #f44;
+  }
+  /* auto-generated rule for "color: #cb2431 !important" */
+  .color-red-6, .text-red, .uploaded-files .remove:hover,
+  body[class="page-responsive"] .color-red-6,
+  body[class="page-responsive"] .text-red,
+  .ghh-theme-github .ghh-commit-meta .text-diff-deleted,
+  .ghh-theme-github .ghh-pull-meta .text-diff-deleted {
+    color: #f44 !important;
+  }
+  /* auto-generated rule for "color: #86181d" */
+  .form-group.errored .error, .menu-item .menu-warning, .flash-error,
+  .comment-form-error, .invalid-topic .delete-topic-button,
+  .topic-tag-action.invalid-topic, .pinned-items-reorder-error,
+  .user-profile-bio-message,
+  body[class="page-responsive"] .form-group.errored .error,
+  body[class="page-responsive"] .flash.flash-error {
+    color: #f44;
+  }
+  /* auto-generated rule for "color: #86181d !important" */
+  .color-red-9, body[class="page-responsive"] .color-red-9 {
+    color: #f44 !important;
+  }
+  /* auto-generated rule for "background: #d73a49" */
+  .menu-item-danger.navigation-focus,
+  .menu-item-danger.selected.navigation-focus, .menu-item-danger.selected:hover,
+  .menu-item-danger.selected[aria-selected=true], .menu-item-danger:hover,
+  .menu-item-danger[aria-selected=true] {
+    background: #f44;
+  }
+  /* auto-generated rule for "background-color: #d73a49" */
+  .conflict-gutter-marker:after, .conflict-gutter-marker:before,
+  .boxed-group.dangerzone > h3, .branch-action-state-error .branch-action-icon,
+  .check-annotation-failure:after, .topic-tag-action .remove-topic-button:hover,
+  .hook-delivery-response-status,
+  .session-device .session-state-indicator.revoked,
+  body[class="page-responsive"] .check-annotation-failure:after {
+    background-color: #f44;
+  }
+  /* auto-generated rule for "background-color: #d73a49 !important" */
+  .bg-red, .bg-red-5, .usage-bar.exceeded .progress,
+  body[class="page-responsive"] .bg-red, body[class="page-responsive"] .bg-red-5 {
+    background-color: #f44 !important;
+  }
+  /* auto-generated rule for "background-color: #cb2431" */
+  .btn-danger:hover, .State--red, .block-diff-deleted,
+  .text-red .block-diff-neutral, .discussion-item-closed .discussion-item-icon,
+  .discussion-item-rejected .discussion-item-icon,
+  .discussion-item-review.is-rejected.is-writer .discussion-item-icon,
+  .alert-label--high, .completeness-indicator-error,
+  .saml-settings-form .test-status-indicator-error, .follow-list .flagged-banner,
+  body[class="page-responsive"] .State--red,
+  body[class="page-responsive"] .block-diff-deleted,
+  body[class="page-responsive"] .text-red .block-diff-neutral,
+  body[class="page-responsive"] .alert-label--high,
+  body[class="page-responsive"] .btn-danger:hover,
+  html.ghh-theme-classic .ghh .ghh-state-closed,
+  .ghh-theme-github .ghh-reviews .ghh-state-icon-alert {
+    background-color: #911;
+  }
+  /* auto-generated rule for "background-color: #cb2431 !important" */
+  .bg-red-6, body[class="page-responsive"] .bg-red-6 {
+    background-color: #911 !important;
+  }
+  /* auto-generated rule for "background: #ffdce0" */
+  .prose-diff .changed .removed, .prose-diff .changed .removed > div,
+  .prose-diff .changed .removed code, .prose-diff .changed del,
+  .prose-diff .changed del > div, .prose-diff .changed del code {
+    background: #300;
+  }
+  /* auto-generated rule for "background-color: #ffdce0" */
+  .form-group.errored .error, .flash-error, .comment-form-error,
+  .blob-num-deletion, .invalid-topic .delete-topic-button,
+  .topic-tag-action.invalid-topic,
+  body[class="page-responsive"] .form-group.errored .error,
+  body[class="page-responsive"] .diff-view + .js-comments-holder .blob-num-deletion,
+  body[class="page-responsive"] .diff-view .file .blob-num-deletion,
+  body[class="page-responsive"] .flash.flash-error {
+    background-color: #300;
+  }
+  /* auto-generated rule for "background-color: #ffdce0 !important" */
+  .bg-red-light, .bg-red-1, body[class="page-responsive"] .bg-red-light,
+  body[class="page-responsive"] .bg-red-1 {
+    background-color: #300 !important;
+  }
+  /* auto-generated rule for "fill: #cb2431" */
+  .graph-canvas .alert-label--high, .code-frequency .deletion,
+  .donut-chart > .action_required, .donut-chart > .cancelled,
+  .donut-chart > .error, .donut-chart > .failure, .donut-chart > .timed_out,
+  body[class="page-responsive"] .graph-canvas .alert-label--high {
+    fill: #f44;
+  }
+  /* auto-generated rule for "border: 1px solid #d73a49" */
+  .blocked-user-notice {
+    border-color: #b00;
+  }
+  /* auto-generated rule for "border: 1px dashed #d73a49" */
+  .avatar-upload .flash {
+    border-color: #b00;
+  }
+  /* auto-generated rule for "border-color: #d73a49" */
+  .Box--danger, .Box--danger .Box-row:first-of-type,
+  .Box--danger .Box-body:last-of-type, .timeline-comment-label-spammy,
+  .marketplace-plan-dollar-field-container.is-errored .form-control,
+  .Label--draft, body[class="page-responsive"] .Box--danger,
+  body[class="page-responsive"] .Box--danger .Box-row:first-of-type,
+  body[class="page-responsive"] .Box--danger .Box-body:last-of-type {
+    border-color: #b00;
+  }
+  /* auto-generated rule for "border-color: #d73a49 !important" */
+  .border-red, body[class="page-responsive"] .border-red {
+    border-color: #b00 !important;
+  }
+  /* auto-generated rule for "color: #a04100" */
+  .unavailable-merge-method, .oauth-application-whitelist .octicon-alert,
+  .oauth-application-info .app-denied, .oauth-application-info .octicon-x,
+  .audit-type .repo, .manage-member-meta-item > .octicon-alert, .stale-files-tab {
+    color: #f3582c;
+  }
+  /* auto-generated rule for "color: #a04100 !important" */
+  .color-orange-9, .text-orange, body[class="page-responsive"] .color-orange-9,
+  body[class="page-responsive"] .text-orange {
+    color: #f3582c !important;
+  }
+  /* auto-generated rule for "background-color: #d15704" */
+  .Label--orange, .user-already-added:after,
+  body[class="page-responsive"] .Label--orange {
+    background-color: #f3582c;
+  }
+  /* auto-generated rule for "background-color: #d15704 !important" */
+  .bg-orange-7, body[class="page-responsive"] .bg-orange-7 {
+    background-color: #f3582c !important;
+  }
+  /* auto-generated rule for "background: #fb8532" */
+  .gpr-circle-orange, .gpr-circle-orange-2 {
+    background: #f3582c;
+  }
+  /* auto-generated rule for "background: #fb8532 !important" */
+  .bg-orange {
+    background: #f3582c !important;
+  }
+  /* auto-generated rule for "background-color: #fb8532" */
+  .BarChart-bar--orange, body[class="page-responsive"] .user-bar {
+    background-color: #f3582c;
+  }
+  /* auto-generated rule for "background-color: #fb8532 !important" */
+  .bg-orange-4, body[class="page-responsive"] .bg-orange-4 {
+    background-color: #f3582c !important;
+  }
+  /* auto-generated rule for "color: #28a745" */
+  .form-group dd h4.is-success, .form-group.successful .success,
+  .status-indicator-success .octicon-check, .Label--outline-green,
+  .signed-commit-header .octicon-verified,
+  .table-of-contents .octicon-diff-added,
+  .toc-select .select-menu-item-icon.octicon-diff-added,
+  .submodule-diff-stats .octicon-diff-added, .deployment-status-label.is-active,
+  .open.octicon, .steps .complete .octicon, .marketing h2 .secure,
+  .hanging-icon-list .octicon-check, .payment-history .succeeded .status,
+  .rule-type-permissions, .cadd, .developer-next-steps .octicon,
+  .deployments-timeline-icon.is-active, .newsletter-frequency-choice .notice,
+  .hook-item.success .icon-for-success, .hook-item.enabled .icon-for-enabled,
+  .hook-deliveries-list .item-status.success, .issue-list .title .open.octicon,
+  .type-icon-state-open, .notifications-list .boxed-group .notification-success,
+  .oauth-org-access-details .octicon-check,
+  .oauth-application-whitelist .approved-request,
+  .oauth-application-whitelist .octicon-check,
+  .oauth-application-info .app-approved, .oauth-application-info .octicon-check,
+  .org-insights-card-legend .metric-1, .audit-type .team,
+  .permission-level-cell .permission-success-icon, .authors-and-code .insertions,
+  .summary-stats li .octicon-git-branch, .summary-stats li .octicon-issue-opened,
+  .recent-user-key, .access-token.new-token .octicon-check,
+  .two-factor-steps .sent-message, .setup-form .octicon-check,
+  body[class="page-responsive"] .form-group dd h4.is-success,
+  body[class="page-responsive"] .form-group.successful .success,
+  body[class="page-responsive"] .Label--outline-green,
+  body[class="page-responsive"] .color-icons .octicon-git-branch,
+  body[class="page-responsive"] .color-icons .octicon-git-pull-request,
+  body[class="page-responsive"] .color-icons .octicon-issue-opened,
+  body[class="page-responsive"] .color-icons .opened,
+  body[class="page-responsive"] .issue-event-icon-open,
+  body[class="page-responsive"] .issue-event-icon-unlocked,
+  body[class="page-responsive"] .commit-meta .octicon-check,
+  body[class="page-responsive"] .profile-timeline .open.octicon {
+    color: #6cc644;
+  }
+  /* auto-generated rule for "color: #28a745 !important" */
+  .color-green-5, .text-green, body[class="page-responsive"] .color-green-5,
+  body[class="page-responsive"] .text-green {
+    color: #6cc644 !important;
+  }
+  /* auto-generated rule for "color: #165c26" */
+  .flash-success {
+    color: #6cc644;
+  }
+  /* auto-generated rule for "color: #165c26 !important" */
+  .color-green-8, body[class="page-responsive"] .color-green-8 {
+    color: #6cc644 !important;
+  }
+  /* auto-generated rule for "background-color: #28a745" */
+  .btn-primary, .btn-primary-mktg:hover, .billing-plans .coupon td,
+  .plan-choice--experiment.open .plan-choice-icon,
+  .plan-choice--experiment.selected .plan-choice-icon,
+  .plan-choice--experiment.plan-choice--green.open .plan-choice-icon,
+  .plan-choice--experiment.plan-choice--green.selected .plan-choice-icon,
+  .newsletter-frequency-choice.selected h3,
+  .topic-tag-action .add-topic-button:hover,
+  .hook-delivery-response-status[data-response-status^="2"],
+  .org-insights-graph-canvas .metric-1 circle,
+  .org-insights-graph-canvas path.metric-1,
+  .org-insights-svg-tip .metric-1 .legend,
+  .saml-settings-form .test-status-indicator-success,
+  .two-factor-toggle .two-factor-on,
+  .session-device .session-state-indicator.recent,
+  .user-list li .actions .status-modified,
+  body[class="page-responsive"] .btn-primary,
+  body.zhio .zh-webapp.zh-epic-creator-page-visible .btn-primary,
+  html.ghh-theme-classic .ghh .ghh-state-verified {
+    background-color: #6cc644;
+  }
+  /* auto-generated rule for "background-color: #28a745 !important" */
+  .bg-green, .bg-green-5, body[class="page-responsive"] .bg-green,
+  body[class="page-responsive"] .bg-green-5 {
+    background-color: #6cc644 !important;
+  }
+  /* auto-generated rule for "background-color: #2cbe4e" */
+  .State--green, .block-diff-added, .block-diff-neutral,
+  .discussion-item-reopened .discussion-item-icon,
+  .discussion-item-review.is-approved.is-writer .discussion-item-icon,
+  .progress-bar .progress, .branch-action-state-clean .branch-action-icon,
+  .completeness-indicator-success, body[class="page-responsive"] .State--green,
+  body[class="page-responsive"] .block-diff-added,
+  body[class="page-responsive"] .block-diff-neutral,
+  body[class="page-responsive"] .progress-bar .progress,
+  html.ghh-theme-classic .ghh .ghh-state-open,
+  .ghh-theme-github .ghh-reviews .ghh-state-icon-success {
+    background-color: #163;
+  }
+  /* auto-generated rule for "background: #dcffe4" */
+  .boxed-group-list > li.selected {
+    background: #002800;
+  }
+  /* auto-generated rule for "background-color: #dcffe4" */
+  .flash-success {
+    background-color: #002800;
+  }
+  /* auto-generated rule for "background-color: #dcffe4 !important" */
+  .bg-green-light, .bg-green-1, body[class="page-responsive"] .bg-green-light,
+  body[class="page-responsive"] .bg-green-1 {
+    background-color: #002800 !important;
+  }
+  /* auto-generated rule for "background-color: rgba(108,198,68,.1)" */
+  .access-token.new-token {
+    background-color: #002800;
+  }
+  /* auto-generated rule for "fill: #2cbe4e" */
+  .code-frequency .addition, .donut-chart > .success {
+    fill: #6cc644;
+  }
+  /* auto-generated rule for "border: 1px solid #34d058" */
+  .Label--outline-green, body[class="page-responsive"] .Label--outline-green {
+    border-color: #34d058;
+  }
+  /* auto-generated rule for "border-color: #34d058" */
+  .workflow-string--success, .plan-choice--experiment.plan-choice--green.open,
+  .plan-choice--experiment.plan-choice--green.selected,
+  .branch-action-state-clean .branch-action-body {
+    border-color: #34d058;
+  }
+  /* auto-generated rule for "border-color: #34d058 !important" */
+  .border-green, body[class="page-responsive"] .border-green {
+    border-color: #34d058 !important;
+  }
+  /* auto-generated rule for "border-right-color: #34d058" */
+  .branch-action-state-clean .branch-action-body:before {
+    border-right-color: #34d058;
+  }
+  /* auto-generated rule for "background: linear-gradient(#34d058, #28a745)" */
+  html.refined-github .notification-indicator[data-ga-click$=":read"] .unread {
+    background: linear-gradient(#34d058, #28a745);
+  }
+  /* auto-generated rule for "color: rgba(47,38,6,.5)" */
+  .u2f-registration-icon {
+    color: #cb4;
+  }
+  /* auto-generated rule for "color: rgba(115,92,15,.5)" */
+  .page-new-repo .color-private-icon,
+  .org-repos-mini .org-repo-name .octicon-lock, .hx_color-repo-private-icon,
+  .page-gist-edit .octicon-gist-secret,
+  .gist-quicksearch-results .select-menu-item .octicon-gist-secret {
+    color: rgba(204, 187, 68, .5);
+  }
+  /* auto-generated rule for "color: #b08800" */
+  .deployment-status-label.is-in_progress, .deployment-status-label.is-pending,
+  .deployment-status-label.is-queued,
+  .check-annotation-warning .annotation-title,
+  .deployments-timeline-icon.is-in_progress,
+  .deployments-timeline-icon.is-pending, .deployments-timeline-icon.is-queued,
+  .review-comment .pending-batched-suggestion-label,
+  .prereceive-feedback-heading,
+  .ghh-theme-github .ghh-reviews .ghh-state-warning {
+    color: #cb4;
+  }
+  /* auto-generated rule for "color: #b08800 !important" */
+  .color-yellow-8, .text-yellow, .text-pending,
+  body[class="page-responsive"] .color-yellow-8,
+  body[class="page-responsive"] .text-yellow,
+  body[class="page-responsive"] .text-pending {
+    color: #cb4 !important;
+  }
+  /* auto-generated rule for "color: #735c0f" */
+  .form-warning, .form-group.warn .warning, .flash-warn, .RecentBranches-item,
+  .RecentBranches-item-link,
+  .archived-project-cards-pane .project-card .archived-header,
+  .diffbar-range-menu .is-range-selected,
+  body[class="page-responsive"] .form-warning,
+  body[class="page-responsive"] .form-group.warn .warning,
+  body[class="page-responsive"] .timeline-review-container.is-pending .file-header,
+  body[class="page-responsive"] .timeline-review-container.is-pending .label,
+  body[class="page-responsive"] .flash.flash-warn {
+    color: #bba257;
+  }
+  /* auto-generated rule for "color: #735c0f !important" */
+  .color-yellow-9, body[class="page-responsive"] .color-yellow-9 {
+    color: #bba257 !important;
+  }
+  /* auto-generated rule for "color: #613A00" */
+  html[prefix] .warning, html[prefix] .deprecation-warning {
+    color: #bba257;
+  }
+  /* auto-generated rule for "background-color: #ffd33d" */
+  .check-annotation-warning:after, .CommunityTemplate-highlight,
+  body.zhio .zhc-issue-badge--pr-draft {
+    background-color: #cb4;
+  }
+  /* auto-generated rule for "background-color: #ffd33d !important" */
+  .bg-yellow, .bg-yellow-5, body[class="page-responsive"] .bg-yellow,
+  body[class="page-responsive"] .bg-yellow-5 {
+    background-color: #cb4 !important;
+  }
+  /* auto-generated rule for "background: #ffdf5d" */
+  .gpr-square-yellow, .gpr-square-yellow-2 {
+    background: #cb4;
+  }
+  /* auto-generated rule for "background-color: #ffdf5d" */
+  body[class="page-responsive"] .user-status-limited-availability-compact {
+    background-color: #cb4;
+  }
+  /* auto-generated rule for "background-color: #ffdf5d !important" */
+  .bg-yellow-4, body[class="page-responsive"] .bg-yellow-4 {
+    background-color: #cb4 !important;
+  }
+  /* auto-generated rule for "background: #fffbdd" */
+  .form-checkbox label em.highlight, .form-warning,
+  body[class="page-responsive"] .form-checkbox label em.highlight,
+  body[class="page-responsive"] .form-warning {
+    background: #261d08;
+  }
+  /* auto-generated rule for "background-color: #fffbdd" */
+  .conflict-gutter-marker, .Box-row--yellow, .form-group.warn .warning,
+  .flash-warn, .warning, .boxed-group-warning, .blob-code-inner.highlighted,
+  .blob-code-inner .highlighted, .selected-line.blob-code, .RecentBranches,
+  .diffbar-range-menu .is-range-selected, .user-status-container-border-busy,
+  body[class="page-responsive"] .form-group.warn .warning,
+  body[class="page-responsive"] .Box-row--yellow,
+  body[class="page-responsive"] .files-list .warning,
+  body[class="page-responsive"] .bubble.is-pending .discussion-block-title,
+  body[class="page-responsive"] .timeline-review-container.is-pending .file-header,
+  body[class="page-responsive"] .timeline-review-container.is-pending .label,
+  body[class="page-responsive"] .flash.flash-warn,
+  body[class="page-responsive"] .user-status-container-border-busy {
+    background-color: #261d08;
+  }
+  /* auto-generated rule for "background-color: #fffbdd !important" */
+  .bg-yellow-1, body[class="page-responsive"] .bg-yellow-1 {
+    background-color: #261d08 !important;
+  }
+  /* auto-generated rule for "fill: #dbab09" */
+  .graph-canvas .alert-label--low, .repo-private-icon, .donut-chart > .expected,
+  .donut-chart > .in_progress, .donut-chart > .pending, .donut-chart > .queued,
+  body[class="page-responsive"] .graph-canvas .alert-label--low {
+    fill: #cb4;
+  }
+  /* auto-generated rule for "border-bottom-color: #fffbdd" */
+  .form-group.warn .warning:after, .form-group.warn .warning::after,
+  body[class="page-responsive"] .form-group.warn .warning:after {
+    border-bottom-color: #321;
+  }
+  /* auto-generated rule for "border: 1px solid #ffdf5d" */
+  .user-status-container-border-busy,
+  body[class="page-responsive"] .user-status-container-border-busy {
+    border-color: #321;
+  }
+  /* auto-generated rule for "border: 1px solid #d9d0a5" */
+  .form-warning, body[class="page-responsive"] .form-warning {
+    border-color: #542;
+  }
+  /* auto-generated rule for "border-color: #d9d0a5" */
+  .form-group.warn .warning,
+  .discussion-item-review.is-pending .comment-form-head.tabnav,
+  .discussion-item-review.is-pending .file,
+  .discussion-item-review.is-pending .file-header,
+  .discussion-item-review.is-pending .tabnav-tab.selected,
+  .review-comment .pending-batched-suggestion-label,
+  .is-pending .review-summary-form-wrapper,
+  body[class="page-responsive"] .form-group.warn .warning,
+  body[class="page-responsive"] .bubble.is-pending,
+  body[class="page-responsive"] .bubble.is-pending .discussion-block-title,
+  body[class="page-responsive"] .timeline-review-container.is-pending,
+  body[class="page-responsive"] .timeline-review-container.is-pending .bubble {
+    border-color: #542;
+  }
+  /* auto-generated rule for "border-color: #d9d0a5 !important" */
+  .border-yellow, body[class="page-responsive"] .border-yellow {
+    border-color: #542 !important;
+  }
+  /* auto-generated rule for "border-bottom-color: #d9d0a5" */
+  .form-group.warn .warning:before, .form-group.warn .warning::before,
+  body[class="page-responsive"] .form-group.warn .warning:before {
+    border-bottom-color: #542;
+  }
+  /* auto-generated rule for "border: 1px solid #dca874" */
+  html[prefix] .warning, html[prefix] .deprecation-warning {
+    border-color: #542;
+  }
+  /* auto-generated rule for "background-color: #fff5b1" */
+  .selected-line.blob-num, .network .current-repository,
+  .diffbar-range-menu .is-last-in-range {
+    background-color: #651;
+  }
+  /* auto-generated rule for "background-color: #fff5b1 !important" */
+  .bg-yellow-light, .bg-yellow-2, body[class="page-responsive"] .bg-yellow-light,
+  body[class="page-responsive"] .bg-yellow-2 {
+    background-color: #651 !important;
+  }
+  /* auto-generated rule for "color: #6f42c1" */
+  .illflow-purple .illflow-item .illflow-item-heading, .merged.octicon,
+  .issue-list .title .merged.octicon, .type-icon-state-merged,
+  .type-icon-state-published, .org-insights-card-legend .metric-3,
+  .audit-type .user, .summary-stats li .octicon-git-pull-request,
+  html[prefix] .product, body[class="page-responsive"] .color-icons .merged,
+  body[class="page-responsive"] .issue-event-icon-merged,
+  body[class="page-responsive"] .profile-timeline .merged.octicon {
+    color: #8368aa;
+  }
+  /* auto-generated rule for "color: #6f42c1 !important" */
+  .color-purple-5, .text-purple, .hx_link-purple,
+  body[class="page-responsive"] .color-purple-5,
+  body[class="page-responsive"] .text-purple {
+    color: #8368aa !important;
+  }
+  /* auto-generated rule for "background-color: #6f42c1" */
+  .State--purple, .discussion-item-merged .discussion-item-icon,
+  .plan-choice--experiment.plan-choice--purple.open .plan-choice-icon,
+  .plan-choice--experiment.plan-choice--purple.selected .plan-choice-icon,
+  .branch-action-state-merged .branch-action-icon,
+  .org-insights-graph-canvas .metric-3 circle,
+  .org-insights-graph-canvas path.metric-3,
+  .org-insights-svg-tip .metric-3 .legend,
+  body[class="page-responsive"] .State--purple,
+  html.ghh-theme-classic .ghh .ghh-state-merged {
+    background-color: #8368aa;
+  }
+  /* auto-generated rule for "background-color: #6f42c1 !important" */
+  .bg-purple, .bg-purple-5, body[class="page-responsive"] .bg-purple,
+  body[class="page-responsive"] .bg-purple-5 {
+    background-color: #8368aa !important;
+  }
+  /* auto-generated rule for "background-color: #f8f4ff" */
+  html[prefix] .product {
+    background-color: #213;
+  }
+  /* auto-generated rule for "background-color: #f5f0ff" */
+  .illflow-purple .selected,
+  body[class="page-responsive"] .diff-view .file .blob-num-hunk {
+    background-color: #213;
+  }
+  /* auto-generated rule for "background-color: #f5f0ff !important" */
+  .bg-purple-light, .bg-purple-0, body[class="page-responsive"] .bg-purple-light,
+  body[class="page-responsive"] .bg-purple-0 {
+    background-color: #213 !important;
+  }
+  /* auto-generated rule for "border: 1px solid #6f42c1" */
+  html[prefix] .product {
+    border-color: #8368aa;
+  }
+  /* auto-generated rule for "border-color: #6f42c1 !important" */
+  .border-purple, body[class="page-responsive"] .border-purple {
+    border-color: #8368aa !important;
+  }
+  /* auto-generated rule for "border-color: #8a63d2" */
+  .plan-choice--experiment.plan-choice--purple.open,
+  .plan-choice--experiment.plan-choice--purple.selected {
+    border-color: #8368aa;
+  }
+  /* auto-generated rule for "border: 1px solid #5e60ba" */
+  body.zhio .zhc-badge--estimate-closed,
+  body.zhio .zhc-checkbox-toggle--is-active:before,
+  body.zhio .zhc-checkbox-toggle--is-active:after,
+  body.zhio .zhc-checkout-box__update-quantity__input,
+  body.zhio .zhc-issue-card--options-open,
+  body.zhio .zhc-issue-card--multi-active::after,
+  body.zhio .zhc-shortcuts-guide__webapp-only-tag,
+  body.zhio .zhc-current-workspace {
+    border-color: #8368aa;
+  }
+  /* auto-generated rule for "border-color: #5e60ba" */
+  body.zhio .zhc-btn--primary-bordered,
+  body.zhio .zhc-btn--primary-bordered[disabled],
+  body.zhio .zhc-btn--primary-bordered.zhc-btn--disabled,
+  body.zhio .zhc-btn--primary-bordered[disabled].zhc-btn--is-active,
+  body.zhio .zhc-btn--primary-bordered.zhc-btn--disabled.zhc-btn--is-active,
+  body.zhio .zhc-btn--primary-bordered[disabled]:active,
+  body.zhio .zhc-btn--primary-bordered.zhc-btn--disabled:active,
+  body.zhio .zhc-btn--primary-bordered[disabled]:focus,
+  body.zhio .zhc-btn--primary-bordered.zhc-btn--disabled:focus,
+  body.zhio .zhc-btn--primary-bordered[disabled]:hover,
+  body.zhio .zhc-btn--primary-bordered.zhc-btn--disabled:hover,
+  body.zhio .zhc-issue-card--multi-active,
+  body.zhio .zhc-search-bar--is-active .zhc-search-bar__input,
+  body.zhio .zhc-selection-button--active-filter,
+  body.zhio .zhc-selection-button--active-filter.zhc-selection-button--active-filter,
+  body.zhio .zhc-tabs__nav-item--active,
+  body.zhio .zhc-tabs__nav-item--active:hover,
+  body.zhio .zhc-toggle-button--purple-when-active--is-active {
+    border-color: #8368aa;
+  }
+  /* auto-generated rule for "border-bottom: 2px solid #5e60ba" */
+  body.zhio .zhc-report-tabs__nav .zhc-report-tabs__nav__item--active {
+    border-bottom-color: #8368aa;
+  }
+  /* auto-generated rule for "border-bottom: 2px dashed #5e60ba" */
+  body.zhio .zhc-chart-legend-icon--dashed {
+    border-bottom-color: #8368aa;
+  }
+  /* auto-generated rule for "border-left-color: #5e60ba" */
+  body.zhio .zhc-sidebar-nav-item--is-active {
+    border-left-color: #8368aa;
+  }
+  /* auto-generated rule for "color: #586069" */
+  .btn .Counter, .form-checkbox .note, .hfields .form-group dt label, .note,
+  .drag-and-drop, .drag-and-drop-error-info, h2.account, p.explain,
+  .menu-heading, .tabnav-tab, .tabnav-extra,
+  .filter-list.pjax-active .filter-item, .filter-item, .subnav-item,
+  .subnav-search-input, .UnderlineNav-item, .lead, .pullquote,
+  .MarketingBody > p, .MarketingBody ol, .MarketingBody ul,
+  .SegmentedNav .selected, .Label--gray, .Label--outline, .Counter,
+  .Subhead-description, .table-list-header-meta,
+  .table-list-header-toggle .btn-link, .suggester li small, .Box-body .help,
+  .boxed-group .heading a.boxed-group-breadcrumb,
+  .boxed-group > h3 a.boxed-group-breadcrumb, .boxed-group-inner,
+  .boxed-group-inner .help, .breadcrumb, .btn-octicon, .capped-card > p,
+  .email-format .email-quoted-reply, .email-format .email-signature-reply,
+  .commit-tease, .commit-group-title, .commits-list-item .commit-meta,
+  .commits-list-item .commit-author, .full-commit .sha-block,
+  .signed-commit-badge, .blob-num-expandable .diff-expander,
+  .blob-num-expandable .directional-expander, .diffstat,
+  .discussion-sidebar-item, .discussion-sidebar-heading, .milestone-name,
+  .sidebar-assignee .assignee, .participation a, .gh-header-meta,
+  .tabnav-pr .tabnav-tab, .timeline-comment-header,
+  .timeline-comment-header .author, .timeline-comment-header-text code a,
+  .discussion-item .author, .discussion-item-icon, .discussion-item-header,
+  .discussion-item-link, .discussion-item-ref-title .issue-num,
+  .discussion-item-help,
+  .discussion-item-integrations-callout .pull-request-integrations-dismiss,
+  .pull-request-integrations-body, .environment-name, .deployment-meta,
+  .dropdown-header, .list-group-item .list-group-item-summary a,
+  .pagehead-tabs-item, .repohead h1, .reponav-item, .steps .complete,
+  .select-menu-modal, .select-menu-item.selected .description,
+  details-menu .select-menu-item[aria-checked=true] .description,
+  details-menu .select-menu-item[aria-selected=true] .description,
+  .select-menu-no-results, .select-menu-item-text .description,
+  .select-menu-item-text .description-inline, .marketing .pagehead p,
+  .hanging-icon-list .octicon, .intgrs-lstng-item-description,
+  .intgr-admin-link .octicon, .credit-card .cvv span,
+  .billing-section .section-label, .lfs-data-icon, .payment-history .currency,
+  .payment-history .status, .discounted-original-price,
+  .billing-manager-banner-title, .blob-interaction-bar .octicon-search,
+  .status-meta, .merge-pr-more-commits, .range-editor-icon,
+  ul.comparison-list > li em, .admin-options-block .policy-enforcement,
+  .CheckRun-toolbar button[disabled] svg, .code-list .full-path .octicon-repo,
+  ul.simple-conversation-list a.meta, li.contribution .num,
+  .dashboard-notice .dismiss:hover, .ghe-license-status p, .file .data.empty,
+  .graph-filter .info, .integration-meta-head, .issues-reset-query,
+  .table-list-milestones .stat-label, .task-progress,
+  .marketplace-product-callout .branch-action-item-icon,
+  .MarketplaceEdit-body .CircleIcon, .merge-branch-description,
+  .owner-reponame .slash, .news blockquote, .news .alert .simple .title,
+  .news .github-welcome .done, .news div.message, .news li blockquote,
+  .notifications .read .list-group-item-name > a,
+  .notifications .read .notification-actions, .notifications-sso-prompt a,
+  .type-icon-state-none, .notifications-list .mark-all-as-read,
+  .notification-actions .age, .notification-actions .btn-link,
+  .thread-subscription-status, .oauth-permissions-details .octicon,
+  .oauth-permissions-details .permission-summary .access-details,
+  .oauth-no-description, .audit-log-search .member-info .ghost, .member-fullname,
+  .org-repos-mini .org-repo-name .octicon-repo,
+  .add-member-wrapper .available-seats, .add-member-team-list .team-meta,
+  .team-list-footer .show-all-link .octicon, .delete-owners-button,
+  .stats-group-stat, .stats-group-stat.no-link:hover,
+  .confirm-removal-container .private-fork-count, .confirm-removal-repo .octicon,
+  .confirm-removal-team .octicon, .manage-member-meta-item,
+  .manage-member-meta-item .btn-link, .manage-member-meta-item > .octicon,
+  .org-user-notice-content .octicon, .manage-repo-access-lead,
+  .manage-memberships-tabs-item, .pinned-item-list-item .pinned-item-handle,
+  .diffstat-summary, .summary-stats li, .summary-stats li a, .labels-list-action,
+  .label-characters-remaining, .mini-repo-list-item .repo-description,
+  .timeout h3, .numbers-summary .nolink, .numbers-summary a, .branch-infobar,
+  .avatar-upload .upload-state p, .email-actions span.label,
+  .boxed-group .fork-flag, .oauth-app-info-container dl.keys dt,
+  .oauth-app-info-container .user-count, .logo-upload-container .upload-state p,
+  .logo-placeholder, .security-history .security-history-timestamp,
+  .two-factor-toggle .two-factor-status, .session-device,
+  .collaborators .collab-remove .remove-link, .access-sub-heading,
+  .boxed-group-list .access-level, .listgroup-item, .setup-header .lead a,
+  .setup-secondary .info, .setup-info-module h2 .price,
+  .setup-creditcard-form .help-text, .shelf-lead, .orgs-help-lead,
+  .orgs-help-item-content, .orgs-help-dismiss, .team-label-ldap, .toolbar-item,
+  .toolbar-item .menu-target, .member-suggestion .member-name,
+  .member-suggestion .already-member-note, .member-suggestion .non-member-action,
+  .member-suggestion .non-member-note, .team-suggestion .team-description,
+  .team-suggestion .team-size, .repo-access-add-team .team-description,
+  .repo-access-add-team .team-size, .follow-list .follow-list-info,
+  .user-status-org-button .user-status-org-detail,
+  .gist-revisions-list .gist-revision-meta, .keyboard-mappings .keys,
+  body[class="page-responsive"] .lead,
+  body[class="page-responsive"] .form-checkbox .note,
+  body[class="page-responsive"] .hfields .form-group dt label,
+  body[class="page-responsive"] .note,
+  body[class="page-responsive"] .Label--gray,
+  body[class="page-responsive"] .Label--outline,
+  body[class="page-responsive"] .Counter,
+  body[class="page-responsive"] .subnav-item,
+  body[class="page-responsive"] .subnav-search-input,
+  body[class="page-responsive"] .Box-body .help,
+  body[class="page-responsive"] .diffstat,
+  body[class="page-responsive"] .dropdown-header,
+  body[class="page-responsive"] .color-icons .octicon-git-commit,
+  body[class="page-responsive"] .color-icons .draft,
+  body[class="page-responsive"] .protip,
+  body[class="page-responsive"] .switcher-toggle-meta,
+  body[class="page-responsive"] .switcher-icon,
+  body[class="page-responsive"] .switcher-icon-close,
+  body[class="page-responsive"] .switcher-icon-open,
+  body[class="page-responsive"] .bubble-title .octicon,
+  body[class="page-responsive"] .bubble-title time,
+  body[class="page-responsive"] .bubble-disabled .bubble-title,
+  body[class="page-responsive"] .bubble-disabled .bubble-content,
+  body[class="page-responsive"] .bubble-disabled .bubble-action,
+  body[class="page-responsive"] .list-item > .list-item-chevron,
+  body[class="page-responsive"] .list-item .nwo-link,
+  body[class="page-responsive"] .list-item .ref,
+  body[class="page-responsive"] .list-item .byline,
+  body[class="page-responsive"] .list-item.read .list-item-title,
+  body[class="page-responsive"] .list-heading,
+  body[class="page-responsive"] .list-empty .list-item,
+  body[class="page-responsive"] .list-options .list-item .list-item-title,
+  body[class="page-responsive"] .repo-list .octicon,
+  body[class="page-responsive"] .repo-list .no-repo,
+  body[class="page-responsive"] .user-list .follow-list-info,
+  body[class="page-responsive"] .login-note p,
+  body[class="page-responsive"] .login-note .octicon,
+  body[class="page-responsive"] .commit-authorship,
+  body[class="page-responsive"] .diff-view .file .blob-code-hunk,
+  body[class="page-responsive"] .discussion-header .branches .branch-name,
+  body[class="page-responsive"] .discussion-labels .octicon,
+  body[class="page-responsive"] .discussion-projects .octicon,
+  body[class="page-responsive"] .discussion-starting-comment time,
+  body[class="page-responsive"] .discussion-starting-comment .num,
+  body[class="page-responsive"] .discussion-starting-comment .username,
+  body[class="page-responsive"] .discussion-block-title,
+  body[class="page-responsive"] .discussion-block-title .timestamp,
+  body[class="page-responsive"] .discussion-block-header,
+  body[class="page-responsive"] .timeline-truncation-title,
+  body[class="page-responsive"] .issue-event,
+  body[class="page-responsive"] .issue-event .meta,
+  body[class="page-responsive"] .dead-pull-request-review-comment,
+  body[class="page-responsive"] .dead-pull-request-review-comment .username,
+  body[class="page-responsive"] .timeline-commits-container,
+  body[class="page-responsive"] .timeline-commits-container .author,
+  body[class="page-responsive"] .timeline-commits-container .timestamp,
+  body[class="page-responsive"] .timeline-commits-container .commit-message a,
+  body[class="page-responsive"] .timeline-review-header,
+  body[class="page-responsive"] .timeline-review-meta .author,
+  body[class="page-responsive"] .thread-subscription-description,
+  body[class="page-responsive"] .line-comment-info,
+  body[class="page-responsive"] .markdown-body .email-quoted-reply,
+  body[class="page-responsive"] .markdown-body .email-signature-reply,
+  body[class="page-responsive"] .breadcrumb,
+  body[class="page-responsive"] .branch-action,
+  body[class="page-responsive"] .merge-branch .mergeable-state-message,
+  body[class="page-responsive"] .merge-branch .mergeable-state-message.required,
+  body[class="page-responsive"] .merge-form-author,
+  body[class="page-responsive"] .repository-meta,
+  body[class="page-responsive"] .latest-commit .commit-author,
+  body[class="page-responsive"] .max-commits,
+  body[class="page-responsive"] .file-browser-header .octicon,
+  body[class="page-responsive"] .history-link,
+  body[class="page-responsive"] p.history-link a,
+  body[class="page-responsive"] .server-stats,
+  body[class="page-responsive"] .profile-header h3,
+  body[class="page-responsive"] .details-item .octicon,
+  body[class="page-responsive"] .profile-timeline .timeline-item-icon,
+  body[class="page-responsive"] .inbox-unavailable,
+  body[class="page-responsive"] .inbox-zero,
+  body[class="page-responsive"] .user-status-org-button .user-status-org-detail,
+  html.refined-github .notifications-list .boxed-group-action button,
+  html.refined-github .rgh-useless-comments-note,
+  body.zhio .discussion-sidebar-item .zhc-sidebar-pipeline-selector__label,
+  body.zhio .discussion-sidebar-item .zhc-sidebar-selector-button,
+  .ghh-theme-github .tooltipster-box .tooltipster-content {
+    color: #949494;
+  }
+  /* auto-generated rule for "color: #586069 !important" */
+  .color-gray-6, .text-gray, .link-gray, .muted-link,
+  .page-responsive .HeaderMenu--logged-out .header-search-input::placeholder,
+  .jump-to-field-active::placeholder,
+  body[class="page-responsive"] .color-gray-6,
+  body[class="page-responsive"] .text-gray,
+  body[class="page-responsive"] .link-gray,
+  body[class="page-responsive"] .muted-link,
+  body[class="page-responsive"] .jump-to-field-active::placeholder {
+    color: #949494 !important;
+  }
+  .page-responsive .HeaderMenu--logged-out .header-search-input::-webkit-input-placeholder,
+  body[class="page-responsive"] .jump-to-field-active::-webkit-input-placeholder {
+    color: #949494 !important;
+  }
+  .page-responsive .HeaderMenu--logged-out .header-search-input:-ms-input-placeholder,
+  .page-responsive .HeaderMenu--logged-out .header-search-input::-ms-input-placeholder,
+  .jump-to-field-active:-ms-input-placeholder,
+  .jump-to-field-active::-ms-input-placeholder {
+    color: #949494 !important;
+  }
+  /* auto-generated rule for "text-shadow: 0 1px 0 #fff" */
+  .logo-placeholder, body[class="page-responsive"] .diff-view .file .meta,
+  body.zhio .zh-connect-repository-container a,
+  body.zhio .zh-select-menu-header .zh-select-menu-title,
+  body.zhio .zhc-selection-list__header,
+  body.zhio .zhc-selection-list__header__text {
+    text-shadow: none;
+  }
+  /* auto-generated rule for "background: rgba(0,0,0,.8)" */
+  .svg-tip, html[prefix] .tooltipped::after,
+  body[data-render-url] .render-info .message,
+  html.ghh-theme-classic .tooltipster-box {
+    background: #242424;
+  }
+  /* auto-generated rule for "background-color: rgba(0,0,0,.8)" */
+  body.zhio .zhc-chart-tooltip {
+    background-color: #242424;
+  }
+  /* auto-generated rule for "border-top-color: rgba(0,0,0,.8)" */
+  .svg-tip:after, html[prefix] .tooltipped-n::before,
+  html[prefix] .tooltipped-ne::before, html[prefix] .tooltipped-nw::before,
+  html.ghh-theme-classic .tooltipster-top .tooltipster-arrow-border {
+    border-top-color: #242424;
+  }
+  /* auto-generated rule for "border-bottom-color: rgba(0,0,0,.8)" */
+  html[prefix] .tooltipped-s::before, html[prefix] .tooltipped-se::before,
+  html[prefix] .tooltipped-sw::before,
+  html.ghh-theme-classic .tooltipster-bottom .tooltipster-arrow-border {
+    border-bottom-color: #242424;
+  }
+  /* auto-generated rule for "border-left-color: rgba(0,0,0,.8)" */
+  html[prefix] .tooltipped-w::before,
+  html.ghh-theme-classic .tooltipster-left .tooltipster-arrow-border {
+    border-left-color: #242424;
+  }
+  /* auto-generated rule for "border-right-color: rgba(0,0,0,.8)" */
+  html[prefix] .tooltipped-e::before,
+  html.ghh-theme-classic .tooltipster-right .tooltipster-arrow-border {
+    border-right-color: #242424;
+  }
+  /* auto-generated rule for "color: inherit" */
+  legend, .subnav-search-context .select-menu-item-icon,
+  .page-responsive .HeaderMenu--logged-out .header-search-input,
+  .header-search-input, .Bump-link--hover .Bump-link-symbol, .flash-close,
+  .markdown-body a:not([href]), .boxed-group .heading a, .boxed-group > h3 a,
+  .full-commit .branches-list li a, .branches-tag-list li .ellipsis-expander,
+  .branches-tag-list li a, .details-overlay[open] > .dropdown-item:hover,
+  .discussion-sidebar-toggle:hover .octicon, .timeline-comment-header .timestamp,
+  .comment-type-icon, .timeline-comment-action, .discussion-item .timestamp,
+  .discussion-item .code-owner,
+  .discussion-item-ref-title .title-link:hover .issue-num,
+  .dropdown-item.zeroclipboard-is-hover > .octicon,
+  .dropdown-item:focus > .octicon, .dropdown-item:hover > .octicon,
+  .pagehead-heading, .pagehead-tabs-item.selected > .octicon,
+  .reponav-item.selected > .octicon, .reponav-wrapper .reponav-item .Counter,
+  .select-menu .select-menu-clear-item .octicon, .select-menu-item,
+  .select-menu-item input:checked + .octicon-check,
+  .select-menu-item.selected .octicon-check,
+  .select-menu-item.selected .octicon-circle-slash,
+  details-menu .select-menu-item[aria-checked=true] .octicon-check,
+  details-menu .select-menu-item[aria-checked=true] .octicon-circle-slash,
+  details-menu .select-menu-item[aria-selected=true] .octicon-check,
+  details-menu .select-menu-item[aria-selected=true] .octicon-circle-slash,
+  .select-menu-item.selected .select-menu-item-text .octicon-x,
+  details-menu .select-menu-item[aria-checked=true] .select-menu-item-text .octicon-x,
+  details-menu .select-menu-item[aria-selected=true] .select-menu-item-text .octicon-x,
+  .select-menu-item a, .select-menu-action > .octicon,
+  .select-menu-item-text mark,
+  .integrations-install-target .navigation-focus .octicon-lock,
+  .integrations-install-target [aria-selected=true].octicon-lock,
+  .code-list .blob-num a, .table-list-milestones .stat a,
+  a.task-progress:hover .octicon, .milestone-link:hover .octicon,
+  .label-select-menu .select-menu-item.navigation-focus,
+  .label-select-menu .select-menu-item:focus,
+  .label-select-menu .select-menu-item:hover,
+  .label-select-menu .select-menu-item[aria-selected=true],
+  .stale-files-tab-link, .diffbar-range-menu .is-range-selected .description,
+  .review-comment-contents .timestamp, .numbers-summary a:hover .num,
+  .branch-infobar .muted-link:hover .octicon,
+  .repository-merge-features .form-group.errored label,
+  .follow-list .follow-list-name a,
+  .page-gist-edit .btn-toggle-visibility .octicon-gist-secret,
+  .ais-Highlight-highlighted, html[prefix] legend,
+  html[prefix] .subnav-search-context .select-menu-item-icon,
+  html[prefix] .flash-close, html[prefix] .markdown-body a:not([href]),
+  body[class="page-responsive"] .subnav-search-context .select-menu-item-icon,
+  body[class="page-responsive"] .markdown-body a:not([href]),
+  body[class="page-responsive"] .details-overlay[open] > .dropdown-item:hover,
+  body[class="page-responsive"] .dropdown-item.zeroclipboard-is-hover > .octicon,
+  body[class="page-responsive"] .dropdown-item:focus > .octicon,
+  body[class="page-responsive"] .dropdown-item:hover > .octicon,
+  body[class="page-responsive"] .header-search-input,
+  body[class="page-responsive"] a:active,
+  body[class="page-responsive"] footer li a,
+  body[class="page-responsive"] footer .switch-to-desktop,
+  body[class="page-responsive"] .switcher-toggle,
+  body[class="page-responsive"] .list-item mark,
+  body[class="page-responsive"] .list-heading .btn-link,
+  body[class="page-responsive"] .list-heading a,
+  body[class="page-responsive"] .diff-view .file .file-label a,
+  body[class="page-responsive"] .discussion-event .timestamp,
+  body[class="page-responsive"] .reponav-item .Counter,
+  html.refined-github .repohead h1 .commit-build-statuses .octicon,
+  html.refined-github .rgh-recently-pushed-branches .RecentBranches-item,
+  html.refined-github .mergeability-details .js-details-container .status-meta,
+  body.zhio .ui-spinner-input,
+  body.zhio .sidebar-zh-estimate .select-menu .zh-select-menu-clear-item .octicon,
+  body.zhio .zh-board-menu-itemgroup .zh-select-menu-item.navigation-focus,
+  body.zhio .zh-board-menu-itemgroup .zh-select-menu-item.navigation-focus.selected,
+  body.zhio .zh-select-menu-item,
+  body.zhio .zh-webapp.zh-epic-creator-page-visible .zh-board-menu-itemgroup .zh-select-menu-item.navigation-focus,
+  body.zhio .zh-webapp.zh-epic-creator-page-visible .zh-board-menu-itemgroup .zh-select-menu-item.navigation-focus.selected,
+  body.zhio .CalendarDay__button, body.zhio .CalendarDay--hovered,
+  body.zhio .DayPickerKeyboardShortcuts__show,
+  body.zhio .DayPickerKeyboardShortcuts__close,
+  body.zhio .DateRangePicker__close,
+  body.zhio .DateRangePickerInput__clear-dates,
+  body.zhio .DateRangePickerInput__calendar-icon,
+  body.zhio .SingleDatePicker__close,
+  body.zhio .SingleDatePickerInput__clear-date, body.zhio .zhc-selection-item,
+  body.zhio .zhc-board-settings-item:hover, body.zhio .zhc-username--is-deleted,
+  html.ghh-theme-classic .ghh-readme a:not([href]),
+  html.ghh-theme-classic .ghh-issue-body a:not([href]),
+  html.ghh-theme-classic .ghh-pull-meta .commit-ref,
+  html.ghh-theme-classic .ghh-commit-meta .commit-ref,
+  html.ghh-theme-classic .ghh-pull-meta .commit-ref .user,
+  html.ghh-theme-classic .ghh-commit-meta .commit-ref .user {
+    color: inherit;
+  }
+  ::-webkit-input-placeholder, html[prefix] ::-webkit-input-placeholder {
+    color: inherit;
+  }
+  /* auto-generated rule for "color: inherit !important" */
+  .text-inherit, .label-select-menu .selected .select-menu-item-icon,
+  html[prefix] .text-inherit, html[prefix] .link-no-style,
+  html[prefix] .link-no-style:hover, body[class="page-responsive"] .text-inherit {
+    color: inherit !important;
+  }
+  /* auto-generated rule for "box-shadow: none" */
+  .btn.disabled, .btn:disabled, .btn-primary.disabled, .btn-primary:disabled,
+  .btn-purple.disabled, .btn-purple:disabled, .btn-blue.disabled,
+  .btn-blue:disabled, .btn-danger.disabled, .btn-danger:disabled,
+  .btn-outline.disabled, .btn-outline:disabled,
+  .upload-enabled.focused .form-control,
+  .page-responsive .HeaderMenu--logged-out,
+  .page-responsive .HeaderMenu--logged-out .dropdown-menu,
+  .header-search-wrapper, .header-search-wrapper.focus, .header-search-input,
+  .header-search-input:focus, .blankslate-clean-background, .Label--outline,
+  .btn-invisible.selected, .btn-invisible.zeroclipboard-is-active,
+  .btn-invisible.zeroclipboard-is-hover, .btn-invisible:active,
+  .btn-invisible:focus, .btn-invisible:hover, .kb-konami-dialog,
+  .btn-blurple.disabled, .btn-blurple:disabled,
+  .search-form-fluid .search-page-input,
+  .search-form-fluid .search-page-input:focus,
+  .dashboards-overview-cards .blankslate,
+  .team-discussion-new-post .review-thread-reply-button:disabled,
+  .project-full-screen .card-filter-input,
+  .clone-url-button + .clone-url-button > .clone-url-link:hover,
+  .avatar-upload .flash, .tag-input input, .tag-input input:focus,
+  .team-label-ldap, .tree-finder-input, .tree-finder-input:focus,
+  .upload-enabled.focused .ais-SearchBox-input,
+  html[prefix] .btn-primary.disabled, html[prefix] .btn-primary.disabled:hover,
+  html[prefix] .btn-primary:disabled, html[prefix] .btn-primary:disabled:hover,
+  html[prefix] .blankslate-clean-background, html[prefix] .btn.disabled,
+  html[prefix] .btn.disabled:hover, html[prefix] .btn:disabled,
+  html[prefix] .btn:disabled:hover,
+  body[class="page-responsive"] .Label--outline,
+  body[class="page-responsive"] .header-search-wrapper,
+  body[class="page-responsive"] .header-search-wrapper.focus,
+  body[class="page-responsive"] .header-search-input,
+  body[class="page-responsive"] .header-search-input:focus,
+  body[class="page-responsive"] .btn.disabled,
+  body[class="page-responsive"] .btn:disabled,
+  body[class="page-responsive"] .btn-primary.disabled,
+  body[class="page-responsive"] .btn-primary:disabled,
+  body[class="page-responsive"] .btn-danger.disabled,
+  body[class="page-responsive"] .btn-danger:disabled,
+  body.zhio .zh-repo-switcher .zh-repo-switcher-btn:hover,
+  body.zhio .zh-repo-switcher .zh-repo-switcher-btn.selected,
+  body.zhio .DayPicker--horizontal.DayPicker--portal,
+  body.zhio .zhc-input--error:focus, body.zhio .zhu-checkbox:focus,
+  body.zhio .zhc-board-loading__message .zhc-spinner-outline,
+  body.zhio .zhc-checkout-box__input input:focus,
+  body.zhio .zhc-control-chart .zhc-control-chart__left-axis,
+  body.zhio .zhc-cumulative-chart__left-axis,
+  body.zhio .zhc-dependency-issue-selector__search .zhc-search input[type="text"]:focus,
+  body.zhio .zhc-integrations-section .zhc-integrations-section__form--error input:focus,
+  body.zhio .zhc-invitees-list input:focus, body.zhio .zhc-issue-cards:focus,
+  body.zhio .zhc-link-button:hover, body.zhio .zhc-link-button:active,
+  body.zhio .zhc-link-button:focus,
+  body.zhio .zhc-merging-tool-pipeline-card--is-dragging .zhc-merging-tool-pipeline-card__body,
+  body.zhio .zhc-app-notification:focus,
+  body.zhio .zhc-pipeline-header__form__edit,
+  body.zhio .zhc-shortcuts-guide__nav-item:focus,
+  body.zhio .zhc-sidebar-profile__item:focus, body.zhio .zhc-sidebar a:focus,
+  body.zhio .zhc-spinner--purple,
+  body.zhio .zhc-team-members__searchbar input:focus,
+  body.zhio .zhc-chart-velocity__left-axis,
+  body.zhio .zhc-workspace-switcher-search__input:focus {
+    box-shadow: none;
+  }
+  /* auto-generated rule for "box-shadow: none !important" */
+  .box-shadow-none, html[prefix] .box-shadow-none,
+  body[class="page-responsive"] .box-shadow-none,
+  body.zhio .zh-pipeline-heading-edit {
+    box-shadow: none !important;
+  }
+  /* auto-generated rule for "background: none" */
+  .zeroclipboard-link, .header-search-input, .DeveloperVideo-data, .flash-close,
+  .blankslate-clean-background, .btn-invisible.selected,
+  .btn-invisible.zeroclipboard-is-active, .btn-invisible.zeroclipboard-is-hover,
+  .btn-invisible:active, .btn-invisible:focus, .btn-invisible:hover,
+  .signed-commit-badge, button.discussion-sidebar-toggle,
+  .deployment-status-label, .dropdown-signout, .kb-konami-dialog, .konami,
+  .konami-overlay, .konami .key.complete, .konami .enter-link:hover,
+  .render-container.is-render-ready.is-render-requested:not(.is-render-failed),
+  .content-attachment-details[open] .max--md .content-attachment-content--gradient,
+  .search-form-fluid .search-page-input, .file .empty,
+  .notifications-sso-prompt a, .theme-toggle, .tag-input input,
+  .tree-browser-result mark, .toolbar-commenting .dropdown-item, .toolbar-item,
+  .toolbar-item .menu-target, .wiki-footer .markdown-body img, .user-list li em,
+  .ais-SearchBox-reset, .ais-Highlight-highlighted,
+  body[class="page-responsive"] .content-attachment-details[open] .max--md .content-attachment-content--gradient,
+  body[class="page-responsive"] .dropdown-signout,
+  body[class="page-responsive"] .header-search-input,
+  body[class="page-responsive"] button,
+  body[class="page-responsive"] .render-container.is-render-ready.is-render-requested:not(.is-render-failed),
+  body[data-render-url] .render-view-modes,
+  body[data-render-url] .render-view-modes li,
+  html.refined-github .notifications-list .boxed-group-action button,
+  html.refined-github .rgh-recently-pushed-branches .RecentBranches,
+  html.refined-github .dashboard .js-all-activity-header + div .Box,
+  body.zhio .ui-dialog .ui-dialog-content, body.zhio .ui-spinner-input,
+  body.zhio .ui-tabs .ui-tabs-panel, body.zhio .zh-discussion-sidebar-toggle,
+  body.zhio .CalendarDay__button, body.zhio .DayPickerKeyboardShortcuts__show,
+  body.zhio .DayPickerKeyboardShortcuts__close,
+  body.zhio .DateRangePicker__close,
+  body.zhio .DateRangePickerInput__clear-dates,
+  body.zhio .DateRangePickerInput__calendar-icon,
+  body.zhio .SingleDatePicker__close,
+  body.zhio .SingleDatePickerInput__clear-date, body.zhio .DateInput,
+  body.zhio .zhc-sidebar-assignee-selector .zhc-sidebar-assignee-selector_active_assignees,
+  body.zhio .zhc-sidebar-selector,
+  body.zhio .zhc-sidebar-pipeline-selector__button,
+  body.zhio .zhc-sidebar-selector-button {
+    background: none;
+  }
+  /* auto-generated rule for "background: none !important" */
+  html.refined-github .rgh-no-navigation-highlight .list-group-item.navigation-focus,
+  html.refined-github .rgh-no-navigation-highlight .Box-row.navigation-focus,
+  html.refined-github .rgh-no-navigation-highlight .navigation-focus td {
+    background: none !important;
+  }
+  /* auto-generated rule for "background-color: none" */
+  .form-group .form-field-hover {
+    background-color: none;
+  }
+  /* auto-generated rule for "background-image: none" */
+  .btn.selected, .btn:active, [open] > .btn, .btn.disabled, .btn:disabled,
+  .btn-primary.selected, .btn-primary:active, [open] > .btn-primary,
+  .btn-primary.disabled, .btn-primary:disabled, .btn-purple.selected,
+  .btn-purple:active, [open] > .btn-purple, .btn-purple.disabled,
+  .btn-purple:disabled, .btn-blue.selected, .btn-blue:active, [open] > .btn-blue,
+  .btn-blue.disabled, .btn-blue:disabled, .btn-danger.selected,
+  .btn-danger:active, [open] > .btn-danger, .btn-danger.disabled,
+  .btn-danger:disabled, .btn-outline, .btn-outline.selected, .btn-outline:active,
+  .btn-outline:hover, [open] > .btn-outline, .btn-transparent,
+  .btn-transparent:active, .btn-transparent:hover, .btn-invisible,
+  .btn-blurple.selected, .btn-blurple:active, [open] > .btn-blurple,
+  .btn-blurple.disabled, .btn-blurple:disabled,
+  .topic-input-container .tag-input .tag-input-inner,
+  .oauth-permissions-details.open a.btn-sm,
+  .clone-url-button > .clone-url-link:active, .btn-secret.selected,
+  .btn-secret:active, html[prefix] .btn-primary.selected,
+  html[prefix] .btn-primary.zeroclipboard-is-active,
+  html[prefix] .btn-primary:active, html[prefix] .btn-danger.selected,
+  html[prefix] .btn-danger:active, html[prefix] .btn-outline,
+  html[prefix] .btn-outline.selected,
+  html[prefix] .btn-outline.zeroclipboard-is-active,
+  html[prefix] .btn-outline.zeroclipboard-is-hover,
+  html[prefix] .btn-outline:active, html[prefix] .btn-outline:hover,
+  html[prefix] .btn-outline.disabled, html[prefix] .btn-outline.disabled:hover,
+  html[prefix] .btn-outline:disabled, html[prefix] .btn-outline:disabled:hover,
+  html[prefix] .btn.selected, html[prefix] .btn.zeroclipboard-is-active,
+  html[prefix] .btn:active, html[prefix] .btn.disabled,
+  html[prefix] .btn.disabled:hover, html[prefix] .btn:disabled,
+  html[prefix] .btn:disabled:hover, html[prefix] .btn-purple:active,
+  html[prefix] .btn-blue:active, html[prefix] .btn-orange:active,
+  html[prefix] .btn-themed:active, html[prefix] [class*=btn-outline],
+  html[prefix] [class*=btn-outline].selected,
+  html[prefix] [class*=btn-outline].zeroclipboard-is-active,
+  html[prefix] [class*=btn-outline].zeroclipboard-is-hover,
+  html[prefix] [class*=btn-outline]:active,
+  html[prefix] [class*=btn-outline]:hover,
+  html[prefix] [class*=btn-outline].disabled,
+  html[prefix] [class*=btn-outline].disabled:hover,
+  html[prefix] [class*=btn-outline]:disabled,
+  html[prefix] [class*=btn-outline]:disabled:hover, html[prefix] .btn,
+  html[prefix] .btn:hover, body[class="page-responsive"] .btn:active,
+  body[class="page-responsive"] .btn.selected,
+  body[class="page-responsive"] [open] > .btn,
+  body[class="page-responsive"] .btn.disabled,
+  body[class="page-responsive"] .btn:disabled,
+  body[class="page-responsive"] .btn-primary.selected,
+  body[class="page-responsive"] .btn-primary:active,
+  body[class="page-responsive"] [open] > .btn-primary,
+  body[class="page-responsive"] .btn-primary.disabled,
+  body[class="page-responsive"] .btn-primary:disabled,
+  body[class="page-responsive"] .btn-danger.selected,
+  body[class="page-responsive"] .btn-danger:active,
+  body[class="page-responsive"] [open] > .btn-danger,
+  body[class="page-responsive"] .btn-danger.disabled,
+  body[class="page-responsive"] .btn-danger:disabled,
+  body[class="page-responsive"] .cross-reference .bubble-title.private,
+  body[class="page-responsive"] .emoji-picker-emoji-width,
+  body.zhio .ui-datepicker .ui-datepicker-buttonpane,
+  body.zhio .ui-dialog .ui-dialog-buttonpane,
+  body.zhio .zh-board-menu-item .btn.disabled,
+  body.zhio .zh-board-menu-item .btn.disabled:hover,
+  body.zhio .zh-repo-switcher .zh-repo-switcher-btn,
+  body.zhio .zh-repo-switcher .zh-repo-switcher-btn:hover,
+  body.zhio .btn.zh-multi-repo-show-all-btn,
+  body.zhio .btn.zh-multi-repo-show-one-btn,
+  body.zhio .btn.zh-multi-repo-show-all-btn:hover,
+  body.zhio .btn.zh-multi-repo-show-one-btn:hover,
+  body.zhio .zh-onboarding-modal__buttons .btn.btn--onboarding-cta,
+  body.zhio .zh-epic-btn:active,
+  body.zhio .zh-webapp.zh-epic-creator-page-visible .btn:active,
+  body.zhio .zh-webapp.zh-epic-creator-page-visible .btn-primary:active,
+  body.zhio .zhc-chart-legend .zhc-dropdown .zhc-selection-button,
+  body.zhio .zhc-dropdown__clear-filter:hover {
+    background-image: none;
+  }
+  /* auto-generated rule for "background-image: none !important" */
+  body.zhio .zhc-btn--danger, body.zhio .zhc-btn--danger-bordered {
+    background-image: none !important;
+  }
+  /* auto-generated rule for "background: transparent" */
+  .rule, hr, .details-overlay[open] > summary:before,
+  .page-responsive .HeaderMenu-link,
+  .page-responsive .HeaderMenu-link .icon-chevon-down-mktg, .HeaderMenu-link,
+  .subnav-btn, .subnav-btn:hover, .gpr-cli-tab, .markdown-body pre > code,
+  .close-button, .btn-octicon, .select-menu-tabs .select-menu-tab-nav,
+  .select-menu-tabs a,
+  .repository-lang-stats ol.repository-lang-stats-numbers li a:hover,
+  .qr-code-table tr, .repository-merge-features .form-group.errored .error,
+  .details-overlay[open] > summary::before, details[open] > summary::before,
+  body[class="page-responsive"] .details-overlay[open] > summary:before,
+  body[class="page-responsive"] .markdown-body pre > code,
+  body[class="page-responsive"] .HeaderMenu-link, body.zhio img.gh-emoji,
+  body.zhio .zhc-dropdown__clear-filter,
+  body.zhio .zhc-merge-repo-finder__cancel,
+  body.zhio .zhc-selection-list__cancel,
+  body.zhio .zhc-tabs--dropdown .zhc-tabs__nav-item {
+    background: transparent;
+  }
+  .integrations-select-repos::-webkit-scrollbar-track-piece {
+    background: transparent;
+  }
+  /* auto-generated rule for "background-color: transparent" */
+  a, .btn-link, .inline-form .btn-plain, .tabnav-tab,
+  .filter-list.pjax-active .filter-item,
+  .session-authentication .header-logged-out,
+  .session-authentication .auth-form-header,
+  .session-authentication.enterprise .header-logged-out,
+  .session-authentication.hosted .header-logged-out,
+  .page-responsive .HeaderMenu--logged-out, .jump-to-suggestions-path mark,
+  .btn-transparent, .Label--outline, .markdown-body table img,
+  .markdown-body .emoji, .markdown-body pre code, .markdown-body pre tt,
+  .comment-body .highlight, .timeline-commits td, .full-commit .btn-outline,
+  .full-commit .btn-outline:disabled, .selected-line.blob-code .x,
+  .new-discussion-timeline .previewable-comment-form .comment-body,
+  .discussion-item-review > .timeline-comment,
+  .reponav-wrapper .reponav-item.selected, .integrations-install-target .flash,
+  .integrations-install-target .flash-error, .branch-a-b-count .meter.zero,
+  .community-checklist .progress-bar,
+  .hook-deliveries-list .hook-delivery-item:hover, .merge-branch-manually,
+  .notifications-list .mark-all-as-read, .timeout,
+  .saved-reply-form .comment-body, .application-show-group .drag-and-drop,
+  html[prefix] a, html[prefix] .btn-link, html[prefix] .inline-form .btn-plain,
+  html[prefix] .tabnav-tab, html[prefix] .filter-list.pjax-active .filter-item,
+  html[prefix] .avatar-stack .avatar:only-child,
+  html[prefix] .markdown-body .emoji, html[prefix] .markdown-body pre code,
+  html[prefix] .markdown-body pre tt, html[prefix] .jumbotron-shadow::after,
+  html[prefix] [class*=btn-outline], html[prefix] .highlight pre code,
+  html[prefix] .jumbotron::after, html[prefix] .site-header-nav .dropdown-button,
+  html[prefix] .sidebar-module .arrow-btn,
+  html[prefix] .arrow-btn.collapsed:hover,
+  html[prefix] .arrow-btn.expanded:hover, html[prefix] .highlight-graphql .err,
+  body[class="page-responsive"] .Label--outline,
+  body[class="page-responsive"] .markdown-body table img,
+  body[class="page-responsive"] .markdown-body .emoji,
+  body[class="page-responsive"] .markdown-body pre code,
+  body[class="page-responsive"] .markdown-body pre tt,
+  body[class="page-responsive"] .jump-to-suggestions-path mark,
+  body[class="page-responsive"] .btn-link,
+  body[class="page-responsive"] .inline-comment-form .inline-note-reply,
+  html.refined-github .repository-content #readme:not(.blob) .Box-header,
+  body.zhio .zh-repo-switcher .zh-repo-switcher-btn,
+  body.zhio .zh-repo-switcher .zh-repo-switcher-btn:hover,
+  body.zhio .zh-collapse-control-container, body.zhio .zh-merge-repository-body,
+  body.zhio .zh-estimate-badge-closed, body.zhio .zhc-markdown pre code,
+  body.zhio .zhc-btn--minimal, body.zhio .zhc-btn--minimal[disabled],
+  body.zhio .zhc-btn--minimal.zhc-btn--disabled,
+  body.zhio .zhc-btn--minimal[disabled].zhc-btn--is-active,
+  body.zhio .zhc-btn--minimal.zhc-btn--disabled.zhc-btn--is-active,
+  body.zhio .zhc-btn--minimal[disabled]:active,
+  body.zhio .zhc-btn--minimal.zhc-btn--disabled:active,
+  body.zhio .zhc-btn--minimal[disabled]:focus,
+  body.zhio .zhc-btn--minimal.zhc-btn--disabled:focus,
+  body.zhio .zhc-btn--minimal[disabled]:hover,
+  body.zhio .zhc-btn--minimal.zhc-btn--disabled:hover,
+  body.zhio .zhc-btn--minimal.zhc-btn--is-active,
+  body.zhio .zhc-btn--minimal:active, body.zhio .zhc-btn--minimal:focus,
+  body.zhio .zhc-btn--minimal:hover, body.zhio .zhc-btn--secondary-bordered,
+  body.zhio .zhc-btn--secondary-bordered[disabled],
+  body.zhio .zhc-btn--secondary-bordered.zhc-btn--disabled,
+  body.zhio .zhc-btn--secondary-bordered[disabled].zhc-btn--is-active,
+  body.zhio .zhc-btn--secondary-bordered.zhc-btn--disabled.zhc-btn--is-active,
+  body.zhio .zhc-btn--secondary-bordered[disabled]:active,
+  body.zhio .zhc-btn--secondary-bordered.zhc-btn--disabled:active,
+  body.zhio .zhc-btn--secondary-bordered[disabled]:focus,
+  body.zhio .zhc-btn--secondary-bordered.zhc-btn--disabled:focus,
+  body.zhio .zhc-btn--secondary-bordered[disabled]:hover,
+  body.zhio .zhc-btn--secondary-bordered.zhc-btn--disabled:hover,
+  body.zhio .zhc-badge--estimate-closed, body.zhio .zhc-badge--estimate-average,
+  body.zhio .zhc-badge--epic-points,
+  body.zhio .zhc-breadcrumbs--extension-topbar .zhc-breadcrumbs__button.zhc-breadcrumbs__button--untitled-workspace:hover,
+  body.zhio .zhc-breadcrumbs--workspace-phase-3-off.zhc-breadcrumbs--extension-topbar .zhc-breadcrumbs__button:hover,
+  body.zhio .zhc-control-chart-report .zhc-dropdown--ccr-pipelines .zhc-selection-item--is-disabled,
+  body.zhio .zhc-dependency-issue-selector__search .zhc-search,
+  body.zhio .zhc-edit-issue__title-input,
+  body.zhio .zhc-merging-tool-pipeline--placeholder,
+  body.zhio .zhc-merging-tool-pipeline--placeholder .zhc-pipeline-header__main,
+  body.zhio .zhc-repo-notifications--single-repo .zhc-repo-notifications__header,
+  body.zhio .zhc-pipeline--add-placeholder .zhc-pipeline-header__main,
+  body.zhio .zhc-pipeline__button, body.zhio .zhc-search__input,
+  body.zhio .zhc-selection-item--is-disabled,
+  body.zhio .zhc-selection-item:disabled,
+  body.zhio .zhc-selection-item--is-disabled:hover,
+  body.zhio .zhc-selection-item:disabled:hover,
+  body.zhio .zhc-selection-item--is-disabled.zhc-selection-item--is-active,
+  body.zhio .zhc-selection-item:disabled.zhc-selection-item--is-active,
+  body.zhio .zhc-selection-list__list .zhc-selection-list__header,
+  body.zhio .zhc-collapse-toggle--is-active, body.zhio .zhc-sidebar__overlay,
+  body.zhio .zhc-tabs--lined-bottom .zhc-tabs__nav-item:hover,
+  body.zhio .zhc-tabs--lined-bottom .zhc-tabs__nav-item--active,
+  body.zhio .zhc-tabs--dropdown .zhc-tabs__nav-item:hover,
+  body.zhio .zhc-tag__text, html.ghh-theme-classic .ghh-readme pre code,
+  html.ghh-theme-classic .ghh-issue-body pre code,
+  html.ghh-theme-classic .ghh-readme pre tt,
+  html.ghh-theme-classic .ghh-issue-body pre tt,
+  .ghh-theme-classic .ghh-readme pre code,
+  .ghh-theme-classic .ghh-issue-body pre code,
+  .ghh-theme-classic .ghh-readme pre tt,
+  .ghh-theme-classic .ghh-issue-body pre tt {
+    background-color: transparent;
+  }
+  html.ghh-theme-classic .windows .ghh ::-webkit-scrollbar,
+  html.ghh-theme-classic .windows .ghh ::-webkit-scrollbar-corner {
+    background-color: transparent;
+  }
+  /* auto-generated rule for "background-color: transparent !important" */
+  .select-menu.label-select-menu .select-menu-item:active,
+  .label-select-menu .selected:active, body.zhio .zhc-btn--text,
+  body.zhio .zhc-btn--text[disabled], body.zhio .zhc-btn--text.zhc-btn--disabled,
+  body.zhio .zhc-btn--text[disabled].zhc-btn--is-active,
+  body.zhio .zhc-btn--text.zhc-btn--disabled.zhc-btn--is-active,
+  body.zhio .zhc-btn--text[disabled]:active,
+  body.zhio .zhc-btn--text.zhc-btn--disabled:active,
+  body.zhio .zhc-btn--text[disabled]:focus,
+  body.zhio .zhc-btn--text.zhc-btn--disabled:focus,
+  body.zhio .zhc-btn--text[disabled]:hover,
+  body.zhio .zhc-btn--text.zhc-btn--disabled:hover,
+  .ghh-theme-classic .ghh-readme .bg-white,
+  .ghh-theme-classic .ghh-issue-body .bg-white {
+    background-color: transparent !important;
+  }
+  /* end auto-generated rules */
+  body, body .actions-bg-mask {
+    background-color: #222 !important;
+    background-image: var(--bg-img) !important;
+    background-clip: border-box !important;
+    background-origin: padding-box !important;
+    background-attachment: /*[[bg-attachment]]*/ !important;
+    /*[[bg-options]]*/
+  }
+  /* custom code font */
+  pre, code, tt, kbd:not(.badmono), samp, .blob-code, .file-data pre, .line-data,
+  #gist-form .file .input textarea, .blob-code-inner {
+    font-family: "/*[[font-choice]]*/", Consolas, "Liberation Mono", Menlo, Courier, monospace !important;
+    font-size: /*[[font-size-choice]]*/ !important;
+  }
+  /* Base link colors */
+  .HeaderNavlink:hover, .HeaderNavlink:focus, .Header-link:focus,
+  .Header-link:hover, table.files .octicon-file-directory,
+  table.files .octicon-file-symlink-directory,
+  table.files .octicon-file-submodule, .header-logo-invertocat:hover,
+  .notification-indicator:hover, .btn.btn-outline,
+  .full-commit .btn-outline:not(:disabled):hover, .markdown-body a strong,
+  .markdown-format a strong, .notifications.list-group a:hover,
+  a.octolinker-link, .discussion-sidebar-toggle:hover, .commit-id:hover,
+  body[class="page-responsive"] .files-list .octicon {
+    color: /*[[base-color]]*/ !important;
+  }
+  body.api li a code {
+    color: rgba(79, 140, 201, .9) !important;
+    color: rgba(/*[[base-color-rgb]]*/, .9) !important;
+  }
+  body.api li a:active code, body.api li a:hover code {
+    color: rgba(79, 140, 201, 1) !important;
+    color: rgba(/*[[base-color-rgb]]*/, 1) !important;
+  }
+  /* Base color panel */
+  .btn:active, option:hover, .listings-layout .nav li a:hover, .state-merged,
+  #fork-select .target:not(.disabled):hover, table.upgrades tr:hover td,
+  .email-format .email-hidden-toggle:hover a, .dashboard-tabs a:hover,
+  .documentation-results a:hover, .hidden-text-expander a:hover,
+  .dropdown-item:hover, .dropdown-item.zeroclipboard-is-hover,
+  .subnav-item.selected, .subnav-item.selected:hover,
+  .subnav-item.selected:focus, .example-nav li a.selected,
+  .issues-reset-query:hover .octicon-x, .segmented-nav li.active,
+  .diff-expander:hover, .pagination .current, .owner-select-target:hover,
+  .filter-item.selected,
+  .release-timeline-tags .expander-text:hover .expander-dots,
+  .gollum-minibutton:hover, .gollum-minibutton:visited:hover,
+  .search-result-item.navigation-focus, .gist-snippet .link-overlay .link,
+  .btn.btn-outline:hover, .btn.btn-outline:active, .btn.btn-outline.selected,
+  .btn.btn-outline.zeroclipboard-is-hover,
+  .btn.btn-outline.zeroclipboard-is-active, .pull-request-link:hover,
+  .issues-reset-query:hover .issues-reset-query-block,
+  .date-selector td.selected, .date-selector td.selectable-day:hover,
+  .add-line-comment, .suggester .cur, .result.selected, .result:hover,
+  .CommunityTemplate-highlight, .diff-table button.add-line-comment,
+  .version-picker a:hover,
+  .discussion-item-changes-marker.is-unread .discussion-item-icon {
+    background: /*[[base-color]]*/ !important;
+  }
+  .context-button:after {
+    border-color: /*[[base-color]]*/ transparent transparent !important;
+  }
+  .octofication .message, .panel-nav:not(.disabled):active,
+  .diagram-icon:not(.active), .btn.btn-outline:hover:not(.ajax-pagination-btn),
+  .btn.btn-outline.zeroclipboard-is-hover, .pull-request-link,
+  .timeline-progressive-disclosure-button:hover,
+  .release-timeline-tags .expander-text:hover .expander-dots,
+  .review-comment[aria-selected=true],
+  .timeline-comment[aria-selected=true] .review-summary .comment-body {
+    border-color: /*[[base-color]]*/ !important;
+  }
+  @-webkit-keyframes autofill {
+    to {
+      background-color: #181818;
+      background-image: none;
+      color: #ddd;
+    }
+  }
+  input:-webkit-autofill, input:-webkit-autofill:hover,
+  input:-webkit-autofill:focus, textarea:-webkit-autofill,
+  textarea:-webkit-autofill:hover, textarea:-webkit-autofill:focus,
+  select:-webkit-autofill, select:-webkit-autofill:hover,
+  select:-webkit-autofill:focus {
+    -webkit-animation-name: autofill !important;
+    -webkit-animation-fill-mode: both !important;
+  }
+  #com #header .top-nav .dropdown-button:hover .dropdown-caret,
+  .header-nav-link:hover .dropdown-caret, .header-nav-link:focus .dropdown-caret,
+  .header-navlink:hover .dropdown-caret, .header-navlink:focus .dropdown-caret,
+  .HeaderNavlink:hover .dropdown-caret, .HeaderNavlink:focus .dropdown-caret {
+    border-top-color: /*[[base-color]]*/ !important;
+  }
+  .table-list .table-list-item.unread .table-list-cell-checkbox,
+  .Box-row--unread, .Box-row.unread {
+    border-left-color: /*[[base-color]]*/ !important;
+    box-shadow: 2px 0 0 /*[[base-color]]*/ inset !important;
+  }
+  /* notification icon - "transparent" border */
+  .notification-indicator .mail-status {
+    border-color: #181818;
+  }
+  /* text selection */
+  ::selection {
+    background-color: /*[[base-color]]*/ !important;
+    color: #fff !important;
+  }
+  ::-moz-selection {
+    background-color: /*[[base-color]]*/ !important;
+    color: #fff !important;
+  }
+  .CodeMirror-selected {
+    background: rgba(255, 255, 255, .12) !important;
+  }
+  .CodeMirror ::selection {
+    background: rgba(255, 255, 255, .12) !important;
+  }
+  .CodeMirror ::-moz-selection {
+    background: rgba(255, 255, 255, .12) !important;
+  }
+  /* placeholder */
+  ::-webkit-input-placeholder {
+    color: #666 !important;
+    opacity: 1 !important;
+  }
+  ::-moz-placeholder {
+    color: #666 !important;
+    opacity: 1 !important;
+  }
+  ::placeholder {
+    color: #666 !important;
+    opacity: 1 !important;
+  }
+  .select-menu-text-filter input::-webkit-input-placeholder {
+    color: #555 !important;
+  }
+  .select-menu-text-filter input::-moz-placeholder {
+    color: #555 !important;
+  }
+  .select-menu-text-filter input::placeholder {
+    color: #555 !important;
+  }
+  /* Remove dotted borders on already otherwise higlighted elements (Firefox) */
+  .dropdown-item:focus, .details-dialog:focus {
+    outline: none;
+  }
+  /* focus hightlight */
+  a:focus, button:focus, [tabindex] {
+    outline-color: /*[[base-color]]*/ !important;
+  }
+  input.focus[type="text"], #adv_code_search .focus.search-page-label,
+  .focused .drag-and-drop, #adv_code_search .search-page-label:focus,
+  #q:focus ~ button, input.color-editor-input:focus, #ghd-settings select:focus,
+  #ghd-settings input:focus, .intgrs-lstng-item:hover,
+  .ajax-pagination-btn:focus, input[type="checkbox"]:focus,
+  div.search-form input:focus, #search > input[name="q"]:focus {
+    border-color: /*[[base-color]]*/ !important;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, .075), 0 0 2px /*[[base-color]]*/ !important;
+    outline-color: /*[[base-color]]*/ !important;
+  }
+  /* add border to site search field */
+  .radio-group input[type=radio] {
+    position: relative !important;
+  }
+  .dragover textarea, .dragover .drag-and-drop {
+    box-shadow: 0 0 1px 1px /*[[base-color]]*/ !important;
+  }
+  /* below style is workaround for Firefox. */
+  /* see: https://bugzilla.mozilla.org/show_bug.cgi?id=1394491 */
+  optgroup:before {
+    color: #888 !important;
+    background-color: #181818 !important;
+  }
+  optgroup {
+    background-color: #191919 !important;
+  }
+  /* custom checkboxes and radios */
+  input[type="checkbox"], input[type="checkbox"]:focus, input[type="radio"],
+  input[type="radio"]:focus, input[type="checkbox"]:hover:active,
+  input[type="radio"]:hover:active, input[type="checkbox"]:disabled,
+  input[type="checkbox"]:hover:disabled,
+  input[type="checkbox"]:hover:active:disabled {
+    -webkit-appearance: none !important;
+       -moz-appearance: none !important;
+            appearance: none !important;
+    background-color: #181818 !important;
+    border: 1px solid #484848 !important;
+    color: #eee !important;
+    height: 1em !important;
+    width: 1em !important;
+  }
+  input[type="radio"] {
+    border-radius: 100% !important;
+  }
+  input[type="checkbox"]:checked {
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M0 0h512v512H0z"/><path fill="%23ddd" d="M99 213l-1 89 104 102 205-201v-91L203 315 99 213z"/></svg>') !important;
+    background-size: cover !important;
+  }
+  input[type="checkbox"]:indeterminate {
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" fill="%23000"/><rect x="64" y="192" width="384" height="128" fill="%23ddd"/></svg>') !important;
+    background-size: cover !important;
+  }
+  input[type="radio"]:checked {
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" fill="%23000"/><circle cx="256" cy="256" r="96" fill="%23ddd"/></svg>') !important;
+    background-size: cover !important;
+  }
+  /*[[tab-size]]*/
+  /* User time line firsts */
+  img[src$="profile-joined-github.png"] {
+    padding-bottom: 20px !important;
+  }
+  table.pricing-table td:first-child {
+    text-indent: 9px;
+  }
+  .comment-reactions button.btn-link.user-has-reacted {
+    background-color: rgba(79, 140, 201, .2) !important;
+    background-color: rgba(/*[[base-color-rgb]]*/, .2) !important;
+  }
+  /* fix borders in repo tag editor */
+  .topic-tag-action .add-topic-button, .topic-tag-action .remove-topic-button {
+    width: auto !important;
+  }
+  /* HACK: Label colors */
+  [class*="IssueLabel"][style*=" color: #f"], .IssueLabel a[style*="color: #f"],
+  .issue-card-label[style*=" color: #f"] {
+    color: #e8e8e8 !important;
+  }
+  [class*="IssueLabel"][style*=" color: #e"], .IssueLabel a[style*="color: #e"],
+  .issue-card-label[style*=" color: #e"] {
+    color: #e8e8e8 !important;
+  }
+  [class*="IssueLabel"][style*=" color: #d"], .IssueLabel a[style*="color: #d"],
+  .issue-card-label[style*=" color: #d"] {
+    color: #e8e8e8 !important;
+  }
+  [class*="IssueLabel"][style*=" color: #c"], .IssueLabel a[style*="color: #c"],
+  .issue-card-label[style*=" color: #c"] {
+    color: #e8e8e8 !important;
+  }
+  [class*="IssueLabel"][style*=" color: #3"], .IssueLabel a[style*="color: 3"],
+  .issue-card-label[style*=" color: #3"] {
+    color: #181818 !important;
+  }
+  [class*="IssueLabel"][style*=" color: #2"], .IssueLabel a[style*="color: #2"],
+  .issue-card-label[style*=" color: #2"] {
+    color: #181818 !important;
+  }
+  [class*="IssueLabel"][style*=" color: #1"], .IssueLabel a[style*="color: #1"],
+  .issue-card-label[style*=" color: #1"] {
+    color: #181818 !important;
+  }
+  [class*="IssueLabel"][style*=" color: #0"], .IssueLabel a[style*="color: #0"],
+  .issue-card-label[style*=" color: #0"] {
+    color: #181818 !important;
+  }
+  .markdown-body pre code, .markdown-body pre tt {
+    padding: .2em 0 !important;
+    border: none !important;
+  }
+  .markdown-body code:before, .markdown-body code:after,
+  .markdown-body tt:before, .markdown-body tt:after,
+  .markdown-body pre code:before, .markdown-body pre code:after,
+  .markdown-body pre tt:before, .markdown-body pre tt:after {
+    display: none !important;
+  }
+  .intgrs-lstng-item-description:after {
+    background-image: linear-gradient(to right, rgba(24, 24, 24, 0), #181818 80%) !important;
+  }
+  .marketplace-product-callout-bg {
+    background-image: linear-gradient(to right, rgba(24, 24, 24, 0), #181818) !important;
+  }
+  .Box-body {
+    border-radius: inherit !important;
+  }
+  .branch-infobar, .notifications .unread {
+    font-weight: normal !important;
+  }
+  .merge-pr-more-commits, .profile-timeline-month-heading {
+    padding: 2px 5px !important;
+  }
+  input.tree-finder-input, input.tree-finder-input:focus {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+  .dropdown-menu, .word-upload-callout, .select-menu-modal {
+    box-shadow: 0 3px 12px rgba(0, 0, 0, .4) !important;
+  }
+  .exploregrid-item {
+    border-color: rgba(255, 255, 255, .075) !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, .05), 0 5px 10px rgba(0, 0, 0, .05) !important;
+  }
+  .exploregrid-item:hover {
+    border-color: rgba(255, 255, 255, .15) !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .15), 0 8px 15px rgba(0, 0, 0, .3) !important;
+  }
+  .box-shadow-large, html[class*="ghh-"] .tooltipster-box {
+    box-shadow: 0 1px 15px #000 !important;
+  }
+  img[src*="images/modules/checks"].box-shadow-large {
+    box-shadow: 0 1px 15px #fff !important;
+  }
+  /* remove shadow */
+  h1, h2, h3, h4, pre, pre *, code, tt, li, p, th, .news, .btn,
+  .metabox em.placeholder, table.notifications, #download_button, .comment-count,
+  em.date, input.search, #user-links, .upper_footer, .switcher > span:after,
+  .upgrades td, .description, .nav-bar-tabs, .pagination span,
+  .mini-icon-advanced-search, .count, #repo-message, .usage-bar dt,
+  #user-links .name img, #common-issues, .upload-progress, .svg-tip, .meta,
+  #files .file .meta .info span, .file-box .meta .info span, .search-filters,
+  .usage-bar dd, .avatar-stack.multiple-avatars .avatar:last-child,
+  .avatar-stack.multiple-avatars:before, .box-action, .file-diff-line,
+  .file-code-lines, #adv_code_search .search-page-input,
+  li.ssh-key .ssh-key-state-indicator.not-recent, #gist-form .gist-name-textbox,
+  .labels .label, .fullscreen-overlay textarea, .avatar-child,
+  .discussion-item .label-color, .coupons .coupon-form-body, .label-private,
+  .repo-file-upload-progress, .more-repos, .header .header-search-wrapper.focus,
+  .blame-commit .blame-commit-info, .label, .Label, .project-card,
+  .focused .drag-and-drop, .blankslate.blankslate-clean-background {
+    box-shadow: none !important;
+  }
+  a, button, p, ul, li, dl.form label, .formbody label, .js-context-button,
+  .footer-text, .octicon-mark-github, .minibutton span, span.name,
+  .diff-line-code, .num, .user-list em, .diff-expander .octicon-unfold:hover,
+  .minibutton, .mini-icon, .mini-icon:before, .list-tip:before,
+  .line-num-content, .diff-expander .octicon-unfold, .minibutton i,
+  .comment-header-author, .header, .gist .gist-file .gist-meta,
+  .logo-placeholder, .branch-group-heading, .render-bar,
+  .auth-form-header .octicon, .render-info .symbol, .article-meta,
+  .text-shadow-light, .text-shadow-dark, ul#bootcamp li a h4, .Header {
+    text-shadow: none !important;
+  }
+  /* remove background gradient */
+  .big-notice, .clean td, .legend .clean, .avatar .overlay.size-48,
+  .listing.closed, .gist .gist-file .gist-data, .gist-syntax,
+  .gist .gist-file .gist-data .line-numbers, .listing .repo,
+  .render-shell .leaflet-marker-pane img, .showcase-page-pattern,
+  .showcase-page-pattern:after, #notebook .output_png img, .signup-prompt-bg {
+    background-color: transparent !important;
+    background-image: none !important;
+  }
+  /* border-radius */
+  #wrapper, #your-repos-filter, .topsearch ul.nav, .merge-pr-more-commits,
+  .oauth-org-access-details .boxed-group-list > li.on,
+  .gist-snippet .file-box .highlight {
+    border-radius: 3px !important;
+  }
+  /* add rounded borders on bottom */
+  body[data-render-url], .render-viewer, .comment-content,
+  .gist .gist-file .gist-meta, .more-repos, .comment table {
+    border-radius: 0 0 3px 3px !important;
+  }
+  .dashboard-tabs a, .search-filters {
+    border-radius: 0 !important;
+  }
+  .discussion-topic-header, .previewable-comment-form .tabnav {
+    border-radius: 3px 3px 0 0 !important;
+  }
+  /* repo labels, private repo lists */
+  .repo-label span, .private .repo-list-item, .hook-delivery-guid {
+    background: #222 !important;
+    color: #777 !important;
+  }
+  .private .mini-repo-list-item .repo-icon {
+    color: #777 !important;
+  }
+  .private .mini-repo-list-item {
+    background: #221 !important;
+  }
+  /* previously orange border bottom */
+  .pagehead ul.tabs li a.selected, .pagehead > ul.tabs li a:hover,
+  .filter-selected, div.listing.navigation-focus, div.issues.navigation-focus,
+  .repo-filter:hover, .dashboard-tabs a.selected, .marketing-nav a.selected,
+  .orgs-nav .org-nav-item.selected, a.pagehead-nav-item.selected,
+  .underline-nav-item.selected {
+    border-radius: 0 !important;
+    border-bottom: 2px solid #eee !important;
+  }
+  .section-nav .active a, .js-current .standalone a, .sidebar-module .disable>a {
+    border-radius: 0 !important;
+    border-left: 2px solid #eee !important;
+  }
+  .dropdown-arrow {
+    border-top-color: #eee !important;
+    transition: none !important;
+  }
+  #com #header .top-nav .dropdown-caret {
+    border-top-color: #ccc !important;
+  }
+  .js-menu-target:hover .dropdown-arrow {
+    border-top-color: /*[[base-color]]*/ !important;
+  }
+  /* Make it more apparent that <details> is clickable */
+  .markdown-body details summary:not([aria-haspopup]):hover {
+    background: #282828;
+    box-shadow: 0 0 0 2px #282828;
+    cursor: pointer;
+  }
+  /* GitHub Bug: Center discussion close icon vertically */
+  .discussion-item-closed .octicon {
+    position: relative !important;
+    top: -1px;
+  }
+  /* GitHub Bug: Center counters vertically on the line */
+  .boxed-group .counter, .reponav-item .counter, .boxed-group .Counter,
+  .reponav-item .Counter {
+    position: relative !important;
+    top: -1px !important;
+  }
+  /* GitHub Bug: Fix image swipe handle misalignment */
+  .swipe .swipe-frame .swipe-bar .top-handle,
+  .swipe .swipe-frame .swipe-bar .bottom-handle {
+    left: -6px !important;
+  }
+  /* GitHub Bug: Center color preview in inline code tags  */
+  .markdown-body code .v-align-middle {
+    position: relative;
+    top: -1px;
+  }
+  /* GitHub Bug: Stop commit message field from resizing horizontally */
+  #commit-description-textarea {
+    resize: vertical !important;
+  }
+  /* GitHub Bug: Fix rendering artifacts in Firefox on language graph */
+  body .repository-lang-stats-graph {
+    height: auto !important;
+  }
+  /* Tweak: Square counters, add 1px padding on bottom to counter uneven font size */
+  #conversation_tab_counter, #commits_tab_counter, #files_tab_counter,
+  .reponav-item .counter, .reponav-item .Counter {
+    border-radius: 2px !important;
+    padding: 2px 5px 3px !important;
+  }
+  .topic-tag {
+    padding: .2em .9em !important;
+    box-shadow: inset 0 0 0 1px #246 !important;
+  }
+  .topic-tag.topic-tag-outline {
+    box-shadow: inset 0 0 0 1px #6d7c9c !important;
+  }
+  /* Add bottom border on subnav - https://github.com/topics */
+  .site-subnav {
+    box-shadow: 0 1px 0 #343434 !important;
+  }
+  @media screen and (min-width: 1024px) {
+    .site-subnav .subnav-primary.selected, .site-subnav .subnav-primary:hover {
+      border-bottom-color: #eee !important;
+    }
+  }
+  @media screen and (max-width: 768px) {
+    body .p-responsive .subnav-btn {
+      background: transparent !important;
+    }
+    body .p-responsive .subnav-link[href="https://enterprise.github.com/contact"] {
+      border-bottom-color: transparent !important;
+      color: #8e8e8e !important;
+    }
+    body .p-responsive .subnav-link[href="https://enterprise.github.com/contact"]:hover {
+      border-bottom-color: transparent !important;
+      color: #bebebe !important;
+    }
+  }
+  /* invisible border */
+  @media screen and (max-width: 768px) {
+    body.page-responsive .site-subnav .subnav-primary.selected,
+    body.page-responsive .site-subnav .subnav-primary:hover {
+      border-bottom-color: transparent !important;
+      color: #bebebe !important;
+    }
+  }
+  .gisttabs a:not(.selected), .gisttabs a:not(.selected):hover,
+  .timeline-comment-wrapper, .avatar-stack .avatar, .full-commit .commit-meta,
+  .tabs > a, .header .divider-vertical, .about-menu-link {
+    border-color: transparent !important;
+  }
+  /* darken border */
+  .wiki-wrapper .wiki-empty-box:hover, .render-shell .slider .slider-track,
+  .render-shell .slider-bar, .about-menu-link:hover, .about-menu-link.selected,
+  .pricing-table {
+    border-color: #777 !important;
+  }
+  /* brighten border */
+  .filter-item.selected .Label--outline-white {
+    border-color: #fff !important;
+  }
+  img, #browser table, #browser table th, #issues .menu ul li,
+  .branches .more-branches, .issues td, ul.main_nav li.selected, .browser_header,
+  .issue-head, .bootcamp-help .image, ul.hook-list, .clone-url-button,
+  .list-tip li, .section-nav a, .search-menu-container, .repo_list li a,
+  .graphs .axis, .switcher > span:after, a.assignee-bit, .menu li,
+  .notifications td, .filter-tab, ul.hook-list li, .repo .border, .box-action,
+  ul.repo-stats li a, .footer_nav h4, .footer-divider, .chromed-list-browser,
+  .js-activate-link, .chromed-list-browser div, .filter-bar, .columns.sidebar,
+  .lbl, #contributors .person, #commit-activity-master, #services, .top-rule,
+  #services .service, ul.stats, .release-list > li, .context-body,
+  .api li:before, .library-list .feature, .lower_footer, .cheatsheet,
+  .pagehead.settings-area, .release-body, .suggester, .pull-state, .pull-number,
+  .merge-pr, .gist-file, #graph-shots li, .sidebar, .release-timeline,
+  .explore h2, #head, .leaderboard-list-item, .search-result-item, .details,
+  .jobs-list, .content-header, .user-list-item, .markdown-body,
+  ul#categories li h5, .render-view-modes li, .gobutton.with-comments .sha,
+  #gollum-editor-function-bar, .capped-box, .steps li, #common-issues, .steps,
+  #graphs, .previewable-comment-form .comment, .org-module, .org-repo,
+  .table-list, .org-add-footer, .auto-search-group .search-filter,
+  #notification-center li, .branch-status, .comment + .comment,
+  .discussion-bubble-inner, .member-row, .press-info,
+  .timeline-commits .timeline-commits-header, .marketing-section,
+  .featured-callout .screenshot, .page-new-repo .license-container,
+  .sidebar-module, .collapsed, .expanded, .discussion-topic, .bubble-inner,
+  .team-org-group, div.article div.helper div.content, .boxed-group-inner .help,
+  dl.new-email-form, .file .meta-divider, .avatar-stack.multiple-avatars:before,
+  .file-box, .file-actions .btn-group li, .gist .gist-file .gist-data,
+  .calendar-graph .contrib-details div, .branch-action-body,
+  .setup-form .tos-info, .setup-form .setup-organization-next,
+  .collection-page .other-content, .bubble-wrap, .release-show, .file-wrap,
+  .branches .branch-summary, .branches .no-results-message,
+  .branch-a-b-count .count-half:last-child, .panel-nav, .file,
+  .full-commit .sha-block > a, .theme-selector-thumbnail, .segmented-nav li,
+  .boxed-group-inner, .search-form button, .branches .branch-group-heading,
+  .boxed-group > h3, .boxed-group .heading, .issues-list-actions, p code, code,
+  .wiki-wrapper .wiki-empty-box, #adv_code_search .search-page-label,
+  pre.headers, .inline-comment-form, .history-link, .oauth-permissions-details,
+  .setup-info-module .features-list .list-divider,
+  .setup-wrapper .oauth-permissions, .swipe .swipe-frame .swipe-shell,
+  ul.search-results, .orgs-help-shelf-content .orgs-help-divider,
+  .repository-lang-stats-graph, .gist-quicksearch-result-group, .listgroup,
+  .listgroup-item + .listgroup-item, .user-key-badge, .newsfeed-placeholder,
+  .progress-bar-inline .progress-bar, .menu-heading, body .border-gray-dark,
+  .discussion-item-review .blob-wrapper, .bot-identifier, .counter, .Counter,
+  div.marketplace-product-callout, .CodeMirror-dialog-top, .project-card:hover {
+    border-color: #484848 !important;
+  }
+  .btn, pre, h1, h2, h3, table, table tr, table td, table th, blockquote,
+  .pulse-graph, .minibutton, .social-count, .discusion-topic-infobar, .box-body,
+  .logo-box, .developer-program-badge, .vcard-details, .vcard-stats,
+  .auth-form-header, .nav-bar-tabs .section-title, .pagination a:last-child,
+  .pagination span:first-child, .boxed-group-list > li, .toolbar-bordered,
+  .pagination span:last-child, .dashboard-tabs, .graphs, .graph, .sub-nav,
+  .audit-search-clear, .repo-list-item, .email-signature-reply, footer,
+  .bubble .bubble-expand, .grid .col, .composer-infobar, .email-quoted-reply,
+  .summary-stats li, .columns.equacols.bordered, .file-diffstat, ul.filter-list,
+  .news .alert, table.files td, .explore-section, .repolist > li,
+  .featured-grid-outer, .gh-header-meta, .theme-picker-thumbs, .team,
+  .billing-section, .sidebar-module ul h3, .headlines li,
+  .discussion-sidebar-item + .discussion-sidebar-item, .markdown-format img,
+  div#common-issues ul li, .about-facts, .starred-repo, .markdown-example,
+  .traffic-graph-stats, .discussion-item + .discussion-item, .bubble,
+  .tree-browser, .simple-box-footer, .team-grid .team-members,
+  .org-list .list-item, .stats-group .stat, .team-info-card .team-stats,
+  .table-of-contents li, .commit-group,
+  .table-list-bordered .table-list-cell:first-child,
+  .table-list-bordered .table-list-cell:last-child, .table-list-cell,
+  .table-list, .table-list-header, .blankslate, .labels-list-item,
+  .subnav-divider-right, .subnav-bordered, .content table tr th,
+  #search-results li, .subhead, #pages-composer, .render-bar,
+  #gollum-editor-help, #gollum-editor-help-parent, #gollum-editor-help-list,
+  .auth-section, .commit-sha, .comment-body, .mini-repo-list-item,
+  .advanced-search-form fieldset, .contrib-column, .org-header .edit-org,
+  .pulse-summary .summary-box, .pulse-summary .summary-box li:first-child,
+  .list-item + .list-item, .list-item + .list-heading,
+  .list-heading + .list-item, .issue-list-item, .collection-card, .setup-header,
+  body.api pre, .stats-group-stat:first-child, .build-statuses-list,
+  #gollum-dialog-dialog-buttons, #gollum-dialog-dialog h4, a.gollum-minibutton,
+  a.gollum-minibutton:visited, .two-factor-toggle .two-factor-status,
+  .two-factor-settings-group, .member-badge, ul.comparison-list > li,
+  .release-downloads, .release-downloads li, .blob-interaction-bar,
+  #gist-form .file .meta, .file .meta, .file-box .meta, .capped-card,
+  .audit-results-header, .pagination a, .pagination span, .pagination em,
+  .input_area, .output_area .rendered_html table, .render-info .message,
+  .subnav .btn + .issues-search,
+  .branch-action-body .branch-action-item + .branch-action-item,
+  .discussion-item-merged.open .discussion-item-details-header,
+  .discussion-item-merged.open .build-statuses-list, .build-status-item,
+  .pagehead-tabs-item.selected, .org-header, .pagehead,
+  .branch-action-item + .mergeability-details, .migration-section,
+  .migrate-org-roles, .migrate-org-roles-header, .migration-footer,
+  .migration-org-avatar, .org-migration-settings-section,
+  .word-upload-callout .note, .commit-tease .commit-meta, .manage-user-info,
+  .manage-repo-access-title, .org-settings-team-item:first-child, .label-generic,
+  .plan-notice, .intgr-header, .code-list-item, .sort-bar,
+  .repo-file-upload-outline, .comment-reactions.has-reactions,
+  .reaction-summary-item, .featurette.border-top, .tile-block,
+  .tile-bordered:not(:last-child), .showcase-page-header,
+  .showcase-page-repo-list, .header-search-scope, .result-group a,
+  .signed-commit-badge, .signed-commit-header, .user-key-email, .border-top,
+  .pricing-card-cta, .shelf, .access-token, .about-menu, .oauth-border,
+  .reponav-item.selected, .file-header,
+  .reorderable-task-lists .markdown-body .task-list-item.hovered,
+  .next-charge-box, .setup-info-module h2, .pinned-repo-list-item,
+  .pinned-repo-filters, .orghead, .orghead .edit-org, .discussion-item-deployed,
+  .branch-action-body .merge-message, .new-project-column,
+  .confirm-removal-list-container, .confirm-removal-list-item, .user-profile-nav,
+  .review-thread-reply, .feature-callout-octicon, .feature-callout,
+  .discussion-item + .discussion-item,
+  .discussion-item-review + .discussion-item, .libraries-jumbotron,
+  .last-review-thread, .menu-item, .review-comment.is-comment-editing,
+  .team-list-footer, .profile-rollup-summarized + .profile-rollup-summarized,
+  .Subhead, .dashboard-notice .coupon, .listgroup-header, .merge-status-item,
+  .pending-team-invitations-link, .discussion-item + .discussion-item-review,
+  .profile-timeline-card-wrapper,
+  .profile-rollup-wrapper + .profile-rollup-wrapper,
+  .email-preference-exceptions .exception, .user-key-email-unverified, .diffbar,
+  .rendered_html hr, .drag-and-drop, .form-hr, .release-timeline-tags .main {
+    border-color: #343434 !important;
+  }
+  .discussion-item-icon, .date:after, ul.color-label-list .color,
+  .facebox-header {
+    border-color: #222 !important;
+  }
+  .filter-tab.selected {
+    border: 1px solid #444 !important;
+    border-bottom: 1px solid #343434 !important;
+  }
+  .summary-stats, .follow-list .follow-list-item {
+    border-bottom: 1px solid #343434 !important;
+  }
+  .simple-conversation-list > li, .site-footer, .blame .section-first td,
+  .wiki-list .wiki-list-item + .wiki-list-item, .member-badge + .member-badge {
+    border-top: 1px solid #343434 !important;
+  }
+  /* discussion timeline tweaks */
+  .closed-banner {
+    display: none !important;
+  }
+  .discussion-timeline-actions {
+    border-top: 2px solid #444 !important;
+    background: none !important;
+  }
+  .discussion-timeline:before {
+    margin-top: 2px !important;
+    background: #383838 !important;
+    height: calc(100% - 259px) !important;
+  }
+  .profile-timeline.discussion-timeline:before {
+    height: 100% !important;
+  }
+  .listings div.listing {
+    border-left: 2px solid #333 !important;
+    border-right: 2px solid #333 !important;
+  }
+  #org-members .member-listing {
+    border-left: 1px solid #333 !important;
+    border-right: 1px solid #333 !important;
+  }
+  .branch-action-body:before, .MarketplaceSideNav, .plans-card-text:first-child {
+    border-right-color: #484848 !important;
+  }
+  .merge-branch-form .commit-form:after, .repository-content .commit-form:after {
+    border-right-color: #202020 !important;
+  }
+  .Popover-message--top-left:after {
+    border-bottom-color: #181818 !important;
+  }
+  /* below style is needed because of order problems in generator */
+  .pull-request-review-body-wrapper .timeline-comment-group .timeline-comment:before,
+  .pull-request-review-body-wrapper .timeline-comment-group .timeline-comment:after {
+    border-right-color: transparent !important;
+  }
+  .word-upload-callout:before, .word-upload-callout:after,
+  .select-menu-modal-arrow:after, .Popover-message--top-left:before {
+    border-bottom-color: #343434 !important;
+  }
+  .repo-filterer .repo-filter:hover, .review-summary:before {
+    border-bottom-color: #484848 !important;
+  }
+  .issue-head {
+    border-bottom-width: 1px !important;
+  }
+  .context-button:hover:after, .switcher > span:before {
+    border-color: #eee transparent transparent !important;
+  }
+  /* developer sidebar indicator arrows */
+  .sidebar-module .arrow-btn:hover {
+    width: 0 !important;
+    height: 0 !important;
+    padding: 0 !important;
+    border-color: transparent !important;
+    border-style: solid !important;
+  }
+  .sidebar-module .arrow-btn.collapsed:hover {
+    border-width: 5px 8px !important;
+    border-left-color: /*[[base-color]]*/ !important;
+    margin: 12px 0 0 12px !important;
+  }
+  .sidebar-module .arrow-btn.expanded:hover {
+    border-width: 8px 6px 0 5px !important;
+    border-top-color: /*[[base-color]]*/ !important;
+    margin: 14px 0 0 9px !important;
+  }
+  .reponav-item {
+    padding-top: 9px !important;
+    border-top-width: 1px !important;
+  }
+  .pagehead-tabs-item {
+    padding-top: 10px !important;
+    border-top-width: 1px !important;
+  }
+  .pagehead-tabs-item.selected, .reponav-item.selected, .tabnav-tab.selected {
+    background: #202020 !important;
+    border-bottom-color: #202020 !important;
+  }
+  .timeline-comment .tabnav-tab.selected {
+    background: #181818 !important;
+    border-bottom-color: #181818 !important;
+  }
+  .branches .branch-summary + .branch-summary {
+    border-top-color: #333 !important;
+  }
+  /* code */
+  .linkable-line-number {
+    border-right: 1px solid #484848 !important;
+  }
+  .gist .gist-file .gist-data .line-number {
+    line-height: 19px !important;
+  }
+  /* File listings - fix date truncation */
+  table.files td.age .css-truncate {
+    max-width: none !important;
+  }
+  /* https://github.com/StylishThemes/GitHub-Dark/issues/620 */
+  .timeline-comment-header .css-truncate-target {
+    max-width: 250px !important;
+  }
+  /* tooltip - tooltipped */
+  .octotip {
+    background-color: #003 !important;
+    border-color: #006 !important;
+  }
+  .tooltipped:after {
+    background: #343434 !important;
+  }
+  .tooltipped-n:before, .tooltipped-ne:before, .tooltipped-nw:before {
+    border-top-color: #343434 !important;
+  }
+  .tooltipped-s:before, .tooltipped-se:before, .tooltipped-sw:before {
+    border-bottom-color: #343434 !important;
+  }
+  .tooltipped-e:before {
+    border-right-color: #343434 !important;
+  }
+  .tooltipped-w:before {
+    border-left-color: #343434 !important;
+  }
+  .commitinfo, .gc .diff-line-code, .gc .diff-line-num, .gc .diff-line-pre,
+  .featured-commit-activity-graph, .featured-repo-logo, .outline-box,
+  .gobutton>.sha .octicon, .markdown-body .csv-data .blob-num, #feedBody,
+  .search-result-header, .accessibility-aid:focus, .file-data, .signup-plans th,
+  .signup-plans td, .signup-plans-orgs th, .signup-plans-orgs td, .commits td,
+  .featured-callout, .sidebar-module ul ul li, .native-download,
+  .setup-info-module, div#common-issues ul, #gist-form .name, .subnav-item,
+  .render-notice,
+  .label-edit.edit-color-label-form .color-editor .color-editor-input,
+  .date_selector td, .new-label, .range-editor .range, .range-editor .flag,
+  .auth-form-body, div.border-wrap, .profile-header, .highlight .gc,
+  .uploaded-files.is-populated, .range-editor,
+  #gollum-editor-help-parent li a.selected,
+  #gollum-editor-help-list li a.selected, #gollum-editor-help-parent li a:hover,
+  #gollum-editor-help-list li a:hover, .github-access-banner, .protip-callout,
+  ul.comparison-list, .wiki-custom-sidebar, .invitation-container,
+  .orgs-help-shelf, .orgs-help-item-octicon, .thread-subscription-status,
+  .branch-action-body .merge-branch-form, .pull-info, .branch-link,
+  .discussion-item-merged.open .discussion-item-details, .word-upload-callout,
+  .commit-tease-contributors, .session-authentication .create-account-callout,
+  .intgrs-lstng-item, .intgr-install-callout,
+  .is-failed .repo-file-upload-errors, .is-bad-file .repo-file-upload-errors,
+  .is-too-big .repo-file-upload-errors, .is-too-many .repo-file-upload-errors,
+  .is-empty .repo-file-upload-errors, .site-header, .site-subheader,
+  .pricing-card, .explore-signup-entice, .price-box, .cvv-hint-tooltip,
+  .plan-choice, .date-selector td, .user-profile-sticky-bar:after,
+  .review-thread, .card, .tutorial, .overview .card > div[style*="background"],
+  .Box-footer, .ScreenshotCarousel,
+  .card-filter-autocomplete-dropdown .autocomplete-keyword-only, .inbox-zero,
+  .tag-input .suggester, .is-stuck .diffbar, .project-pane.bg-white {
+    background: #181818 !important;
+    border-color: #343434 !important;
+  }
+  .review-comment[aria-selected=true],
+  .timeline-comment[aria-selected=true] .review-summary {
+    background-color: #181818 !important;
+    box-shadow: 0 0 0 .2em rgba(79, 140, 201, .3) !important;
+    box-shadow: 0 0 0 .2em rgba(/*[[base-color-rgb]]*/, .3) !important;
+  }
+  .timeline-comment-group[aria-selected=true] .timeline-comment:before {
+    border-right-color: /*[[base-color]]*/ !important;
+    left: -17px !important;
+    filter: none !important;
+  }
+  .timeline-comment:target .review-summary:after {
+    top: -16px !important;
+    filter: none !important;
+  }
+  .timeline-comment[aria-selected=true] .review-summary:before {
+    border-bottom-color: rgba(79, 140, 201, .3) !important;
+    border-bottom-color: rgba(/*[[base-color-rgb]]*/, .3) !important;
+    top: -19.75px !important;
+    filter: none !important;
+  }
+  #readme .plain, .readme .markdown-body, .readme .plain, .pull-request-composer,
+  .octofication .broadcast-icon-mask, .file .image, .merge-pr-more-commits,
+  .coupons .coupon-form-body, .manage-repo-access-group, .saved-reply-form,
+  .orghead .edit-org:hover, .simple-box,
+  .btn-link.timeline-progressive-disclosure-button, .border.branch-action-item {
+    background: #181818 !important;
+    border-color: #484848 !important;
+  }
+  .header, .headers, #readme .markdown-body, .social-count, .file, .box-body,
+  .steps li, .explore-section:nth-child(2n), .markdown-format table,
+  .chromed-list-browser .none p, .chromed-list-browser .error p,
+  .list-browser-footer, .commandbar .choice:hover, #gollum-editor-help,
+  .search-filter:hover, #wiki-history table tr:nth-child(2n) td,
+  .display tr:hover, .octofication .message, .commandbar .loading:hover,
+  .comment-content, .commandbar .message, .boxed-group-inner,
+  #adv_code_search .search-page-label, #contributors-master svg.viz,
+  .diff-table .line-comments, .menu, svg.spark, svg.capped-card-content,
+  body.api .content tbody, .markdown-format img:not(.emoji), .mini-repo-list,
+  #common-issues, .setup-wrapper .oauth-permissions-details, .milestone-list,
+  .setup-form .setup-plans, .prose-diff > .markdown-body, .revision .gu,
+  .tree-browser td, .tree-browser .alt td, .branches .branch-summary,
+  .branches .no-results-message, .simple-box-footer, .commit-group, .blankslate,
+  .content table tr, #search-results, table.files, .mergeable, .org-module,
+  .org-add-footer, .branch-infobar, table.capped-list tr:nth-child(2n),
+  .team-org-group, #gollum-editor-help-wrapper, .integrations-quality,
+  .showcase-featured .mo-info .featured-grid-outer, .render-shell, .list,
+  .latest-commit .commit-author, .bubble, .tabs > a.selected,
+  .oauth-org-access-details .boxed-group-list > li.on, #fullscreen_overlay,
+  .branch-action-body, .inline-comment-form, .file-history-tease .participation,
+  .gist-quicksearch-result-header, .label-generic, .migrate-org-roles,
+  .commit-tease .commit-meta, .manage-repo-access-icon,
+  .table-list:not(.team-member-list), .repo-file-upload-progress,
+  .gcr-ext-editor-dialog, .shade-gray, .exploregrid-item,
+  .signed-commit-badge-small, .facebox-popup, .explore-signup-entice-wrapper,
+  .billing-addon-items tr.total-row, .billing-addon-items tr.dark-row,
+  li.pinned-repo-item, .js-contribution-graph h2 + div:last-child,
+  .project-triage-pane, .user-profile-nav.is-stuck,
+  [data-filterable-for="projects-filter"] .container-lg,
+  .review-summary-form-wrapper, #projects-results, .listgroup,
+  .protected-branch-orgs-and-repo-admins, .listgroup-overflow, .project-column,
+  .btn.btn-outline, .js-notice > .border, .news .issues_labeled .border,
+  table.pricing-table, .two-factor-steps, article.border.rounded-1,
+  .border-right.border-bottom.border-left, .graph-before-activity-overview,
+  .access-form-wrapper, .timeline-comment-group, .summarylink-btn,
+  .pinned-item-list-item, .avatar-before-user-status, .profile-timeline-card,
+  table.files tr, .blog pre, .Box:not([style*="background"]), .pinned-issue-item,
+  #wiki-footer .border-dashed, #wiki-rightbar .border-dashed,
+  .list-group-item.standalone, .commit-form {
+    background: #181818 !important;
+  }
+  .bg-white, .radio-label {
+    background-color: #181818 !important;
+  }
+  /* https://github.com/StylishThemes/GitHub-Dark/issues/811 */
+  .application-main > main > .container > .pt-4.bg-white.text-center {
+    background: none !important;
+  }
+  button.bg-white.subnav-link {
+    background-color: transparent !important;
+  }
+  .sidebar-module, div.search-form input, #search > input[name="q"],
+  .ais-SearchBox-input {
+    background-color: #181818 !important;
+    border-color: #343434 !important;
+  }
+  .blob-num-context, #user-content-toc td, .markdown-body table tr:nth-child(2n) {
+    background: #141414 !important;
+  }
+  .blame .blob-num, .blame-blob-num, .repository-lang-stats, .collection-card,
+  .team-grid .team, .code-list .divider .blob-num,
+  .code-list .divider .blob-code, .expandable-line-num .diff-expander:hover,
+  .pagination a, .build-status-item, .more-branches, .plan-choice.open,
+  .uploaded-files>li.delete, .bg-gray-light, .more-repos,
+  .billing-per-seat-callout:after, .code-list-item .blob-num,
+  .blob-num.js-line-number, .bg-gray-light.disabled,
+  .MarketplaceBackground-buffer, .team-left-column.bg-white, .overall-summary,
+  .markdown-body table tr {
+    background: #1c1c1c !important;
+  }
+  .action-card:after, .action-card:before {
+    background-color: #202020 !important;
+    box-shadow: 0 0 0 1px #555 !important;
+  }
+  /* Navigation focus */
+  .list-browser-item.navigation-focus, .js-details-container.navigation-focus,
+  .js-details-container.navigation-focus:nth-child(2n), .team-grid .team-members,
+  .tree-browser tr.navigation-focus td,
+  .issues-listing .table-list-issues .selectable:hover,
+  .issues-listing .table-list-issues .navigation-focus, .setup-plans tr.selected,
+  .notifications .navigation-focus, .sidebar-module ul ul li a:hover,
+  .typeahead-result, .no-results, .link-overlay .link, #gollum-editor-help-list,
+  .owner-select-target, .divider .blob-code div.highlight,
+  .oauth-org-access-details .boxed-group-list > li.on:hover, pre div:hover,
+  .summary-stats li a:hover, .pinned-repos-selection-list-item.selected,
+  .Box-body-row--highlight.navigation-focus, .Box-body-row--highlight:hover,
+  .js-current .standalone a, .menu-item:hover,
+  .Box-row--focus-gray.navigation-focus, .team-listing .is-open.root-team,
+  .Box-row--hover-gray:hover, table.files tr[aria-selected="true"] td,
+  .select-menu-item[aria-checked="true"]:not(.selected):not([role="menuitemradio"]):hover,
+  .label-select-menu .select-menu-item.navigation-focus,
+  .label-select-menu .select-menu-item:focus,
+  .label-select-menu .select-menu-item:hover {
+    background: #242424 !important;
+  }
+  #main, .capped-box, .unread_count, #browser table th,
+  .markdown-format table th, table.upgrades tr.current td, .definitions,
+  .discussion-topic-header, .timeline-commits-minimal .commit-icon .octicon,
+  .timeline-commits .commit-icon .octicon, .upload-progress,
+  .search-results-listing em, .discussion-bubble-inner, #wiki-history table td,
+  .gist .gist-file .gist-data, .logo-box, .markdown-example .rendered,
+  .team-grid .team-members, .diagram-icon:not(.active), table.capped-list th,
+  .filter-bar, .audit-search-clear, .country-info, .file-diff-split .empty-cell,
+  .composer-infobar, .completeness-indicator-blank, .leaflet-control-zoom,
+  .manage-repo-access-not-active, .header-search-scope, .featurette.py-5,
+  .payment-history .refunded, .payment-history .failed,
+  .profile-timeline-month-heading.bg-white, .project-card,
+  .BlobToolbar .btn-octicon, .MarketplaceHeader, .table-list-header,
+  .boxed-group > h3, .boxed-group .heading, .file-header, .capped-card h3,
+  #gist-form .file .meta, .file .meta, .file-box .meta, .menu-heading,
+  .audit-results-header, .branches .branch-group-heading, .auth-form-header,
+  .migration-jumbotron, .migration-sub-header, .commit-tease,
+  .manage-repo-access-title, .signed-commit-header,
+  .reorderable-task-lists .markdown-body .task-list-item.hovered,
+  .next-charge-box, .credit-card, .branch-action-body .merge-message,
+  .review-thread-reply, a.card.bg-gray-light:hover,
+  .add-member-team-list .team-row-header, .pagination .gap,
+  .pagination .disabled, .pagination .gap:hover, .pagination .disabled:hover,
+  .listgroup-header, .merge-status-item,
+  .bg-gray:not(body):not(.team-discussions-container),
+  .Header .header-search-wrapper, .Header .header-search-wrapper input,
+  .user-key-email-unverified, .action-card-header:before,
+  .commits-listing .octicon-git-commit {
+    background: #202020 !important;
+  }
+  #browser, .repos, .options-group, .pagehead ul.tabs li a.selected, .subnav-bar,
+  .options-content, span.gravatar, .browsered, .browsered .inner,
+  .subnav-bar > ul > li > ul, .comment-form ul.tabs a.selected,
+  .issue.open.read .summary, .unselected_month, .commits th, #MathJax_Message,
+  .chzn-single, .user-commits, .user-commits th, .metabox,
+  .ranked-repositories > li, .pagehead ul.actions, #issues_search .comment,
+  #header-wrapper, ul.feature-tabs li.highlight, .pagination,
+  .filterbar .filters li, .starting-comment .body, .list-tip, .commit_oneline,
+  .filterbox, .conversation-list-heading .inner, .autocomplete-results,
+  .new-comments .body, .display tr, .render-container, .boxed-group-table th,
+  .features-highlight, .outline-box-highlighted, .nav-bar-tabs, #watchers li,
+  .browser .listing, .item, .context-pane, .context-loader, .sidebar .module,
+  .tip-body, #assignee, .commit_oneline td, .notifications th, .content table th,
+  .repo-collection>ul, #graph_data .tab.selected, .full-width-divider,
+  .markdown-body .csv-data th, h3.conversation-list-heading strong,
+  .file-commit-form .commit-form, .facebox-footer, .invited-banner,
+  .gcr-ext-editor-close, .gcr-ext-editor-header, .logos-download-link,
+  .ajax-pagination-form:not(.progressive-timeline-loader-container):not(.pagination-loader-container) .ajax-pagination-btn:hover,
+  .ajax-pagination-form:not(.progressive-timeline-loader-container):not(.pagination-loader-container) .ajax-pagination-btn:focus,
+  .ajax-pagination-form:not(.progressive-timeline-loader-container):not(.pagination-loader-container) .ajax-pagination-btn:active {
+    background: #222 !important;
+    border-color: #343434 !important;
+  }
+  .btn:disabled, .btn:disabled:hover, .btn.disabled, .btn.disabled:hover,
+  button.button:disabled, button.button:disabled:hover, button.button.disabled,
+  button.button.disabled:hover, button.minibutton:disabled,
+  button.minibutton:disabled:hover, button.minibutton.disabled,
+  span.minibutton.disabled, a.minibutton.disabled,
+  button.minibutton.disabled:hover, a.minibutton:disabled:hover,
+  a.minibutton.disabled:hover, span.minibutton:disabled:hover,
+  span.minibutton.disabled:hover, .search-result-group,
+  .gist-quicksearch-result-group {
+    background: #282828 !important;
+    border-color: #484848 !important;
+    color: #555 !important;
+  }
+  .btn-outline:disabled, .btn-outline:disabled:hover, .btn-outline.disabled,
+  .btn-outline.disabled:hover, .btn.btn-outline:disabled,
+  .btn.btn-outline:disabled:hover, .btn.btn-outline.disabled,
+  .btn.btn-outline.disabled:hover {
+    background: #222 !important;
+    border-color: #343434 !important;
+    color: #444 !important;
+  }
+  #network .current-repository {
+    background: #343434 !important;
+    box-shadow: 0 0 0 2px #343434 !important;
+  }
+  .blame-commit-next .blame-commit-info, .blame-commit-next + .blame-line,
+  .ScreenshotCarousel-nav {
+    box-shadow: inset 0 1px 0 #343434 !important;
+  }
+  /* semi-transparent */
+  .context-loader.large-format-loader, #graphs .loader, .org-header,
+  .render-shell .slider, .illflow-item:not(.selected):hover,
+  .leaflet-control-attribution, .orghead, .dropdown-toggle:hover,
+  .dropdown-toggle.selected, .repohead {
+    background: rgba(24, 24, 24, .4) !important;
+  }
+  .explore-signup-entice-inner {
+    background: rgba(24, 24, 24, .9) !important;
+  }
+  .starred-repo.navigation-focus, .marketing-section-stripe,
+  .blob-expanded .blob-num, .blob-expanded .blob-code, .migration-section-grey {
+    background: rgba(50, 50, 50, .5) !important;
+  }
+  .details-expanded-dark[open] > summary:before {
+    background: rgba(0, 0, 0, .5) !important;
+  }
+  .svg-tip {
+    background: rgba(12, 12, 12, .8) !important;
+  }
+  .svg-tip:after {
+    border-top-color: rgba(12, 12, 12, .9) !important;
+  }
+  .shelf {
+    background-color: rgba(0, 0, 0, .2) !important;
+    background-image: none !important;
+  }
+  /* page overlay */
+  .select-menu-loading-overlay, .slow-loading-overlay,
+  .branches .loading-overlay {
+    background-color: rgba(24, 24, 24, .6) !important;
+  }
+  /* #333 */
+  .pagehead ul.actions a.feed, .explore h2 .feed, #code_search_instructions h2,
+  td.inst, .metabox-loader, .pull-flag, .browser-content,
+  .filterbar ul.filters li, .pagehead ul.tabs li.contextswitch,
+  #wiki-header > div, .pagehead ul.tabs li.contextswitch:hover, .bigbutton a,
+  #new_message, #issues_next ul.sorts li, ul.sorts li.asc, ul.sorts li.desc,
+  .listings-layout .columns.main .content, .fieldswrap, .filterbar li.selected,
+  #issues_next ul.filters li, table.instruction tr:nth-child(2n),
+  .email-hidden-toggle a, #commit-activity-master-head, .action-indicator,
+  .pull-head .diffstat, ul.suggestions, .discusion-topic-infobar,
+  .commits-listing:before, .jstree-wholerow-hovered, .bubble-contents,
+  .ellipsis-button, .filter-list li span.bar, .selectable_day.today,
+  .billing-plans .current, .commits-listing:before, .billing-section .usage-bar,
+  .file-info-divider, .pagehead ul.tabs li a:hover, .repos .bottom-bar,
+  #languages .popular, .tip-box h4, table.upgrades td, .commit-preview .message,
+  .commit-preview p.error, .pagehead ul.tabs li.contextswitch, #browser tr th,
+  .status-box h4, .line_numbers, #files span.icon, #issues_list .actions,
+  #repos .public, .inset-callout, #repo-message, .repo-private-label,
+  .label-admin, .credit-card.normal .signature, .credit-card.amex .gladiator,
+  .subnav-item:hover, .subnav-item:focus, .progress-bar:not(.anim-grow-x),
+  .header-search-scope:hover, .CommunityTemplate-highlight--focus,
+  .related-issue-item.navigation-focus {
+    background: #333 !important;
+  }
+  .discussion-item-locked .discussion-item-icon,
+  .discussion-item-unlocked .discussion-item-icon,
+  .discussion-item-head_ref_deleted .discussion-item-icon {
+    background-color: #444;
+  }
+  /* remove background */
+  body > pre, .textographic a.repo, .stars-browser .filter-bar,
+  .highlight .file-diff-line:hover pre, .gravatar, .topsearch span.search-input,
+  p.meta, .sidebar .milestone, .commit-desc pre, #facebox,
+  .profilecols .filter-bar, .btn-group, div.content-header .search-form,
+  .file-code, .org-header .edit-org:hover, #wrapper, .gravatar img,
+  .commit-comments-header-sha, pre.headers code, .audit-search-form,
+  .columns.equacols.bordered, .gist-item ul.meta>li>a:hover, .commits li img,
+  a.minibutton code, .milestone, .keyboard-mappings th,
+  .api #header-wrapper .nav, .marketing-nav a.selected, #graph_data .tabs,
+  .org-nav-item.selected, .edit-team-member:hover, tr.commit,
+  .release-timeline .js-details-container,
+  .section-heading-title a.js-selected-navigation-item,
+  .featured-callout .screenshot, .timeline-commits .commit-meta .status,
+  .theme-picker-spinner, .timeline-commits .commit-meta .octicon,
+  .file .meta-divider, .avatar-stack.multiple-avatars:before, #feedHandler,
+  .discussion-sidebar-item .thread-subscription-status,
+  .boxed-group.application-show-group .logo-upload, .diagram-icon-small,
+  #readme .highlight, .ace-github, .add-member-team-list.table-list,
+  .theme-picker, .avatar-stack .avatar, .boxed-group,
+  .full-commit .btn.btn-outline, .prose-diff > .markdown-body ins,
+  .header .divider-vertical, .ace-github-base16, .markdown-body pre code,
+  .markdown-body pre tt, #readme .plain pre, .uploaded-files,
+  .merge-pr-more-commits code, .input_area, #notebook .highlight,
+  #notebook .highlight pre, .output_area pre,
+  .gist-snippet-meta .gist-count-links>li>a:hover, .markdown-body img,
+  .delete-owners-button:hover, .avatar-child,
+  .session-authentication .header-logged-out,
+  .session-authentication .auth-form-header,
+  .timeline-progressive-disclosure-items, #com #footer, .shade-gradient,
+  #categories .list, .gist-banner, .main-content, .showcase-page-header,
+  .showcase-page-pattern:after, .description-inline, .result-group a,
+  .border-wrap, a.feed-icon, .session-device,
+  .boxed-group-list > li.session-device:hover, #message-list .pagination a,
+  #message-list .pagination .disabled, .merge-status-item .merge-status-icon,
+  .js-release-form .comment-form-head.tabnav, .project-columns, .project-header,
+  .user-profile-nav, .profile-timeline-year-list.bg-white,
+  .discussion-item-review .timeline-comment, .libraries-jumbotron,
+  .sidebar-module h3 a:hover, .menu-item.selected, .bg-shade-gradient, .dev-hero,
+  .render-container.is-render-ready.is-render-requested:not(.is-render-failed),
+  .user-list li em, .toolbar-commenting .dropdown-item,
+  .toolbar-commenting .dropdown-item:hover, .CodeMirror-lines, .api table,
+  .dashboard-notice .coupon, .release-label,
+  .oauth-org-access-details .oauth-org-item.on, .MarketplaceSideNav,
+  .timeline-inline-comments, .AvatarStack-body, .team-discussions-container,
+  .Collection ~ div[style*="linear-grad"],
+  .application-main > div[style*="background"], .AvatarStack-body .avatar,
+  .dropdown-toggle, ul.add-member-team-list.table-list, .gh-header,
+  iframe[src*="zuora.com"], .pr-toolbar, .blankslate.blankslate-clean-background,
+  .enterprise-prompt, .enterprise-prompt *, .diffbar, .footer .bg-gray-light,
+  button.btn-invisible, button.btn-invisible:hover, .btn.btn-invisible,
+  .btn.btn-invisible:hover,
+  .application-main [style*="background: linear-gradient(#ffffff, #fcfcfc)"],
+  section[style="background-color: #fafbfc;"], div[style="background:#fafbfc;"],
+  .team-left-column {
+    background: none !important;
+  }
+  body[class="page-responsive"] .repo-list .private {
+    background-color: initial;
+  }
+  .comment-form, #issues .labels, .listings .odd, .feed, #files .description,
+  #message .envelope .header .info .title.unread, li.contextswitch ul li.current,
+  .watcher-widget, ul.main_nav li.selected a, ul.states li, .add_file, .inset,
+  li.label, .filterbar, .divider-vertical, .user-commits td,
+  .starting-comment .infobar, #issues_next .infobar, .formbody,
+  .commandbar .display, .none p, .display div.choice, ul.fieldpills li,
+  .documentation-results a, .plans-pricing-callout,
+  .auto-search-group .search-filters, .editbox, .editbox .body, .commentstyle,
+  #issues .display, #issues .display .admin, #issues .labels .list li,
+  .issue .summary, .hidden-text-expander a, .view-modes, .standard_form,
+  #reply_body, #commit div, #commit td, #commit tr, #commit .envelope,
+  .file-minibutton, .context-pane .title, .browser .listing:hover,
+  #dashboard .repos, .date_selector .btn, .list-module .list-body,
+  .list-module a, .label-permissions, .tree-browser th, .browser .listing.closed,
+  .starting-comment, .section-nav a:hover, .chzn-drop, .module .inner,
+  .team-repositories-blankslate,
+  .discussion-event-status-head_ref_deleted .discussion-item-icon, .pull-head,
+  .tabs, #browser td, #issues_next li.selected, .avatarname img, #readme .name,
+  #wiki-history .author img, .options-content h3,
+  .display div.choice:nth-child(2n+1), #issues-dashboard .actions,
+  .list-tip a:hover {
+    background-color: #333 !important;
+    border-color: #484848 !important;
+  }
+  /* org page graphs - https://github.com/StylishThemes */
+  rect[style*="#gradient-"] {
+    fill: /*[[base-color]]*/ !important;
+  }
+  /* contribution calendar */
+  .calendar-graph rect[fill="#c6e48b"], .calendar-graph rect[fill="#7bc96f"],
+  .calendar-graph rect[fill="#239a3b"], .calendar-graph rect[fill="#196127"],
+  .contrib-legend li, .contribution-activity-listing .progress-bar {
+    background-color: /*[[base-color]]*/ !important;
+    fill: /*[[base-color]]*/ !important;
+  }
+  .calendar-graph .days-selected rect.day.active {
+    stroke: #ddd !important;
+  }
+  .calendar-graph rect.day:hover {
+    stroke: #fff !important;
+  }
+  /* contribution progress bars on user page */
+  .contribution-activity-listing .progress-bar[style*="7bc96f"],
+  .facebox-close:hover {
+    opacity: 1 !important;
+  }
+  .contribution-activity-listing .progress-bar[style*="c6e48b"], .facebox-close {
+    opacity: .75 !important;
+  }
+  /* contribution calendar/legend - regular colors */
+  .calendar-graph rect[fill="#ebedf0"], .contrib-legend li[style*="#ebedf0"],
+  .js-activity-overview-graph-container [fill="white"] {
+    background-color: #222 !important;
+    fill: #222 !important;
+  }
+  .calendar-graph rect[fill="#196127"], .contrib-legend li[style*="#196127"] {
+    opacity: 1 !important;
+  }
+  .calendar-graph rect[fill="#239a3b"], .contrib-legend li[style*="#239a3b"] {
+    opacity: .75 !important;
+  }
+  .calendar-graph rect[fill="#7bc96f"], .contrib-legend li[style*="#7bc96f"] {
+    opacity: .5 !important;
+  }
+  .calendar-graph rect[fill="#c6e48b"], .contrib-legend li[style*="#c6e48b"] {
+    opacity: .25 !important;
+  }
+  /* contribution calendar - halloween colors */
+  .calendar-graph rect[fill="#FFEE4A"], .calendar-graph rect[fill="#FFC501"],
+  .calendar-graph rect[fill="#FE9600"], .contrib-legend li[style*="#FFEE4A"],
+  .contrib-legend li[style*="#FFC501"], .contrib-legend li[style*="#FE9600"] {
+    background-color: #fe9600 !important;
+    fill: #fe9600 !important;
+  }
+  .calendar-graph rect[fill="#FFEE4A"], .contrib-legend li[style*="#FFEE4A"] {
+    opacity: .2 !important;
+  }
+  .calendar-graph rect[fill="#FFC501"], .contrib-legend li[style*="#FFC501"] {
+    opacity: .4 !important;
+  }
+  .calendar-graph rect[fill="#FE9600"], .contrib-legend li[style*="#FE9600"] {
+    opacity: .8 !important;
+  }
+  .calendar-graph rect[fill="#03001C"], .contrib-legend li[style*="#03001C"] {
+    background-color: #fc3 !important;
+    fill: #fc3 !important;
+  }
+  .progress-bar.anim-grow-x, .dev-hero, .header-search-key-slash,
+  input[src$="with-facebook.png"], #parallax_field, #parallax_illustration,
+  figure .callout-permalink-big-image, figure .callout-permalink-stacked-image {
+    filter: brightness(75%) !important;
+  }
+  img#parallax_error_text {
+    filter: invert(100%) hue-rotate(180deg) brightness(120%) !important;
+  }
+  .header-search-key-slash {
+    filter: grayscale(100%) contrast(1.5) !important;
+  }
+  /* Activity Overview on userpage */
+  .activity-overview-axis, .activity-overview-point {
+    stroke: /*[[base-color]]*/ !important;
+  }
+  #user-activity-overview .js-highlight-blob {
+    stroke: /*[[base-color]]*/ !important;
+    fill: /*[[base-color]]*/ !important;
+    opacity: .4 !important;
+  }
+  /* invert (rgb) */
+  #header .logo, img[src="/images/logo@2x.png"], .site-logo a,
+  .github-jobs-promotion a.jobs-logo strong, iframe[src*="polldaddy.com"],
+  .jstree-node:not(.jstree-leaf) > .jstree-icon.jstree-ocl,
+  .swipe .swipe-frame .swipe-bar .top-handle,
+  .swipe .swipe-frame .swipe-bar .bottom-handle,
+  .onion-skin .controls .transparent, .onion-skin .controls .opaque,
+  .onion-skin .controls .slider .slider-track,
+  .onion-skin .controls .slider .slider-track .dragger, .leaflet-control-zoom a,
+  .leaflet-control-attribution.leaflet-compact-attribution:after,
+  img[src$="favicons.githubusercontent.com/github.com"],
+  img[src$="favicons.githubusercontent.com/gist.github.com"],
+  img[src$="invertocat.png"], .ghd-invert, .render-shell img.math,
+  #footer .github img, #com span.octicon:not(.octicon-comment-discussion),
+  .developer-thanks-image img {
+    filter: invert(100%) hue-rotate(180deg) !important;
+  }
+  .code-navigation-banner .code-navigation-banner-illo {
+    filter: invert(900%) hue-rotate(180deg) contrast(70%) brightness(110%) !important;
+  }
+  /* code coverage */
+  /* example: https://github.com/go-gitea/gitea/pull/6969 */
+  img[data-canonical-src^="https://codecov.io"] {
+    filter: invert(92%) hue-rotate(180deg) saturate(250%) !important;
+  }
+  /* marketplace + help img invert */
+  img[src*="marketplace-illustration-01.svg"],
+  img[src*="marketplace-illustration-02.svg"],
+  svg [data-name="Layer 2"] #Layer_5[data-name="Layer 5"],
+  .illoTeam svg [data-name="Layer 2"], .illoIndiv #Layer_2[data-name="Layer 2"],
+  svg [data-name="Layer 2"] g[data-name="octocat header"],
+  svg[viewBox="0 0 1461.5 677.84"][width="700"] {
+    filter: invert(85%) hue-rotate(-180deg) brightness(125%) contrast(85%) !important;
+  }
+  .bg-dots-gray, .bg-dots-gray-large, .action-logo:after {
+    filter: invert(100%) hue-rotate(180deg) brightness(350%) !important;
+  }
+  /* invert network graph; gh-polls (https://github.com/apex/gh-polls) */
+  div#network.network > div > canvas, img[alt="FOSSA Status"],
+  img[data-canonical-src*="prod/timeseries/"],
+  a[href$="vote"] img[data-canonical-src*="/poll/"], #parallax_error_text:not(p),
+  img[data-canonical-src*="img.shields.io"][data-canonical-src*="style=social"] {
+    filter: invert(90%) hue-rotate(180deg) contrast(90%) !important;
+  }
+  /* invert problematic emoji */
+  /* images */
+  [alt=":soon:"], [alt=":on:"], [alt=":end:"], [alt=":heavy_dollar_sign:"],
+  [alt=":registered:"], [alt=":tm:"], [alt=":heavy_multiplication_x:"],
+  [alt=":heavy_plus_sign:"], [alt=":heavy_minus_sign:"],
+  [alt=":heavy_division_sign:"], [alt=":heavy_check_mark:"],
+  [alt=":arrows_clockwise:"], [alt=":wavy_dash:"], [alt=":curly_loop:"],
+  [alt=":copyright:"], [alt=":currency_exchange:"], [alt=":top:"],
+  [alt=":back:"], [alt=":zzz:"], [alt=":notes:"], [alt=":musical_score:"],
+  [alt=":black_large_square:"], [alt=":black_medium_small_square:"],
+  [alt=":ant:"], [alt=":musical_note:"], [alt=":loop:"], [alt=":feet:"],
+  [alt=":paw_prints:"],
+  /* unicode */
+  /* some emoji don't need to be inverted on Windows */
+  /* from https://github.com/Dunedan/mbp-2016-linux on Windows*/
+  /* <g-emoji alias="heavy_check_mark"
+    fallback-src="https://assets-cdn.github.com/images/icons/emoji/unicode/2714.png"
+    ios-version="6.0">✔️</g-emoji> */
+  [alias="soon"], [alias="on"], [alias="end"], [alias="heavy_dollar_sign"],
+  [alias="registered"], [alias="tm"], [alias="heavy_multiplication_x"],
+  [alias="heavy_plus_sign"], [alias="heavy_minus_sign"],
+  [alias="heavy_division_sign"], [alias="heavy_check_mark"],
+  [alias="arrows_clockwise"], [alias="wavy_dash"], [alias="curly_loop"],
+  [alias="copyright"], [alias="currency_exchange"], [alias="top"],
+  [alias="back"], [alias="zzz"], [alias="notes"], [alias="musical_score"],
+  [alias="black_large_square"], [alias="black_medium_small_square"],
+  [alias="ant"], [alias="musical_note"], [alias="loop"], [alias="feet"],
+  [alias="paw_prints"] {
+    filter: invert(100%) hue-rotate(180deg) brightness(80%) !important;
+    background: transparent !important;
+  }
+  /* Invert problematic emoji fallback images used on Windows */
+  /* use tools/unicode-gen.js to generate */
+  g-emoji[fallback-src$="2795.png"], g-emoji[fallback-src$="2796.png"],
+  g-emoji[fallback-src$="2797.png"], g-emoji[fallback-src$="27b0.png"],
+  g-emoji[fallback-src$="2b1b.png"], g-emoji[fallback-src$="25fe.png"],
+  g-emoji[fallback-src$="1f3b6.png"], g-emoji[fallback-src$="1f3bc.png"],
+  g-emoji[fallback-src$="1f4b1.png"], g-emoji[fallback-src$="1f4b2.png"],
+  g-emoji[fallback-src$="1f503.png"], g-emoji[fallback-src$="1f519.png"],
+  g-emoji[fallback-src$="1f51a.png"], g-emoji[fallback-src$="1f51b.png"],
+  g-emoji[fallback-src$="1f51c.png"], g-emoji[fallback-src$="1f51d.png"],
+  g-emoji[fallback-src$="1f3b5.png"], g-emoji[fallback-src$="27bf.png"],
+  g-emoji[fallback-src$="1f43e.png"], g-emoji[fallback-src$="1f43e.png"],
+  img[src*="resources-logo"], svg.IconNav-img,
+  /* https://github.com/ten */
+  .container-xl[id] svg,
+  body.logged-out .col-md-7 svg {
+    filter: invert(83%) !important;
+  }
+  .container-xl[id] img {
+    z-index: 100 !important;
+  }
+  /* Exclude problematic non-emojis from Apple's emoji font on macOS */
+  /* use tools/unicode-gen.js to generate. */
+  @font-face {
+    font-family: "Apple Color Emoji";
+    src: local("Apple Color Emoji");
+    unicode-range: U+00000-000A8,U+000AA-000AD,U+000AF-02121,U+02123-025A9,
+                   U+025AB-025FB,U+025FD-025FD,U+025FF-0265F,U+02661-02662,
+                   U+02664-02713,U+02715-02715,U+02717-0302F,U+03031-10FFFF;
+  }
+  /* GeoJSON maps */
+  /* https://github.com/benbalter/dc-maps/blob/master/maps/embassies.geojson */
+  .leaflet-tile-container img {
+    filter: invert(100%) hue-rotate(180deg) brightness(150%) !important;
+  }
+  .leaflet-marker-pane img, .gundamcat {
+    filter: brightness(.8) !important;
+  }
+  /* invert #fff to #181818 */
+  /* https://github.com/sujitpal/statlearning-notebooks/blob/master/src/chapter2.ipynb */
+  .project-preview-img img, img[src$="bg-callout.svg"],
+  img[data-canonical-src*="saucelabs.com/browser-matrix"],
+  img[src*="images/modules/checks"], img[src$="profile-first-pr.png"],
+  img[src$="profile-joined-github.png"], img[src$="profile-first-repo.png"],
+  img[src$="profile-first-issue.png"], .github-jobs-logo strong {
+    filter: invert(90.5%) hue-rotate(180deg) saturate(200%) !important;
+  }
+  .render-shell .output_area .output_png img {
+    filter: invert(90.5%) hue-rotate(180deg) saturate(200%) brightness(85%) !important;
+  }
+  .render-shell .output_area .output_png:hover img {
+    filter: none !important;
+  }
+  /* workaround filter creating a stacking context */
+  .contribution-first-issue, .contribution-first-pull-request,
+  .contribution-first-repository {
+    opacity: .999 !important;
+  }
+  /* brighten language colors */
+  .language-color, .repo-language-color {
+    filter: brightness(125%) !important;
+  }
+  /* soft badges */
+  .box-title-count {
+    background-color: #484848 !important;
+    color: #ccc !important;
+  }
+  /* svg styling */
+  line, rect, path {
+    shape-rendering: geometricPrecision !important;
+  }
+  .js-graph-punchcard svg.viz {
+    background: transparent !important;
+    border: none !important;
+  }
+  .reorderable-task-lists .markdown-body .task-list-item .drag-handle {
+    fill: #c0c0c0 !important;
+  }
+  /* Firefox: Exclude text inside an svg loaded through an img, as seen in svg badges */
+  *:not(img) text, circle.day {
+    fill: #ccc !important;
+  }
+  circle.day:hover {
+    fill: #fff !important;
+  }
+  path.js-diff-placeholder {
+    fill: #282828 !important;
+  }
+  #contributors-master svg.viz {
+    display: block !important;
+  }
+  g.dots circle {
+    stroke: #222 !important;
+  }
+  .traffic-graph g.axis:not(.views):not(.unique) g.tick:not(:nth-child(15)):not(:first-of-type) line,
+  g.axis path, line.axis, svg:not(.vis) g.axis line {
+    stroke: #444 !important;
+  }
+  svg .path:not(.total):not(.unique):not(.views) {
+    stroke: #aaa !important;
+  }
+  .workflow-string--crossover svg path[stroke="#D1D5DA"] {
+    stroke: #404040 !important;
+  }
+  #commit-activity-detail path.path,
+  .traffic-graph g.x.axis g.tick:first-of-type line {
+    stroke: #1db34f !important;
+  }
+  .traffic-graph g.x.axis g.tick:nth-child(15) line {
+    stroke: #1d7fb3 !important;
+  }
+  svg.tick {
+    fill: #444 !important;
+  }
+  svg.arrow[stroke="#1277eb"], svg path[stroke="#1074E7"] {
+    stroke: /*[[base-color]]*/ !important;
+  }
+  .features-branch-diagram path[stroke="#c6d9ed"],
+  .features-branch-diagram path[stroke="#4182C4"],
+  .features-branch-diagram div:not(.active) .mega-octicon {
+    stroke: /*[[base-color]]*/ !important;
+    color: /*[[base-color]]*/ !important;
+  }
+  .features-branch-diagram circle[fill="#4183c4"],
+  .repo-list-stats a.issues:hover svg {
+    fill: /*[[base-color]]*/ !important;
+  }
+  .features-branch-diagram circle[stroke="#ffffff"] {
+    stroke: #222 !important;
+  }
+  rect.map-background, .audit-log-map {
+    fill: #1e4062 !important;
+    background: #1e4062 !important;
+  }
+  path.land {
+    stroke: #17334f !important;
+  }
+  circle.audit-point {
+    fill: #742d14 !important;
+    stroke: #57210f !important;
+  }
+  .graphs .selection .selection {
+    fill: #888 !important;
+    stroke: #888 !important;
+  }
+  /* monochrome backgrounds */
+  .list-browser-item.closed, .content .verseblock-content,
+  .content .verseblock-content, .simple-stacked-bar,
+  .date_selector td.selectable_day:hover, .date_selector td.selectable_day.hover,
+  .pagination a:hover, .pagination a:focus, .pagination span:hover,
+  .pagination span:focus, .pagination em:not(.current):hover,
+  .pagination em:not(.current):focus, .dropdown-divider,
+  .js-current .standalone a, .sidebar-module .disable>a,
+  .label-select-menu div.labelstyle-000000.selected,
+  .ScreenshotCarousel-navitem.selected {
+    background: #282828 !important;
+  }
+  div#common-issues ul li a:hover, .rss-subscribe:hover {
+    background-color: #282828 !important;
+  }
+  .jumbotron-codelines {
+    background-color: #222 !important;
+  }
+  .profile-timeline.discussion-timeline:before,
+  .profile-timeline.discussion-timeline .profile-timeline-month-heading:after,
+  div[style*="background-color: #eaecef"] {
+    background: #343434 !important;
+  }
+  .hidden-text-expander a, .profile-timeline-month-heading:after,
+  .review-comment-contents:after, .review-comment.is-comment-editing:after,
+  .release-timeline-tags .expander-dots {
+    background: #383838 !important;
+  }
+  ul.sidetabs li a:hover, .editbox h1, #issues .labels .admin,
+  #issues .display .sortbar, #facebox .close, #issues_search .wrapper,
+  .ranked-repositories .meta a, .actor, ul.nav.logged_out, .tip-box a.next,
+  #inbox .list .unread, .main .filterbar, .browser-content .footerbar,
+  ul.smalltabs, .snippet, .supportstaffer, .discussion-form, .chooser-box,
+  .chooser-box h3, #forkqueue .instructions, .selector-item.clear:hover,
+  #contributors-master svg, .inset-callout h2, .documentation ul.nav,
+  .date_selector td.selected, #contributors-master, .context-title,
+  .list-module h2, .bootcamp-help h1, table.files tr.up-tree a:hover,
+  .ellipsis-button:hover, .codesearch-results .repo-list-name em,
+  .codesearch-results .repo-list-description em, .codesearch-cols em,
+  ul.bignav li a:hover, ul.smallnav li a:hover, .comments-wrapper, .rackspace,
+  .subnav-bar > ul > li > ul > li > a:hover, .issue.active, .orgs-nav .count,
+  .task-progress .progress-bar .progress,
+  .oauth-connection-illustration .oauth-image,
+  .manage-repo-access-wrapper:before, .counter, .Counter, .block-diff-neutral,
+  .oauth-permissions-details .permission-summary em.highlight,
+  .marketplace-product-callout .branch-action-item-icon,
+  .filter-item:not(.selected):not(.muted-link):hover {
+    background: #444 !important;
+  }
+  .switcher > span:after, .list-module a:hover, .section-nav .active a,
+  #dashboard .filter-bar li a.filter_selected:after, .state-widget .behind .bar,
+  .settings-email .label:not(.default), .key, .date:after,
+  .branch-a-b-count .bar, .branch-a-b-count .meter,
+  .hidden-text-expander a:hover {
+    background: #555 !important;
+  }
+  .labels .label-neutral, li.ssh-key .ssh-key-state-indicator.not-recent,
+  .render-shell > .slider .dragger {
+    background: #666 !important;
+  }
+  .state-widget .ahead .bar, .render-shell > .slider .dragger:hover,
+  .render-shell > .slider .dragger:active, .issues-reset-query-icon,
+  .projects-reset-query-icon {
+    background: #949494 !important;
+  }
+  .diverge-widget .separator {
+    background: #ccc !important;
+  }
+  .menu-item.selected:before {
+    background: #eee !important;
+  }
+  #network canvas, .qr-code-table, .qr-code-table .white {
+    background: #fff !important;
+  }
+  /* actions in issues - this style needs to be after .bubble */
+  .action-bubble .bubble, .suggester,
+  /* https://github.com/StylishThemes/GitHub-Dark/community/license/new?branch=master&template=mit */
+  body .CommunityTemplate-header,
+  [data-url$="recently_touched_branches_list"],
+  .merge-status-list .status-actions:hover, .full-commit .btn-outline,
+  .full-commit .btn-outline:disabled, .full-commit .btn-outline:disabled:hover,
+  body > .application-main > .bg-gray {
+    background: transparent !important;
+  }
+  .btn-mktg {
+    background-color: rgba(79, 140, 201, .1) !important;
+    background-color: rgba(/*[[base-color-rgb]]*/, 1) !important;
+    border-color: /*[[base-color]]*/ !important;
+    color: #ddd !important;
+  }
+  .btn-mktg:hover {
+    filter: brightness(90%) !important;
+  }
+  .btn-outline-mktg {
+    background-color: transparent !important;
+    border-color: rgba(79, 140, 201, .8) !important;
+    border-color: rgba(/*[[base-color-rgb]]*/, .8) !important;
+    color: /*[[base-color]]*/ !important;
+  }
+  .btn-outline-mktg:hover {
+    background-color: transparent !important;
+    border-color: rgba(79, 140, 201, .1) !important;
+    border-color: rgba(/*[[base-color-rgb]]*/, 1) !important;
+    color: /*[[base-color]]*/ !important;
+  }
+  /* blue box */
+  .github-jobs-promotion p, .octotip, .full-commit.commit, .bootcamp h1,
+  .bootcamp-body, .owners-notice, .full-commit .browse-button, .blob-history,
+  .branch-name, .new-user-avatar-cta, .jstree-wholerow-clicked, .commit-ref,
+  .file-history-tease, .feature-banner, .hook-delivery-guid, .topic-tag,
+  .topic-tag-action, .delete-topic-button, .topic-tag-action .add-topic-button,
+  .topic-tag-action .remove-topic-button, .RecentBranches, .signup-prompt-bg,
+  ul.search-results li .label, div[style*="background-color: #044d6e"],
+  .topic-tag-contrast .delete-topic-link {
+    background: #182030 !important;
+  }
+  .repo-file-upload-progress .repo-file-upload-meter, .btn.btn-blue:hover,
+  .topic-tag-link:hover, .delete-topic-button:hover,
+  .topic-tag-contrast .delete-topic-link:hover {
+    background: #273045 !important;
+  }
+  .new-user-avatar-cta, .full-commit .browse-button, .blob-history,
+  .feature-banner, .recently-touched-branches, .recently-touched-branches li,
+  .commit-ref, .project-updated-message,
+  .timeline-comment-label.collaborator-comment, .hook-delivery-guid .octicon,
+  .hook-delivery-guid a, a.topic-tag, .RecentBranches, .RecentBranches-item-link,
+  ul.search-results li .label, .markdown-format table th,
+  div[style*="background-color: #044d6e"],
+  .subset-files-tab .stale-files-tab-link,
+  .timeline-comment.current-user .timeline-comment-header {
+    color: #9daccc !important;
+  }
+  .RecentBranches-item, .commit-ref .user {
+    color: #6d7c9c !important;
+  }
+  .github-jobs-promotion p, .octotip, .full-commit.commit:not(.mobile),
+  .bootcamp .bootcamp-body, .bootcamp h1, .owners-notice, .new-user-avatar-cta,
+  .full-commit .browse-button, .commit-ref, .branch-name, .file-history-tease,
+  .feature-banner, .recently-touched-branches,
+  .timeline-progressive-disclosure-items button, .btn.btn-blue, .RecentBranches,
+  .js-tag-input-tag, ul.search-results li .label, .topic-tag-action {
+    border: 1px solid #246 !important;
+  }
+  .repo-file-upload-progress, .project-updated-message, .delete-topic-button,
+  .topic-tag-action .add-topic-button, .topic-tag-action .remove-topic-button,
+  .commit-desc + .commit-branches, .full-commit .btn-outline,
+  .pricing-matrix-table .pricing-matrix-table-dark,
+  .topic-tag-contrast .delete-topic-link,
+  .repository-content > .Box--condensed:not(#readme), .border-blue,
+  body[class="page-responsive"] .border-blue {
+    border-color: #246 !important;
+  }
+  .blob-history, .recently-touched-branches li {
+    border-bottom-color: #246 !important;
+  }
+  .blob-history, .file-history-tease .participation {
+    border-top: 1px solid #246 !important;
+  }
+  .social-count:before {
+    border-right-color: #333 !important;
+    border-width: 5px !important;
+    margin-top: -4px !important;
+  }
+  .social-count:after, #new_hook .fields {
+    border-width: 0 !important;
+  }
+  .commit-icon .octicon {
+    border-radius: 100% !important;
+  }
+  .header-search-wrapper.focus {
+    border-bottom-left-radius: 0 !important;
+    border-bottom-right-radius: 0 !important;
+  }
+  /* original colors */
+  .discussion-item-integrations-callout .discussion-item-icon {
+    background: #4095c6 !important;
+  }
+  /* notebooks */
+  .input_prompt {
+    color: hsla(234, 100%, 65%, 1) !important;
+  }
+  .output_prompt {
+    color: hsla(0, 100%, 65%, 1) !important;
+  }
+  /* gradient */
+  /* file drag&drop overlay */
+  .repo-file-upload-tree-target {
+    background: radial-gradient(ellipse at center, #000 0%, rgba(0, 0, 0, .6) 65%, rgba(0, 0, 0, .6) 100%) !important;
+  }
+  /* light grey gradient */
+  .btn:hover, .btn:active, .btn.zeroclipboard-is-hover,
+  .btn.zeroclipboard-is-active, .minibutton:hover, .minibutton:active,
+  .minibutton.zeroclipboard-is-hover, .minibutton.zeroclipboard-is-active.kbd,
+  .signup-button:hover, a.signin:hover, .hero .textographic,
+  .hero .screenographic, .pagination span.current, .box-action:active,
+  .btn:active, .btn.selected, .btn.selected:hover, .btn.zeroclipboard-is-active,
+  .minibutton:active, .minibutton.selected, .minibutton.selected:hover,
+  .minibutton.zeroclipboard-is-active, button.button:hover, a.button:hover,
+  span.button:hover, button.minibutton:hover, a.minibutton:hover,
+  span.minibutton:hover, .clone-url-button.selected > .clone-url-link,
+  .clone-url-button.selected > .clone-url-link:hover, ul#bootcamp li a:hover h4 {
+    background: linear-gradient(#303030, #282828) !important;
+    border-color: #484848 !important;
+  }
+  /* dark grey gradient */
+  .btn, input.btn, header.nav-bar, .bubble .bubble-title, kbd, a.feed,
+  .list-browser-filterbar, .gobutton, .comment-header, .pagehead ul.tabs li a,
+  .login_form input[type="submit"], .top-bar, ul#bootcamp li a h4,
+  #gists .context-menu-container, body#com #header, .white-nav .selected span,
+  .filter-tab, #header-wrapper, #header-wrapper .nav, .pagination span,
+  .cheatsheet h2, .section a.section-head, .list-heading, .dashboard-tabs li a,
+  a.function-button, .add-pill-form, .gist .gist-file .gist-meta,
+  ul.comparison-list > li.title, button.button, a.button, span.button,
+  button.minibutton, a.minibutton, span.minibutton,
+  .clone-url-button > .clone-url-link {
+    background: linear-gradient(#202020, #181818) !important;
+    border-color: #383838 !important;
+  }
+  .search-form button, .issues-list-actions, a.gollum-minibutton,
+  a.gollum-minibutton:visited {
+    background: linear-gradient(#202020, #181818) !important;
+  }
+  /* inverted dark grey gradient */
+  .asc .sort-type, .desc .sort-type, .mini-bar-graph, .issues-list>ul>li.unread,
+  .timeline-commits-header, .usage-bar dd, .render-bar {
+    background: linear-gradient(#181818, #202020) !important;
+    border-color: #383838 !important;
+  }
+  .project-issue-body-blur {
+    background: linear-gradient(to top, #181818, rgba(0, 0, 0, 0)) !important;
+  }
+  .bg-custom-gradient {
+    background-image: linear-gradient(180deg, #1c1c1c, rgba(0, 0, 0, 0)) !important;
+  }
+  .billing-per-seat-callout:after {
+    box-shadow: 1px -1px 0 0 #343434 !important;
+  }
+  .clone-url-button + .clone-url-button > .clone-url-link {
+    box-shadow: 1px 0 0 #333 !important;
+  }
+  .clone-url-button.selected > .clone-url-link {
+    box-shadow: 0 2px 3px rgba(0, 0, 0, .3) inset !important;
+  }
+  .blankslate, .ScreenshotCarousel-navitem.selected {
+    box-shadow: inset 0 0 10px rgba(255, 255, 255, .05) !important;
+  }
+  /* commits page - committer icon */
+  .commits-list-item .committer-avatar {
+    box-shadow: -2px -2px 0 rgba(0, 0, 0, .4) !important;
+  }
+  .Header .header-search-wrapper.focus {
+    box-shadow: none !important;
+  }
+  /* text color */
+  /* Bright text */
+  .dropdown-item:hover, .dropdown-item:focus,
+  .dropdown-item.zeroclipboard-is-hover, .gist-snippet .link-overlay .link,
+  .gist-snippet-meta .gist-count-links > li > a:hover,
+  .team-member-list .manage-team-member .navigation-focus .btn-link,
+  .dangerzone > h3, .btn.btn-outline:hover, .btn.btn-outline:active,
+  .btn.btn-outline.selected, .btn.btn-outline.zeroclipboard-is-hover,
+  .btn.btn-outline.zeroclipboard-is-active, .date-selector td.selected,
+  .date-selector td.selectable-day:hover, .subnav-item:hover, .subnav-item:focus,
+  .owner-select-target:hover, .owner-select-target:focus,
+  .suggester li.navigation-focus, .suggester li.navigation-focus small,
+  .intgrs-lstng-categories a:hover, .topic-tag-action .add-topic-button:hover,
+  .topic-tag-action .remove-topic-button:hover,
+  .discussion-item-changes-marker.is-unread .discussion-item-icon,
+  .toc-select .navigation-focus *, .owner-select-target, a.filter-item.selected,
+  .filter-item.selected h4, .filter-item.selected .f3,
+  .filter-item.selected .Label--outline-white,
+  ul.filter-list .filter-item.selected, .text-white, .octicon.text-white,
+  .suggester li.navigation-focus, .suggester li:hover, .suggester li:hover *,
+  .suggester li[aria-selected="true"], .suggester li[aria-selected="true"] *,
+  .user-status-org-button:hover .user-status-org-detail,
+  .user-status-org-button.selected .user-status-org-detail,
+  .member-suggestion[aria-selected=true] .octicon,
+  .member-suggestion:hover .octicon,
+  .member-suggestion[aria-selected=true] .member-name,
+  .member-suggestion:hover .member-name,
+  .diffbar [role^=menuitem]:focus:not(.is-range-selected) .text-emphasized,
+  .diffbar [role^=menuitem]:hover:not(.is-range-selected) .text-emphasized,
+  .filter-item.selected p, .filter-item:hover .marketplace-plan-per-time,
+  ul.filter-list .filter-item:hover {
+    color: #f0f0f0 !important;
+  }
+  ul.repo-stats li a:hover, .minibutton.danger:hover, #gist-form label,
+  .subnav li a:hover, .filters li.selected a, .filters li a:hover, .code-list em,
+  a.header-anchor, .commandbar .choice .command, .search-term,
+  .codesearch-cols em, .image, .selector-item:hover .mini-icon:before,
+  .selector-item.selected .mini-icon:before, .new-repo .octicon, #header .nav a,
+  .minibutton i, .minibutton, .commit .mini-icon:before, .featured-callout,
+  .sidebar-milestone-widget .title, #network .explain b,
+  .dashboard-tabs a.selected, .message .time, #graph_data .tab.selected a,
+  .explore-collection .see-more-link, ul.color-label-list .count,
+  a.filter-tab.selected, .orgs-nav .count, .facebox-user-list-item a,
+  a.org-module-link, .org-header-info .name-link,
+  .calendar-graph .contrib-details div .num,
+  .commandbar .display table td:first-child, .file-history-tease .author a,
+  ul.summary-stats li .num, .pull-head-meta .pull-number a,
+  .mini-discussion-bubble .mini-discussion-bubble-action, .sub-nav h2,
+  .sub-nav h2 a, .accordion .section a.section-head,
+  .orgs-nav .org-nav-item.selected, .sub-nav li a.active, a.org-link,
+  .infobar-widget .text a, .view-modes-menu li.active, a.signin:hover,
+  .highlight-module .mega-icon:before, #wiki-rightbar li, .i-am-error p,
+  .markdown-body .octicon-link, .gist-item ul.meta > li > a:hover,
+  .native-download .mega-icon:before, #article-platform-nav ul li.selected a,
+  .section-heading-title a.selected, .marketing-nav a.selected,
+  .dashboard-tabs a:hover, .hidden-text-expander a:hover, .codesearch-cols em,
+  .branch-action-state-clean .branch-action-icon:before,
+  .hook-list li.selected a, .oauth-permissions-details .permission-title,
+  p.read-it, .branch-action-state-dirty .branch-action-icon:before,
+  .branch-action-state-closed-dirty.branch-action-icon:before,
+  .branch-action-state-merged .branch-action-icon:before,
+  .full-commit .authorship a, #fork-select .target:hover:not(.disabled),
+  .full-commit .authorship .author-name, .showcase-featured .featured-grid-link,
+  .collection-card-title, .collection-card-image:hover,
+  .explore-page .see-more-link, .mute, .pull-request-link:hover,
+  .expandable:hover:before, .follow-list .follow-list-name a,
+  a.comment-header-author, .wiki-edit-link:hover, .infotip p, .form-actions .tip,
+  dl.form.warn dd.warning, .page-notice, .subnav-item.selected,
+  .subnav-item.selected:hover, .subnav-item.selected:focus, ol.toc > li a.active,
+  .example-nav li a.selected, .facebox-alert, .typeahead-result, .no-results,
+  #user-links > li * button, .timeline-commits .hidden-text-expander a:hover,
+  .color-editor-input, #user-links .sign-out-button, .table-list-item label,
+  .audit-action-info .context, .token-scope, .segmented-nav li.active a,
+  .tabs > a.selected, .member-username, .invited-banner p, kbd, .kbd,
+  .boxed-profile .profile-preview .vcard-fullname, .integrations .site-footer a,
+  .add-line-comment, .email-format .email-hidden-toggle a:hover,
+  #gollum-editor-help-parent li a.selected,
+  #gollum-editor-help-list li a.selected, a.gollum-minibutton,
+  a.gollum-minibutton:visited, a.token-warning, a.lightertooltipped,
+  .org-team-sidebar .team-note .note-emphasis, #com h1 span, #com h2 span,
+  .breadcrumb .final-path, button.button, a.button, span.button,
+  button.minibutton, a.minibutton, .button.primary:hover, .pagination .current,
+  .pagination .current:hover, .repo-private-label,
+  a.repo_filter.js-repo-filter-tab.filter-selected, .keyboard-mappings th,
+  .rendered_html, .render-health:hover .symbol, .radio-label,
+  .gist-snippet-meta .description, .clone-url-button > .clone-url-link,
+  a.team-mention, .team-mention, .boxed-group-inner h4,
+  .leaflet-control-attribution, .leaflet-control-attribution a,
+  .integrations-breadcrumb-link, a.integrations-breadcrumb-link, #message .title,
+  .exploregrid-item-title, .explore-collection h2, #com h1, #com h2, #com h3,
+  .underline-nav-item.selected, .underline-nav-item:hover,
+  .underline-nav-item:focus, .content > h2, .content > h3,
+  .audit-results-header-title, .session-authentication .auth-form-header,
+  .org-settings-team-type, .org-settings-team-count, .intgrs-lstng-item-header,
+  .octokit-language span, .site-header-nav a, .menu-item.selected, article h2,
+  #message-list h1, #message-list h3, .graph-page h1, .graph-page h3,
+  .prose-diff.collapsed .rich-diff-level-zero.expandable:hover .octicon,
+  .counter, .Counter, .state, .State, .dashboard-notice h2,
+  .site-header-dark .site-header .site-header-link, .version-picker a:hover,
+  .markdown-format .octicon-link, .Box-row--hover-blue.link-gray:hover,
+  .jump-to-suggestions-results-container .navigation-focus .jump-to-suggestions-path,
+  .jump-to-suggestions-results-container .navigation-focus .jump-to-octicon,
+  .jump-to-suggestions-results-container mark,
+  .jump-to-suggestions-results-container [aria-selected="true"] .jump-to-suggestions-path,
+  .jump-to-suggestions-results-container [aria-selected="true"] .jump-to-octicon,
+  .markdown-body strong, .markdown-format strong, .btn-danger:hover,
+  .btn-danger:active, .btn-danger.selected, [open] > .btn-danger,
+  .discussion-item-icon, .blob-num-expandable .diff-expander:hover,
+  .js-expandable-line:hover .diff-expander,
+  .site-header-nav .dropdown-menu a.active,
+  .site-header-nav .dropdown-menu a .octicon-check,
+  .marketplace-product-callout .branch-action-item-icon,
+  .user-status-org-button span.text-bold {
+    color: #dcdcdc !important;
+  }
+  pre, body, #languages a.bar, .lineoption p, table.notifications th,
+  .usagestats dl dt.numbers, .commit-preview p.name .date, .download-list h4,
+  .fieldgroup p.explain.planusage, ol.repository-lang-stats-numbers li .lang,
+  .explore h2, .tabnav .active a, .vcard-username, #markdown-toc li a,
+  .tag-info .tag-name, .language, .featured-callout h2, .commit-title .message,
+  .files .message, .revision .creator, .mini-icon.search-input, .lines-changed,
+  .lines-changed:hover, .discussion-topic-author a, .graph .data .number,
+  .content, .box-title, a.box-action, #blog-main .pagehead h1 a.title,
+  .octofication .message p, .repolist .description, .addon p, .keyboard-mappings,
+  .accessibility-aid:focus, .list-group-item .list-group-item-name a,
+  .list-group-item .list-group-item-meta a, .list-browser-sorts .sort-type,
+  #commits_tab_counter, .auto-search-group .search-filter, .usage-bar dt,
+  .github-jobs-promotion p a, .file-info .file-name, .file-box .meta,
+  .gh-header-meta .author, .timeline-comment-header .author,
+  .timeline-commits .author, .sidebar-assignee .assignee, .rss-subscribe,
+  .sidebar-module h3 a, .sidebar-module h3.disable span, .octotip,
+  .billing-section .section-content, #readme span.name, .steps li.current,
+  .subnav-search-context .btn, .context-loader, .box-title a,
+  .merge-pr-more-commits a, .branch-infobar .lightweight-actions > li a:hover,
+  .discussion-item-ref-title .title-link, .org-teams-list .team, .ace-github,
+  a.pagehead-nav-item.selected, a.pagehead-nav-item:hover,
+  .repo-collection .collection-stat, a.subscribe-feed, header ul.links a:hover,
+  div.container > p, .commits-list-item .commit-author,
+  .full-commit .sha-block > .sha, .discussion-item .renamed-was,
+  .discussion-item .renamed-is, a.discussion-item-entity,
+  span.discussion-item-entity, .table-list-header-toggle .btn-link.selected,
+  .table-list-header-toggle .btn-link.selected:hover,
+  .table-list-header-toggle .btn-link:hover, a.issue-title-link,
+  .milestone-title-link a, .org-header .edit-org, .org-name, .blob-code,
+  .blob-code-inner, .diff-line-code, .contrib-number,
+  .pulse-summary .summary-box .count, .list-options .selected .list-item-title,
+  .nav-bar-inner .brand-logo-invertocat .octicon-mark-github, .menu a .octicon,
+  .issue-list-meta a, .stat-number, div.search-form button span,
+  .fullscreen-overlay .octicon:hover:before,
+  .fullscreen-overlay .mega-octicon:hover:before, .protip-callout,
+  .fullscreen-overlay textarea:focus, .fullscreen-overlay textarea:hover,
+  #header ul.top-nav > li > a, #header ul.top-nav > li > button,
+  a.team-member-ellipsis:hover, .rendered_html pre, .rendered_html code,
+  .team-grid .team-name, .completeness-indicator-success,
+  .completeness-indicator-error, .completeness-indicator-problem, .article-meta,
+  .commit-tease-sha, .stats-group-stat.no-link:hover .stat-number,
+  .application-authorizations .oauth-app-access-name, .dropdown-item,
+  .header-logo-invertocat, a.header-logo-wordmark,
+  .pull-request-integrations-title, .intgrs-dir-intro .directory-header-back,
+  .intgrs-dir-intro .directory-header-back .header-link,
+  .oauth-application-info .application-title,
+  .session-authentication .header-logo, .repo-file-upload-progress,
+  a .mega-octicon, .anchor, .gcr-ext-editor-close .delete-button:hover svg,
+  .repo-filterer .repo-filter.filter-selected,
+  .signed-commit-signer-name .signer, .display-heading-1, .display-heading-2,
+  .display-heading-3, .display-heading-4,
+  .pinned-repos-selection-list-item.selected,
+  .Box-body-row--highlight .Box-row-link, .text-pending,
+  .compare-pr-placeholder p, .compare-pr-placeholder .help-link, #message.good,
+  #message.major, .boxed-group-success, .suggester li, ul#bootcamp li a h4,
+  .menu-heading, .text-black, .diffstat-summary strong, .markdown-format h4,
+  .access-token .token-description,
+  .oauth-org-access-details .boxed-group-list > li.on strong, .content h1,
+  .octokit-language span, .lead, .merge-branch-heading,
+  .org-user-notice-content strong, .Box-row-link, .form-control, .form-select,
+  .header .header-search-scope, .discussion-item-private,
+  .label-select-menu div.labelstyle-000000.selected, .marketplace-plan-emphasis,
+  .header-nav-link, .header-navlink, .Header .header-search-scope,
+  a.notification-indicator, .HeaderNavlink, .UnderlineNav-item:hover,
+  .UnderlineNav-item:focus, .project-pane-close:hover, .link-gray-dark,
+  .user-mention, .text-gray-dark, .Header-link,
+  .label-select-menu .select-menu-item:hover {
+    color: #bebebe !important;
+  }
+  .edit-repository-meta, .field label, .boxed-group-list li, .capped-box,
+  .marketing-nav a, .repository-meta, .gist-item .description, p.explain,
+  .news .alert .simple .title, #network .graph-date, .tabnav-widget.text,
+  .feature .intro, span.diffstat, span.diffstat a, .commit .commit-branches a,
+  #readme .plain, .news blockquote, .news blockquote p, .collection-stat,
+  .calendar-graph .contrib-details div .lbl, .tag-info a, a.browse-button,
+  .ghead .dir, .repository-lang-stats .percent, .comment-header-action-text a,
+  .comment-header-right a, .gist-item .creator, .dashboard-tabs a,
+  #graph_data .tab a, .pull-info, .list-group-item .list-group-item-summary a,
+  #contributors .capped-card .cmt, .boxed-group-list .access-level,
+  h3.conversation-list-heading, a.filter-tab, .starred-repo p.description,
+  .commit-desc pre, .org-repo-stats a, .org-repo-updated a,
+  .org-repo-description, .org-repo-forked a, .commandbar .display table td span,
+  .clone-options, .pulse-section, .discussion-sidebar p,
+  .discussion-topic-header .discussion-topic-author, .gist-description, .explain,
+  p.subtext, .team-grid .team-description, .orgs-nav .org-nav-item,
+  .form-actions-protip .protip, .discussion-item .author,
+  .inline-comments .comment-count, .sidebar-heading, .clear-issue-filters a,
+  .render-view-modes li.active:before, ul.comparison-list > li em,
+  .marketing-benefits .column p, .sub-nav li a, .headlines a .date,
+  .sidebar-module ul ul li span, .merge-branch-description,
+  .gist-item ul.meta > li > a, ul#categories li h5 a,
+  .render-view-modes li.active, .user-leaderboard-list .repo-list-item .repo,
+  .repo-stats li a, .about p, dl.form > dd p.note, p.subdued,
+  .team-header .team-description, .hfields dl.form > dt label,
+  .boxed-group > h3 a.boxed-group-breadcrumb,
+  .boxed-group .heading a.boxed-group-breadcrumb, .subscriptions-sidebar .note,
+  .thread-subscription-status, .ellipsis-button, .follow-list .follow-list-info,
+  form.btn .count, .blame .commitinfo .date, .gist .gist-file .gist-meta a,
+  .merge-pr-more-commits, .hidden-text-expander a, .news div.message,
+  .news li blockquote, .news .alert .pull-info, .news .alert .branch-link,
+  .release .release-authorship a, .wiki-wrapper .wiki-empty-box:hover,
+  .diffstat-summary a, a.subnav-item,
+  .branches .branch-group-heading .branch-group-name, .render-notice,
+  .table-list-milestones .stat, .repo-list-description, .file .meta,
+  .email-format .email-hidden-toggle a, .file-diffstat,
+  .program-info-column .mega-octicon, .octofication .notice-dismiss:hover,
+  .markdown-format .intro, .label-admin, .program-info-column p,
+  .file-history-tease, .gist-snippet-meta .gist-count-links > li > a,
+  .commit-tease .message, .commit-author-section, .manage-repo-access-not-active,
+  .milestone-name, .feature-callout,
+  .repo-file-upload-file-wrap .remove-file:hover, .rss-subscribe,
+  table.capped-list .octicon, .site-header-menu .nav-item, .exploregrid-item,
+  .markdown-body blockquote, .link-gray, .commits-list-item .commit-desc pre,
+  .Label--outline.bg-yellow-light,
+  .review-comment .pending-batched-suggestion-label, main .note.bg-green-light p {
+    color: #afafaf !important;
+  }
+  .calendar-graph .contrib-details div, .time, .gist-item .metadata .datetime,
+  .list-group-item-meta, a.keyboard-shortcuts, button.keyboard-shortcuts,
+  .simple-conversation-list, .simple-conversation-list > li .title .num,
+  .starred-repo .sort-info, .org-stats, .commandbar .choice,
+  .commandbar .loading, .commandbar .description, ul.summary-stats li a,
+  .authorship, .sha-block, .gh-header-meta, #last-edit, .setup-header .lead a,
+  .repository-meta .edit-link a, .api-status a, .meta li, .who_when a,
+  .mini-icon-remove-close:hover, .section-heading-title .separator, .hook-list a,
+  .github-jobs-promotion a.jobs-logo, .org-teams-list .team-meta,
+  .repo-list-item .repo-description, .branch-infobar .lightweight-actions > li a,
+  .repo-leaderboard-list .repo-leaderboard-meta-item a,
+  .changed .moved-up:before, .changed .moved-down:before,
+  .comment-header .octicon, a.section-heading-back,
+  .list-group-item-meta .octicon, .repo-leaderboard-title .title-meta,
+  a.pagehead-nav-item, .wiki-wrapper .wiki-empty-box,
+  .commits-list-item .commits-comments-link, .timeline-comment-header,
+  .commits-list-item .commit-meta,
+  .issues-listing .table-list-issues .issue-comments-link,
+  .issues-listing .table-list-issues .issue-meta-section a, a.issues-reset-query,
+  .labels-list-action, table.tag-list p a, table.tag-list td.date a, .muted-link,
+  a.muted-link, .render-view-modes li, .site-footer,
+  .site-footer .octicon-mark-github:hover, .repo-list-stats .repo-list-stat-item,
+  .range-editor span.flag .octicon, .commit-info .commit-meta a,
+  .notifications .read a, .auth-form-header .octicon, .releases-tag-list p a,
+  .history-link a, a.issue-nwo-link, ul.filter-list .filter-item,
+  .member-meta .teams-link, .member-meta .btn-link, ul.comparison-list > li em,
+  ul.comparison-list > li.title, .diffstat-summary, a.team-member-ellipsis,
+  a.discussion-item-toggle-open, a.discussion-item-toggle-closed,
+  button.discussion-item-toggle-open, button.discussion-item-toggle-closed,
+  .dropdown-header, .participation a, .completeness-indicator-info,
+  .type-icon-state-none, .commit-tease, .delete-owners-button, .stats-group-stat,
+  .stats-group-stat.no-link:hover, .wiki-edit-link,
+  .member-meta .member-meta-link, .hidden-text-expander a, .text-muted,
+  .listgroup-item, .discussion-item-header, .discussion-sidebar-heading,
+  .org-header-meta .meta-item .meta-link, .underline-nav-item,
+  .boxed-group-inner, .lead, .form-checkbox .note, .bot-identifier,
+  .dashboard-notice .dismiss:hover, .text-gray, td.icon .octicon-file-text,
+  td.icon .octicon-file-symlink-file, .UnderlineNav-item, .project-header-link,
+  button.project-header-link, td.icon, .project-pane-close, .facebox-close,
+  .tree-browser-result mark, .octicon.text-gray {
+    color: #949494 !important;
+  }
+  .vcard-detail .octicon, .member-badge .octicon,
+  .command-bar .octicon-question:before, .news .alert .time,
+  ul.color-label-list .color-label.zeroed,
+  ul.color-label-list .color-label.zeroed .count, .gh-header-title .issue-number,
+  a.leaderboard-list-rank, .bootcamp ul li a, .ssh-key-fingerprint,
+  .tag-references > li a, .release .release-authorship,
+  .branches .branch-summary, .branches .no-results-message,
+  header ul.links > li a, .team-info-card .stats-group .stat,
+  .team-info-card .stats-group .stat.no-link:hover, .discussion-sidebar-item,
+  .issues-listing .table-list-issues .issue-meta, .task-progress,
+  .table-list-milestones .stat-label, .table-list, #blog-home, .diff-line-num,
+  .file-data .line-numbers span, .discussion-item .timestamp,
+  .branch-status .divider, .news .alert .octicon, .news .alert .mega-octicon,
+  .blankslate > .mega-octicon, .repo-list-meta, a.discussion-item-help,
+  .page-new-repo .license-info, .commit-info .commit-meta,
+  .notification-actions .age, .list-item .byline, .issue-list-meta,
+  .file-type-icon, .uploaded-files .remove, .releases-tag-list td.date a,
+  .collaborators .collab-remove .remove-link, .octofication .notice-dismiss,
+  ul.comparison-list > li .octicon, div.content-header h6,
+  .fullscreen-overlay textarea, .breadcrumb,
+  .application-authorizations .oauth-app-list-meta,
+  .application-authorizations .oauth-app-owner, .boxed-group-inner .help,
+  .thread-subscription-status .reason, .toc-diff-stats .octicon,
+  .recent-gists .description .blank, .recent-gists .metadata,
+  .member-meta .access-link, .gist-quicksearch-no-results,
+  #user-content-toc ul ul li:before, .user-list li em,
+  .table-list-header-toggle .btn-link, #graph_data h2,
+  #message-list .message .time, .tabnav .tabnav-extras,
+  .discussion-item-integrations-callout .pull-request-integrations-dismiss,
+  .oauth-application-info .meta-link, .oauth-application-info .app-info,
+  .repo-file-upload-file-wrap .remove-file, .gcr-ext-editor-close svg,
+  .commit-id, .orghead .edit-org, .signed-commit-badge,
+  .manage-member-meta-item .btn-link, .topic-tag-action .add-topic-button,
+  .topic-tag-action .remove-topic-button, a.footer-octicon:hover,
+  .table-of-contents .toc-diff-stats .octicon {
+    color: #757575 !important;
+  }
+  .branch-infobar .lightweight-actions > li .octicon,
+  .manage-repo-access-icon .octicon, .wiki-wrapper .wiki-history .date,
+  .issue-meta-section .octicon, .thread-subscription-status .mega-octicon,
+  .subnav-search-icon, .auto-search-group > .octicon,
+  .page-gist-edit .octicon-gist, .unselected-month, .pagination .disabled,
+  .repohead h1 .octicon, .profile-rollup-toggle, .dashboard-notice .dismiss,
+  .reblame-link {
+    color: #5a5a5a !important;
+  }
+  .context-pane .selector-item:hover a, .mega-icon:before,
+  .mini-icon-public-repo:before, .mini-icon-pull-request,
+  .mini-icon-remove-close, .mini-icon-link, .task-progress .octicon,
+  .milestone-link .octicon, .site-footer .octicon-mark-github, .steps li,
+  .pagination .gap, .octicon-btn.disabled, .octicon-btn.disabled:hover,
+  .branch-delete.disabled, .date_selector td.unselected_month,
+  .bootcamp .desc h2,
+  .issues-listing .table-list-issues .issue-comments-link.no-comment,
+  .diffstat-bar, .issue-comments-no-comment,
+  .prose-diff.collapsed .rich-diff-level-zero.expandable .octicon,
+  a.footer-octicon {
+    color: #474747 !important;
+  }
+  .notification-actions .unsaved-notification {
+    color: #404040 !important;
+  }
+  .list-tip:before, .selector-item .mini-icon:before,
+  .browser .mini-icon-arr-right, .octicon-person-team:before, a.darkertooltipped,
+  #subscribeButton, .js-new-label-color svg.text-gray-dark,
+  .user-status-header .text-gray-dark, .Spotlight .text-gray-dark {
+    color: #313131 !important;
+  }
+  .issues-reset-query-icon, .issues-reset-query:hover .issues-reset-query-icon,
+  .projects-reset-query-icon.text-white,
+  .projects-reset-query:hover .projects-reset-query-icon,
+  .user-status-header.user-status-limited-availability .text-gray-dark,
+  .MarketplaceFeature-link .text-gray-dark {
+    color: #1c1c1c !important;
+  }
+  a.timeline-comment-action, a.comment-type-icon, a.pagehead-heading,
+  a.text-inherit, .boxed-group > h3 a, .boxed-group .heading a, .list-heading a,
+  .table-list-milestones .stat a,
+  .timeline-comment-header .js-comment-edit-history summary.text-gray,
+  .timeline-comment-header .js-comment-edit-history > .text-gray-light,
+  .delete-topic-button, .timeline-comment-header code,
+  .timeline-comment-header-text code a {
+    color: inherit !important;
+  }
+  .donut-chart [style*="fill: none"], .workflow-string svg,
+  .workflow-success circle, .workflow-success path {
+    fill: none !important;
+  }
+  /* Alerts and activity, remove background gradient */
+  .metabox .editable-text:hover, #inbox .list .item .title span,
+  .Subhead.border-bottom-0 {
+    background-color: transparent !important;
+    border: none !important;
+  }
+  /* Panels */
+  #posts #rss, .signup-button, .hero h1, .plan.personal, .caption,
+  .centered-graphic, .login_form h1 {
+    background-color: /*[[base-color]]*/ !important;
+    border-color: /*[[base-color]]*/ !important;
+  }
+  /* Red panel */
+  #forkqueue .legend .unclean, .unclean td, .chzn-results .no-results,
+  .majorproblem .pageheader_wrap, .error_box, .btn-close-issue, .closed-issues,
+  .state-indicator.closed, .state-closed,
+  .topic-tag-action .remove-topic-button:hover, .menu-item-danger:hover,
+  .menu-item-danger.navigation-focus, .menu-item-danger.selected:hover,
+  .menu-item-danger.selected.navigation-focus {
+    background: #911 !important;
+    border-color: #383838 !important;
+  }
+  .btn-close-issue:hover, .btn-danger:hover, .minibutton.danger:hover,
+  .remove-topic-button:hover, .btn-danger:active, .btn-danger.selected,
+  [open] > .btn-danger {
+    background: #911 !important;
+    border-color: #b00 !important;
+  }
+  .mergeable-dirty .bubble, .mergeable-dirty .merge-status-icon,
+  .dangerzone > h3 {
+    background: #911 !important;
+  }
+  .block-diff-deleted, .text-diff-deleted .block-diff-neutral {
+    background: #b22 !important;
+  }
+  /* red border */
+  .mergeable-dirty .bubble .mergeable, #message.major, .comment-form-error,
+  .comment-form-stale, .deprecation-notice, .error {
+    border-color: #f44 !important;
+    background: #300 !important;
+  }
+  .release-label.draft, .Box.Box--danger, .Box--danger .Box-row:first-of-type,
+  .Box--danger .Box-body:last-of-type {
+    border-color: #f44 !important;
+  }
+  .error:after {
+    border-bottom-color: #300 !important;
+  }
+  .error:before {
+    border-bottom-color: #f44 !important;
+  }
+  .mergeable-dirty .bubble:after {
+    border-right-color: #911 !important;
+  }
+  /* bright red text */
+  .btn-danger, .text-failure, .text-error, a:not(.octicon-btn).danger,
+  .deletions, .cdel, .gd .diff-line-num, .authors-and-code .deletions,
+  .diffstat .diffstat-bar.diff-deleted, span.diffstat .diffstat-bar i.minus,
+  .icon-for-failure, ul.summary-stats li .octicon-issue-closed, .branch-delete,
+  #toc .octicon-diff-removed, .highlight .gd,
+  .settings-email .email-actions .settings-remove-email,
+  .uploaded-files .remove:hover,
+  .collaborators .collab-remove .remove-link:hover, .minibutton.danger,
+  .octicon-btn-danger:hover, .text-danger, .type-icon-state-closed,
+  .delete-owners-button:hover, .dangerzone-module h4, .deprecation-notice a,
+  .billing-addon-items tr.total-row *, .comment-form-error, .comment-form-stale,
+  .markdown-body .absent, .text-red, .error, .release-label.draft,
+  input[id="label-color-"]:invalid,
+  body[class="page-responsive"] .color-icons .closed {
+    color: #f44 !important;
+  }
+  /* blue purple */
+  .btn-blurple {
+    background: linear-gradient(to bottom, #427, #215) !important;
+    border: 1px solid #538 !important;
+  }
+  .btn-blurple:hover, .btn-blurple.hover {
+    background: linear-gradient(to bottom, #538, #326) !important;
+  }
+  .btn-blurple:active, .btn-blurple.selected, [open] > .btn-blurple {
+    background: linear-gradient(to bottom, #649, #437) !important;
+  }
+  /* purple */
+  .btn-purple {
+    background: linear-gradient(to bottom, #525, #313) !important;
+    border: 1px solid #636 !important;
+  }
+  .btn-purple:hover, .btn-purple.hover {
+    background: linear-gradient(to bottom, #636, #424) !important;
+  }
+  .btn-purple:active, .btn-purple.selected, [open] > .btn-blurple {
+    background: linear-gradient(to bottom, #747, #535) !important;
+  }
+  .illflow-item.selected {
+    background: #323 !important;
+  }
+  .illflow-item.selected:after {
+    border-bottom-color: #323 !important;
+  }
+  /* pink */
+  /* https://github.com/StylishThemes/GitHub-Dark/issues/949 */
+  [style*="border-bottom: 1px solid #f9b3dd"],
+  [style*="border: 1px solid #f9b3dd"] {
+    color: #333 !important;
+    filter: invert(100%) hue-rotate(180deg);
+  }
+  [style*="border: 1px solid #f9b3dd"] .text-gray-dark {
+    color: #333 !important;
+  }
+  /* brown */
+  #feedHeaderContainer, .feedBackground, .infotip, .form-actions .tip,
+  .mini-callout, .snippet em, #message .sent, .notification, .callout, .ejector,
+  #issues_search .results em, .bootcamp-help ul li, .btn-download,
+  .feature-tabs .tab-button, .plan.free, #message.minor, .chzn-results li em,
+  #missing-readme, .page-notice, .facebox-alert, .deprecation-warning,
+  .branch-status.status-pending .discussion-item-icon,
+  .discussion-event-status-renamed .discussion-item-icon,
+  .state-indicator.renamed, .discussion-topic .branch-status.status-pending,
+  .discussion-item-review.is-pending .file-header,
+  .discussion-item-review.is-pending .comment-form-head.tabnav,
+  .timeline-comment.unread-item .timeline-comment-header, .Label.bg-yellow {
+    background-color: #261d08 !important;
+    border-color: #542 !important;
+    color: #ddd !important;
+  }
+  .discussion-item-review.is-pending .file, .timeline-comment.unread-item,
+  .timeline-comment.unread-item .timeline-comment-label,
+  .review-comment .pending-batched-suggestion-label,
+  .is-pending .review-summary-form-wrapper {
+    border-color: #542 !important;
+  }
+  .timeline-comment-wrapper .timeline-comment.unread-item:before {
+    border-right-color: #542 !important;
+  }
+  .timeline-comment-wrapper .timeline-comment.unread-item:after {
+    border-right-color: #261d08 !important;
+  }
+  #toc .octicon-diff-modified, .secret .repo-label span, .api .s2 {
+    color: #b74 !important;
+  }
+  .deprecation-warning a {
+    color: #c97 !important;
+  }
+  /* semi-transparent brown */
+  .compare-pr-placeholder, .compare-cutoff, .diff-cutoff,
+  .markdown-body li.added.moved, .repo-private-label, .gist-secret-label,
+  .label-private, .stale-files-tab, .signed-out-comment, .commits-list-item em,
+  .unsupported-browser, .prereceive-feedback, .zhc-banner, .code-list em,
+  .issue-list em, .user-list em, .wiki-list em {
+    background: rgba(51, 34, 17, .4) !important;
+    border: 1px solid #542 !important;
+    color: #ddd !important;
+  }
+  .btn.btn-secret {
+    background: linear-gradient(#321, #210) !important;
+    border-color: #542 !important;
+  }
+  .btn.btn-secret:hover {
+    background: linear-gradient(#432, #321) !important;
+  }
+  .btn.btn-secret[disabled], .btn.btn-secret[disabled]:hover {
+    background: #210 !important;
+    border-color: #542 !important;
+  }
+  /* yellow text */
+  /* .bg-pending might be a GitHub bug as it sets the fg */
+  .text-pending, .text-renamed, .bg-pending, .page-new-repo .octicon-lock,
+  body[class="page-responsive"] .repo-list .private .octicon-lock {
+    color: #cb4 !important;
+  }
+  .archived-project-cards-pane .project-card .archived-header {
+    color: #fbca04 !important;
+  }
+  /* yellow border (travis) */
+  .branch-action-state-unknown .branch-action-body,
+  .branch-action-state-unknown .branch-status,
+  .branch-action-state-unstable .branch-action-body,
+  .branch-action-state-unstable .branch-status {
+    border-color: #884 !important;
+  }
+  .branch-action-state-unknown .branch-action-body:before,
+  .branch-action-state-unstable .branch-action-body:before {
+    border-right-color: #884 !important;
+  }
+  /* yellow background */
+  .Label--outline.bg-yellow-light,
+  .review-comment .pending-batched-suggestion-label {
+    background: #302808 !important;
+  }
+  .border-bottom.bg-yellow-light {
+    background: #302808 !important;
+    border-color: #542 !important;
+  }
+  /* green */
+  /* labels */
+  #forkqueue .legend .clean, #revisions ul li.current, .excerpt, .plan.business,
+  .popout, #statusbar, .clean td, #download_button, .status-box.good a,
+  .new-issues, .new-pulls, .mergeable-clean .merge-status-icon,
+  .settings-email .default, .repo-owner-comment .comment-header-tag,
+  .mergeable-clean .bubble, .gh-header-status.open,
+  .branch-status.status-success .discussion-item-icon, .state-open,
+  .state-proposed, .big-notice, .state-indicator.open, .state-indicator.proposed,
+  .state-indicator.reopened, .boxed-group-success, #message.good, .bg-green,
+  .add-topic-button:hover, .topic-tag-action .add-topic-button:hover {
+    background: #163 !important;
+    border-color: #041 !important;
+  }
+  main .note.bg-green-light {
+    background: #002800 !important;
+    border-color: #060 !important;
+  }
+  /* Green border */
+  .mergeable-clean .bubble .mergeable,
+  .branch-action-state-clean .branch-action-body {
+    border-color: #041 !important;
+  }
+  .mergeable-clean .bubble:after,
+  .branch-action-state-clean .branch-action-body:before {
+    border-right-color: #041 !important;
+  }
+  .billing-confirmation-box {
+    border-color: #083 !important;
+  }
+  .border.border-green {
+    border-color: #060 !important;
+  }
+  /* original color */
+  .signed-commit-badge.verified:hover, .Label--outline-green {
+    border-color: #6cc644 !important;
+  }
+  .signed-commit-verified-label, .signed-commit-badge.verified,
+  .reponame-suggestion {
+    color: #55a532 !important;
+  }
+  /* Green text */
+  .text-open, .text-success, .insertions, .cadd, .gi .diff-line-num,
+  .authors-and-code .insertions, span.diffstat .diffstat-bar.diff-added,
+  span.diffstat .diffstat-bar i.plus,
+  ul.summary-stats li .octicon-git-branch-create,
+  ul.summary-stats li .octicon-issue-opened, #toc .octicon-diff-added,
+  .setup-info-module .features-list .octicon, .setup-form-container .secure,
+  .highlight .gi, .type-icon-state-open, .text-green, .release-label.latest a,
+  .release .Label--latest a {
+    color: #6cc644 !important;
+  }
+  /* bright green background */
+  .block-diff-added, .text-diff-added .block-diff-neutral {
+    background: #6cc644 !important;
+  }
+  /* interactive button - bright border */
+  .btn-primary:not(.compare-button):not(.btn-outline):not([disabled]):not(.disabled),
+  .button.primary, .btn-theme-green, .btn-primary-mktg {
+    background: linear-gradient(#407045, #305530) !important;
+    border-color: #083 !important;
+  }
+  .button.primary:disabled, .button.primary:disabled:hover,
+  .button.primary.disabled, .button.primary.disabled:hover,
+  .btn-primary:disabled, .btn-primary:disabled:hover, .btn-primary.disabled,
+  .btn-primary.disabled:hover, .btn-theme-green:disabled,
+  .btn-theme-green:disabled:hover {
+    background: linear-gradient(#203522, #152715) !important;
+    border-color: #041 !important;
+  }
+  /* New additions */
+  .repo-owner-tag .tag, .gist-owner-tag .tag {
+    background: #070 !important;
+    color: #ddd !important;
+  }
+  /* Green hovered */
+  .noproblems .pageheader_wrap, a.new-repo:hover {
+    background: #373 !important;
+  }
+  .btn-primary:not(:disabled):not(.disabled):not(.compare-button):not(.btn-outline):hover,
+  .button.primary:not(:disabled):hover, .btn-theme-green:hover,
+  .btn-primary-mktg:hover {
+    background: linear-gradient(#508055, #407045) !important;
+  }
+  /* orange */
+  #user-links .unread_count, .minorproblem .pageheader_wrap {
+    background: rgba(203, 108, 0, .8) !important;
+  }
+  .text-orange, .release-label.prerelease, .release .Label--prerelease,
+  a.stale-files-tab-link {
+    color: #f3582c !important;
+  }
+  .release-label.prerelease, .release .Label--prerelease {
+    border-color: #f66a0a !important;
+  }
+  /* purple */
+  .merged-pulls, .state-indicator.merged, .state-merged {
+    background: #6e5494 !important;
+  }
+  /* pjax loading */
+  .pjax-loader-bar .progress {
+    background: /*[[base-color]]*/ !important;
+    box-shadow: 0 0 10px /*[[base-color]]*/ !important;
+  }
+  ul.view-modes-menu {
+    background-image: url("data:image/gif;base64,R0lGODlhBwAEAIAAACIiIv///yH5BAEAAAEALAAAAAAHAAQAAAIIhA+BGWoNWSgAOw==") !important;
+  }
+  .mini-icon-windows:before {
+    background-position: -18px 0 !important;
+  }
+  /* Repo list (https://github.com/{user}?tab=repositories) */
+  .repo-list-item p, .repo-list-item .repo-list-stats, .review-thread-reply {
+    position: relative !important;
+    z-index: 1 !important;
+  }
+  /* HACK: Fix review comment timeline */
+  /* https://github.com/nodejs/node/pull/8519#r78637092 */
+  .review-comment-contents:after, .review-comment.is-comment-editing:after {
+    z-index: 0 !important;
+  }
+  .review-comment .avatar {
+    position: relative !important;
+    z-index: 1 !important;
+    background: #181818 !important;
+    box-shadow: 0 0 0 4px #181818 !important;
+  }
+  /* sticky header tweaks */
+  .pr-toolbar.is-stuck + .toolbar-shadow {
+    background: #181818 !important;
+    top: 0 !important;
+    height: 60px !important;
+    border: none !important;
+    box-shadow: 0 0 .75rem rgba(0, 0, 0, .7) !important;
+  }
+  .gh-header-shadow {
+    border: none !important;
+    box-shadow: 0 0 .75rem rgba(0, 0, 0, .7) !important;
+  }
+  .participation-graph svg {
+    background: transparent !important;
+    opacity: .1 !important;
+    z-index: 0 !important;
+  }
+  .inbox-zero-octocat, .network-graph-container, img.TenYears-hero {
+    opacity: .6 !important;
+  }
+  .search .minibutton span {
+    background-position: center -95px !important;
+  }
+  /* history expand buttons */
+  .commit .minibutton.expander-minibutton span {
+    background-position: 50% -45px !important;
+  }
+  .commit.open .minibutton.expander-minibutton span {
+    background-position: 50% -145px !important;
+  }
+  /* pull request avatar bubble */
+  .avatar-bubble:before, .discussion-bubble-content:before {
+    border-color: transparent #333 transparent transparent !important;
+  }
+  /* octocat spinners */
+  img[src*="octocat-spinner"], img[src="/images/spinner.gif"],
+  .profile-picture-spinner {
+    width: 0 !important;
+    height: 0 !important;
+  }
+  img[src*="octocat-spinner"], img[src="/images/spinner.gif"], .facebox-loading,
+  .branch-action-body .spinner, .status-indicator-loading,
+  .ajax-pagination-form.loading .ajax-pagination-btn:after,
+  .profile-picture-spinner, .more-repos-link.is-loading {
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><style>.a{fill:%23333;}</style><path d="M364 29C421 57 460 94 485 151l-31 15c-20-41-63-84-105-104" class="a"><animate attributeName="fill" begin="0s" dur="1s" repeatCount="indefinite" values="%23333;%23eee;%23333;%23333"/></path><path d="m494 169c20 60 21 114-1 172l-33-11c15-43 15-104 0-148" class="a"><animate attributeName="fill" begin="0.125s" dur="1s" repeatCount="indefinite" values="%23333;%23eee;%23333;%23333"/></path><path d="m485 359c-28 57-66 96-122 121l-15-31c41-20 84-63 105-105" class="a"><animate attributeName="fill" begin="0.250s" dur="1s" repeatCount="indefinite" values="%23333;%23eee;%23333;%23333"/></path><path d="m345 489c-60 20-114 21-172-1l11-33c43 15 104 15 148 0" class="a"><animate attributeName="fill" begin="0.375s" dur="1s" repeatCount="indefinite" values="%23333;%23eee;%23333;%23333"/></path><path d="m154 483c-57-28-95-66-121-122l31-15c20 41 63 84 105 105" class="a"><animate attributeName="fill" begin="0.500s" dur="1s" repeatCount="indefinite" values="%23333;%23eee;%23333;%23333"/></path><path d="m24 343c-20-60-21-114 1-172l33 11c-15 44-15 104 0 148" class="a"><animate attributeName="fill" begin="0.625s" dur="1s" repeatCount="indefinite" values="%23333;%23eee;%23333;%23333"/></path><path d="M32 151C60 94 98 55 154 30l15 31c-41 20-84 63-105 105" class="a"><animate attributeName="fill" begin="0.750s" dur="1s" repeatCount="indefinite" values="%23333;%23eee;%23333;%23333"/></path><path d="m173 21c60-20 114-21 172 1l-11 33c-43-15-104-15-148 0" class="a"><animate attributeName="fill" begin="0.875s" dur="1s" repeatCount="indefinite" values="%23333;%23eee;%23333;%23333"/></path><path d="m197 459v-48s-4-4-33-1c-28 3-62-66-65-69 24-10 43 26 65 38h31s3-44 20-37c17 6-72 1-97-61s19-126 20-115c0 9-17-35-10-46 20-24 50 11 69 15 5 0 18-8 59-7 41 0 55 8 60 6 22-10 51-32 65-17 10 12-1 61-1 49s43 81 6 132c-29 46-95 43-84 46 21 15 14 91 14 115l-22 4v-74c0-9-9-10-9-9v85l-21 1v-86h-10v86l-20-1v-83s-8-1-8 10v72" fill="%23eee"/></svg>') !important;
+    background-size: contain !important;
+    background-repeat: no-repeat !important;
+    background-position: 50% 50% !important;
+  }
+  .more-repos-link.is-loading {
+    background-repeat: no-repeat !important;
+    background-position: 50% 50% !important;
+    background-size: 16px 16px !important;
+  }
+  .timeline-progressive-disclosure-container, .pagination-loader-container {
+    background: transparent url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="44" height="34" viewBox="0 0 44 34"><polyline points="0 21 22 8 44 21 44 26 22 13 0 26" fill="%23444"/></svg>') repeat-x left center/22px 17px !important;
+  }
+  img[src*="octocat-spinner"][width="128"] {
+    padding: 64px !important;
+  }
+  img[src*="octocat-spinner"][width="64"], .profile-picture-spinner {
+    padding: 32px !important;
+  }
+  img[src*="octocat-spinner"][width="32"] {
+    padding: 16px !important;
+  }
+  img[src*="octocat-spinner"][width="16"] {
+    padding: 8px !important;
+  }
+  img[src="/images/spinner.gif"] {
+    padding: 32px !important;
+  }
+  /* remove code view padding */
+  .Box-body.blob-wrapper {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+  /* remove margin above codemirror */
+  .file-box .file-header.mb-2 {
+    margin-bottom: 0 !important;
+  }
+  /* network members */
+  .network-tree {
+    width: 19px !important;
+    height: 0 !important;
+    padding-top: 26px !important;
+    background-repeat: no-repeat !important;
+    background-position: -2px center !important;
+  }
+  .network-tree[src$="t.png"] {
+    background-image: url("data:image/gif;base64,R0lGODlhFAAaAIAAAMzMzP///yH5BAEAAAEALAAAAAAUABoAAAIkjI+pG8APY5O0uorfzRzt3n1g5pSTOTJiSq1s5L6ajMW0YgcFADs=") !important;
+  }
+  .network-tree[src$="i.png"] {
+    background-image: url("data:image/gif;base64,R0lGODlhFAAaAIAAAMzMzP///yH5BAEAAAEALAAAAAAUABoAAAIhjI+pG8APY5O0uorfzRzt3n1gJo6WGaJcqUJsy7ywIgcFADs=") !important;
+  }
+  .network-tree[src$="l.png"] {
+    background-image: url("data:image/gif;base64,R0lGODlhFAAaAIAAAMzMzP///yH5BAEAAAEALAAAAAAUABoAAAIejI+pG8APY5O0uorfzRzt3n1g5pSTOabqyrbuC68FADs=") !important;
+  }
+  #searchfield {
+    background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA0AAAANCAMAAABFNRROAAAAM1BMVEUAAABKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkrmvr7+AAAAEXRSTlMAmEgOJpKQimpgRHVzVk8fFp8jXkwAAABRSURBVAjXVY1JDsAwCAMxhGxNl/+/toVEKpmLNcLCRJRqKTXRhOGwS4KyCCv8eoBnY1hkiIUgb6ah2THWly7SFS0uAKfZWm+mP59eUfNNgYdehjcBh7PIFcgAAAAASUVORK5CYII=") !important;
+    background-repeat: no-repeat !important;
+    background-position: 8px center !important;
+  }
+  /* front page: 'more' spinner */
+  .ajax-pagination-form.loading .ajax-pagination-btn {
+    position: relative !important;
+    border-color: #343434 !important;
+    background: #181818 !important;
+  }
+  .ajax-pagination-form.loading .ajax-pagination-btn:after {
+    content: "" !important;
+    position: absolute !important;
+    width: 16px !important;
+    height: 16px !important;
+    left: 50% !important;
+    top: 50% !important;
+    transform: translate(-50%, -50%) !important;
+  }
+  .branch-action-body .spinner, div.facebox-loading, .status-indicator-loading {
+    background-position: center center !important;
+    width: 100% !important;
+    background-repeat: no-repeat !important;
+  }
+  /* image preview background */
+  .render-shell .img-view img, .file .image img, .file .image canvas, img.asset,
+  .render-shell img:not(.math) {
+    background-image: url("data:image/gif;base64,R0lGODlhCgAKAIAAABoaGgAAACwAAAAACgAKAAACEYQdmYcaDNxjEspKndVZbc8UADs=") !important;
+  }
+  .render-shell:hover .img-view img, .file:hover .image img,
+  .file:hover .image canvas, img.asset:hover, .render-shell:hover img:not(.math) {
+    background-image: url("data:image/gif;base64,R0lGODlhCgAKAIAAAOXl5f///yH5BAAAAAAALAAAAAAKAAoAAAIRhB2ZhxoM3GMSykqd1VltzxQAOw==") !important;
+  }
+  /* <select> dropdown arrows */
+  /* https://github.com/account/upgrade */
+  .form-select {
+    background: #181818 url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAUCAQAAAAua3X8AAAARklEQVR4AWNABWcazjQg8zGl/wNhA15piBL80gglmNKYSjClMZUgpDGVwKXxKBl4QNiRBLxJIKAIBzXhyCIc3YQTDMEkBwBplPJRxEMa4wAAAABJRU5ErkJggg==") no-repeat right 8px center !important;
+    background-size: 8px 10px !important;
+  }
+  /* language stats bar */
+  .repository-lang-stats-graph {
+    height: 9px !important;
+  }
+  /* no border */
+  .multiple-avatars, .multiple-avatars:before, table.files, table.files tr,
+  .simple-conversation-list>li:first-child, .gobutton.with-comments .sha,
+  .usage-bar dd, .setup-form-container .fieldgroup .fields,
+  .inline-comments .line-comments, #gist-form .gist-name-textbox,
+  #adv_code_search .search-page-input, .fullscreen-overlay textarea,
+  .file .image .border-wrap, .site-search .chromeless-input,
+  .profile-timeline-card-wrapper, .render-shell img, img.asset,
+  .AvatarStack--right .avatar, .AvatarStack-body .avatar,
+  .sidebar-notifications .thread-subscription-status,
+  .repository-lang-stats-graph .language-color:not(:first-child) {
+    border: none !important;
+  }
+  .dashboard-tabs a {
+    border-left: 0 !important;
+    border-right: 0 !important;
+  }
+  .js-details-container.navigation-focus .gobutton {
+    background: linear-gradient(#444, #222) !important;
+  }
+  /* no top border radius */
+  table.files {
+    border-top-left-radius: 0 !important;
+    border-top-right-radius: 0 !important;
+  }
+  /* add border */
+  .issues-list, .pulls-list-group, .commit-tease, .branch-infobar,
+  .pagehead.repohead h1 .repo-label span,
+  .coupons .coupon-form-body .coupon-icon, .menu, .merge-pr-more-commits,
+  .api pre {
+    border: 1px solid #484848 !important;
+  }
+  #graph-shots li > p, .logo-box, .branch-infobar, #com hr,
+  .discussion-item-body .outdated-comment .file-header,
+  .repository-content > .Box--condensed > .Box-body.bg-blue-light {
+    border-bottom: none !important;
+  }
+  .pull-info, .branch-link, .milestone-list .progress-bar {
+    border: 1px solid #444 !important;
+  }
+  .more-repos {
+    border-top: #484848 1px solid !important;
+  }
+  .pull-head, .capped-box {
+    border-bottom: #484848 1px solid !important;
+  }
+  .tutorial-e:after, .file-commit-form .commit-form:before,
+  .merge-branch-form .commit-form:before {
+    border-right-color: #343434 !important;
+    border-bottom-color: transparent !important;
+  }
+  .file-commit-form .commit-form:after, .ScreenshotCarousel-navitem,
+  .new-discussion-timeline .composer .timeline-comment:after {
+    border-right-color: #222 !important;
+  }
+  #com .dropdown-menu:after {
+    border: 9px solid;
+    border-color: transparent transparent #181818;
+    content: " ";
+    left: 50%;
+    top: -17px;
+    position: absolute;
+    margin-left: -9px;
+  }
+  .dropdown-menu-w:before {
+    border-bottom-color: transparent !important;
+  }
+  /* inline code - add border */
+  .markdown-format p > code, .markdown-body code, .markdown-body tt,
+  .markdown-format pre, .markdown-body pre, .markdown-format .highlight pre,
+  .markdown-body .highlight pre, body.blog pre, #user-content-toc td,
+  .copyable-terminal {
+    border: 1px solid rgba(255, 255, 255, .1) !important;
+  }
+  /* toc in markdown, reset border-collaps so border-radius works   */
+  /* https://github.com/bitcoin/bips/blob/master/bip-0037.mediawiki */
+  #user-content-toc {
+    border-collapse: separate !important;
+  }
+  #facebox pre, #contributors-master svg.viz, #com .dropdown-menu {
+    border: 1px solid #343434 !important;
+  }
+  /* orange rss icon */
+  .dashboard-feed-icon.octicon-rss, .nav-rss a .octicon-rss, .feed-icon,
+  #dashboard .octicon-rss {
+    color: #f93 !important;
+  }
+  .featured-label {
+    background: #f5b987 !important;
+    border: none !important;
+    padding: 6px !important;
+    color: #ed7c21 !important;
+  }
+  .featured-label .octicon,
+  .page-new-repo div.form-checkbox .octicon-lock:before {
+    color: #ed7c21 !important;
+  }
+  /* diff highlighting (no syntax highlight) */
+  /* main diff text color */
+  .diff-line-pre {
+    color: #ccc !important;
+  }
+  .diff-table .line-comments {
+    border-top: 1px solid #333 !important;
+    border-bottom: 1px solid #333 !important;
+  }
+  #header-wrapper, .menu li + li {
+    border-bottom: 1px solid #333 !important;
+  }
+  .review-comment .comment-reactions {
+    border-top: 0 !important;
+  }
+  /* light grey - breaks in diff (with line numbers) */
+  .highlight .expandable-line-num, .highlight .diff-line-num-hunk,
+  .highlight .diff-line-code-hunk, .highlight .expandable-line-code {
+    background: #222 !important;
+    color: #888 !important;
+  }
+  /* git diff line additions (dark green) */
+  .blob-code-addition, .prose-diff .changed ins, .prose-diff .changed ins code,
+  .prose-diff .changed ins pre, .prose-diff .changed .added,
+  .prose-diff > .markdown-body ins pre, .prose-diff > .markdown-body ins code,
+  .prose-diff > .markdown-body ins > div, .prose-diff > .markdown-body ins > p {
+    background: #002800 !important;
+    border-color: #060 !important;
+  }
+  .blob-num-addition {
+    background: #0a320a !important;
+  }
+  /* git diff line deletions (dark red) */
+  .blob-code-deletion, .prose-diff > .markdown-body .changed del,
+  .prose-diff > .markdown-body .changed del pre,
+  .prose-diff > .markdown-body .changed del code,
+  .prose-diff > .markdown-body .changed del > div,
+  .prose-diff > .markdown-body .changed .removed,
+  .prose-diff > .markdown-body .changed .removed pre,
+  .prose-diff > .markdown-body .changed .removed code,
+  .prose-diff > .markdown-body .changed .removed > div,
+  .CodeMirror-linebackground.conflict-background, .conflict-gutter-marker,
+  .conflict-background + .CodeMirror-gutter-wrapper .CodeMirror-linenumber {
+    background: #380000 !important;
+    border-color: #600 !important;
+  }
+  .blob-num-deletion {
+    background: #420a0a !important;
+  }
+  /* code and diff line selection */
+  pre div[style^="background-color: rgb(248, 238, 199)"],
+  .highlight td.blob-code-inner[style^="background-color: rgb(255, 251, 221)"],
+  .highlight td.blob-code-inner[style^="background-color: rgb(248, 238, 199)"],
+  .line[style^="background-color: rgb(255, 255, 204)"],
+  td.selected-line.blob-num, td.selected-line.blob-code,
+  .blob-code-inner.highlighted {
+    background: rgba(85, 85, 85, .4) !important;
+    border-color: rgba(85, 85, 85, .4) !important;
+  }
+  /* hover highlight in code and diffs */
+  .highlight tr:not(.inline-comments):hover .blob-num:not(.non-expandable),
+  .diff-table .blob-num:hover:before,
+  .highlight tr:not(.inline-comments):hover .blob-num:before {
+    color: #e2e2e2 !important;
+  }
+  .highlight:not(.lines) tr:not(.inline-comments):hover td.selected-line.blob-num:not(.line-age),
+  .highlight:not(.lines) tr:not(.inline-comments):hover td.blob-num,
+  .blob-num[colspan], .blob-num-hunk,
+  .js-expandable-line:hover .blob-num:not(:hover) .directional-expander:first-child {
+    background: #2a2a2a !important;
+  }
+  .diff-table tr:hover > pre,
+  .highlight:not(.lines) tr:not(.inline-comments):hover td.selected-line.blob-code:not(.line-age),
+  .highlight:not(.lines) tr:not(.inline-comments):hover td.blob-code,
+  .blob-code-hunk, .blob-code-expandable {
+    background: #202020 !important;
+  }
+  .highlight:not(.lines) tr:not(.inline-comments):hover td.blob-num-addition:not(.line-age) {
+    background: #1a421a !important;
+  }
+  .highlight:not(.lines) tr:not(.inline-comments):hover td.blob-code-addition:not(.line-age) {
+    background: #103810 !important;
+  }
+  .highlight:not(.lines) tr:not(.inline-comments):hover td.blob-num-deletion:not(.line-age) {
+    background: #521a1a !important;
+  }
+  .highlight:not(.lines) tr:not(.inline-comments):hover td.blob-code-deletion:not(.line-age) {
+    background: #481010 !important;
+  }
+  /* custom hover highlight end */
+  .prose-diff > .markdown-body th.changed,
+  .prose-diff > .markdown-body td.changed {
+    background: #282818 !important;
+  }
+  .blob-code-addition .x, .highlight .blob-code-addition .x {
+    background: #252 !important;
+    color: #eee !important;
+  }
+  .blob-code-deletion .x, .highlight .blob-code-deletion .x {
+    background: #622 !important;
+    color: #eee !important;
+  }
+  /* git diff line numbers (med green) */
+  .gi .diff-line-num, .gi .diff-line-code, .gi .diff-line-pre {
+    background: #020 !important;
+    border-color: #040 !important;
+  }
+  /* git diff line deletions (med red) */
+  .gd .diff-line-num, .highlight .err, .gd .diff-line-code, .gd .diff-line-pre {
+    background: #300 !important;
+    border-color: #500 !important;
+  }
+  .CodeMirror-scrollbar-filler {
+    background: #1d1d1d !important;
+  }
+  textarea {
+    cursor: auto !important;
+  }
+  /* rules for the new responsive layout */
+  @media (max-width: 767px) {
+    .nav-mobile-dropdown.js-open {
+      background: #222;
+      box-shadow: 0 1px 15px rgba(27, 31, 35, .15);
+    }
+  }
+  @media (max-width: 767px) {
+    .release-entry {
+      border-bottom: 1px solid #343434 !important;
+    }
+  }
+  @media (min-width: 768px) {
+    .release-main-section {
+      border-left: 2px solid #343434 !important;
+    }
+    .release-entry {
+      border-bottom: 0 !important;
+    }
+  }
+  @media (max-width: 1012px) {
+    .reponav-wrapper {
+      background: #181818 !important;
+    }
+  }
+  @media (min-width: 1013px) {
+    .Header, .Header-old {
+      border-bottom: 1px solid #343434 !important;
+    }
+  }
+  /* rules for help pages */
+  .search-result-title .ais-Highlight-highlighted {
+    color: /*[[base-color]]*/ !important;
+  }
+  .search-result-intro .ais-Highlight-highlighted {
+    border-color: /*[[base-color]]*/ !important;
+  }
+  .ais-SearchBox-resetIcon, .octicon-logo-github {
+    fill: #c0c0c0 !important;
+  }
+  /* https://github.com/musically-ut/lovely-forks */
+  .lovely-forks-addon {
+    color: #808080 !important;
+  }
+  /* https://github.com/npmhub/npmhub */
+  .deps > li {
+    border-color: #343434 !important;
+  }
+  /* ZenHub */
+  .zhc-btn--minimal {
+    background: none !important;
+    border: none !important;
+  }
+  .zh-icon-circled-bolt, .zh-icon-bolt, .zh-octicon-x {
+    filter: invert(40%) brightness(120%) !important;
+  }
+  a.zh-topbar-item.selected .zh-icon-zenhub {
+    filter: invert(40%) brightness(169%) !important;
+  }
+  a.zh-topbar-item .zh-icon-zenhub {
+    filter: brightness(64%) !important;
+  }
+  .zhc-icon:not([class$="-red"]):not([class$="-white"]):not([class$="-light"]):not([class$="-purple"]),
+  .zhc-board-loading, .zhc-board-loading__message, .zh-octicon-list-unordered,
+  .zh-octicon-pencil, .zh-octicon-inbox, .zh-octicon-plus, .zh-octicon-info,
+  .zh-octicon-milestone, .zh-octicon-chevron-down, .zh-epic-creator-tab-icon,
+  .zh-board-menu-item .zh-octicon-grey, .zh-octicon-search,
+  .zhc-burndown-chart__placeholder, .zhc-selection-button__container:after,
+  .zhc-icon--grey-light {
+    filter: invert(100%) hue-rotate(180deg) !important;
+  }
+  .zhc-selection-item:hover .zhc-icon:not([class$="-red"]):not([class$="-white"]):not([class$="-light"]):not([class$="-purple"]) {
+    filter: invert(100%) brightness(1.4) !important;
+  }
+  /* move expanded zenhub board toolbar when octotree exists
+   * see https://github.com/buunguyen/octotree/issues/242 */
+  html.octotree:not(.octotree-show) .zhc-board--is-fullscreen .zhc-menu-bar {
+    margin-left: 30px;
+    margin-top: -8px;
+  }
+  /* octotree */
+  .octotree-sidebar {
+    background: #181818 !important;
+    border-color: #343434 !important;
+  }
+  .octotree-views, .octotree-sidebar .octotree-bottom {
+    background: #181818 !important;
+    border-color: #484848 !important;
+  }
+  .octotree-toggle:hover {
+    background: linear-gradient(#303030, #282828) !important;
+    border-color: #484848 !important;
+  }
+  .octotree-view-header, .octotree-toggle {
+    background: linear-gradient(#202020, #181818) !important;
+    border-color: #383838 !important;
+  }
+  .octotree-github-sidebar a.octotree-toggle,
+  a.octotree-toggle:not(.octotree-loading):hover > span:after {
+    color: #dcdcdc !important;
+  }
+  .octotree-github-sidebar a.octotree-opts .settings:before,
+  .octotree-help > span:before, .octotree-patch-files {
+    color: #bebebe !important;
+  }
+  .octotree-views .octotree-treeview .jstree-anchor .jstree-icon.tree:before,
+  .octotree-github-sidebar a.octotree-toggle:hover,
+  .octotree-github-sidebar a.octotree-opts:hover .settings:before,
+  .octotree-github-sidebar a.octotree-opts.selected:hover .settings:before,
+  .octotree-sidebar.octotree-github-sidebar .octotree-views .octotree-tree-view .jstree .jstree-anchor,
+  .octotree-github-sidebar a.octotree-toggle:not(.octotree-loading):hover,
+  .octotree-sidebar.octotree-github-sidebar .octotree-views .octotree-view,
+  .octotree-sidebar.octotree-github-sidebar .octotree-toggle > span,
+  .octotree-sidebar.octotree-github-sidebar .octotree-toggle > .octotree-toggle-icon::before {
+    color: /*[[base-color]]*/ !important;
+  }
+  .octotree-sidebar.octotree-github-sidebar .octotree-toggle .popup {
+    background-color: #181818 !important;
+    border-color: #404040 !important;
+    box-shadow: 0 1px 15px #000 !important;
+  }
+  .octotree-sidebar.octotree-github-sidebar .octotree-toggle .popup > .arrow,
+  .octotree-sidebar.octotree-github-sidebar .octotree-toggle .popup > .arrow:after {
+    border-bottom-color: #404040 !important;
+  }
+  /* Github User Info userscript - see #481 */
+  .GithubUserInfo, .GithubUserInfo > div {
+    background: #202020 !important;
+    border-color: #343434 !important;
+  }
+  /* GitHub Notifications Dropdown userscript - see #478 */
+  .notifications-dropdown {
+    background: #202020 !important;
+    border: 1px solid #343434 !important;
+  }
+  a.notifications-dropdown-see-all {
+    background: #242424 !important;
+    color: /*[[base-color]]*/ !important;
+  }
+  a.notifications-dropdown-see-all:hover, .top-nav .dropdown-menu a:hover {
+    background: /*[[base-color]]*/ !important;
+    color: #e2e2e2 !important;
+  }
+  .notifications-dropdown-arrow {
+    border-bottom-color: #333 !important;
+  }
+  /* Awesome autocomplete styling */
+  .awesome-autocomplete .tt-dropdown-menu {
+    border-color: #343434 !important;
+    background-color: #181818 !important;
+  }
+  .awesome-autocomplete .aa-query strong,
+  .awesome-autocomplete .aa-query-default em,
+  .awesome-autocomplete .tt-suggestion .octicon {
+    color: /*[[base-color]]*/ !important;
+  }
+  .awesome-autocomplete .tt-suggestion .octicon-star, .octicon[fill="#24292E"] {
+    fill: #c0c0c0 !important;
+  }
+  .awesome-autocomplete .aa-category {
+    background-color: #1d1d1d !important;
+    border-top: 1px solid #343434 !important;
+    border-bottom: 1px solid #343434 !important;
+    color: #a0a0aa !important;
+  }
+  .awesome-autocomplete .tt-suggestion {
+    border-color: #343434 !important;
+  }
+  .awesome-autocomplete .tt-suggestion:hover,
+  .awesome-autocomplete .tt-suggestion.tt-cursor {
+    background: #333 !important;
+  }
+  .awesome-autocomplete .tt-suggestion:hover .aa-name {
+    text-decoration: none !important;
+  }
+  .awesome-autocomplete .tt-suggestion em {
+    background-color: /*[[base-color]]*/ !important;
+    color: #fff !important;
+  }
+  .awesome-autocomplete .aa-thumbnail {
+    background-color: #181818 !important;
+  }
+  .awesome-autocomplete .aa-query, .awesome-autocomplete .aa-branding,
+  .awesome-autocomplete .aa-infos, .awesome-autocomplete .aa-login,
+  .awesome-autocomplete .aa-company, .awesome-autocomplete .aa-company i,
+  .awesome-autocomplete .aa-description, .awesome-autocomplete .aa-issue-body {
+    color: #c0c0c0 !important;
+  }
+  .awesome-autocomplete .aa-thumbnail, .awesome-autocomplete .aa-thumbnail {
+    background-color: #181818 !important;
+  }
+  .awesome-autocomplete .icon-delete {
+    filter: invert(100%) !important;
+  }
+  /* Refined GitHub - https://github.com/sindresorhus/refined-github
+   * See #540
+   * See #881 */
+  .refined-github-diff-signs .blob-code-addition:before,
+  .refined-github-diff-signs .blob-code-deletion:before {
+    color: #7b7b7b !important;
+  }
+  .repohead h1 .rgh-ci-link .octicon {
+    color: inherit !important;
+  }
+  .refined-github .dashboard .border-gray.flex-items-baseline.py-3,
+  .refined-github .dashboard .js-all-activity-header + div {
+    background: #181818 !important;
+  }
+  .refined-github .dashboard .js-all-activity-header + div {
+    border-color: #343434 !important;
+  }
+  /* GraphQL API (https://developer.github.com/v4/explorer/) */
+  iframe#graphiql, .graphiql-ide, .graphiql-container .topBar,
+  .graphiql-container .docExplorerShow,
+  .graphiql-container .variable-editor-title, .graphiql-container .resultWrap {
+    background: #222 !important;
+    border-color: #343434 !important;
+  }
+  .graphiql-ide.signed-out:after {
+    background: #000 !important;
+  }
+  .graphiql-container, .prereceive-feedback-heading, .State--red code a {
+    color: #ddd !important;
+  }
+  .graphiql-container .docExplorerShow:before {
+    border-left-color: /*[[base-color]]*/ !important;
+    border-top-color: /*[[base-color]]*/ !important;
+  }
+  .graphiql-container .toolbar-button, .graphiql-container .execute-button {
+    background: linear-gradient(#303030, #282828) !important;
+    border-color: #484848 !important;
+    box-shadow: none !important;
+    color: #ddd !important;
+  }
+  .graphiql-container .toolbar-button:active,
+  .graphiql-container .execute-button:active {
+    background: #444 !important;
+  }
+  .graphiql-container .CodeMirror-foldmarker {
+    background: /*[[base-color]]*/ !important;
+  }
+  .graphiql-container .execute-button svg {
+    fill: currentColor !important;
+  }
+  /* Actions visual editor */
+  .deployments-timeline-item + div[style*=background-image] {
+    background: linear-gradient(rgba(28, 28, 28, 0), rgba(28, 28, 28, 1)) !important;
+  }
+  [style*="background-color: #e1e4e8"] {
+    background: #8e8e8e !important;
+  }
+  [style*="color: #e1e4e8"] {
+    color: #8e8e8e !important;
+  }
+  /* Hides popup arrow due to reused ui element */
+  .file-commit-form .dropdown-menu .commit-form:after {
+    content: none !important;
+  }
+  .file-commit-form .commit-form {
+    background: #181818 !important;
+  }
+  /*[[code-wrap]]*/
+  /* inline code - single lines */
+  .markdown-body code, .markdown-body tt, .protip code, .content dl code,
+  .content ul code, p code, .content .sectionbody .dlist dt, .content p > tt,
+  .content .sectionbody .dlist dt, .content p > tt, .commit-sha,
+  .commit-preview .message pre, .rendered_html pre, .rendered_html code,
+  .markdown-format p > code, .markdown-format pre {
+    background: #222 !important;
+  }
+  /*[[syntax-theme]]*//*[[syntax-codemirror]]*//*[[syntax-jupyter]]*/
+  /* inline code - big blocks */
+  .markdown-format pre, .markdown-body pre, .markdown-format .highlight pre,
+  .markdown-body .highlight pre, #facebox pre, .blob-expanded, .terminal,
+  .copyable-terminal, #notebook .input_area, .blob-code-context,
+  .markdown-format code, .api pre, .api li:not(a) code,
+  .hook-delivery-details pre, .hook-delivery-container pre, .code-list .file-box,
+  .highlight, .CodeMirror {
+    background-color: var(--ghd-code-background, #141414) !important;
+    color: var(--ghd-code-color, #ccc) !important;
+  }
+  .blob-code, .blob-code-inner {
+    color: var(--ghd-code-color, #ccc) !important;
   }
 }
-```
-
-Do the following:
-
-* Select all the text within the above block, starting with `/* ==UserStyle==` and ending with the last `}` (closing curly bracket).
-* Now, copy the selection - right click & select copy, or use <kbd>Ctrl</kbd> or <kbd>⌘</kbd> + <kbd>c</kbd>.
-* Open the editor:
-  * From the [[Popup]], click on the "this URL" portion of the link under "Write style for:"
-  
-    ![this URL](https://user-images.githubusercontent.com/136959/45486731-c3b4a600-b721-11e8-8a35-29a12f0623bd.png)
-
-    If you see a "Mozilla Format" section in the side bar, the editor is in the **wrong mode**! To fix this, open the editor from the manager; Click the "Back to manage" button, then read the next step on how to open the editor from the manager page.
-
-    ![Mozilla Format in non-usercss editor mode](https://user-images.githubusercontent.com/136959/45486783-f363ae00-b721-11e8-9cf8-af51d324c26c.png)
-
-  * From the [[Manager]], make sure the "as UserCSS" checkbox is checked, then click the "Write new style" button
-
-    ![as UserCSS checkbox](https://user-images.githubusercontent.com/136959/45486885-48072900-b722-11e8-87e6-17203879a7c2.png)
-
-* Click in the main editor area so that the cursor is on any line with a line number (i.e., not in the "Applies to" select or input area).
-
-    ![UserCSS editor mode](https://user-images.githubusercontent.com/136959/45487137-0fb41a80-b723-11e8-8972-94c68bfb797e.png)
-
-* Now select all of the content - right click & Select all, or use <kbd>Ctrl</kbd> or <kbd>⌘</kbd> + <kbd>a</kbd>.
-* Paste in the UserCSS that was copied before - right click on the selection & paste, or use <kbd>Ctrl</kbd> or <kbd>⌘</kbd> + <kbd>v</kbd>.
-* You might see some red x's and yellow warning signs show up next to the line number, don't worry; this is the css being checked for errors, and the default selected CSSLint may not recognize the format being used.
-
-  ![ignore these errors](https://user-images.githubusercontent.com/136959/45488727-dd58ec00-b727-11e8-8c73-36cd64656923.png)
-
-* Click the "Save" button in the side bar, and close the editor.
-* You're done!
-
-# How do I customize UserCSS?
-
-To configure a UserCSS, go to the [[Manager]] page (or the [[Popup|Popup#interface]]) and click on the "Configure" icon (![config-icon](https://user-images.githubusercontent.com/136959/44560622-3f6c9580-a716-11e8-9bb0-bed76fcbed8f.png)) next to the style name to open the dialog.
-
-![usercss-config-icon](https://user-images.githubusercontent.com/136959/45587811-b1c53580-b8d0-11e8-9e32-2363a239aa00.png)
-
-The dialog will show all the available customizable options.
-
-In this example, all types of customizable elements are shown.
-
-![usercss-config-popup](https://user-images.githubusercontent.com/136959/45587917-0ae19900-b8d2-11e8-8997-0661eb642ea1.png)
-
-In the footer of the popup, set the "on change" checkbox to immediately apply any updates to the UserCSS. So if the style is open in a separate window, you can see the applied customization while the values are being altered.
-
-* Color setting (Link color) - Click on the color swatch to open the [[Colorpicker]].
-* Option Select (Position) - Click on the select box to modify the available choices.
-* Checkbox (Checkbox) - Click on the switch to toggle the choice.
-* Text Input (Font Family) - Click to focus on the input and enter the desired choice.
-* Number Input (Height (px)) - Use the input to set a numeric value.
-  * Type in the number, or use the up and down arrow keys to adjust the value.
-  * If there is a limited range set on this setting, the value will automatically adjust.
-* Range Input (Opacity) - Use the range slider to adjust the value.
-  * After focusing on the slider handle, the arrow keys may be used to adjust the value.
-  * The value to the left of the slider shows the current setting; this value may contain the unit of measure, e.g. `10px` or `50%`.
-
-After making the desired changes and click on:
-
-* "Save" to save your current selections.
-* "Reset" to reset the configuration to the default settings.
-* "Close" to close the popup.
-
-## Awesome! Now I want to create my own
-
-Before we jump into creating UserCSS styles. Make sure you learn or already know some of the following:
-
-* [Basic CSS](https://learn.freecodecamp.org/responsive-web-design/basic-css) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png).
-* Advanced CSS (optional):
-  * CSS variables (Covered in the Basic CSS course above)
-  * [LESS](http://lesscss.org/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png).
-  * [Stylus language](http://stylus-lang.com/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png).
-
-Then when you're ready, read over our documentation for [[Writing styles]] and [[UserCSS authors]].
+@-moz-document regexp("^https://www\.zuora\.com.*github\.com.*$") {
+  /* Styles the payment form iframe */
+  body, label, .popup {
+    background: transparent !important;
+    color: #bebebe !important;
+  }
+  input, select {
+    background: #181818 !important;
+    color: #bebebe !important;
+    border-color: #343434 !important;
+  }
+  select {
+    background: #181818 url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAUCAQAAAAua3X8AAAARklEQVR4AWNABWcazjQg8zGl/wNhA15piBL80gglmNKYSjClMZUgpDGVwKXxKBl4QNiRBLxJIKAIBzXhyCIc3YQTDMEkBwBplPJRxEMa4wAAAABJRU5ErkJggg==") no-repeat right 8px center !important;
+    background-size: 8px 10px !important;
+  }
+  input:focus, select:focus {
+    border-color: /*[[base-color]]*/ !important;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, .075), 0 0 2px /*[[base-color]]*/ !important;
+    outline-color: /*[[base-color]]*/ !important;
+  }
+  .btn-submit {
+    background: linear-gradient(#407045, #305530) !important;
+    border-color: #083 !important;
+  }
+  .btn-submit:hover {
+    background: linear-gradient(#508055, #407045) !important;
+  }
+}
+@-moz-document domain("launch-editor.github.com") {
+  /* Styles the actions visual editor */
+  .editor-node.bg-white, .editor-node.bg-gray-light {
+    background: #1c1c1c !important;
+  }
+  body, .ActionsTimeline-item.selected {
+    background: #222 !important;
+  }
+  .blankslate-box, .editor-node {
+    background: #242424 !important;
+  }
+  .overlay {
+    background: rgba(27, 31, 35, .5) !important;
+  }
+  svg + div .circle, .port .circle, .circle.live:after {
+    background: /*[[base-color]]*/ !important;
+  }
+  .editor-node p code {
+    background: none !important;
+  }
+  /* the order of these matters */
+  .input {
+    background-image: linear-gradient(#484848 0%, #484848 50%, #202020 50%, #202020 100%) !important;
+  }
+  .input.small {
+    background-image: linear-gradient(#484848 0%, #484848 50%, #1c1c1c 50%, #1c1c1c 100%) !important;
+  }
+  .input.isEditing {
+    background-image: linear-gradient(/*[[base-color]]*/ 0%, /*[[base-color]]*/ 50%, #202020 50%, #202020 100%) !important;
+  }
+  .input.hasErrors {
+    background-image: linear-gradient(#f44 0%, #f44 50%, #1c1c1c 50%, #1c1c1c 100%) !important;
+  }
+  .bg-white .input:not(.circle):before, .port:before {
+    background-color: #1c1c1c !important;
+  }
+  .input:not(.small):before, .port.isEditing:before {
+    background-color: #202020 !important;
+  }
+  .event:before {
+    background-color: #242424 !important;
+  }
+  .output {
+    background-image: linear-gradient(#1c1c1c 0%, #1c1c1c 50%, #484848 50%, #484848 100%) !important;
+  }
+  .output.small {
+    background-image: linear-gradient(#1c1c1c 0%, #1c1c1c 50%, #484848 50%, #484848 100%) !important;
+  }
+  .output.event {
+    background-image: linear-gradient(#242424 0%, #242424 50%, #484848 50%, #484848 100%) !important;
+  }
+  .border-blue .output.event.live {
+    background-image: linear-gradient(#242424 0%, #242424 50%, /*[[base-color]]*/ 50%, /*[[base-color]]*/ 100%) !important;
+  }
+  .output.isEditing {
+    background-image: linear-gradient(#202020 0%, #202020 50%, /*[[base-color]]*/ 50%, /*[[base-color]]*/ 100%) !important;
+  }
+  .output.hasErrors {
+    background-image: linear-gradient(#1c1c1c 0%, #1c1c1c 50%, #f44 50%, #f44 100%) !important;
+  }
+  .ActionsTimeline-item {
+    border-left-color: #444 !important;
+  }
+  .ActionsTimeline-item.selected {
+    border-color: #333 #444 !important;
+  }
+  .blankslate-box, .editor-node, .editor-node > div {
+    border-color: #484848 !important;
+  }
+  .blankslate-box.is-hovering,
+  .editor-node[style*="box-shadow: rgba(3, 102, 214, 0.3)"] {
+    border-color: /*[[base-color]]*/ !important;
+    box-shadow: 0 0 0 .2em rgba(79, 140, 201, .3) !important;
+    box-shadow: 0 0 0 .2em rgba(/*[[base-color-rgb]]*/, .3) !important;
+  }
+  .ActionsTimeline-item--failure.selected {
+    border-left-color: #f44 !important;
+  }
+  .ActionsTimeline-item--pending.selected {
+    border-left-color: #cb4 !important;
+  }
+  .editor-node.border-red {
+    border-color: #f44 !important;
+    box-shadow: 0 0 0 .2em rgba(255, 68, 68, .3) !important;
+  }
+  .ActionsTimeline-item--success.selected {
+    border-left-color: #6cc644 !important;
+  }
+  .arrow-icon-container {
+    color: /*[[base-color]]*/ !important;
+  }
+  /* Line between actions */
+  [stroke="#959da5"] {
+    stroke: #484848 !important;
+  }
+  [stroke="#dbab0a"] {
+    stroke: #cb4 !important;
+  }
+  /* Active line between actions */
+  [stroke="#2188ff"] {
+    stroke: /*[[base-color]]*/ !important;
+  }
+  /* These class names are dynamic and will change frequently 😢 */
+  /* editor & read-only bg */
+  .jsx-1812009678 {
+    background-color: #181818 !important;
+  }
+  /* run history bg */
+  .jsx-2157058810 {
+    background-color: #222 !important;
+  }
+  /* The dot when creating a new action */
+  svg + .jsx-1812009678 {
+    background: none !important;
+  }
+  /* create new workflow link */
+  .css-15cskdj {
+    color: /*[[base-color]]*/;
+  }
+}
+@-moz-document domain("help.github.com") {
+  h1 a, h2 a, h3 a, h4 a, h5 a, h6 a {
+    color: #bebebe;
+  }
+  h3 a {
+    color: /*[[base-color]]*/ !important;
+  }
+  .directory-toc h3 a {
+    color: #bebebe !important;
+  }
+  .nav-mobile-burgerIcon {
+    filter: invert(100%) hue-rotate(180deg) !important;
+  }
+  /* Using #fff over currentColor because GH relies on browser default #000 */
+  svg:not([fill]) {
+    fill: #fff;
+  }
+}
+@-moz-document domain("resources.github.com") {
+  body .user-status-header, body, .btn-primary .Counter, .btn-purple .Counter,
+  .btn-blue .Counter, .btn-outline, .btn-outline:hover .Counter,
+  .btn-outline:active .Counter, .btn-outline.selected .Counter,
+  [open] > .btn-outline .Counter, .btn-outline:disabled, .btn-outline.disabled,
+  .social-count, .form-control, .form-select, .input-contrast:focus,
+  .form-group .form-control:focus, .btn-orange .Counter, .btn-outline-purple,
+  .btn-outline-purple:hover .Counter, .btn-outline-purple:active .Counter,
+  .btn-outline-purple.selected .Counter, [open] > .btn-outline-purple .Counter,
+  .btn-outline-purple:disabled, .btn-outline-purple.disabled,
+  .btn-outline-orange, .btn-outline-orange:hover .Counter,
+  .btn-outline-orange:active .Counter, .btn-outline-orange.selected .Counter,
+  [open] > .btn-outline-orange .Counter, .btn-outline-orange:disabled,
+  .btn-outline-orange.disabled, .btn-outline-green,
+  .btn-outline-green:hover .Counter, .btn-outline-green:active .Counter,
+  .btn-outline-green.selected .Counter, [open] > .btn-outline-green .Counter,
+  .btn-outline-green:disabled, .btn-outline-green.disabled,
+  .btn-transparent:hover, .btn-transparent:active, .Tile:hover,
+  .callout-permalink-big figcaption, .callout-event-big figcaption,
+  .page-responsive .HeaderMenu--logged-out {
+    background-color: #181818;
+  }
+  .input-contrast, .form-group .form-control, .drag-and-drop {
+    background-color: #181818;
+  }
+  .bg-gray-light, .bg-gray000 {
+    background-color: #181818 !important;
+  }
+  .Tile, .permalink-hero.webcast .permalink-hero-bgShape,
+  .permalink-hero.video .permalink-hero-bgShape,
+  .permalink-hero.event .permalink-hero-bgShape:before,
+  .permalink-hero.customer.story .permalink-hero-bgShape,
+  .permalink-content code, .callout-permalink-stacked-image.webcast,
+  .callout-permalink-stacked-image.customer.story,
+  .callout-permalink-stacked-image.video,
+  .callout-permalink-stacked-image.event:before,
+  .callout-permalink-big-image.webcast, .callout-event-big-image.webcast,
+  .callout-permalink-big-image.event:before,
+  .callout-event-big-image.event:before, .callout-permalink-big-image.video,
+  .callout-permalink-big-image.customer.story {
+    background-color: #202020;
+  }
+  .bg-gray, .bg-gray100 {
+    background-color: #202020 !important;
+  }
+  .btn, .btn:disabled, .btn.disabled, .btn-danger:disabled, .btn-danger.disabled {
+    background-color: #343434;
+  }
+  .btn:hover, .btn.hover {
+    background-color: #444;
+  }
+  .hidden-text-expander a, .ellipsis-expander {
+    background: #383838;
+  }
+  .hidden-text-expander a:hover, .ellipsis-expander:hover {
+    background-color: #484848;
+  }
+  .Header {
+    background-color: #181818;
+  }
+  .underline-dashed {
+    background-image: linear-gradient(to right, #8e8e8e 50%, rgba(255, 255, 255, 0) 0%);
+  }
+  .bg-gray-dark {
+    background-color: #181818 !important;
+  }
+  .drag-and-drop, .previewable-comment-form .comment {
+    border-color: #484848;
+  }
+  hr, .rule {
+    border-bottom-color: #343434;
+  }
+  .upload-enabled textarea {
+    border-bottom-color: #343434;
+  }
+  .form-control, .form-select {
+    border-color: #404040;
+  }
+  .border-gray-dark {
+    border-color: #404040 !important;
+  }
+  .data-table {
+    border-color: #343434;
+  }
+  .border {
+    border-color: #343434 !important;
+  }
+  .border-top, .border-y, .border-sm-top, .border-md-top, .border-lg-top {
+    border-top-color: #343434 !important;
+  }
+  .data-table td, .data-table th, .data-table tbody tr:last-child th,
+  .data-table tbody tr:last-child td {
+    border-bottom-color: #343434;
+  }
+  .border-bottom, .border-y, .border-sm-bottom, .border-md-bottom,
+  .border-lg-bottom {
+    border-bottom-color: #343434 !important;
+  }
+  .data-table td, .data-table th {
+    border-right-color: #343434;
+  }
+  .border-right, .border-sm-right, .border-md-right, .border-lg-right {
+    border-right-color: #343434 !important;
+  }
+  .data-table tbody th, .data-table tbody td {
+    border-bottom-color: #343434;
+  }
+  .page-responsive .HeaderMenu--logged-out .header-search-wrapper {
+    border-color: #343434;
+  }
+  .btn-transparent:hover, .btn-transparent:active {
+    border-color: #181818;
+  }
+  .hidden-text-expander a, .ellipsis-expander, .page-responsive .HeaderMenu-link {
+    color: #afafaf;
+  }
+  .text-gray-light {
+    color: #8e8e8e !important;
+  }
+  p.explain .octicon, .Tile-date, .permalink-content .blockquote-credit {
+    color: #757575;
+  }
+  a, .btn-blue .Counter, .btn-outline, .btn-outline:hover .Counter,
+  .btn-outline:active .Counter, .btn-outline.selected .Counter,
+  [open] > .btn-outline .Counter, .social-count:hover, .btn-link,
+  .drag-and-drop-error-info a, .link-mktg:hover {
+    color: /*[[base-color]]*/;
+  }
+  .text-blue, .link-gray:hover, .link-gray-dark:hover, .link-hover-blue:hover,
+  .muted-link:hover, .btn-outline-mktg:hover, a:not(.btn-mktg):hover,
+  a:hover .hover-link {
+    color: /*[[base-color]]*/ !important;
+  }
+  .btn .Counter, .form-checkbox .note, .hfields .form-group dt label, .note,
+  .drag-and-drop, .drag-and-drop-error-info, h2.account, p.explain, .lead,
+  .pullquote, body, .permalink-content a:not(.btn) {
+    color: #949494;
+  }
+  .text-gray, .link-gray, .muted-link,
+  .page-responsive .HeaderMenu--logged-out .header-search-input::placeholder {
+    color: #949494 !important;
+  }
+  body, .btn, .social-count, .form-control, .form-select, p.explain strong,
+  .text-emphasized, h1, h2, h3, h4, h5, h6, .permalink-content pre code,
+  .permalink-content code, .intro, .callout-permalink-text-only-link h3,
+  .Header .header-search-input, .page-responsive .HeaderMenu-link:hover,
+  .page-responsive .HeaderMenu-details[open] .HeaderMenu-link {
+    color: #d2d2d2;
+  }
+  .link-gray-dark {
+    color: #d2d2d2 !important;
+  }
+  .btn-transparent:hover, .btn-transparent:active {
+    color: #bebebe;
+  }
+  .bg-blue-light {
+    background-color: #182030 !important;
+  }
+  .bg-blue-dark {
+    background-color: #182030 !important;
+  }
+  .border-blue-light {
+    border-color: #246 !important;
+  }
+  .link-mktg, .permalink-content blockquote,
+  .callout-permalink-text-only-link:hover h3 {
+    color: /*[[base-color]]*/;
+  }
+  .text-blue-mktg, .btn-outline-mktg, a:hover, a:hover .hover-link {
+    color: /*[[base-color]]*/ !important;
+  }
+  .btn-outline:hover, .btn-outline:active, .btn-outline.selected,
+  [open] > .btn-outline, .btn-mktg:hover {
+    background-color: /*[[base-color]]*/;
+    color: #fff;
+  }
+  .bg-blue {
+    background-color: /*[[base-color]]*/ !important;
+    color: #fff !important;
+  }
+  .btn-outline:hover, .btn-outline:active, .btn-outline.selected,
+  [open] > .btn-outline, .btn-outline:focus {
+    border-color: /*[[base-color]]*/;
+  }
+  .border-blue {
+    border-color: /*[[base-color]]*/ !important;
+  }
+  .form-control.focus, .form-control:focus, .form-select.focus,
+  .form-select:focus {
+    border-color: /*[[base-color]]*/;
+  }
+  .form-group dd h4.is-error, .form-group.required dt label:after,
+  .form-group.errored label, .status-indicator-failed .octicon-x,
+  .drag-and-drop .error {
+    color: #f44;
+  }
+  .text-red {
+    color: #f44 !important;
+  }
+  .form-group.errored .error {
+    color: #f44;
+  }
+  .bg-red {
+    background-color: #f44 !important;
+  }
+  .btn-danger:hover {
+    background-color: #911;
+  }
+  .form-group.errored .error {
+    background-color: #300;
+  }
+  .bg-red-light {
+    background-color: #300 !important;
+  }
+  .validated .form-control:invalid {
+    border-color: #b00;
+  }
+  .border-red {
+    border-color: #b00 !important;
+  }
+  .text-orange {
+    color: #f3582c !important;
+  }
+  .form-group dd h4.is-success, .form-group.successful .success,
+  .status-indicator-success .octicon-check, .btn-outline-green,
+  .btn-outline-green:hover .Counter, .btn-outline-green:active .Counter,
+  .btn-outline-green.selected .Counter, [open] > .btn-outline-green .Counter {
+    color: #6cc644;
+  }
+  .text-green {
+    color: #6cc644 !important;
+  }
+  .btn-primary, .btn-outline-green:hover, .btn-outline-green:active,
+  .btn-outline-green.selected, [open] > .btn-outline-green {
+    background-color: #6cc644;
+  }
+  .bg-green {
+    background-color: #6cc644 !important;
+  }
+  .bg-green-light {
+    background-color: #002800 !important;
+  }
+  .border-green {
+    border-color: #34d058 !important;
+  }
+  .text-pending {
+    color: #cb4 !important;
+  }
+  .form-warning, .form-group.warn .warning {
+    color: #bba257;
+  }
+  .bg-yellow {
+    background-color: #cb4 !important;
+  }
+  .form-checkbox label em.highlight, .form-warning {
+    background: #261d08;
+  }
+  .form-group.warn .warning {
+    background-color: #261d08;
+  }
+  .form-group.warn .warning:after {
+    border-bottom-color: #321;
+  }
+  .form-warning {
+    border-color: #542;
+  }
+  .form-group.warn .warning {
+    border-color: #542;
+  }
+  .border-yellow {
+    border-color: #542 !important;
+  }
+  .form-group.warn .warning:before {
+    border-bottom-color: #542;
+  }
+  .bg-yellow-light {
+    background-color: #651 !important;
+  }
+  .btn-outline-purple, .btn-outline-purple:hover .Counter,
+  .btn-outline-purple:active .Counter, .btn-outline-purple.selected .Counter,
+  [open] > .btn-outline-purple .Counter {
+    color: #8368aa;
+  }
+  .text-purple {
+    color: #8368aa !important;
+  }
+  .btn-outline-purple:hover, .btn-outline-purple:active,
+  .btn-outline-purple.selected, [open] > .btn-outline-purple {
+    background-color: #8368aa;
+  }
+  .bg-purple {
+    background-color: #8368aa !important;
+  }
+  .bg-purple-light {
+    background-color: #213 !important;
+  }
+  .btn-outline-purple:hover, .btn-outline-purple:active,
+  .btn-outline-purple.selected, [open] > .btn-outline-purple,
+  .btn-outline-purple:focus {
+    border-color: #8368aa;
+  }
+  .border-purple {
+    border-color: #8368aa !important;
+  }
+  legend, .Bump-link--hover .Bump-link-symbol, .Header .header-search-input {
+    color: inherit;
+  }
+  .text-inherit {
+    color: inherit !important;
+  }
+  .btn:disabled, .btn.disabled, .btn-primary:disabled, .btn-primary.disabled,
+  .btn-purple:disabled, .btn-purple.disabled, .btn-blue:disabled,
+  .btn-blue.disabled, .btn-danger:disabled, .btn-danger.disabled,
+  .btn-outline:disabled, .btn-outline.disabled,
+  .upload-enabled.focused .form-control, .btn-orange:disabled,
+  .btn-orange.disabled, .btn-outline-purple:disabled,
+  .btn-outline-purple.disabled, .btn-outline-orange:disabled,
+  .btn-outline-orange.disabled, .btn-outline-green:disabled,
+  .btn-outline-green.disabled, .Header .header-search-wrapper,
+  .Header .header-search-wrapper.focus, .page-responsive .HeaderMenu--logged-out,
+  .page-responsive .HeaderMenu--logged-out .dropdown-menu {
+    box-shadow: none;
+  }
+  .box-shadow-none {
+    box-shadow: none !important;
+  }
+  .link-mktg, .permalink-content blockquote,
+  .callout-permalink-text-only-link:hover h3 {
+    color: /*[[base-color]]*/;
+  }
+  .text-blue-mktg, .btn-outline-mktg, a:hover, a:hover .hover-link {
+    color: /*[[base-color]]*/ !important;
+  }
+  .btn-outline-mktg {
+    box-shadow: 0 1px 0 0 rgba(79, 140, 201, .5);
+    box-shadow: 0 1px 0 0 rgba(/*[[base-color-rgb]]*/, .5);
+  }
+  .btn-outline-mktg:hover {
+    box-shadow: 0 1px 0 0 /*[[base-color]]*/;
+  }
+  .position-relative.bg-white {
+    background-color: #222 !important;
+  }
+  h2[style*="background: white"] {
+    background: transparent !important;
+  }
+  .permalink-hero.whitepaper .permalink-hero-bgShape:after {
+    border-color: #252525 !important;
+  }
+  .intercom-upfront-email-composer input::placeholder,
+  .intercom-upfront-email-composer textarea::placeholder {
+    color: #777 !important;
+  }
+  .intercom-composer-emoji-button-active svg path,
+  .intercom-composer-gif-button-active svg path,
+  .intercom-composer-send-button svg path {
+    fill: rgb(79, 140, 201);
+    fill: /*[[base-color]]*/;
+  }
+  .intercom-home-screen-conversation-card {
+    background-color: #111 !important;
+    color: #eee !important;
+    -webkit-box-shadow: 0 4px 15px 0 rgba(0, 0, 0, .1), 0 1px 2px 0 rgba(0, 0, 0, .1), inset 0 2px 0 0 rgba(79, 140, 201, .5);
+    -webkit-box-shadow: 0 4px 15px 0 rgba(0, 0, 0, .1), 0 1px 2px 0 rgba(0, 0, 0, .1), inset 0 2px 0 0 rgba(/*[[base-color-rgb]]*/, .5);
+            box-shadow: 0 4px 15px 0 rgba(0, 0, 0, .1),
+                    0 1px 2px 0 rgba(0, 0, 0, .1),
+                    inset 0 2px 0 0 rgba(79, 140, 201, .5);
+            box-shadow: 0 4px 15px 0 rgba(0, 0, 0, .1),
+                    0 1px 2px 0 rgba(0, 0, 0, .1),
+                    inset 0 2px 0 0 rgba(/*[[base-color-rgb]]*/, .5);
+  }
+  .intercom-conversation-summary-unread .intercom-conversation-summary-body-author,
+  .intercom-conversation-summary-unread .intercom-conversation-summary-content-text,
+  .intercom-conversation-summary-content-author-prefix {
+    color: #bebebe !important;
+  }
+  .new-message-button__secondary:not(.new-message-button-light),
+  .new-conversation-button__secondary:not(.new-conversation-button-light) {
+    background-color: #181818;
+    color: rgb(79, 140, 201);
+    color: rgb(/*[[base-color-rgb]]*/);
+    border-color: rgb(79, 140, 201);
+    border-color: rgb(/*[[base-color-rgb]]*/);
+  }
+  .new-message-button__secondary:not(.new-message-button-light):hover,
+  .new-conversation-button__secondary:not(.new-conversation-button-light):hover {
+    color: rgb(79, 140, 201);
+    color: rgb(/*[[base-color-rgb]]*/);
+    border-color: rgb(79, 140, 201);
+    border-color: rgb(/*[[base-color-rgb]]*/);
+    filter: brightness(110%);
+  }
+  .new-message-button__secondary:not(.new-message-button-light) .intercom-new-message-icon path,
+  .new-conversation-button__secondary:not(.new-conversation-button-light) .intercom-new-conversation-icon path {
+    fill: rgb(79, 140, 201);
+    fill: rgb(/*[[base-color-rgb]]*/);
+  }
+  .new-message-button__secondary:not(.new-message-button-light):hover .intercom-new-message-icon path,
+  .new-conversation-button__secondary:not(.new-conversation-button-light):hover .intercom-new-conversation-icon path {
+    fill: rgb(79, 140, 201);
+    fill: rgb(/*[[base-color-rgb]]*/);
+    filter: brightness(110%);
+  }
+  .intercom-conversation-summary:hover {
+    background-color: #222;
+  }
+  .intercom-composer-popover {
+    background-color: #111;
+  }
+  .intercom-composer-popover-header, .intercom-upfront-email-composer input,
+  .intercom-conversation-summary:last-child::after {
+    border-bottom-color: #555 !important;
+  }
+  .intercom-composer-popover-caret {
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-top: 8px solid #111;
+  }
+  .intercom-chat-card, .intercom-messenger-body,
+  .intercom-upfront-email-composer {
+    background-color: #181818 !important;
+  }
+  .intercom-messenger-header {
+    background: rgb(79, 140, 201);
+    background: rgb(/*[[base-color-rgb]]*/);
+    background: linear-gradient(135deg, rgb(79, 140, 201) 0%, rgb(79, 140, 201, .5) 100%);
+    background: linear-gradient(135deg, rgb(/*[[base-color-rgb]]*/) 0%, rgba(/*[[base-color-rgb]]*/, .5) 100%);
+    color: #eee;
+  }
+  .intercom-comment-container-admin .intercom-comment:not(.intercom-comment-with-body),
+  .intercom-comment-container-other-user .intercom-comment:not(.intercom-comment-with-body) {
+    color: #eee;
+    background-color: #282828;
+  }
+  .intercom-comment-container-user .intercom-comment:not(.intercom-comment-with-body) {
+    background-color: /*[[base-color]]*/;
+  }
+  .intercom-attribute-collector-card-body {
+    background-color: #141414;
+    color: #eee;
+    -webkit-box-shadow: 0 4px 15px 0 rgba(0, 0, 0, .1), 0 1px 2px 0 rgba(0, 0, 0, .1), inset 0 2px 0 0 rgba(79, 140, 201, .5);
+    -webkit-box-shadow: 0 4px 15px 0 rgba(0, 0, 0, .1), 0 1px 2px 0 rgba(0, 0, 0, .1), inset 0 2px 0 0 rgba(/*[[base-color-rgb]]*/, .5);
+            box-shadow: 0 4px 15px 0 rgba(0, 0, 0, .1),
+                    0 1px 2px 0 rgba(0, 0, 0, .1),
+                    inset 0 2px 0 0 rgba(79, 140, 201, .5);
+            box-shadow: 0 4px 15px 0 rgba(0, 0, 0, .1),
+                    0 1px 2px 0 rgba(0, 0, 0, .1),
+                    inset 0 2px 0 0 rgba(/*[[base-color-rgb]]*/, .5);
+  }
+  .intercom-composer pre, .intercom-composer textarea {
+    background-color: #111;
+  }
+  .intercom-composer textarea:focus {
+    background-color: #111;
+  }
+  .intercom-composer textarea {
+    color: #eee;
+  }
+  .intercom-composer {
+    border-top-color: #555;
+  }
+  .intercom-validating-input input {
+    border-color: #555;
+    color: #eee;
+    background: #181818;
+  }
+  .intercom-phone-number-input {
+    background: #111;
+  }
+  .intercom-phone-number-input input,
+  .intercom-phone-number-input.intercom-phone-number-input-saved input,
+  .intercom-phone-number-input.intercom-phone-number-input-saving input {
+    border-color: #555;
+  }
+  .intercom-validating-input.intercom-validating-input-failed input,
+  .intercom-phone-number-input.intercom-phone-number-input-invalid {
+    background-color: #300;
+    color: #d22628;
+    border-color: #600;
+  }
+  .intercom-submittable-input-submit-button {
+    background-color: rgb(79, 140, 201);
+    background-color: rgb(/*[[base-color-rgb]]*/);
+    filter: brightness(85%);
+  }
+  .intercom-submittable-input-submit-button:hover:not(.intercom-submittable-input-submit-button-disabled):not(.intercom-submittable-input-submit-button-saving) {
+    background-color: rgb(79, 140, 201);
+    background-color: rgb(/*[[base-color-rgb]]*/);
+    filter: brightness(100%);
+  }
+  .intercom-validating-input.intercom-validating-input-saved input {
+    border-color: #555;
+    color: #aaa;
+    -webkit-text-fill-color: #777;
+  }
+  .intercom-messenger-card-textarea textarea:focus,
+  .intercom-validating-input input:focus {
+    background: #111;
+  }
+  .intercom-borderless .intercom-typing-admin .intercom-typing-admin-bubble::after,
+  .intercom-chat-card.intercom-chat-card-with-avatar::after,
+  .intercom-chat-snippet-card::after,
+  .intercom-comment-body-borderless.intercom-comment-body-admin-with-avatar .intercom-comment-body-block-group-text:last-child::after,
+  .intercom-comment-container-borderless-with-avatar .intercom-comment:not(.intercom-comment-with-body)::after {
+    border-color: transparent transparent #181818;
+  }
+  .intercom-chat .intercom-block-paragraph,
+  .intercom-chat-card .intercom-block-paragraph,
+  .intercom-note .intercom-block-paragraph,
+  .intercom-note-card .intercom-block-paragraph,
+  .intercom-pointer .intercom-block-paragraph,
+  .intercom-post .intercom-block-paragraph,
+  .intercom-post-card .intercom-block-paragraph {
+    color: #bebebe;
+  }
+  .intercom-borderless-dismiss-button span,
+  .intercom-borderless-view-more-button span {
+    background-color: #666;
+    color: #eee;
+  }
+  .intercom-borderless-dismiss-button span:hover,
+  .intercom-borderless-view-more-button span:hover {
+    background-color: #555;
+  }
+  .quick-reply-button {
+    border-color: /*[[base-color]]*/;
+    background-color: #222;
+    color: /*[[base-color]]*/;
+  }
+  .quick-reply-button:hover {
+    background-color: /*[[base-color]]*/;
+    color: #eee;
+  }
+  .intercom-launcher [class*="css-"] {
+    background: /*[[base-color]]*/;
+  }
+}
