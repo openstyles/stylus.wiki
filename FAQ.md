@@ -11,6 +11,7 @@
   * [Why doesn't my favorite style work in Firefox 57+?](#why-doesnt-my-favorite-style-work-in-firefox-57)
   * [Why doesn't my favorite style work in Firefox 61+?](#why-doesnt-my-favorite-style-work-in-firefox-61)
   * [Why did all my styles disappear?](#why-did-all-my-styles-disappear)
+  * [Where are my styles stored?](#where-are-my-styles-stored)
 * **How to**
   * [How do I install Stylus from GitHub?](#how-do-i-install-stylus-from-github)
   * [How do I maintain my local changes?](#how-do-i-maintain-my-local-changes)
@@ -61,20 +62,20 @@ Before version 3.0.1, Stylish add-on for Firefox does not support exporting. If 
 1. All Firefox versions (including 57+)
 
     If you've ever used Stylish before version 2.1.1, then your styles still remain in a file `stylish.sqlite` in your [Firefox user profile](https://support.mozilla.org/en-US/kb/profiles-where-firefox-stores-user-data#w_how-do-i-find-my-profile) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png), no matter if you deleted or updated Stylish.
-    
+
     Use the [User Style Extractor](https://www.jeffersonscher.com/res/stylishextract.html) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) to convert the `stylish.sqlite` to JSON format. For this, drag and drop the `stylish.sqlite` into the grey field and click `All styles`.<br>
     The file you get can then be imported to Stylus (in styles manager). Don't forget to search for style updates afterwards.
 
 2. Only for Firefox version 38.0a1 to 56.0
-    
+
     You can use the following experimental extension to generate a Stylus compatible JSON file:
       * Download [this .xpi](https://github.com/openstyles/firefox-stylish-export/raw/master/stylish-export.xpi).
       * Open `about:debugging` in a browser tab (just enter it in the address bar).
       * In that tab, point "Load as temporary add-on" to the downloaded .xpi file.
       * Wait for a while until all your styles are converted.
-    
+
     On successful conversion you will get a JSON file on your desktop. This file can be imported to the Stylus add-on (in the styles manager). Stylish add-on needs to be enabled in order for the .xpi to be able to convert styles.
-    
+
 Note that styles concerning the Firefox user interface will not work anymore in Firefox 57+ (see below for help).
 
 ## Why doesn't my favorite style work in Firefox 57+?
@@ -114,6 +115,42 @@ We've heard from a few users that their extension database had been purged. In t
 Before this happens to you, please make sure to [[export your styles regularly|Manager#export-styles]]. It saves a JSON to your local drive.
 
 If this happened to you, then recovering the styles may not be possible. Please [open an issue](https://github.com/openstyles/stylus/issues) and let us know your circumstances (OS & version, browser & version and any associated software).
+
+## Where are my styles stored?
+
+Before resorting to backing up, or restoring all installed styles. It is best to export/import your styles as a JSON file directly from Stylus' manager. The file can me imported & exported from your local drive or Dropbox.
+
+If you need the actual database file (SQLite), then these instructions will help you locate the folder in Chrome & Firefox.
+
+### The first step is to find your extension ID.
+
+* Click on Stylus' icon and open the manager.
+* The URL should look something like this:
+  * Chrome: `chrome-extension://fpemabieoeblkfplgknpncjfllcnenom/manage.html`
+  * Firefox: `moz-extension://6dcf80f8-51c1-4cdc-9624-1304bc1f7c01/manage.html`
+* The ID is the part between the `//` and the `/manage.html`.
+* You don't need to memorize it, just remember the first four or five characters.
+
+### Locate the profile & database folder:
+
+For Firefox:
+
+* Go to `about:support`.
+* Find the "Profile Folder" entry and click on the "Open Folder" button.
+* You should end up in a folder like `C:\Users\{username}\AppData\Roaming\Mozilla\Firefox\Profiles\ne06nrtc.default` (Windows). Note the `default` indicates a stable version of Firefox, this will be different for Firefox nightly, developer edition, etc.
+* Enter the `storage\default` folder.
+* Open the `moz-extension+++{extension ID}` folder. This is where you need to remember the ID from step 1.
+* The `idb` folder contains the database files, but it might be best to copy the entire `moz-extension` folder.
+
+For Chrome:
+
+* Go to `chrome://version/`.
+* Find the "Profile Path" entry.
+* Copy it. It should look something like: `C:\Users\{username}\AppData\Local\Google\Chrome\User Data\Default` (Windows).
+* Paste it into File explorer path entry.
+* Open the `IndexedDB` folder.
+* The folder you're looking for is similar to this `chrome-extension_{extension ID}_0.indexeddb.leveldb`. This is where you need to remember the ID from step 1.
+* Copy this entire folder in order to back it up.
 
 ## How do I install Stylus from GitHub?
 
