@@ -29,7 +29,7 @@ Open Stylus' options by clicking on the option link (or button in Firefox) from 
 * Chrome: `chrome://extensions`
 
   From this page, click on Stylus' "Details" button. You will end up on this page:
-  
+
   `chrome://extensions/?id=clngdbkpkpeebahjckkjfobafhncgmne`
 
   ![options-chrome-extension](https://user-images.githubusercontent.com/136959/44525734-8ec7ad00-a6a7-11e8-8814-5fa088f38cc7.png)
@@ -133,9 +133,9 @@ This option is enabled by default (i.e., the command block is at the bottom).
 
 ### Add white border on the sides
 
-This is a **Chrome only** option.
+In versions of Stylus *greater than* 1.5.6, this option will only be seen in **Chrome** browsers between v61 (Sept 2017) and v74 (Feb 2019).
 
-In the current version of Chrome, an unstylable white border will appear above and below the popup. If you apply a style to the Stylus extension, this border may not be aesthetically pleasing. This option adds a white border to either side of the popup.
+In those versions of Chrome, an unstylable white border will appear above and below the popup. If you apply a style to the Stylus extension, this border may not be aesthetically pleasing. This option adds a white border to either side of the popup.
 
 This option is disabled by default.
 
