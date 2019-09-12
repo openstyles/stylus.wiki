@@ -1,0 +1,194 @@
+# Log
+
+Showing Firefox release dates which may not be the same as Chrome release dates.
+
+## Version 1.5.6
+--pending--
+
+* Fixed the white flash of unstyled content (FOUC), found using Firefox multi-account containers & in Chrome Canary.
+* Fixed manager not showing the update button after updating.
+
+## Version 1.5.5
+Aug 7, 2019
+
+* Colorpicker works with non-hex values again.
+* Revert script injection changes to fix flash of white.
+* Layout improvements.
+
+## Version 1.5.4
+Jul 8, 2019
+
+* Fixed issue with "Turn all styles off".
+* Prevent installing duplicate styles from USO.
+* Simplified exclusions & use dialogs to configure.
+* Auto-resize section editor.
+* Stylelint now ignores Stylus language at-rules.
+* Other various fixes.
+
+## Version 1.5.3
+Mar 24, 2019
+
+* Various bug fixes:
+* Prevent javascript errors.
+* Iframe issues.
+* Live preview problems.
+* Installing from USO.
+* Beautify options are now persistent.
+
+## Version 1.5.2
+Dec 11, 2018
+
+* Fix Dropbox blocked from working on new installs.
+* Fix accessibility issues.
+* Fix save template.
+* Fix editor focusing.
+* Fix inline search for Vivaldi.
+
+## Version 1.5.1
+Nov 29, 2018
+
+* Fix usercss install error.
+* Show style update error.
+* Fix inline searching.
+* Fix detection of CSP.
+* Fix dynamic changing of manager options.
+* Fix cursor moving between multiple editors.
+* Fix beautify adding extra carriage returns.
+* Allow `/!*` comments in UserCSS metadata.
+* Miscellaneous bug fixes.
+
+## Version 1.5.0
+Nov 18, 2018
+
+* Implement Dropbox import/export (requiring the addition of the "identity" permission).
+* Refactor storage system.
+* Improved import performance.
+* Fix popup inline install/uninstall.
+* Fix update button & interaction with userstyles.org.
+* Add color validation to UserCSS meta variables.
+
+## Version 1.4.23
+Nov 3, 2018
+
+* Fixed update button on userstyles.org.
+* UserCSS settings now select all text on focus.
+* UserCSS added number & range variables, and default option indicator.
+* Rewrote linter system; UserCSS metadata is now included.
+* Editor page now properly refreshes.
+* Updated CodeMirror.
+
+## Version 1.4.22
+Sep 20, 2018
+
+* Fixed a bug with toggling styles in the popup using the Spacebar key
+* Fixed a bug with Turn-all-styles-off being ignored on initial page load
+
+## Version 1.4.21
+Sep 10, 2018
+
+* Set style's textContent in page context in FF59+
+* Updated CodeMirror to v5.40.
+* Updated locales.
+* Various trivial bug fixes and improvements.
+
+## Version 1.4.20
+Aug 20, 2018
+
+* Various fixes for narrow (mobile) UI
+* "Preserve new lines" option is added to beautifier in the editor
+* Buttons to restore/clone/move a section in the standard style editor
+* UserCSS style URLs can have ? after .user.css like dropbox URLs
+* UserCSS preprocessor LESS updated to 3.8.1
+* UserCSS site is now optional in @author
+* UserCSS will no longer overwrite existing styles when saving a new one
+* UserCSS now properly sets placeholder for empty `@name`
+* Fixes to a few issues with the "applies to" editor inputs.
+* Highlight edited style on history back (Firefox).
+* Add live reload message when unavailable.
+* Supress stylelint warning for Stylus language `@css` block.
+* Add "Translate" link to manager.
+* Apply style to more iframes (Firefox).
+* Display #RGBA swatches in the editor correctly even in old browsers.
+* Show update all button on individual check too.
+* Fix CSSLint issue with <text-decoration-color>.
+* Fix a rare issue with colorpicker positioning.
+
+## Version 1.4.12
+Jul 5, 2018
+
+* Style installation in the popup is working again.
+
+## Version 1.4.10
+Jul 4, 2018
+
+* Style search in the popup is functional again.
+
+## Version 1.4.9
+Jul 3, 2018
+
+* Trivial bugfixes
+* Switched "Shortcuts" to "Wiki" in the popup
+
+## Version 1.4.8
+Jul 2, 2018
+
+* Fixed a bug in colorpicker when switching the format
+
+## Version 1.4.7
+Jun 29, 2018
+
+* Various trivial bugfixes.
+
+## Version 1.4.5
+May 17, 2018
+
+* Style manager: fixes for zebra striping
+* Style manager: allow styles for the manager to define html { --columns: # } where # is a number of columns in this style, which will adjust zebra striping on odd rows to produce a consistent checkerboard effect
+
+## Version 1.4.4
+May 14, 2018
+
+* Update interval longer than 596 hours can be set
+
+## Version 1.4.3
+May 12, 2018
+
+* The update log ("History" button in the style manager) preserves the older entries, which was broken a few months ago
+
+## Version 1.4.2
+May 6, 2018
+
+* Editor: code folding for usercss with @preprocessor stylus
+
+## Version 1.4.1
+May 5, 2018
+
+* Editor: live-preview is properly applied for newly created styles after first save
+* Editor: spaces will be inserted on pressing the <Tab> key when "Use tabs with smart indentatio­n" option is unchecked
+
+## Version 1.4.0
+Apr 30, 2018
+
+* Tweaked userstyles.org handshake to match Stylish
+
+## Version 1.3.18
+Apr 27, 2018
+
+* usercss styles can use less preprocessor (warning: don't use {} in @-moz-document regexp)
+* new editor option: select by tokens/words on double-clicking
+
+## Version 1.3.17
+Apr 13, 2018
+
+* In Firefox 60+ the Stylus options dialog allows you to customize keyboard shortcuts to open the popup and the style manager, or toggle all styles. For example, Alt+Q or Ctrl+Shift+1, and so on. More info on MDN.
+* Hotfix: properly reset empty hotkeys, and register on startup
+
+## Version 1.3.16
+Apr 12, 2018
+
+* In Firefox 60+ the Stylus options dialog allows you to customize keyboard shortcuts to open the popup and the style manager, or toggle all styles. For example, Alt+Q or Ctrl+Shift+1, and so on. More info on MDN.
+
+## Version 1.3.15
+Apr 12, 2018
+
+* Hotfix for custom settings and custom images on userstyles.org when installing/updating styles

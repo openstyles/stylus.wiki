@@ -23,9 +23,10 @@ See [[Stylus Wiki Home|home#stylus]].
 
 ## What is new in this version?
 
-* Short changelog [on AMO](https://addons.mozilla.org/firefox/addon/styl-us/versions/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png)
-* Short changelog [on add0n.com](https://add0n.com/stylus.html#log-container) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png)
-* Full changelog [in commit history](https://github.com/openstyles/stylus/commits/master)
+* Short change [[Log]] saved in wiki pages.
+* Short change log [on AMO](https://addons.mozilla.org/firefox/addon/styl-us/versions/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png)
+* Short change log [on add0n.com](https://add0n.com/stylus.html#log-container) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png)
+* Full change log [in commit history](https://github.com/openstyles/stylus/commits/master)
 
 ## What is the “Stylus” extension and how does it work?
 
