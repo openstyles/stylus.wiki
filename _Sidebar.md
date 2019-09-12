@@ -15,3 +15,4 @@
   * [[Install Stylus from GitHub]]
   * [[Opera, Outdated Stylus]]
   * [[Stylish alternatives]]
+* [[Log]]
