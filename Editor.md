@@ -130,7 +130,7 @@ This checkbox allows toggling the overall state of the style. On or off. Alterin
 
 This option is not available upon creating a new style. Once the style has been saved, this option appears.
 
-When active, the live preview method will apply the style to the effected page while actively editing the CSS in the editor. This mode does not automatically save the modifications, so leaving the editor will prompt you to save the updated style.
+When active, the live preview method will apply the style to the affected page while actively editing the CSS in the editor. This mode does not automatically save the modifications, so leaving the editor will prompt you to save the updated style.
 
 An alert icon will become visible next to the live preview label if there are any parsing errors. Click on it to open a popup showing the issue.
 
