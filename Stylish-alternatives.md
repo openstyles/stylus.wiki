@@ -17,6 +17,7 @@ You can click the checkmarks for a direct link to the respective extension galle
 | [reStyler][reStyler]                       | [✔️][reStyler-ch]  | ❌                | :star:          | ❌      | ❌    | 110     |
 | [Super CSS Inject][supercss]               | [✔️][supercss-ch]  | [✔️][supercss-ff] | :star:          | ❌      | ❌    | 100     |
 | [Cascadea][cascadea] :lollipop:            | ❌                 | ❌                | ❌              | [✔️][cascadea]  | ❌   | ? |
+| [PageExtender][pageextender] :muscle:            | ❌                 | ❌                | ❌              | [✔️][pageextender]  | ❌   | ? |
 
 
 [stylus]: https://github.com/openstyles/stylus
@@ -60,6 +61,7 @@ You can click the checkmarks for a direct link to the respective extension galle
 
 [tampermonkey]:http://tampermonkey.net/
 
+[pageextender]:https://github.com/fphilipe/PageExtender.app
 
 :lollipop: Can install styles from userstyles.org<br>
 :pear: Can install styles from freestyler.ws<br>
