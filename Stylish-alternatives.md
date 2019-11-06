@@ -9,7 +9,7 @@ You can click the checkmarks for a direct link to the respective extension galle
 | [Stylus][stylus] :lollipop:                | [✔️][stylus-ch]    | [✔️][stylus-ff]   | [✔️][stylus-op]  | ❌      | ❌    | 490,000 |
 | [Magic CSS][magic]                         | [✔️][magic-ch]     | [✔️][magic-ff]    | [✔️][magic-op]   | ❌      | [✔️][magic-ed] | 42,000 |
 | User JavaScript and CSS :muscle:           | [✔️][userJSandCSS-ch] | ❌             | :star:          | ❌      | ❌    | 38,000  |
-| [Custon Style Script][CustSS]              | [✔️][CustSS-ch]    | [✔️][CustSS-ff]   | [✔️][CustSS-op]  | ❌      | ❌    | 24,000  |
+| [Custom Style Script][CustSS]              | [✔️][CustSS-ch]    | [✔️][CustSS-ff]   | [✔️][CustSS-op]  | ❌      | ❌    | 24,000  |
 | Styler :muscle:                            | [✔️][styler-ch]    | [✔️][styler-ff]   | :star:          | ❌      | ❌    | 9,000   |
 | [xStyle][xstyle] :pear: :lollipop:         | [✔️][xstyle-ch]    | [✔️][xstyle-ff]   | :star:          | ❌      | ❌    | 4,000   |
 | JavaScript Tricks :muscle:                 | [✔️][jstricks1-ch] | ❌                | :star:          | ❌      | ❌    | 900     |
