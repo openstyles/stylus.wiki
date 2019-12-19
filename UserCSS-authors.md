@@ -482,7 +482,7 @@ The label describing a variable shown in the configuration popup. Must be enclos
 The default value for the variable. Having a default value is mandatory.
 
 * `text` - Include a string value.<br>
-    If the string contains a colon (`:`), wrapping in sngle quotes *and* additional wrapping in double quotes is required.
+    If the string contains a colon (`:`), wrapping in single quotes *and* additional wrapping in double quotes is required.
 * `color` - Use a hex (3, 4, 6 or 8-digit hex codes), rgb or rgba color.
 * `checkbox` - Set `1` for checked or `0` for unchecked.
 * `range` - Include an array of values (added in Stylus v1.4.23):
