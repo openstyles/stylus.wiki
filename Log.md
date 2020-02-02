@@ -1,7 +1,17 @@
 Showing Firefox release dates which may not be the same as Chrome release dates.
 
+## Version 1.5.7
+Feb 2, 2020
+
+* Remove popup border option (newer Chrome only)
+* Codemirror update & optimizations
+* Add sync database to cloud (Google drive, OneDrive, Dropbox - currently disabled)
+* Add auto-copy to clipboard links in popup
+* Updated style search & fixed fallback
+* Other various bug fixes
+
 ## Version 1.5.6
---pending--
+Sep 11, 2019
 
 * Fixed the white flash of unstyled content (FOUC), found using Firefox multi-account containers & in Chrome Canary.
 * Fixed manager not showing the update button after updating.
