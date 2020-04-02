@@ -101,7 +101,7 @@ You can click the checkmarks for a direct link to the respective extension galle
 
 | Extension                               | Chrome               | Firefox<br>v57+      | Opera          | Safari | Edge | Users<br>(04/2019) |
 |-----------------------------------------|:--------------------:|:--------------------:|:--------------:|:------:|:----:|:-------:|
-| [Dark reader][dreader]                  | [✔️][dreader-ch]      | [✔️][dreader-ff]     | :star:         | ❌     | ❌   | 2,300,000 |
+| [Dark reader][dreader]                  | [✔️][dreader-ch]      | [✔️][dreader-ff]     | :star:         | ✔️     | ✔️   | 2,300,000 |
 | [Dark Mode][dmode]                      | [✔️][dmode-ch]        | [✔️][dmode-ff]       | [✔️][dmode-op]  | ❌     | ❌   | 1,200,000 |
 | [Night Mode Pro][nmpro]                 | [✔️][nmpro-ch]        | [✔️][nmpro-ff]       | [✔️][nmpro-op]  | ❌     | ❌   | 225,000 |
 | [Night Eye][nighteye]                   | [✔️][nighteye-ch]     | [✔️][nighteye-ff]    | :star:         | ❌     | [✔️][nighteye-ed] | 78,000 |
