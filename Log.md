@@ -1,5 +1,35 @@
 Showing Firefox release dates which may not be the same as Chrome release dates.
 
+## Version 1.5.11
+Apr 21, 2020
+
+* Fix Firefox shortcuts buttons
+* Fix infinite loop in `colorizeInvisible`
+* CM scrollbar pointer-events
+
+## Version 1.5.10
+Feb 27, 2020
+
+* Fix for userstyle installer
+* Fix for subdomain searches
+* Include iframes in "write styles for" in the popup
+* Updated locales
+
+## Version 1.5.9
+Feb 16, 2020
+
+* Fix: Onedrive sync is broken on Firefox
+* Updated locales
+
+## Version 1.5.8
+Feb 13, 2020
+
+* Refactor Chrome storage database
+* Apply show badge option to all tabs
+* Add reload context menu item
+* Wait for tabs to load when re-injecting & handle removed/replaced/errored tabs
+* Simplify & speed up style injection
+
 ## Version 1.5.7
 Feb 2, 2020
 
