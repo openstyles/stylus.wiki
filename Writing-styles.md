@@ -142,6 +142,8 @@ The RegExp you write must match the entirety of the URL. This means that `^` and
 RegExp must be escaped using CSS syntax. For example a `?` is a control character in RegExp. To match a literal question mark, you would first need to escape it using RegExp rules to `\?`, then escape that string using CSS rules to `\\?`.
 If you are using the "applies to" field, standard RegExp escaping (`\?`) will be sufficient there.
 
+As `/` is *not* used as delimiter character, you do not need to escape it like in other RegExp environments.
+
 
 ### Valid @-moz-document rules
 
