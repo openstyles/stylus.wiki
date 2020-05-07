@@ -101,13 +101,13 @@ You can click the checkmarks for a direct link to the respective extension galle
 
 | Extension                               | Chrome               | Firefox<br>v57+      | Opera          | Safari | Edge | Users<br>(04/2019) |
 |-----------------------------------------|:--------------------:|:--------------------:|:--------------:|:------:|:----:|:-------:|
-| [Dark reader][dreader]                  | [✔️][dreader-ch]      | [✔️][dreader-ff]     | :star:         | ✔️     | ✔️   | 2,300,000 |
-| [Dark Mode][dmode]                      | [✔️][dmode-ch]        | [✔️][dmode-ff]       | [✔️][dmode-op]  | ❌     | ❌   | 1,200,000 |
+| [Dark reader][dreader]                  | [✔️][dreader-ch]      | [✔️][dreader-ff]     | :star:         | [✔️][dreader-sa] | [✔️][dreader-ed] | 2,300,000 |
+| [Dark Mode][dmode]                      | [✔️][dmode-ch]        | [✔️][dmode-ff]       | [✔️][dmode-op]  | ❌     | [✔️][dmode-ed]   | 1,200,000 |
 | [Night Mode Pro][nmpro]                 | [✔️][nmpro-ch]        | [✔️][nmpro-ff]       | [✔️][nmpro-op]  | ❌     | ❌   | 225,000 |
 | [Night Eye][nighteye]                   | [✔️][nighteye-ch]     | [✔️][nighteye-ff]    | :star:         | ❌     | [✔️][nighteye-ed] | 78,000 |
 | [Super Dark Mode][superdm]              | [✔️][superdm-ch]      | [✔️][superdm-ff]     | :star:         | ❌     | ❌   | 53,000  |
 | [Dark Background and Light Text][dbalt] | ❌                   | [✔️][dbalt-ff]        | ❌             | ❌     | ❌   | 45,000  |
-| [Midnight Lizard][lizard]               | [✔️][lizard-ch]       | [✔️][lizard-ff]      | :star:         | ❌     | ❌   | 39,000  |
+| [Midnight Lizard][lizard]               | [✔️][lizard-ch]       | [✔️][lizard-ff]      | :star:         | ❌     | [✔️][lizard-ed]   | 39,000  |
 | [Dark Mode / Night Reader][dmnreader]   | [✔️][dmnreader-ch]    | [✔️][dmnreader-ff]   | :star:         | ❌     | ❌   | 28,000  |
 | [Dark View][dview]                      | [✔️][dview-ch]        | [✔️][dview-ff]        | :star:         | ❌      | ❌   | 3,500   |
 
@@ -115,11 +115,14 @@ You can click the checkmarks for a direct link to the respective extension galle
 [dreader]: https://darkreader.org/
 [dreader-ch]: https://chrome.google.com/webstore/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh
 [dreader-ff]: https://addons.mozilla.org/firefox/addon/darkreader/
+[dreader-sa]: https://apps.apple.com/us/app/dark-reader-for-safari/id1438243180
+[dreader-ed]: https://microsoftedge.microsoft.com/addons/detail/ifoakfbpdcdoeenechcleahebpibofpc
 
 [dmode]: https://mybrowseraddon.com/dark-mode.html
 [dmode-ch]: https://chrome.google.com/webstore/detail/dark-mode/dmghijelimhndkbmpgbldicpogfkceaj
 [dmode-ff]: https://addons.mozilla.org/firefox/addon/dark-mode-webextension/
 [dmode-op]: https://addons.opera.com/en/extensions/details/dark-mode/
+[dmode-ed]: https://microsoftedge.microsoft.com/addons/detail/boldmdfoencgjfblcelefkjfafmpiahm
 
 [nmpro]: https://mybrowseraddon.com/night-mode.html
 [nmpro-ch]: https://chrome.google.com/webstore/detail/night-mode/gbilbeoogenjmnabenfjfoockmpfnjoh
@@ -141,6 +144,7 @@ You can click the checkmarks for a direct link to the respective extension galle
 [lizard]: https://github.com/Midnight-Lizard/Midnight-Lizard
 [lizard-ch]: https://chrome.google.com/webstore/detail/midnight-lizard/pbnndmlekkboofhnbonilimejonapojg
 [lizard-ff]: https://addons.mozilla.org/firefox/addon/midnight-lizard-quantum/
+[lizard-ed]: https://microsoftedge.microsoft.com/addons/detail/cphiklljfgkgjhbmmjifjknodgbkllaj
 
 [dmnreader]: https://gitlab.com/o9000/darken
 [dmnreader-ch]: https://chrome.google.com/webstore/detail/dark-mode-night-reader/hmafjphdklmdjfcnljjeonfpgafanjjc
