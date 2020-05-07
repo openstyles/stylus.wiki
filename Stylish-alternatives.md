@@ -101,7 +101,6 @@ You can click the checkmarks for a direct link to the respective extension galle
 
 | Extension                               | Chrome               | Firefox<br>v57+      | Opera          | Safari | Edge | Users<br>(05/2020) |
 |-----------------------------------------|:--------------------:|:--------------------:|:--------------:|:------:|:----:|:-------:|
-| [Turn Off the Lights][tolights]         | [✔️][tolights-ch]     | [✔️][tolights-ff]     | [✔️][tolights-op]| [✔️][tolights-sa] | [✔️][tolights-ed] | > 3.1 M |
 | [Dark reader][dreader]                  | [✔️][dreader-ch]      | [✔️][dreader-ff]     | :star:         | [✔️][dreader-sa]* | [✔️][dreader-ed] | > 2.5 M |
 | [Dark Mode][dmode]                      | [✔️][dmode-ch]        | [✔️][dmode-ff]       | [✔️][dmode-op]  | ❌     | [✔️][dmode-ed]   | > 1.9 M |
 | [Night Mode Pro][nmpro]                 | [✔️][nmpro-ch]        | [✔️][nmpro-ff]       | [✔️][nmpro-op]  | ❌     | ❌   | 230,000 |
@@ -112,13 +111,6 @@ You can click the checkmarks for a direct link to the respective extension galle
 | [Dark Mode / Night Reader][dmnreader]   | [✔️][dmnreader-ch]    | [✔️][dmnreader-ff]   | :star:         | ❌     | ❌   | 20,000  |
 | [Dark View][dview]                      | [✔️][dview-ch]        | [✔️][dview-ff]        | :star:         | ❌      | ❌   | 4,200   |
 
-
-[tolights]: https://www.turnoffthelights.com/
-[tolights-ch]: https://chrome.google.com/webstore/detail/turn-off-the-lights/bfbmjmiodbnnpllbbbfblcplfjjepjdn
-[tolights-ff]: https://addons.mozilla.org/firefox/addon/turn-off-the-lights/
-[tolights-op]: https://addons.opera.com/en/extensions/details/turn-off-the-lights/
-[tolights-sa]: https://apps.apple.com/us/app/turn-off-the-lights-for-safari/id1273998507
-[tolights-ed]: https://www.microsoft.com/en-us/p/turn-off-the-lights-for-microsoft-edge/9nblggh52lrr
 
 [dreader]: https://darkreader.org/
 [dreader-ch]: https://chrome.google.com/webstore/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh
