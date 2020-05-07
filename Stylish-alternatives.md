@@ -99,17 +99,17 @@ These browser extensions are not a true replacement as they don't allow to inser
 
 You can click the checkmarks for a direct link to the respective extension gallery.
 
-| Extension                               | Chrome               | Firefox<br>v57+      | Opera          | Safari | Edge | Users<br>(04/2019) |
+| Extension                               | Chrome               | Firefox<br>v57+      | Opera          | Safari | Edge | Users<br>(05/2020) |
 |-----------------------------------------|:--------------------:|:--------------------:|:--------------:|:------:|:----:|:-------:|
-| [Dark reader][dreader]                  | [✔️][dreader-ch]      | [✔️][dreader-ff]     | :star:         | [✔️][dreader-sa] | [✔️][dreader-ed] | 2,300,000 |
-| [Dark Mode][dmode]                      | [✔️][dmode-ch]        | [✔️][dmode-ff]       | [✔️][dmode-op]  | ❌     | [✔️][dmode-ed]   | 1,200,000 |
-| [Night Mode Pro][nmpro]                 | [✔️][nmpro-ch]        | [✔️][nmpro-ff]       | [✔️][nmpro-op]  | ❌     | ❌   | 225,000 |
-| [Night Eye][nighteye]                   | [✔️][nighteye-ch]     | [✔️][nighteye-ff]    | :star:         | ❌     | [✔️][nighteye-ed] | 78,000 |
-| [Super Dark Mode][superdm]              | [✔️][superdm-ch]      | [✔️][superdm-ff]     | :star:         | ❌     | ❌   | 53,000  |
-| [Dark Background and Light Text][dbalt] | ❌                   | [✔️][dbalt-ff]        | ❌             | ❌     | ❌   | 45,000  |
-| [Midnight Lizard][lizard]               | [✔️][lizard-ch]       | [✔️][lizard-ff]      | :star:         | ❌     | [✔️][lizard-ed]   | 39,000  |
-| [Dark Mode / Night Reader][dmnreader]   | [✔️][dmnreader-ch]    | [✔️][dmnreader-ff]   | :star:         | ❌     | ❌   | 28,000  |
-| [Dark View][dview]                      | [✔️][dview-ch]        | [✔️][dview-ff]        | :star:         | ❌      | ❌   | 3,500   |
+| [Dark reader][dreader]                  | [✔️][dreader-ch]      | [✔️][dreader-ff]     | :star:         | [✔️][dreader-sa]* | [✔️][dreader-ed] | > 2.5 M |
+| [Dark Mode][dmode]                      | [✔️][dmode-ch]        | [✔️][dmode-ff]       | [✔️][dmode-op]  | ❌     | [✔️][dmode-ed]   | > 1.9 M |
+| [Night Mode Pro][nmpro]                 | [✔️][nmpro-ch]        | [✔️][nmpro-ff]       | [✔️][nmpro-op]  | ❌     | ❌   | 230,000 |
+| [Dark Background and Light Text][dbalt] | ❌                   | [✔️][dbalt-ff]        | ❌             | ❌     | ❌   | 95,000  |
+| [Night Eye][nighteye]                   | [✔️][nighteye-ch]*     | [✔️][nighteye-ff]*    | :star:         | ❌     | [✔️][nighteye-ed]* | 94,000 |
+| [Super Dark Mode][superdm]              | [✔️][superdm-ch]      | [✔️][superdm-ff]     | :star:         | ❌     | ❌   | 73,000  |
+| [Midnight Lizard][lizard]               | [✔️][lizard-ch]       | [✔️][lizard-ff]      | :star:         | ❌     | [✔️][lizard-ed]   | 49,000  |
+| [Dark Mode / Night Reader][dmnreader]   | [✔️][dmnreader-ch]    | [✔️][dmnreader-ff]   | :star:         | ❌     | ❌   | 20,000  |
+| [Dark View][dview]                      | [✔️][dview-ch]        | [✔️][dview-ff]        | :star:         | ❌      | ❌   | 4,200   |
 
 
 [dreader]: https://darkreader.org/
@@ -129,6 +129,9 @@ You can click the checkmarks for a direct link to the respective extension galle
 [nmpro-ff]: https://addons.mozilla.org/firefox/addon/night-mode-pro-w/
 [nmpro-op]: https://addons.opera.com/extensions/details/night-mode-2/
 
+[dbalt]: https://github.com/m-khvoinitsky/dark-background-light-text-extension
+[dbalt-ff]: https://addons.mozilla.org/firefox/addon/dark-background-light-text/
+
 [nighteye]: https://nighteye.app/
 [nighteye-ch]: https://chrome.google.com/webstore/detail/night-eye-dark-mode-on-an/alncdjedloppbablonallfbkeiknmkdi
 [nighteye-ff]: https://addons.mozilla.org/firefox/addon/night-eye-dark-mode/
@@ -137,9 +140,6 @@ You can click the checkmarks for a direct link to the respective extension galle
 [superdm]: https://sites.google.com/view/crx/sdm
 [superdm-ch]: https://chrome.google.com/webstore/detail/super-dark-mode/nlgphodeccebbcnkgmokeegopgpnjfkc
 [superdm-ff]: https://addons.mozilla.org/firefox/addon/super_dark_mode/
-
-[dbalt]: https://github.com/m-khvoinitsky/dark-background-light-text-extension
-[dbalt-ff]: https://addons.mozilla.org/firefox/addon/dark-background-light-text/
 
 [lizard]: https://github.com/Midnight-Lizard/Midnight-Lizard
 [lizard-ch]: https://chrome.google.com/webstore/detail/midnight-lizard/pbnndmlekkboofhnbonilimejonapojg
@@ -156,6 +156,7 @@ You can click the checkmarks for a direct link to the respective extension galle
 
 
 :star: Load Chrome extension into Opera using [this extension](https://addons.opera.com/en-gb/extensions/details/download-chrome-extension-9/)<br>
+\* Not free<br>
 
 
 ## Outdated Global Dark extensions
