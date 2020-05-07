@@ -110,6 +110,7 @@ You can click the checkmarks for a direct link to the respective extension galle
 | [Dark Background and Light Text][dbalt] | ❌                   | [✔️][dbalt-ff]        | ❌             | ❌     | ❌   | 45,000  |
 | [Midnight Lizard][lizard]               | [✔️][lizard-ch]       | [✔️][lizard-ff]      | :star:         | ❌     | ❌   | 39,000  |
 | [Dark Mode / Night Reader][dmnreader]   | [✔️][dmnreader-ch]    | [✔️][dmnreader-ff]   | :star:         | ❌     | ❌   | 28,000  |
+| [Dark View][dview]                      | [✔️][dview-ch]        | [✔️][dview-ff]        | :star:         | ❌      | ❌   | 3,500   |
 
 
 [dreader]: https://darkreader.org/
@@ -150,6 +151,10 @@ You can click the checkmarks for a direct link to the respective extension galle
 [dmnreader-ch]: https://chrome.google.com/webstore/detail/dark-mode-night-reader/hmafjphdklmdjfcnljjeonfpgafanjjc
 [dmnreader-ff]: https://addons.mozilla.org/firefox/addon/dark-mode-night-reader/
 
+[dview]: https://addons.lightalex.com/darkview
+[dview-ch]: https://chrome.google.com/webstore/detail/ppnppfpknkjeipmglcigdiinakeaofbj
+[dview-ff]: https://addons.mozilla.org/firefox/addon/darkview/
+
 
 :star: Load Chrome extension into Opera using [this extension](https://addons.opera.com/en-gb/extensions/details/download-chrome-extension-9/)<br>
 
@@ -161,7 +166,6 @@ Older, possibly unmaintained extensions (showing last update at least older than
 | Extension                                  | Chrome               | Firefox v57+         | Opera          | Safari | Edge | Users   |
 |--------------------------------------------|:--------------------:|:--------------------:|:--------------:|:------:|:----:|:-------:|
 | [Night Light Mode][nightlight] (12/2018)   | [✔️][nightlight-ch]   | [✔️][nightlight-ff]   | :star:         | ❌      | ❌   | 2,100   |
-| [Dark View][dview] (10/2018)               | [✔️][dview-ch]        | [✔️][dview-ff]        | :star:         | ❌      | ❌   | 3,500   |
 | [Global Dark Style][globalds] (07/2018)    | [✔️][globalds-ch]     | [✔️][globalds-ff]     | :star:         | ❌      | ❌   | 800     |
 | [Owl][owl] (03/2018)                       | ❌                    | [✔️][owl-ff]          | ❌              | ❌     | ❌   | 4,700   |
 | [Dark Mode Global][dmglobal] (02/2018)     | [✔️][dmglobal-ch]     | [✔️][dmglobal-ff]     | :star:         | ❌      | ❌   | 500     |
@@ -171,10 +175,6 @@ Older, possibly unmaintained extensions (showing last update at least older than
 [nightlight]: https://github.com/conceptualspace/nightlight
 [nightlight-ch]: https://chrome.google.com/webstore/detail/nightlight/aionebabdognkieabomemdegmjedkked
 [nightlight-ff]: https://addons.mozilla.org/firefox/addon/night-light-mode/
-
-[dview]: https://addons.lightalex.com/darkview
-[dview-ch]: https://chrome.google.com/webstore/detail/ppnppfpknkjeipmglcigdiinakeaofbj
-[dview-ff]: https://addons.mozilla.org/firefox/addon/darkview/
 
 [globalds]: https://add0n.com/global-dark-style.html
 [globalds-ch]: https://chrome.google.com/webstore/detail/edlgnjpkhngmffcpmnebfkjcbenmbjoj
