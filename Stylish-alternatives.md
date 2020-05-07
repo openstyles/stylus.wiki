@@ -115,7 +115,7 @@ You can click the checkmarks for a direct link to the respective extension galle
 
 [tolights]: https://www.turnoffthelights.com/
 [tolights-ch]: https://chrome.google.com/webstore/detail/turn-off-the-lights/bfbmjmiodbnnpllbbbfblcplfjjepjdn
-[tolights-ff]: https://addons.mozilla.org/en-US/firefox/addon/turn-off-the-lights/
+[tolights-ff]: https://addons.mozilla.org/firefox/addon/turn-off-the-lights/
 [tolights-op]: https://addons.opera.com/en/extensions/details/turn-off-the-lights/
 [tolights-sa]: https://apps.apple.com/us/app/turn-off-the-lights-for-safari/id1273998507
 [tolights-ed]: https://www.microsoft.com/en-us/p/turn-off-the-lights-for-microsoft-edge/9nblggh52lrr
