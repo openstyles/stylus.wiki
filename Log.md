@@ -1,5 +1,30 @@
 Showing Firefox release dates which may not be the same as Chrome release dates.
 
+## Version 1.5.13
+July 24, 2020
+
+* Disabled Dropbox in sync feature in bugged Chromium versions.
+* Include colon in autocomplete selection.
+* Add unlimited storage permission:
+
+  IndexedDB storage may be evicted by the browser at its discretion [1].
+  Granting the unlimitedStorage permission ensures that IndexedDB data
+  will not be evicted [2], and allows the extension to store more than
+  5MB of data if needed [3].
+
+  [1]: https://web.dev/storage-for-the-web/#eviction
+  [2]: https://crbug.com/680392#c5
+  [3]: https://developer.chrome.com/apps/declare_permissions#unlimitedStorage
+
+* Using <kbd>Ctrl</kbd>+<kbd>F</kbd> focuses search field in manager.
+* Update CSSLint & made various parser fixes.
+* Translations:
+  * Updated various languages.
+  * Add Korean translation.
+* Add hotkey & right-click to beautify silently.
+* Increase userstyles style search timeout.
+* Various other code fixes.
+
 ## Version 1.5.12
 Apr 22, 2020
 
