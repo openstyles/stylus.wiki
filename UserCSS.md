@@ -1,4 +1,4 @@
-UserCSS authors, please refer to the [[UserCSS authors|UserCSS-authors]] page for more details.
+UserCSS authors, please refer to the [[Writing UserCSS|Writing-UserCSS]] page for more details.
 
 # Contents
 
