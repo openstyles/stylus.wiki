@@ -158,4 +158,4 @@ Before we jump into creating UserCSS styles. Make sure you learn or already know
   * [LESS](http://lesscss.org/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png).
   * [Stylus language](http://stylus-lang.com/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png).
 
-Then when you're ready, read over our documentation for [[Writing styles]] and [[UserCSS authors]].
+Then when you're ready, read over our documentation for [[Writing styles]] and [[Writing UserCSS]].
