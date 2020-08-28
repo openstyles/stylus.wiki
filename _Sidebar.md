@@ -9,7 +9,7 @@
   - [[UserCSS]]
 * Userstyles
   - [[Writing styles]]
-  - [[UserCSS authors]]
+  - [[Writing UserCSS]]
   - [[Styling Firefox UI]]
 * Browser Extension
   * [[Install Stylus from GitHub]]
