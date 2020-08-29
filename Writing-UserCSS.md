@@ -6,7 +6,7 @@ It's a standard userstyle, optionally [self-hosted](#hosting-a-usercss), with me
 
 <details><summary>View example source</summary>
 
-```css
+```styl
 /* ==UserStyle==
 @name         Stack Overflow Navbar Enhancer
 @description  Move navbar position, change font color, and more.
@@ -537,7 +537,7 @@ Use backtick (`` ` ``) to enclose multi-line string.
 
 #### Variable examples
 
-```css
+```styl
 /* ==UserStyle==
 @name         test
 @description  UserCSS example
