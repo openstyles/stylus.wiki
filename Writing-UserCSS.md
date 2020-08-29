@@ -1,27 +1,11 @@
 # Overview
 
-Basically, it's a standard userstyle with metadata in a comment at the start of the code:
+It's a standard userstyle, optionally [self-hosted](#hosting-a-usercss), with metadata in a /* comment */ at the beginning, where you can enable various advanced features like [preprocessor](#preprocessor) and [user-customizable variables](#var), which can be switched on the fly in the built-in config UI, for example:
 
-```css
-/* ==UserStyle==
-@name        Example UserCSS style
-@namespace   github.com/openstyles/stylus
-@version     1.0.0
-@license     unlicense
-==/UserStyle== */
+![Config screenshot of advanced UserCSS example](https://user-images.githubusercontent.com/1310400/34337378-d439e222-e96f-11e7-890a-b7e0c692ca6c.png)
 
-@-moz-document domain("example.com") {
-  a {
-    color: red;
-  }
-}
-```
+<details><summary>View example source</summary>
 
-Furthermore it supports advanced features like [self-hosting](#hosting-a-usercss), [preprocessor](#preprocessor) and [user-customizable variables](#var) which can be live-switched:
-
-Config screenshot of an installed style<br>
-![Config screenshot of advanced UserCSS example](https://user-images.githubusercontent.com/1310400/34337378-d439e222-e96f-11e7-890a-b7e0c692ca6c.png)<br>
-Corresponding source code
 ```css
 /* ==UserStyle==
 @name         Stack Overflow Navbar Enhancer
@@ -73,6 +57,7 @@ Corresponding source code
   }
 }
 ```
+</details>
 
 ---
 
