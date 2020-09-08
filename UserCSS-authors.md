@@ -1,0 +1,2 @@
+This page has moved to [Writing UserCSS](Writing-UserCSS).  
+The fact you're reading this is that the link you've used to come here is outdated so please fix it or at least report it to its maintainers.
