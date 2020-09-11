@@ -12,6 +12,7 @@
   * [Why doesn't my favorite style work in Firefox 61+?](#why-doesnt-my-favorite-style-work-in-firefox-61)
   * [Why did all my styles disappear?](#why-did-all-my-styles-disappear)
   * [Where are my styles stored?](#where-are-my-styles-stored)
+  * [Why is inline search or UserStyles.org broken?](#why-is-inline-search-or-userstylesorg-broken)
 * **How to**
   * [How do I install Stylus from GitHub?](#how-do-i-install-stylus-from-github)
   * [How do I maintain my local changes?](#how-do-i-maintain-my-local-changes)
@@ -152,6 +153,12 @@ For Chrome:
 * Open the `IndexedDB` folder.
 * The folder you're looking for is similar to this `chrome-extension_{extension ID}_0.indexeddb.leveldb`. This is where you need to remember the ID from step 1.
 * Copy this entire folder in order to back it up.
+
+## Why is inline search or UserStyles.org broken?
+
+Stylus team has no power over the USo, and is not affiliated with USo in any shape or form. The inline search uses the same API that is used by USo, and their API has been getting more and more unresponsive over time, to the point of being _barely_ usable as of late.
+
+If you'd like to browse through all userstyles available on USo, see the [USo-archive](https://github.com/33kk/uso-archive) project.
 
 ## How do I install Stylus from GitHub?
 
