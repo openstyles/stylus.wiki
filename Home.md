@@ -1,4 +1,4 @@
-## Stylus
+## Stylus 👌👌
 
 Do you have a basic question? Please check out the [[FAQ]] page first.<br>
 Furthermore there is lots of helpful advanced information in this wiki, just check out the links at the right sidebar.
