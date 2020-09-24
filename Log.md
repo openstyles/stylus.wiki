@@ -66,7 +66,7 @@ Feb 2, 2020
 * Remove popup border option (newer Chrome only)
 * Codemirror update & optimizations
 * Add sync database to cloud (Google drive, OneDrive, Dropbox - currently disabled)
-* Add auto-copy to clipboard links in popup
+* Add auto-copy to clipboard links in popup (Firefox specific)
 * Updated style search & fixed fallback
 * Other various bug fixes
 
