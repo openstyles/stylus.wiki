@@ -1,0 +1,155 @@
+Sorry for my English,  you can edit this page at will...
+
+⚠ If the hotkey is invalid, it is usually because it is occupied in other places. Check methods, such as:
+
+﹂Check the browser's own hotkeys management and extension shortcuts
+
+﹂Check other client software (tray icon or background process)
+
+---
+# Global shortcuts
+For Chrome, go to  `chrome://extensions/shortcuts#:~:text=Stylus`
+
+<details><summary> screenshot </summary>
+
+![2011_01225914](https://user-images.githubusercontent.com/10995302/97806333-1650d380-1c96-11eb-87fc-13870e00d947.png)
+</details>
+
+<details><summary> <kbd> Right-click </kbd> the Stylus icon on the toolbar, you can also see these contextMenu. </summary>
+
+![2011_01230804](https://user-images.githubusercontent.com/10995302/97806560-1d2c1600-1c97-11eb-8d97-bf2126cf66da.png)
+</details>
+
+- Activate the extension : i.e. show [Stylus-Popup](https://github.com/openstyles/stylus/wiki/Popup)
+- Manage : i.e. open Stylus-Manager page
+- Reload Stylus extension : 
+- Turn all styles off : 
+
+---
+# Popup shortcuts
+- Style list : 　　<kbd> Right-click </kbd> to open the corresponding style editor.
+- `Manage`  button :  <kbd> Right-click </kbd> or Shift-click  opens manager with styles applicable for current site/location.href (not contain the iframe-URLs)
+- ••• [See more keyboard-shortcuts in here](https://github.com/openstyles/stylus/wiki/Popup#keyboard-shortcuts)
+
+---
+# Manager shortcuts
+- <kbd> Ctrl+F </kbd> or <kbd> / </kbd>  : focus on the search box. 　　<kbd> Esc </kbd> can clear input in search box.
+- Style name support first-letter for index positioning.
+- <kbd> Space / Shift+Space </kbd> or PgUp/PgDn : scroll screen ( If the focus is on the first-letter index, you can first press <kbd> Shift+Space </kbd> to be effective) (V1.5.13+)
+
+---
+# Editor shortcuts
+<details><summary> ⚠ <strong> Keymap for `Sublime` only. </strong></summary>
+
+![2011_01235601](https://user-images.githubusercontent.com/10995302/97807777-d1309f80-1c9d-11eb-93bc-2460309c2365.png)
+
+Most of it can also be used in other places. e.g. Tampermonkey (need to choose Sublime Text).
+</details>
+
+<details><summary> ⚠ <strong>Only the parts that are personally important and useful/common are listed here. </strong> 
+
+Click the ⓘ button to view the complete information. It can not only search for names, but also directly press the hotkey to search, which is very convenient. </summary>
+
+![2011_02001125](https://user-images.githubusercontent.com/10995302/97808176-5e74f380-1ca0-11eb-8f11-5bf662fc10a6.png)
+</details>
+
+⚠ Also includes shortcuts outside the scope of Keymap `Sublime`
+
+ ⌨ | feature | supplement
+--- |--- |--- |
+Ctrl+V | can Import | clipboard `^@-moz-document ....` content
+Alt+PgUp/PgDn | prev/next Editor | can also for UserCSS
+Ctrl+Shift+mouse+Wheel | scroll body::scrollbar |
+Alt+Enter | toggle Style |
+Ctrl+S |  |
+Ctrl+Z / Ctrl+Shift+ZꘌCtrl+Y | undo/redo the last edit change |
+Ctrl+U / Ctrl+Shift+UꘌAlt+U| undo/redo the last any change |
+ |  |
+Tab/Shift+Tab | indentation | smart indent
+Ctrl+Space | auto complete |
+Ctrl+/ | comment only for line  | different `@preprocessor` may be different
+Ctrl+Shift+/ | comment for selection or under cursor |
+ |  |
+holding `Ctrl` + selection/double-click | multi-editing (`Esc` to exit) |
+Ctrl+D | multi-editing (`Esc` to exit) |
+Ctrl+K⥅Ctrl+D  | skip the current a selection and to next |
+Alt+F3 | highlight find all selection or word under cursor |
+ |  |
+Ctrl+Alt+⇅ | vertical column editing | can also holding `Alt` + mouse vertical sliding
+Ctrl+Shift+⇅ | swap line up/down |
+Ctrl+L | select line |
+Ctrl+J | join lines |
+Ctrl+G | go to line |
+ |  |
+ |  |
+Ctrl+F | show the search box to find | `Esc` close
+F3 / Shift+F3ꘌCtrl+Shift+G | find next/prev | ⚠only for word of `Ctrl+F` search box
+Ctrl+F3 / Ctrl+Shift+F3 | find under / under previous | selection or word under cursor
+ |  |
+Ctrl+H/R  Ctrl+Shift+F/R | replace |
+ |  |
+Ctrl+F2 | toggle Bookmark |
+F2 / Shift+F2 | next/prev Bookmark |
+Alt+F2	| select all Bookmarks |
+Ctrl+Shift+F2 / Ctrl+K⥅Ctrl+G | clear all Bookmarks |
+ |  |
+Ctrl+Enter / Ctrl+Shift+Enter | insert line after/before |
+Ctrl+Shift+D | duplicate line/selection |
+ |  |
+ |  |
+Ctrl+K⥅Ctrl+C | show in center. i.e. scroll into view |
+Home/End | go line start/end  |
+Ctrl+Home/End | go Doc start/end |
+Ctrl+M | go to bracket |
+Ctrl+Shift+M | select between brackets |
+Ctrl+Shift+Space | ditto, | press in turn to select outside brackets equivalent to `Ctrl+A`
+ |  |
+shift+⇆⇅ |  | or holding `Shift` with mouse click
+Shift+Home/End | select to line start/end |
+Shift+PgUp/PgDn | select to screen up/down |
+Ctrl+Shift+Home/End | select to Doc start/end |
+Ctrl+⇆ | fast go group left/right | RegExp "\w+"
+Ctrl+Shift+⇆ | fast select group left/right | RegExp "\w+"
+Ctrl+Backspace/Delete | delete group before/after |
+Ctrl+K⥅ Ctrl+Backspace / Ctrl+K | delete to line start/end |
+Ctrl+X/C | cut/copy | can cut/copy cursor-line without selection
+ |  |
+ |  |
+Ctrl+K⥅Ctrl+J/Num0 | unfold all |
+ |  |
+Ctrl+K⥅Ctrl+Space | set an anchor point | equivalent to holding `Shift` with mouse click
+Ctrl+K⥅Ctrl+A | select from the anchor point to the current cursor |
+Ctrl+K⥅Ctrl+X | jump between anchor point and current cursor |
+
+### 🌟Tips: 
+- ⚠These hotkeys not independent, can be used in conjunction with each other, e.g. After Ctrl+D selecting multiple places, continue Ctrl+L to select their lines at the same time.
+
+- About `Ctrl+V` Import :  go to ➔ https://github.com/openstyles/stylus/wiki/FAQ#what-is-the-easiest-way-to-duplicate-a-style
+
+-  `Ctrl+D` is for the selection or the "\w+" word  under the cursora,  it also equivalent to holding `Ctrl` with selection/double-clicking,
+and `Ctrl+D` is a multifunctional hotkey. 
+
+e.g. Used to temporarily highlight multiple identical. 
+
+e.g. Used to edit multiple points at the same time, 
+
+If you want to select/highlight all, press `Alt+F3`
+
+e.g. You can use `Ctrl+D` with ☑"Double-clicking selects tokens" , let both together perfectly!
+<details>
+
+![2011_02153342](https://user-images.githubusercontent.com/10995302/97841458-d420a400-1d20-11eb-81de-4fa3a7ba92c4.png)For example: `.form-control`  
+
+double-clicking select `.form-control` (CSS syntax)
+
+`Ctrl+D` select  `form` and `control`  (\w+ normal syntax)
+</details>
+
+
+- You can use Bookmark to jump cursor. 1) press `Ctrl+F2` to set a Bookmark. 2) press `F2` / `Shift+F2` to loop jump .
+
+Any behavior can be `Ctrl+F2` as bookmark , e.g. selection or not e.g. multiple cursor positions in a line.
+
+- You can also use `Ctrl+U` / `Ctrl+Shift+UꘌAlt+U`   to jump cursor position. (⚠ please note that it contains history of edit changes)
+
+- Colorpicker hotkeys  go to ➔  https://github.com/openstyles/stylus/wiki/Colorpicker
