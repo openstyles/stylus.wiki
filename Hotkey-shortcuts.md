@@ -20,10 +20,10 @@ For Chrome, go to  `chrome://extensions/shortcuts#:~:text=Stylus`
 ![2011_01230804](https://user-images.githubusercontent.com/10995302/97806560-1d2c1600-1c97-11eb-8d97-bf2126cf66da.png)
 </details>
 
-- Activate the extension : i.e. show [Stylus-Popup](https://github.com/openstyles/stylus/wiki/Popup)
-- Manage : i.e. open Stylus-Manager page
-- Reload Stylus extension : 
-- Turn all styles off :  customize a hotkey that suits you, and then you can quickly  toggle the original style of the page.
+- **Activate the extension** : i.e. show [Stylus-Popup](https://github.com/openstyles/stylus/wiki/Popup)
+- **Manage** : i.e. open Stylus-Manager page
+- **Reload Stylus extension** :   i.e. restart Stylus quickly.
+- **Turn all styles off** :  customize a hotkey that suits you, and then you can very quickly  toggle the original style of the page.
 
 ---
 # Popup shortcuts
