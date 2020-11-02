@@ -23,7 +23,7 @@ For Chrome, go to  `chrome://extensions/shortcuts#:~:text=Stylus`
 - Activate the extension : i.e. show [Stylus-Popup](https://github.com/openstyles/stylus/wiki/Popup)
 - Manage : i.e. open Stylus-Manager page
 - Reload Stylus extension : 
-- Turn all styles off : 
+- Turn all styles off :  customize a hotkey that suits you, and then you can quickly  toggle the original style of the page.
 
 ---
 # Popup shortcuts
