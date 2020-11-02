@@ -7,6 +7,7 @@
   - [[Popup]]
   - [[Colorpicker]]
   - [[UserCSS]]
+  - [[Hotkey-shortcuts]]
 * Userstyles
   - [[Writing styles]]
   - [[Writing UserCSS]]
