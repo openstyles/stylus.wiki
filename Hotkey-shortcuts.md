@@ -67,7 +67,7 @@ Ctrl+U / Ctrl+Shift+UꘌAlt+U| undo/redo the last any change |
  |  |
 Tab/Shift+Tab | indentation | smart indent
 Ctrl+Space | auto complete |
-Ctrl+/ | comment only for line  | different `@preprocessor` may be different
+Ctrl+/ | toggle comment only for line  | different `@preprocessor` may be different
 Ctrl+Shift+/ | comment for selection or under cursor |
  |  |
 holding `Ctrl` + selection/double-click | multi-editing (`Esc` to exit) |
