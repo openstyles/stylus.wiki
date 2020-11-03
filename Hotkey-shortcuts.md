@@ -15,15 +15,15 @@ For Chrome, go to  `chrome://extensions/shortcuts#:~:text=Stylus`
 ![2011_01225914](https://user-images.githubusercontent.com/10995302/97806333-1650d380-1c96-11eb-87fc-13870e00d947.png)
 </details>
 
-<details><summary> <kbd> Right-click </kbd> the Stylus icon on the toolbar, you can also see these contextMenu. </summary>
-
-![2011_01230804](https://user-images.githubusercontent.com/10995302/97806560-1d2c1600-1c97-11eb-8d97-bf2126cf66da.png)
-</details>
-
 - **Activate the extension** : i.e. show [Stylus-Popup](https://github.com/openstyles/stylus/wiki/Popup)
 - **Manage** : i.e. open Stylus-Manager page
 - **Reload Stylus extension** :   i.e. restart Stylus quickly.
 - **Turn all styles off** :  customize the hotkey that suits you, and then you can toggle between the original style and your style very quickly.
+
+<details><summary> <kbd> Right-click </kbd> the Stylus icon on the toolbar, you can also see these contextMenu. </summary>
+
+![2011_01230804](https://user-images.githubusercontent.com/10995302/97806560-1d2c1600-1c97-11eb-8d97-bf2126cf66da.png)
+</details>
 
 ---
 # Popup shortcuts
