@@ -38,7 +38,7 @@ For Chrome, go to  `chrome://extensions/shortcuts#:~:text=Stylus`
 　　If you want to use the browser's own page search, please press `F3/Shift+F3/Ctrl+G/Ctrl+Shift+G` , or press `Alt+D` and then press `Ctrl+F`.
 
 - Style name support first-letter for index positioning.
-- <kbd> Space / Shift+Space </kbd> or PgUp/PgDn : scroll screen ( If the focus is on the first-letter index, you can first press <kbd> Shift+Space </kbd> to be effective) (V1.5.13+)
+- <kbd> Space / Shift+Space </kbd> or PgUp/PgDn : scroll screen  (V1.5.13+)
 
 ---
 # Editor shortcuts
