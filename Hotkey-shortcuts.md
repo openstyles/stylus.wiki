@@ -60,8 +60,8 @@ Click the ⓘ button to view the complete information. It can not only search fo
 
  ⌨ | feature | supplement
 --- |--- |--- |
-Ctrl+V | can Import | clipboard `^@-moz-document ....` content
-Alt+PgUp/PgDn | prev/next Editor | can also for UserCSS
+Ctrl+V | can Import | when clipboard `^@-moz-document ....` content
+Alt+PgUp/PgDn | prev/next section-editor | can also for UserCSS
 Ctrl+Shift+Wheel | scroll body-scrollbar, instead of editor |
 Alt+Enter | toggle Style |
 Ctrl+S |  |
