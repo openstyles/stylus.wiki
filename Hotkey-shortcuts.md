@@ -118,6 +118,8 @@ Ctrl+K⥅ Ctrl+Backspace / Ctrl+K | delete to line start/end |
 Ctrl+X/C | cut/copy | can cut/copy cursor-line without selection
  |  |
  |  |
+Shift+Ctrl+[/] | fold/unfold |
+Ctrl+K⥅Ctrl+1 | fold all |
 Ctrl+K⥅Ctrl+J/Num0 | unfold all |
  |  |
 Ctrl+K⥅Ctrl+Space | set an anchor point | equivalent to holding `Shift` with mouse click
