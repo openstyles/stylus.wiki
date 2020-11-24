@@ -59,13 +59,13 @@ Click the ⓘ button to view the complete information. It can not only search fo
 ⚠ Also includes shortcuts outside the scope of Keymap `Sublime`
 
 
-Line number area accepts mouse clicks now: (V1.5.14+)
+For V1.5.14+, [Line number area accepts mouse clicks now:](https://github.com/openstyles/stylus/pull/1126): 
 
-`Left-click` : toggles bookmark  ꘌ `Ctrl+F2`
+`Left-click`  ꘌ `Ctrl+F2` toggles bookmark  
 
-`Right-click/ Ctrl+Right-click ` : goes to the next bookmark (or previous if `Ctrl` is held) ꘌ `F2/Shift+F2`
+`Right-click/ Ctrl+Right-click ` ꘌ `F2/Shift+F2` : goes to the next/previous  bookmark  
 
-`Middle-click` : selects all bookmarked positions, useful when multi-editing ꘌ `Alt+F2`
+`Middle-click` ꘌ `Alt+F2` : selects all bookmarked positions, useful when multi-editing 
 
 
 
