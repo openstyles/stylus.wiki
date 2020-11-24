@@ -58,6 +58,17 @@ Click the ⓘ button to view the complete information. It can not only search fo
 
 ⚠ Also includes shortcuts outside the scope of Keymap `Sublime`
 
+
+Line number area accepts mouse clicks now: (V1.5.4+)
+
+`Left-click` : toggles bookmark  ꘌ `Ctrl+F2`
+
+`Right-click/ Ctrl+Right-click ` : goes to the next bookmark (or previous if `Ctrl` is held) ꘌ `F2/Shift+F2`
+
+`Middle-click` : selects all bookmarked positions, useful when multi-editing ꘌ `Alt+F2`
+
+
+
  ⌨ | feature | supplement
 --- |--- |--- |
 Ctrl+V | can Import | when clipboard `^@-moz-document ....` content
