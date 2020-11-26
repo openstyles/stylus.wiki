@@ -59,7 +59,7 @@ Click the ⓘ button to view the complete information. It can not only search fo
 ⚠ Also includes shortcuts outside the scope of Keymap `Sublime`
 
 
-For V1.5.14+, [Line number area accepts mouse clicks now:](https://github.com/openstyles/stylus/pull/1126): 
+Since V1.5.14+, [Line number area accepts mouse clicks now:](https://github.com/openstyles/stylus/pull/1126): 
 
 `Left-click`  ꘌ `Ctrl+F2` toggles bookmark  
 
