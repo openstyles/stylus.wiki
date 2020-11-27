@@ -105,9 +105,9 @@ Ctrl+F3 / Ctrl+Shift+F3 | find under / under previous | selection or word under 
  |  |
 Ctrl+H/R  Ctrl+Shift+F/R | replace |
  |  |
-Ctrl+F2 | toggle Bookmark |
-F2 / Shift+F2 | next/prev Bookmark |
-Alt+F2	| select all Bookmarks |
+Ctrl+F2 | toggle Bookmark | [Line number area accepts mouse clicks](https://github.com/openstyles/stylus/pull/1126)
+F2 / Shift+F2 | next/prev Bookmark | [Line number area accepts mouse clicks](https://github.com/openstyles/stylus/pull/1126)
+Alt+F2	| select all Bookmarks | [Line number area accepts mouse clicks](https://github.com/openstyles/stylus/pull/1126)
 Ctrl+Shift+F2 / Ctrl+K⥅Ctrl+G | clear all Bookmarks |
  |  |
 Ctrl+Enter / Ctrl+Shift+Enter | insert line after/before |
