@@ -73,7 +73,7 @@ Since V1.5.15, [Line number area accepts mouse clicks now:](https://github.com/o
 --- |--- |--- |
 Ctrl+V | can Import | when clipboard `^@-moz-document ....` content
 Alt+PgUp/PgDn | prev/next section-editor | can also for UserCSS
-Ctrl+Shift+Wheel | scroll body-scrollbar, instead of editor |
+Ctrl+Shift+Wheel | scroll body-scrollbar, instead of editor-scrollbar |
 Alt+Enter | toggle Style |
 Ctrl+Pause | toggle Editor Focus | especially useful when you want to keep the selection of editor that has lost focus
 Ctrl+S |  no need to explain |
