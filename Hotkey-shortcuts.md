@@ -114,9 +114,12 @@ Ctrl+Shift+D | duplicate line/selection |
 Ctrl+K⥅Ctrl+C | show in center. i.e. scroll into view |
 Home/End | go line start/end  |
 Ctrl+Home/End | go Doc start/end |
+ |  |
+ |  |
 Ctrl+M | go to bracket |
 Ctrl+Shift+M | select between brackets |
 Ctrl+Shift+Space | ditto, | press in turn to select outside brackets equivalent to `Ctrl+A`
+ |  |
  |  |
 shift+⇆⇅ |  | or holding `Shift` with mouse click
 Shift+Home/End | select to line start/end |
