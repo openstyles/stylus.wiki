@@ -46,7 +46,7 @@ For Chrome, go to  `chrome://extensions/shortcuts#:~:text=Stylus`
 
 ![2011_01235601](https://user-images.githubusercontent.com/10995302/97807777-d1309f80-1c9d-11eb-93bc-2460309c2365.png)
 
-Most of it can also be used in other places. e.g. Tampermonkey (need to choose Sublime Text).
+Most hotkeys can also be used in other places, e.g. Tampermonkey editor (need to choose Sublime Text).
 </details>
 
 <details><summary> ⚠ <strong>Only the parts that are personally important and useful/common are listed here. </strong> 
@@ -116,9 +116,9 @@ Home/End | go line start/end  |
 Ctrl+Home/End | go Doc start/end |
  |  |
  |  |
-Ctrl+M | go to bracket |
-Ctrl+Shift+M | select between brackets |
-Ctrl+Shift+Space | ditto, | press in turn to select outside brackets equivalent to `Ctrl+A`
+`Ctrl+M` | go to bracket |
+`Ctrl+Shift+M` | select between brackets |
+`Ctrl+Shift+Space` | ditto, | press in turn to select outside brackets equivalent to `Ctrl+A`
  |  |
  |  |
 shift+⇆⇅ |  | or holding `Shift` with mouse click
