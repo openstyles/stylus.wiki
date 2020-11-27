@@ -75,7 +75,8 @@ Ctrl+V | can Import | when clipboard `^@-moz-document ....` content
 Alt+PgUp/PgDn | prev/next section-editor | can also for UserCSS
 Ctrl+Shift+Wheel | scroll body-scrollbar, instead of editor |
 Alt+Enter | toggle Style |
-Ctrl+S |  |
+Ctrl+Pause | toggle Editor Focus | especially useful when you want to keep the selection of editor that has lost focus
+Ctrl+S |  no need to explain |
 Ctrl+Z / Ctrl+Shift+ZꘌCtrl+Y | undo/redo the last edit change |
 Ctrl+U / Ctrl+Shift+UꘌAlt+U| undo/redo the last any change |
  |  |
