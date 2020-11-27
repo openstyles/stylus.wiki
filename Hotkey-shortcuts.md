@@ -76,7 +76,7 @@ Alt+PgUp/PgDn | prev/next section-editor | can also for UserCSS
 Alt+Enter | toggle Style |
 Ctrl+Shift+Wheel | scroll body-scrollbar, instead of editor-scrollbar |
 Ctrl+Pause | toggle Editor Focus | especially useful when you want to keep the selection of editor that has lost focus
-Ctrl+K⥅Ctrl+C | show in center, i.e. scroll into view |
+Ctrl+K⥅Ctrl+C | show in center | i.e. scroll into view.
  |  |
 Ctrl+S |  no need to explain |
 Ctrl+Z / Ctrl+Shift+ZꘌCtrl+Y | undo/redo the last edit change |
