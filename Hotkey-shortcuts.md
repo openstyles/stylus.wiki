@@ -73,9 +73,11 @@ Since V1.5.15, [Line number area accepts mouse clicks now:](https://github.com/o
 --- |--- |--- |
 Ctrl+V | can Import | when clipboard `^@-moz-document ....` content
 Alt+PgUp/PgDn | prev/next section-editor | can also for UserCSS
-Ctrl+Shift+Wheel | scroll body-scrollbar, instead of editor-scrollbar |
 Alt+Enter | toggle Style |
+Ctrl+Shift+Wheel | scroll body-scrollbar, instead of editor-scrollbar |
 Ctrl+Pause | toggle Editor Focus | especially useful when you want to keep the selection of editor that has lost focus
+Ctrl+K⥅Ctrl+C | show in center, i.e. scroll into view |
+ |  |
 Ctrl+S |  no need to explain |
 Ctrl+Z / Ctrl+Shift+ZꘌCtrl+Y | undo/redo the last edit change |
 Ctrl+U / Ctrl+Shift+UꘌAlt+U| undo/redo the last any change |
@@ -112,7 +114,6 @@ Ctrl+Enter / Ctrl+Shift+Enter | insert line after/before |
 Ctrl+Shift+D | duplicate line/selection |
  |  |
  |  |
-Ctrl+K⥅Ctrl+C | show in center. i.e. scroll into view |
 Home/End | go line start/end  |
 Ctrl+Home/End | go Doc start/end |
  |  |
