@@ -166,11 +166,17 @@ double-clicking select `.form-control` (CSS syntax)
 `Ctrl+D` select  `form` and `control`  (\w+ normal syntax)
 </details>
 
+**About jumping:**
+- You can use Bookmark to jump cursor. 1) press `Ctrl+F2` / `Lclick` line-number to set a Bookmark.
 
-- You can use Bookmark to jump cursor. 1) press `Ctrl+F2` to set a Bookmark. 2) press `F2` / `Shift+F2` to loop jump .
+2) press `F2` / `Shift+F2` / `Rclick` / Ctrl+`Rclick` any line-number to loop jump .
 
 Any behavior can be `Ctrl+F2` as bookmark , e.g. selection or not e.g. multiple cursor positions in a line.
 
 - You can also use `Ctrl+U` / `Ctrl+Shift+UꘌAlt+U`   to jump cursor position. (⚠ please note that it contains history of edit changes)
+
+- After `F5` reload the editor page, how can go back to the active line of the editor?
+
+1) Click TOC  2) `Ctrl+K⥅Ctrl+C`  3) will can go back to the active line of the editor before the reload!
 
 - Colorpicker hotkeys  go to ➔  https://github.com/openstyles/stylus/wiki/Colorpicker
