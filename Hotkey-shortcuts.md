@@ -76,7 +76,7 @@ Alt+PgUp/PgDn | prev/next section-editor | can also for UserCSS
 Alt+Enter | toggle Style |
 Ctrl+Shift+Wheel | scroll body-scrollbar, instead of editor-scrollbar |
 Ctrl+Pause | toggle Editor Focus |  ⓘ closest editor should have at least 2 lines visible
-Ctrl+K⥅Ctrl+C | scroll into in center view | especially useful after `F5` reload: 1) click Toc of multi-section; 2) `Ctrl+K⥅Ctrl+C`  can jumping  active-line
+Ctrl+K⥅Ctrl+C | scroll into in center view | especially useful after `F5` reload: 1) click Toc of multi-section; 2) `Ctrl+K⥅Ctrl+C`  can scroll into active-line
  |  |
 Ctrl+S |  no need to explain |
 Ctrl+Z / Ctrl+Shift+ZꘌCtrl+Y | undo/redo the last edit change |
