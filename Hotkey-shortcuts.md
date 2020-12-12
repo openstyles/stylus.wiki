@@ -9,7 +9,7 @@ Sorry for my English,  you can edit this page at will...
 ---
 # Global shortcuts
 
-<img align=right  src="https://user-images.githubusercontent.com/10995302/97806333-1650d380-1c96-11eb-87fc-13870e00d947.png" width=50% >
+<img align=right  src="https://user-images.githubusercontent.com/10995302/97806333-1650d380-1c96-11eb-87fc-13870e00d947.png" width=40% >
 
 For Chrome, go to 
 
@@ -20,7 +20,9 @@ For Chrome, go to
 - **Reload Stylus extension** :   i.e. restart Stylus quickly.
 - **Turn all styles off** :  customize the hotkey that suits you, and then you can toggle between the original style and your style very quickly.
 
-<details><summary> <kbd> Right-click </kbd> the Stylus icon on the toolbar, you can also see these contextMenu. </summary>
+
+
+<details><summary> <kbd> tip: Right-click </kbd> the Stylus icon on the toolbar, you can also see these contextMenu. </summary>
 
 ![2011_01230804](https://user-images.githubusercontent.com/10995302/97806560-1d2c1600-1c97-11eb-8d97-bf2126cf66da.png)
 </details>
