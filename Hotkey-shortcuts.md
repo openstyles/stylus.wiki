@@ -33,6 +33,8 @@ For Chrome, go to  `chrome://extensions/shortcuts#:~:text=Stylus`
 
 ---
 # Manager shortcuts
+> Manager:  i.e. `chrome-extension://.../manage.html` page.
+
 - <kbd> Ctrl+F </kbd> or <kbd> / </kbd>  : focus on the search box. 　　<kbd> Esc </kbd> can clear input in search box.
 
 　　If you want to use the browser's own page search, please press `F3/Shift+F3/Ctrl+G/Ctrl+Shift+G` , or press `Alt+D` and then press `Ctrl+F`.
