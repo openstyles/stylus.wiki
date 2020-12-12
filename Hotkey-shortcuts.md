@@ -11,7 +11,9 @@ Sorry for my English,  you can edit this page at will...
 
 <img align=right  src="https://user-images.githubusercontent.com/10995302/97806333-1650d380-1c96-11eb-87fc-13870e00d947.png" width=50% >
 
-For Chrome, go to  `chrome://extensions/shortcuts#:~:text=Stylus`
+For Chrome, go to 
+
+ `chrome://extensions/shortcuts#:~:text=Stylus`
 
 - **Activate the extension** : i.e. show [Stylus-Popup](https://github.com/openstyles/stylus/wiki/Popup)
 - **Manage** : i.e. open Stylus-Manager page
