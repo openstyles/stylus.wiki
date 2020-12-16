@@ -2,7 +2,7 @@
 
 It's a standard userstyle, optionally [self-hosted](#hosting-a-usercss), with metadata in a /* comment */ at the beginning, where you can enable various advanced features like [preprocessor](#preprocessor) and [user-customizable variables](#var), which can be switched on the fly in the built-in config UI, for example:
 
-![Config screenshot of advanced UserCSS example](https://user-images.githubusercontent.com/1310400/34337378-d439e222-e96f-11e7-890a-b7e0c692ca6c.png)
+![Configuration screenshot of advanced UserCSS example](https://user-images.githubusercontent.com/1310400/34337378-d439e222-e96f-11e7-890a-b7e0c692ca6c.png)
 
 <details><summary>View example source</summary>
 
@@ -114,7 +114,7 @@ With the Stylus extension enabled in your browser, open any `{name}.user.css` fi
     * A confirmation will be shown if the local file has been altered and the browser editor style is unsaved.
     * While editing a UserCSS locally, any issues within the UserCSS will be shown on the installation page; you may have to switch tabs to see these messages if the browser editor style isn't updating as expected.
     * The live reload ability is lost when the installation page is closed.
-    * Note that you have to give Stylus extra permission to make *live reload* work in Chrome: Extensions -> Stylus Details -> Flip switch "Allow access to file URLs".
+    * Note that you must give Stylus extra permission to make *live reload* work in Chrome: Extensions > Stylus Details > Enable "Allow access to file URLs".
 
 ### Reinstallation
 
@@ -128,7 +128,7 @@ A warning will be displayed if the UserCSS is an older version of the one that i
 
 On the Manage page ("Installed Styles") each UserCSS entry will include one or more of the following icons:
 
-![](https://user-images.githubusercontent.com/136959/31188670-4f60de52-a8fb-11e7-955a-6dc2dca5e011.png)
+![Screenshot of the open homepage, delete, check for update, and configure buttons](https://user-images.githubusercontent.com/136959/31188670-4f60de52-a8fb-11e7-955a-6dc2dca5e011.png)
 
 In order from left to right, they represent:
 
@@ -274,7 +274,7 @@ Example:
 ### `@namespace`
 
 The namespace of the UserCSS. **Mandatory**.<br>
-Helps to distinguish between styles with the same name. Usually author's nickname or homepage. Can contain spaces and special characters.
+Helps to distinguish between styles with the same name. Usually, the author's nickname or homepage. Can contain spaces and special characters.
 
 The combination of `@name` and `@namespace` must be unique for each UserCSS.
 
@@ -584,13 +584,13 @@ Use backtick (`` ` ``) to enclose multi-line string.
 
 ## xStyle compatibility
 
-The [xStyle extension](https://github.com/FirefoxBar/xStyle) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) also provides UserCSS metadata which differs slightly from our specificiation.
+The [xStyle extension](https://github.com/FirefoxBar/xStyle) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) also provides UserCSS metadata which differs slightly from our specification.
 
 If writing a new style, make sure to set the `@preprocessor` appropriately. At the time of this writing, the Stylus language preprocessor is not supported by xStyle.
 
 Our implementation supports use of:
 
-* `@preprocessor` must be either undefined, or set to `uso` in the metadata.
+* `@preprocessor` must be either undefined or set to `uso` in the metadata.
   * The UserCSS placeholder (`/*[[my-variable]]*/`) must be used to reference `@advanced` variable names.
 * `@advanced` interchangeable with our `@var` definition.
 * [`dropdown`](https://github.com/FirefoxBar/xStyle/wiki/Style-format#dropdown) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) type - Supported but use of `<<<EOT` and `EOT;` is *required*.
@@ -622,7 +622,7 @@ background-color: green; EOT;
 ==/UserStyle== */
 
 @-moz-document domain("my-site.com") {
-  div.message:after {
+  div.message::after {
     content: /*[[a_text]]*/;
   }
   div.message {
