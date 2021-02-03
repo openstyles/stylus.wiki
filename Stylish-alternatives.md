@@ -6,18 +6,18 @@ You can click the checkmarks for a direct link to the respective extension galle
 
 | Extension                                  | Chrome            | Firefox<br>v57+   | Opera          | Safari | Edge | Users<br>(11/2019) |
 |--------------------------------------------|:-----------------:|:-----------------:|:--------------:|:------:|:----:|:-------:|
-| [Stylus][stylus] :lollipop:                | [✔️][stylus-ch]    | [✔️][stylus-ff]   | [✔️][stylus-op]  | ❌      | ❌    | 490,000 |
-| [Magic CSS][magic]                         | [✔️][magic-ch]     | [✔️][magic-ff]    | [✔️][magic-op]   | ❌      | [✔️][magic-ed] | 42,000 |
-| User JavaScript and CSS :muscle:           | [✔️][userJSandCSS-ch] | ❌             | :star:          | ❌      | ❌    | 38,000  |
-| [Custom Style Script][CustSS]              | [✔️][CustSS-ch]    | [✔️][CustSS-ff]   | [✔️][CustSS-op]  | ❌      | ❌    | 24,000  |
-| Styler :muscle:                            | [✔️][styler-ch]    | [✔️][styler-ff]   | :star:          | ❌      | ❌    | 9,000   |
-| [xStyle][xstyle] :pear: :lollipop:         | [✔️][xstyle-ch]    | [✔️][xstyle-ff]   | :star:          | ❌      | ❌    | 4,000   |
-| JavaScript Tricks :muscle:                 | [✔️][jstricks1-ch] | ❌                | :star:          | ❌      | ❌    | 900     |
-| [reStyle][resty1] :eyes: :lollipop:        | ❌                 | [✔️][resty1-ff]   | ❌               | ❌      | ❌    | 150     |
-| [reStyler][reStyler]                       | [✔️][reStyler-ch]  | ❌                | :star:          | ❌      | ❌    | 110     |
-| [Super CSS Inject][supercss]               | [✔️][supercss-ch]  | [✔️][supercss-ff] | :star:          | ❌      | ❌    | 100     |
+| [Stylus][stylus] :lollipop:                | [✔️][stylus-ch]    | [✔️][stylus-ff]   | [✔️][stylus-op] | ❌      | ❌    | 700,000 |
+| User JavaScript and CSS :muscle:           | [✔️][userJSandCSS-ch] | ❌             | :star:          | ❌      | ❌    | 70,000  |
+| [Magic CSS][magic]                         | [✔️][magic-ch]     | ❌                | [✔️][magic-op]  | ❌      | [✔️][magic-ed] | 48,000 |
+| [Custom Style Script][CustSS]              | [✔️][CustSS-ch]    | [✔️][CustSS-ff]   | [✔️][CustSS-op] | ❌      | ❌    | 34,000 |
+| [xStyle][xstyle] :pear: :lollipop:         | [✔️][xstyle-ch]    | [✔️][xstyle-ff]   | :star:          | ❌      | ❌    | 20,000 |
+| Styler :muscle:                            | [✔️][styler-ch]    | [✔️][styler-ff]   | :star:          | ❌      | ❌    | 11,000 |
+| JavaScript Tricks :muscle:                 | [✔️][jstricks1-ch] | ❌                | :star:          | ❌      | ❌    | 1000   |
+| [Super CSS Inject][supercss]               | [✔️][supercss-ch]  | [✔️][supercss-ff] | :star:          | ❌      | ❌    | 400    |
+| [reStyler][reStyler]                       | [✔️][reStyler-ch]  | ❌                | :star:          | ❌      | ❌    | 290    |
+| [reStyle][resty1] :eyes: :lollipop:        | ❌                 | [✔️][resty1-ff]   | ❌              | ❌      | ❌    | 80    |
 | [Cascadea][cascadea] :lollipop:            | ❌                 | ❌                | ❌              | [✔️][cascadea]  | ❌   | ? |
-| [PageExtender][pageextender] :muscle:            | ❌                 | ❌                | ❌              | [✔️][pageextender]  | ❌   | ? |
+| [PageExtender][pageextender] :muscle:      | ❌                 | ❌                | ❌              | [✔️][pageextender]  | ❌   | ? |
 
 
 [stylus]: https://github.com/openstyles/stylus
@@ -25,37 +25,36 @@ You can click the checkmarks for a direct link to the respective extension galle
 [stylus-ff]: https://addons.mozilla.org/en-US/firefox/addon/styl-us/
 [stylus-op]: https://addons.opera.com/en/extensions/details/stylus/
 
+[userJSandCSS-ch]: https://chrome.google.com/webstore/detail/user-javascript-and-css/nbhcbdghjpllgmfilhnhkllmkecfmpld
+
 [magic]: https://webextensions.org/
 [magic-ch]: https://chrome.google.com/webstore/detail/ifhikkcafabcgolfjegfcgloomalapol
-[magic-ff]: https://addons.mozilla.org/firefox/addon/live-editor-for-css-and-less/
 [magic-op]: https://addons.opera.com/extensions/details/live-editor-for-css-and-less-magic-css/
 [magic-ed]: https://www.microsoft.com/store/p/live-editor-for-css-and-less-magic-css/9nzmvhmw5md1
-
-[userJSandCSS-ch]: https://chrome.google.com/webstore/detail/user-javascript-and-css/nbhcbdghjpllgmfilhnhkllmkecfmpld
 
 [CustSS]:https://mybrowseraddon.com/custom-style-script.html
 [CustSS-ch]:https://chrome.google.com/webstore/detail/custom-style-script/ecjfaoeopefafjpdgnfcjnhinpbldjij
 [CustSS-ff]:https://addons.mozilla.org/en-US/firefox/addon/custom-style-script/
 [CustSS-op]:https://addons.opera.com/en/extensions/details/custom-style-script/
 
-[styler-ch]: https://chrome.google.com/webstore/detail/styler/bogdgcfoocbajfkjjolkmcdcnnellpkb
-[styler-ff]: https://addons.mozilla.org/firefox/addon/sudo-styler/
-
 [xstyle]: https://github.com/FirefoxBar/xStyle
 [xstyle-ch]: https://chrome.google.com/webstore/detail/xstyle/hncgkmhphmncjohllpoleelnibpmccpj
 [xstyle-ff]: https://addons.mozilla.org/en-US/firefox/addon/xstyle/
 
+[styler-ch]: https://chrome.google.com/webstore/detail/styler/bogdgcfoocbajfkjjolkmcdcnnellpkb
+[styler-ff]: https://addons.mozilla.org/firefox/addon/styler-pro/
+
 [jstricks1-ch]: https://chrome.google.com/webstore/detail/javascript-tricks/dpkgacdhagkgdhgmbfdhbmgdgnjibodb
-
-[resty1]: https://github.com/NiklasGollenstede/re-style
-[resty1-ff]: https://addons.mozilla.org/en-US/firefox/addon/re-style/
-
-[reStyler]:https://github.com/asimen1/restyler
-[reStyler-ch]:https://chrome.google.com/webstore/detail/restyler/ofkkcnbmhaodoaehikkibjanliaeffel
 
 [supercss]: https://github.com/nelsonr/super_css_inject
 [supercss-ff]: https://addons.mozilla.org/firefox/addon/super-css-inject/
 [supercss-ch]: https://chrome.google.com/webstore/detail/super-css-inject/pcfpmmmjdgngeidaggcahhoncahmpiin
+
+[reStyler]:https://github.com/asimen1/restyler
+[reStyler-ch]:https://chrome.google.com/webstore/detail/restyler/ofkkcnbmhaodoaehikkibjanliaeffel
+
+[resty1]: https://github.com/NiklasGollenstede/re-style
+[resty1-ff]: https://addons.mozilla.org/en-US/firefox/addon/re-style/
 
 [cascadea]:https://cascadea.app/
 
