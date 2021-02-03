@@ -109,6 +109,7 @@ You can click the checkmarks for a direct link to the respective extension galle
 | [Night Mode Pro][nmpro]                 | [✔️][nmpro-ch]        | [✔️][nmpro-ff]       | [✔️][nmpro-op]  | ❌     | ❌   | 230,000 |
 | [Dark Background and Light Text][dbalt] | ❌                   | [✔️][dbalt-ff]        | ❌             | ❌     | ❌   | 95,000  |
 | [Night Eye][nighteye]                   | [✔️][nighteye-ch]*     | [✔️][nighteye-ff]*    | :star:         | ❌     | [✔️][nighteye-ed]* | 94,000 |
+| [Dark Night Mode][dnm]                  | [✔️][dnm-ch]          | [✔️][dnm-ff]         | :star:         | ❌     | ❌   | 87,000  |
 | [Super Dark Mode][superdm]              | [✔️][superdm-ch]      | [✔️][superdm-ff]     | :star:         | ❌     | ❌   | 73,000  |
 | [Midnight Lizard][lizard]               | [✔️][lizard-ch]       | [✔️][lizard-ff]      | :star:         | ❌     | [✔️][lizard-ed]   | 49,000  |
 | [Dark Mode / Night Reader][dmnreader]   | [✔️][dmnreader-ch]    | [✔️][dmnreader-ff]   | :star:         | ❌     | ❌   | 20,000  |
@@ -140,6 +141,10 @@ You can click the checkmarks for a direct link to the respective extension galle
 [nighteye-ff]: https://addons.mozilla.org/firefox/addon/night-eye-dark-mode/
 [nighteye-ed]: https://www.microsoft.com/p/night-eye/9nx05xscw3nb
 
+[dnm]: https://darknightmode.com/
+[dnm-ch]: https://chrome.google.com/webstore/detail/dark-night-mode/bhbekkddpbpbibiknkcjamlkhoghieie
+[dnm-ff]: https://addons.mozilla.org/firefox/addon/dark-night-mode/
+
 [superdm]: https://sites.google.com/view/crx/sdm
 [superdm-ch]: https://chrome.google.com/webstore/detail/super-dark-mode/nlgphodeccebbcnkgmokeegopgpnjfkc
 [superdm-ff]: https://addons.mozilla.org/firefox/addon/super_dark_mode/
@@ -168,17 +173,12 @@ Older, possibly unmaintained extensions (showing last update at least older than
 
 | Extension                                  | Chrome               | Firefox v57+         | Opera          | Safari | Edge | Users   |
 |--------------------------------------------|:--------------------:|:--------------------:|:--------------:|:------:|:----:|:-------:|
-| [Dark Night Mode][dnm] (02/2019)           | [✔️][dnm-ch]          | [✔️][dnm-ff]         | :star:         | ❌     | ❌   | 88,000  |
 | [Night Light Mode][nightlight] (12/2018)   | [✔️][nightlight-ch]   | [✔️][nightlight-ff]   | :star:         | ❌      | ❌   | 2,100   |
 | [Global Dark Style][globalds] (07/2018)    | [✔️][globalds-ch]     | [✔️][globalds-ff]     | :star:         | ❌      | ❌   | 800     |
 | [Owl][owl] (03/2018)                       | ❌                    | [✔️][owl-ff]          | ❌              | ❌     | ❌   | 4,700   |
 | [Dark Mode Global][dmglobal] (02/2018)     | [✔️][dmglobal-ch]     | [✔️][dmglobal-ff]     | :star:         | ❌      | ❌   | 500     |
 | [Dark theme everywhere][dtevery] (06/2016) | [✔️][dtevery-ch]      | ❌                    | :star:         | ❌      | ❌   | 7,000   |
 
-
-[dnm]: https://darknightmode.com/
-[dnm-ch]: https://chrome.google.com/webstore/detail/dark-night-mode/bhbekkddpbpbibiknkcjamlkhoghieie
-[dnm-ff]: https://addons.mozilla.org/firefox/addon/dark-night-mode/
 
 [nightlight]: https://github.com/conceptualspace/nightlight
 [nightlight-ch]: https://chrome.google.com/webstore/detail/nightlight/aionebabdognkieabomemdegmjedkked
