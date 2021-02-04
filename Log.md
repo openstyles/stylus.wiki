@@ -1,7 +1,7 @@
 Showing Firefox release dates which may not be the same as Chrome release dates.
 
 ## Version 1.5.15
-Feb 2, 2021
+Feb 3, 2021
 
 * Lots of UI updates
 * Editor improvements with bookmarking, scrolling & autocomplete
