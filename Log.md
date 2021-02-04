@@ -3,20 +3,38 @@ Showing Firefox release dates which may not be the same as Chrome release dates.
 ## Version 1.5.15
 Feb 3, 2021
 
-* Lots of UI updates
-* Editor improvements with bookmarking, scrolling & autocomplete
-* Lots of bug fixes
+* Option to patch CSP (Content-Security-Policy)
+* Editor: bookmarking via click on a line number, right-click to cycle bookmarks
+* Editor: Stylelint 13.8.0 (previously 8.0.0)
+* Editor: CSSLint adds new rules `shorthand-overrides` and `simple-not`
+* Simple-window editor: an icon in the top-right corner that opens the popup
 
 ## Version 1.5.14 (Chrome beta only)
 Nov 13, 2020
 
-* Switch to [USO-archive](https://33kk.github.io/uso-archive/) for inline search in popup
-* Add support for greasyfork userstyles
-* Updated editor
-* UI updates
-* Updated locales
-* Lots of speed improvements
-* Lots of bug fixes
+* **Style search** in the popup switched to [USO-archive](https://33kk.github.io/uso-archive/) site. It's fast now.  
+  We use its index directly so no info is sent upstream.
+
+* **Import/export options** in backup json.  
+  Exported automatically. Imported on demand: an additional button is shown if the current options are different.
+
+* Option: **Instant injection** via synchronous XHR in Chrome.  
+  Enable it if you often see a flash of unstyled content (FOUC) when loading sites.
+
+* Option: **Simple window** (no omnibox) for the editor when opening it from the popup
+
+* Editor:
+
+  * **Section names** are displayed in a list at the left.
+  To add a name to a section, put it inside a comment at the very beginning of the section's code.
+  * **Style name** input field in the editor can be used to customize the local displayed name of external styles.
+  * **Color palette** shows all document colors in color picker dialog.
+
+### The minimum required version of Chrome is 55.
+
+It's because none of us has any time or desire to support the ancient versions. Chrome 55 was chosen as the new minimum because it's the first version that implements async/await syntax natively.
+
+See https://github.com/openstyles/stylus/compare/v1.5.13...v1.5.14 commit log for more info.
 
 ## Version 1.5.13
 July 24, 2020
