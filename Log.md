@@ -3,13 +3,11 @@ Showing Firefox release dates which may not be the same as Chrome release dates.
 ## Version 1.5.16
 Feb 23, 2021
 
-* Convert USO styles to [USO-archive](https://33kk.github.io/uso-archive/) on update
-* Fixed installing local UserCSS files
-* Fixed autocomplete
-* Indicate sync error and make it less intrusive
-* Fixed a bug in Vivaldi
-* Updated internal dependencies
-* Fixed various bugs (e.g. breaking file uploads)
+* userstyles.org styles will be auto-converted to [USO-archive](https://33kk.github.io/uso-archive/) when checking for updates.
+  The original site has become so slow it's unusable.
+* The failed sync login window won't reappear every now and then.
+* Sync error will be indicated on the extension icon.
+* Sync in Vivaldi should work now.
 
 ## Version 1.5.15
 Feb 3, 2021
