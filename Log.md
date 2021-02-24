@@ -1,5 +1,16 @@
 Showing Firefox release dates which may not be the same as Chrome release dates.
 
+## Version 1.5.16
+Feb 23, 2021
+
+* Convert USO styles to [USO-archive](https://33kk.github.io/uso-archive/) on update
+* Fixed installing local UserCSS files
+* Fixed autocomplete
+* Indicate sync error and make it less intrusive
+* Fixed a bug in Vivaldi
+* Updated internal dependencies
+* Fixed various bugs (e.g. breaking file uploads)
+
 ## Version 1.5.15
 Feb 3, 2021
 
