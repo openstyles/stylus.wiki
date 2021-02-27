@@ -287,7 +287,9 @@ Example:
 The version of your style. **Mandatory**.<br>
 This is used for the update check.
 
-Follow [semver](http://semver.org/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) versioning.
+Follow [semver](http://semver.org/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) versioning for maximum compatibility with other extensions or style-processing utilities.
+
+Since Stylus 1.5.18 `@version` allows any amount of dot-separated digits and CalVer (calendar versioning) with its `0`-padded numbers.
 
 Example:
 
