@@ -1,5 +1,37 @@
 Showing Firefox release dates which may not be the same as Chrome release dates.
 
+## Version 1.5.20
+Aug 15, 2021
+
+* Show USw error
+* Update to CodeMirror 5.62.2
+* Allow `@import` from any url
+* Various bug fixes
+
+## Version 1.5.19
+July 15, 2021
+
+* USw fix
+
+## Version 1.5.18
+July 7, 2021
+
+* Fix scrollbar size
+* Relax usercss `@version` parsing
+* Fix syncing
+* Suppress transition bug in Chrome
+* Fix install button
+* Update to CodeMirror 5.61.0
+* USw updates
+* Various bug fixes
+
+## Version 1.5.17
+Feb 24, 2021
+
+* Update locales
+* Replace webext-tx-fix with local tools script
+* Update to CodeMirror 5.59.4
+
 ## Version 1.5.16
 Feb 23, 2021
 
