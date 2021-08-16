@@ -24,21 +24,7 @@
 
 # Opening the options
 
-Open Stylus' options by clicking on the option link (or button in Firefox) from the extensions page, or in Stylus' popup and manager:
-
-* Chrome: `chrome://extensions`
-
-  From this page, click on Stylus' "Details" button. You will end up on this page:
-
-  `chrome://extensions/?id=clngdbkpkpeebahjckkjfobafhncgmne`
-
-  ![options-chrome-extension](https://user-images.githubusercontent.com/136959/44525734-8ec7ad00-a6a7-11e8-8814-5fa088f38cc7.png)
-
-  Click anywhere in this entry to open the options.
-
-* Firefox: `about:addons`
-
-  ![options-firefox-addons](https://user-images.githubusercontent.com/136959/33467302-2ae338f4-d619-11e7-840d-05a99d5375ce.png)
+Open Stylus' options in the a) popup or b) manager or b) in the right-click menu on the extension icon in the toolbar:
 
 * Stylus Popup
 
@@ -275,7 +261,17 @@ If a key combination is already used by the browser (for example, <kbd>Ctrl</kbd
 
    <sup>&Dagger;</sup> Modifiers (<kbd>Ctrl</kbd>, <kbd>Alt</kbd> or <kbd>Shift</kbd>) are not allowed in combination with Media Keys
 
-#### Firefox
+#### Modern Firefox
+
+There's a built-in native UI.
+
+![image](https://user-images.githubusercontent.com/1310400/129514579-e8919e9d-afa7-4b63-aa09-e59bc08fdbcf.png)
+
+1. Open `about:addons` (<kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>A</kbd> on PC)
+2. click the small gear icon in the top right corner
+3. click `Manage extension shortcuts`
+
+#### Old Firefox
 
 A popup overlaying the options will open
 
