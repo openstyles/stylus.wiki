@@ -1,5 +1,10 @@
 Showing Firefox release dates which may not be the same as Chrome release dates.
 
+## Version 1.5.21
+Aug 20, 2021
+
+* Fixed CSSLint, #1317
+
 ## Version 1.5.20
 Aug 15, 2021
 
