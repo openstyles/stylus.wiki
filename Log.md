@@ -1,5 +1,14 @@
 Showing Firefox release dates which may not be the same as Chrome release dates.
 
+## Version 1.5.22
+Aug 30, 2021
+
+* Keep original color format in usercss `@var`
+* Fix USO archive link
+* Remove openusercss code
+* SHow action buttons for installed styles
+* Various bug fixes
+
 ## Version 1.5.21
 Aug 20, 2021
 
