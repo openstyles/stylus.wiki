@@ -64,7 +64,7 @@ It's a standard userstyle, optionally [self-hosted](#hosting-a-usercss), with me
 # Table of Contents
 
 * [Installation](#installation)
-  * [Initial installation](#initial-installation)
+  * [Initial installation and live reload](#initial-installation-and-live-reload)
   * [Reinstallation](#reinstallation)
 * [Managing](#managing)
 * [Configuring](#configuring)
@@ -103,15 +103,15 @@ It's a standard userstyle, optionally [self-hosted](#hosting-a-usercss), with me
 
 ## Installation
 
-### Initial installation
+### Initial installation and live reload
 
 With the Stylus extension enabled in your browser, open any `{name}.user.css` file (Firefox: <kbd>Ctrl</kbd> or <kbd>⌘</kbd> + <kbd>O</kbd>) and it will automatically open a new browser tab with the UserCSS ready for installation, along with a few options:
 
 * An "Install" button will be available in the top left corner. Click to install the UserCSS.
 * A *checked* checkbox with "Install update from ..." will be shown. This indicates that when the extension checks for updates, it will use the URL provided to determine if an update is available.
-* A "Live reload" checkbox is shown if installing a UserCSS from a local source (`file:///...`).
-    * If checked, after installation, the style within the browser editor will update automatically when the local file is altered.
-    * A confirmation will be shown if the local file has been altered and the browser editor style is unsaved.
+* A "Live reload" checkbox is shown if installing a UserCSS from a local source (`file:///...`) and also `localhost` in the upcoming version of Stylus.
+    * If checked, after installation, the style within the installation tab will update automatically when the local file is altered elsewhere.
+    * If you had Stylus' built-in editor opened for this style, which you don't need to use the live reload feature, a confirmation will be shown if the local file has been altered and the style is unsaved in the built-in editor. Normally you wouldn't need to open the editor when using live reload, so this warning is just there to prevent the loss of changes you may have made in the built-in editor.
     * While editing a UserCSS locally, any issues within the UserCSS will be shown on the installation page; you may have to switch tabs to see these messages if the browser editor style isn't updating as expected.
     * The live reload ability is lost when the installation page is closed.
     * Note that you must give Stylus extra permission to make *live reload* work in Chrome: Extensions > Stylus Details > Enable "Allow access to file URLs".
