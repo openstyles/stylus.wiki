@@ -1,5 +1,19 @@
 Showing Firefox release dates which may not be the same as Chrome release dates.
 
+## Version 1.5.23 (beta only)
+Mar 19, 2022
+
+* Add eyedropper support
+* Fix iframe styles
+* Support inclusions
+* Add WebDAV sync
+* Fix compatibility with kiwi
+* Add draggable list to adjust injection order
+* Add per-style setting for autoupdate
+* Add dark theme
+* Update dependencies
+* Various bug fixes
+
 ## Version 1.5.22
 Aug 30, 2021
 
