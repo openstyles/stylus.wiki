@@ -1,5 +1,9 @@
 Showing Firefox release dates which may not be the same as Chrome release dates.
 
+## Version 1.5.25
+
+* Database bug fix
+
 ## Version 1.5.24
 May 30, 2022 (beta)
 
