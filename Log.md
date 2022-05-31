@@ -1,7 +1,18 @@
 Showing Firefox release dates which may not be the same as Chrome release dates.
 
-## Version 1.5.23 (beta only)
-Mar 19, 2022
+## Version 1.5.24
+May 30, 2022 (beta)
+
+* Limit editor height to viewport
+* Add hwb color support
+* Add usercss write option in popup
+* Improve compact mode
+* Update dependencies
+* Various bug fixes
+
+## Version 1.5.23
+Mar 19, 2022 (beta only)
+May 31, 2022 (stable only; 1.5.24.1)
 
 * Add eyedropper support
 * Fix iframe styles
