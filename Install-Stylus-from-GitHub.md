@@ -59,25 +59,13 @@ To test an unreleased update to our extension, you'll need to take a few extra s
 
 To install Stylus in Firefox without needing to follow the above steps every time you load Firefox:
 
-* First, you'll need to have the [Firefox Developer Edition](https://www.mozilla.org/en-US/firefox/developer/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) installed.
-* Open the `manifest.json` file from the extracted "stylus" folder in an editor.
-* Delete the last two closing curly brackets "`}`" and add the following (we're adding Stylus' ID from the Mozilla addons site):
-
-  ```js
-    },
-    "applications": {
-      "gecko": {
-        "id": "{7a7a4a92-a2a0-41d1-9fd7-1e92480d612d}"
-      }
-    }
-  }
-  ```
-
-* Now zip all of the contents of the stylus folder.
+* This won't work with the standard version of Firefox. It has been known to work on [Developer Edition, Nightly](https://www.mozilla.org/en-US/firefox/channel/desktop/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png), and [LibreWolf](https://librewolf.net/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png). If you try another edition or fork, please edit this page to mention it.
+* Now zip up all of the contents of the stylus folder. Don't zip the folder itself; instead go into the folder, select everything, and zip all of it.
 * Go to the Firefox `about:addons` page.
-* Click the gear icon and choose "Install Add-on From File..."
+* Click the gear icon at the top of the page, and choose "Install Add-on From File..."
 
   ![install addon from file](https://user-images.githubusercontent.com/136959/44241193-f2be1300-a187-11e8-941a-fe9b3baf8d84.png)
 
-* Select the zipped stylus folder & click the "Open" button.
-* If you get a message saying that the add-on could not be installed because it's not verified, then check to make sure you're using the Firefox developer edition; otherwise, you might be out of luck.
+* Select the zip file you just made, and click "Open."
+* If you get a message saying that the add-on could not be installed because it appears to be corrupt, then you've made a mistake in downloading, unzipping, and rezipping the extension. Again: the zip file should contain a bunch of files and folders; it should *not* contain a folder that contains those files and folders.
+* If you get a message saying that the add-on could not be installed because it's not verified, then go to `about:config`, search for `xpinstall.signatures.required`, and set it to `false`. Then try installing from file again. If you get the same error message, then you're out of luck for that edition of Firefox.
