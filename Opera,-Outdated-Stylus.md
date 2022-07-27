@@ -15,4 +15,4 @@ Opera developers are extremely thorough and hence slow at reviewing the updates 
 
   [1]: https://chrome.google.com/webstore/detail/clngdbkpkpeebahjckkjfobafhncgmne
   [2]: https://addons.opera.com/en/extensions/details/download-chrome-extension-9/
-  [3]: https://addons.opera.com/media/extensions/25/113925/2.4.0-rev1/icons/icon_64x64_50d4029f59dacdb58dab4434cf705eba.png
+  [3]: https://addons-media.operacdn.com/media/extensions/25/113925/2.5.9-rev1/icons/icon_64x64_506b49f3f7914c9c910f255bf838540f.png
