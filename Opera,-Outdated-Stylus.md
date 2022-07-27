@@ -4,7 +4,7 @@ Opera developers are extremely thorough and hence slow at reviewing the updates 
 
 ### Workaround
 
-1. Install a [helper extension][2] ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) written by Opera Software to enable direct installations from CWS in Opera:
+1. Install a [helper extension][2] ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) written by Opera Software to enable direct installations from CWS in Opera up to 76.0.3995.0:
 
     [![icon][3]][2]
 
