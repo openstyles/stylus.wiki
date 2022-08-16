@@ -1,29 +1,29 @@
 [Writing styles](#writing-styles)
-
-1. [Applying styles to specific sites](#applying-styles-to-specific-sites)
+1. [Prerequisites](#prerequisites)
+2. [File formats](#file-formats)
+2. [Applying styles to specific sites](#applying-styles-to-specific-sites)
     1. [Rule types](#rule-types)
     2. [Syntax](#syntax)
     3. [Multiple sites](#multiple-sites)
     4. [Advanced matching with Regular Expressions](#advanced-matching-with-regular-expressions)
     5. [Valid @-moz-document rules](#valid--moz-document-rules)
-2. [Preventing global styles](#preventing-global-styles)
-3. [Embed images in styles](#embed-images-in-styles)
-4. [Selecting specific elements on a page](#selecting-specific-elements-on-a-page)
-5. [Overwriting page styles](#overwriting-page-styles)
+3. [Preventing global styles](#preventing-global-styles)
+4. [Embed images in styles](#embed-images-in-styles)
+5. [Selecting specific elements on a page](#selecting-specific-elements-on-a-page)
+6. [Overwriting page styles](#overwriting-page-styles)
     1. [Specificity](#specificity)
     2. [Inline !important](#inline-important)
     3. [Replacing images in img tags](#replacing-images-in-img-tags)
-6. [Making a companion style](#making-a-companion-style)
+7. [Making a companion style](#making-a-companion-style)
 
 # Writing styles
 ## Prerequisites
 Writing a user style from scratch requires a working knowledge of [HTML](https://learn.freecodecamp.org/responsive-web-design/basic-html-and-html5) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) and [CSS](https://learn.freecodecamp.org/responsive-web-design/basic-css) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png). It is also very helpful to know [how to use](https://www.youtube.com/watch?v=fCVvGwoF5cQ) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) your browser's [DOM inspector](https://developer.mozilla.org/en-US/docs/Tools/Add-ons/DOM_Inspector) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) (usually <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> or right-click on an element and choose "Inspect Element"). 
 For those who have limited knowledge of CSS, it's recommended to take an existing style that does something similar to what you want, and attempt to understand and modify it to suit your needs.
 ## File formats
-There are two style formats:
+There are two style formats. Bot can be uploaded to the :
 * The classic one with plain CSS (can be uploaded to [userstyles.org](https://userstyles.org/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) as "Mozilla Format")
-* The [UserCSS](https://github.com/openstyles/stylus/wiki/Usercss) format, which additionally allows style options, preprocessing ([LESS](http://lesscss.org/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) / [Stylus-language](http://stylus-lang.com/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) ) and self-hosting (including GitHub, Dropbox, etc.) or uploading to [userstyles.world](https://userstyles.world/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png). See [[Writing-UserCSS]] for more info.
-
+* The [UserCSS](https://github.com/openstyles/stylus/wiki/Usercss) format, which additionally allows style options, preprocessing ([LESS](http://lesscss.org/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) / [Stylus-language](http://stylus-lang.com/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png));<br/> The file can be either self-hosted (including GitHub, Dropbox, etc.) or uploaded to [userstyles.world](https://userstyles.world/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png);<br/> See [[Writing-UserCSS]] for more info.
 
 
 ## Applying styles to specific sites
