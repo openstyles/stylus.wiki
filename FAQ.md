@@ -10,6 +10,7 @@
 * **Issues**
   * [Why doesn't my favorite style work in Firefox 57+?](#why-doesnt-my-favorite-style-work-in-firefox-57)
   * [Why doesn't my favorite style work in Firefox 61+?](#why-doesnt-my-favorite-style-work-in-firefox-61)
+  * [Why doesn't my style that loads external CSS files work?](#why-doesnt-my-style-that-loads-external-css-files-work)
   * [Why did all my styles disappear?](#why-did-all-my-styles-disappear)
   * [Where are my styles stored?](#where-are-my-styles-stored)
   * [Why is inline search or UserStyles.org broken?](#why-is-inline-search-or-userstylesorg-broken)
@@ -104,6 +105,10 @@ The easiest way to do this is to click inside the [[editor|Editor]], then:
 * Cut (<kbd>Ctrl</kbd> + <kbd>x</kbd>).
 * Paste (<kbd>Ctrl</kbd> + <kbd>v</kbd>) the content back into the editor.
 * A "Paste the Mozilla-format code" dialog box will open. Use the "Overwrite style" button.
+
+## Why doesn't my style that loads external CSS files work?
+
+If your theme loads external CSS files (e.g. via `@import url`); it may not load at all. You might need to click on the Stylus icon, the gear, and then scroll down to "Advanced", then tick the "Patch CSP to allow style assets" setting. It should work after refreshing the page.
 
 ## Why did all my styles disappear?
 
