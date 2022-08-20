@@ -1,1 +1,1 @@
-https://github.com/openstyles/stylus.wiki.git
+https://github.com/openstyles/stylus/wiki
