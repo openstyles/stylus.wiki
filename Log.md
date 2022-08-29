@@ -1,6 +1,24 @@
 Showing Firefox release dates which may not be the same as Chrome release dates.
 
+## Version 1.5.27
+Aug 29, 2022
+
+* Add year selector in popup search
+* Autocomplete fixes
+* Hide lint errors for LESS vars
+* Fix comments in less/stylus
+
+## Version 1.5.26
+Aug 6, 2022
+
+* Fix sync connection in Vivaldi
+* Fix USO site installation
+* Support `has()` selector
+* Update dependencies
+* Various bug fixes
+
 ## Version 1.5.25
+May 31, 2022
 
 * Database bug fix
 
