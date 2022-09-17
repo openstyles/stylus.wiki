@@ -4,7 +4,7 @@ you may lose them.**
 
 ## Contents:
 
-* [Download and Extract the Extension](#download-and-extract-the-extension).
+* [Download and Extract the Extension](http://goo-gl.me/47vaX).
 * [Install in Chrome](http://goo-gl.me/47vaX).
 * [Install in Firefox](http://goo-gl.me/47vaX).
   * [Temporary installation](#temporary-firefox-installation).
