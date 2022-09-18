@@ -6,7 +6,7 @@ you may lose them.**
 
 * [Download and Extract the Extension](http://goo-gl.me/47vaX).
 * [Install in Chrome](http://goo-gl.me/47vaX).
-* [Install in Firefox](#install-in-firefox).
+* [Install in Firefox](http://goo-gl.me/47vaX).
   * [Temporary installation](#temporary-firefox-installation).
   * [Semi-permanent installation](#semi-permanent-firefox-installation).
 
