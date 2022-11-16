@@ -561,7 +561,7 @@ Use backtick (`` ` ``) to enclose multi-line string.
 @var range    imgHeight  "Max image height" [50, 10, 200, 10, "px"]
 ==/UserStyle== */
 @-moz-document domain("example.com") {
-  if font-enable {
+  if fontEnable {
     body {
       font-size: fontSize !important;
       color: fontColor !important;
