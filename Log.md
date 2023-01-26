@@ -2,10 +2,13 @@ Showing Firefox release dates which may not be the same as Chrome release dates.
 
 ### Version 1.5.29
 
-* Live preview fixes
-* Show installed styles in popup finder
-* Fix rgb color percentages
-* Removed IE6-8 rules
+* Editor: change numbers via keyboard/wheel, Alt-↑↓ +-1, Alt-Shift-↑↓ +-10, Alt-Ctrl-Shift-↑↓ +-100 (arrows, wheel), Alt-Ctrl-↑↓ +-100 (wheel), the wheel changes the number under mouse pointer.
+* Editor: improvements and fixes for autocomplete
+* Editor: new option `Arrow keys ↑↓ traverse sections`
+* CSSLint: [new color syntax](https://css-tricks.com/new-css-color-features-preview/), removed IE6-8 rules
+* Fixes for Stylus pages in Firefox + dark mode
+* Fixes for sync
+* Show installed styles in the list of available styles in the popup finder
 * Update dependencies & locales
 
 ## Version 1.5.28
