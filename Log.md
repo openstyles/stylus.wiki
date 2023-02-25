@@ -1,5 +1,15 @@
 Showing Firefox release dates which may not be the same as Chrome release dates.
 
+
+### Version 1.5.30
+
+* Fix color picker alignment
+* Fix USO install
+* Remove link to Opera addon
+* Made "Write style for:" clickable
+* Various bug fixes
+* Update dependencies
+
 ### Version 1.5.29
 
 * Editor: change numbers via keyboard/wheel, Alt-↑↓ +-1, Alt-Shift-↑↓ +-10, Alt-Ctrl-Shift-↑↓ +-100 (arrows, wheel), Alt-Ctrl-↑↓ +-100 (wheel), the wheel changes the number under mouse pointer.
