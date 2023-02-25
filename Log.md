@@ -1,7 +1,7 @@
 Showing Firefox release dates which may not be the same as Chrome release dates.
 
-
-### Version 1.5.30
+## Version 1.5.30
+Feb 25, 2023
 
 * Fix color picker alignment
 * Fix USO install
@@ -10,7 +10,8 @@ Showing Firefox release dates which may not be the same as Chrome release dates.
 * Various bug fixes
 * Update dependencies
 
-### Version 1.5.29
+## Version 1.5.29
+Jan 26, 2023
 
 * Editor: change numbers via keyboard/wheel, Alt-↑↓ +-1, Alt-Shift-↑↓ +-10, Alt-Ctrl-Shift-↑↓ +-100 (arrows, wheel), Alt-Ctrl-↑↓ +-100 (wheel), the wheel changes the number under mouse pointer.
 * Editor: improvements and fixes for autocomplete
