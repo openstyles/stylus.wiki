@@ -6,13 +6,10 @@ For historical reason, Stylus uses two databases to store your data. When one is
 1. Open the style manager
 2. Open the devtool by pressing <kbd>F12</kbd>
 3. Switch to the `Console` tab
-4. Copy-paste following commands and press <kbd>Enter</kbd> (Chrome or Firefox 64+):
+4. Copy-paste following commands and press <kbd>Enter</kbd>, then expand the result:
 
     ```js
-    console.log(
-      localStorage.dbInChromeStorage,
-      await chromeLocal.get(["dbInChromeStorage", "dbInChromeStorageReason"])
-    );
+    chrome.storage.local.get(["dbInChromeStorage", "dbInChromeStorageReason"], console.log)
     ```
   
 5. If it says `true` then you are using `chromeStorageDB`, it may also come with a reason.
@@ -49,16 +46,9 @@ Check the content of chromeStorageDB
 4. Copy-paste the following command and press <kbd>Enter</kbd>:
 
     ```js
-    (async () => {
-      const result = await chromeLocal.get();
-      const output = [];
-      for (const key in result) {
-        if (key.startsWith("style-")) {
-          output.push(result[key]);
-        }
-      }
-      console.log(output);
-    })();
+    chrome.storage.local.get(r => {
+      console.log(Object.entries(r).map(([k, v]) => k.startsWith("style-") && v).filter(Boolean));
+    });
     ```
 If the database contains data:  
 ![image](https://user-images.githubusercontent.com/1324510/82188618-b604ea00-9920-11ea-9c0f-cfa13bda96dd.png)
@@ -66,7 +56,7 @@ If the database contains data:
 Switch the database
 -------------------
 
-Sometimes your data are still there but you can't see them because the wrong database is activated. In this case, you just have to switch the database.
+Sometimes your data are still there but you can't see it because the wrong database is activated. In this case, you just have to switch the database.
 
 1. Open the style manager
 2. Open the devtool by pressing <kbd>F12</kbd>
@@ -76,20 +66,13 @@ Sometimes your data are still there but you can't see them because the wrong dat
     * Switch to IndexedDB:
     
       ```js
-      localStorage.dbInChromeStorage = "false";
-      await chromeLocal.set({
-        "dbInChromeStorage": false
-      });
+      chrome.storage.local.set({dbInChromeStorage: false});
       ```
       
     * Switch to chromeStorageDB:
 
       ```js
-      localStorage.dbInChromeStorage = "true";
-      await chromeLocal.set({
-        "dbInChromeStorage": true,
-        "dbInChromeStorageReason": "switched manually"
-      });
+      chrome.storage.local.set({dbInChromeStorage: true, dbInChromeStorageReason: "switched manually"});
       ```
 
 5. Restart the browser
