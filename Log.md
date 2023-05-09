@@ -1,5 +1,20 @@
 Showing Firefox release dates which may not be the same as Chrome release dates.
 
+## Version 1.5.31
+May 9, 2023
+
+* New syntax for nested selectors
+* Fix manager when showing options
+* Fix dark mode eye dropper
+* Update preview when config changes
+* New beautify options
+* Fix CSP patching
+* Check known distro url correctly, just once
+* Add option for URL installer
+* Various fixes (hue constraints, section naming, code size)
+* Update locales
+* Update dependencies
+
 ## Version 1.5.30
 Feb 25, 2023
 
