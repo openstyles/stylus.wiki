@@ -1,5 +1,13 @@
 Showing Firefox release dates which may not be the same as Chrome release dates.
 
+## Version 1.5.32
+May 17, 2023
+
+* fix: styling of iframes in Firefox
+* fix: styling of sandboxed iframes in Chrome before 86
+* fix: installing github styles in subdirectory inside the repository
+* skip & report invalid styles on import
+
 ## Version 1.5.31
 May 9, 2023
 
