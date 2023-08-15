@@ -1,4 +1,13 @@
-Showing Firefox release dates which may not be the same as Chrome release dates.
+Showing Beta release dates
+
+## Version 1.5.34
+Aug 15, 2023
+
+* Fix live preview editing
+* Improve autocomplete
+* Prevent CodeMirror disappearing
+* Update CSS definitions
+* Update dependencies & locales
 
 ## Version 1.5.33
 May 23, 2023
