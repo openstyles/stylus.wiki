@@ -3,11 +3,13 @@ Showing Beta release dates
 ## Version 1.5.34
 Aug 15, 2023
 
-* Fix live preview editing
-* Improve autocomplete
-* Prevent CodeMirror disappearing
-* Update CSS definitions
-* Update dependencies & locales
+* apply eyedropper color immediately
+* fix autocomplete of "foo-" to handle the trailing "-"
+* fix hightlighting of nested CSS in CodeMirror
+* open installer for .user.less
+* remember all editor options
+* remember searchMode in manager
+* stylelint 15.10.2
 
 ## Version 1.5.33
 May 23, 2023
