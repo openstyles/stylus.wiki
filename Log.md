@@ -1,5 +1,11 @@
 Showing Beta release dates
 
+## Version 1.5.35
+Aug 29, 2023
+
+* show autosaved draft's css code prior to confirming + auto-remove the autosaved draft when saving
+* csslint: fix/reduce the probability of outdated warnings during editing after the problem is fixed (previously one would have to cut and paste back the line to make the error go away)
+
 ## Version 1.5.34
 Aug 15, 2023
 
