@@ -3,14 +3,23 @@ Showing Beta release dates
 ## Version 1.5.36
 Oct 12, 2023
 
-* Activate night alarms only in time-based mode
-* Prevent FOUC for large svg icons
+* Add an option to update only enabled styles
+* Auto-retry style finder on network failure
+* Faster import/undo
+* Fix dark mode auto-detection in Firefox
+* Fix draft restoration
+* Fix styling of active tab on chrome/ium startup
+* Fix time-based scheduling for dark mode
+* Highlight the Save button in unsaved styles
+* Improve the write-style UI a bit
+* Show errors when importing the backup
+* Show instant inject option in Firefox
+* Speed up opening the manager (a bit)
+* Speed up opening the multi-sectioned editor with lots of sections
+* Support fractional numbers with Alt-key increment
 * Use new userstyles.org API & uso-archive url
-* Show JSON errors in import
-* Simply & speed up code
+* Update locales, LESS and other dependencies
 * Various bug fixes
-* Update locales
-* Update dependencies
 
 ## Version 1.5.35
 Aug 29, 2023
