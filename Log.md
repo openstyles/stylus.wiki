@@ -1,5 +1,17 @@
 Showing Beta release dates
 
+## Version 1.5.36
+Oct 12, 2023
+
+* Activate night alarms only in time-based mode
+* Prevent FOUC for large svg icons
+* Use new userstyles.org API & uso-archive url
+* Show JSON errors in import
+* Simply & speed up code
+* Various bug fixes
+* Update locales
+* Update dependencies
+
 ## Version 1.5.35
 Aug 29, 2023
 
