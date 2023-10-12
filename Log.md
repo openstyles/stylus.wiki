@@ -8,7 +8,6 @@ Oct 12, 2023
 * Faster import/undo
 * Fix dark mode auto-detection in Firefox
 * Fix draft restoration
-* Fix styling of active tab on chrome/ium startup
 * Fix time-based scheduling for dark mode
 * Highlight the Save button in unsaved styles
 * Improve the write-style UI a bit
