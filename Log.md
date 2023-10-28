@@ -1,5 +1,15 @@
 Showing Beta release dates
 
+## Version 1.5.37
+Oct 28, 2023
+
+* Fix config height & dark theme detection
+* Fix injection in pages with url-less frames
+* Search: show all years initially
+* Combine style & editor settings
+* Update locales
+* Other various fixes
+
 ## Version 1.5.36
 Oct 12, 2023
 
