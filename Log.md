@@ -1,5 +1,14 @@
 Showing Beta release dates
 
+## Version 1.5.38
+Nov 3, 2023
+
+* Fix multiple editor issues
+* Fix section numbering
+* Fix several icons
+* Fix CSP nonce
+* Update locales
+
 ## Version 1.5.37
 Oct 28, 2023
 
