@@ -347,13 +347,15 @@ span {
 
 You can now make sure that you win by using a more specific selector than the given `span`, like `div > span`, `.bar`, `div .bar`, `#foo .bar`, `div#foo > span.bar` etc.
 
+As an id really boosts the selector's specificity, there's a trick to do it even if the element has no intrinsic id: `span:not(#\0)`. You can increase it further by repeating like `span:not(#\0):not(#\0):not(#\0)`.
+
 In the event of equal importance and specificity, the latest defined rule wins. That is not just inside your stylesheet, but also how and at what point the stylesheet is applied in the HTML. Stylus tries to ensure highest possible specificity for you, but things may vary depending on the browser you use. So if you encounter compability issues that are no cross-browser display errors, try to increase the specificity of the selector.
 
-Using `@namespace` or `AGENT_SHEET` is obsolete.
+Using `@namespace` is obsolete and `AGENT_SHEET` is not supported.
 
 ### Inline !important
 
-If you stumble upon an inline style spiked `!important`, you have *no chance of overwriting* with Stylus:
+If you stumble upon an inline style spiked `!important`, you have *no chance of overwriting* currently with Stylus (but it may be done by some other extensions that use a different browser API, which we'll eventually implement as well):
 ```html
 <p id="notice" style="text-decoration: underline !important;">
 This text will always be underlined.
