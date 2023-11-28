@@ -1,5 +1,15 @@
 Showing Beta release dates
 
+## Version 1.5.39
+Nov 27, 2023
+
+* Fix `:has()` with multiple relative selectors
+* Handle broken string tokens
+* Circumvent CSP on AMO in Firefox
+* Simplify code
+* Add global test button for all regexps
+* Other various fixes
+
 ## Version 1.5.38
 Nov 3, 2023
 
