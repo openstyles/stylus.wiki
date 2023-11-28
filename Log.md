@@ -4,10 +4,11 @@ Showing Beta release dates
 Nov 27, 2023
 
 * Fix `:has()` with multiple relative selectors
-* Handle broken string tokens
-* Circumvent CSP on AMO in Firefox
-* Simplify code
-* Add global test button for all regexps
+* Handle broken strings produced by a bugged `@preprocessor`
+* Circumvent CSP on AMO and other https sites in Firefox
+* Use a global `Test` button for all regexps of the style
+* Allow tag selectors in nested CSS per the newest spec
+* Show progress in popup when downloading style search index
 * Other various fixes
 
 ## Version 1.5.38
