@@ -2,13 +2,14 @@ Showing Beta release dates
 
 ## Version 1.5.40
 
-* Bump Firefox `strict_min_version` to 57
-* Fix theme option in installer
-* Fix active editor tab on Chrome startup
-* Fix live preview with `adoptedStyleSheets`
-* Fix tooltip desciptive age & show full year
-* Increase `undoDepth` from 200 to 1000
-* Simplify code
+* Bump Firefox `strict_min_version` to 57 to ensure compatibility with Android
+* [installer] Allow adding custom sites and fix theme option
+* [Editor] Fix active editor tab on Chrome startup
+* [Editor] Fix live preview with `adoptedStyleSheets`
+* [Editor] Increase `undoDepth` from 200 to 1000
+* [CSSLint] New `style-rule-nesting` rule to warn about new CSS nesting syntax
+* [Manager] Show descriptive age & full year in style tooltip
+* [Options] New option for popup's max width to enable autofit-to-content
 * Other various fixes
 
 ## Version 1.5.39
