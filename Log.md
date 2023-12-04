@@ -1,5 +1,16 @@
 Showing Beta release dates
 
+## Version 1.5.40
+
+* Bump Firefox `strict_min_version` to 57
+* Fix theme option in installer
+* Fix active editor tab on Chrome startup
+* Fix live preview with `adoptedStyleSheets`
+* Fix tooltip desciptive age & show full year
+* Increase `undoDepth` from 200 to 1000
+* Simplify code
+* Other various fixes
+
 ## Version 1.5.39
 Nov 27, 2023
 
