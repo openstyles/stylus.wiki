@@ -1,5 +1,9 @@
 Showing Beta release dates
 
+## Version 1.5.41
+
+* Update dependencies
+
 ## Version 1.5.40
 
 * Bump Firefox `strict_min_version` to 57 to ensure compatibility with Android
