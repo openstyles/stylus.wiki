@@ -401,6 +401,7 @@ This setting will use the Stylus-language preprocessor on the UserCSS.
 * Note that Stylus-language is aware of indents and *can* be written without any brackets. This might cause errors if you are relying on brackets only. However, always pay attention to proper indentation.
 * Known pitfall: Stylus-lang replaces the known `url()` with [its own function](http://stylus-lang.com/docs/functions.url.html) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) so if you want to use base64-encoded [data-URIs](https://css-tricks.com/data-uris/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png), you need to declare it as [literal CSS](http://stylus-lang.com/docs/literal.html) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png).
 * Also be aware that not all functionality may be available, such as `@import`, `@require` and `@font-face`.
+* A list of [known bugs and how to fix them](https://github.com/openstyles/stylus/discussions/1710).
 
 The UserCSS variable definition
 
