@@ -1,5 +1,18 @@
 Showing Beta release dates
 
+## Version 1.5.42
+
+* [Chrome/ium 86+] allow the user to install/watch local files by drag'n'dropping the file into an open Stylus page (or into the popup if you use a hotkey to open it while dragging the file), i.e. now you don't have to enable file access in chrome://extensions for Stylus
+* <img align=right src=https://github.com/openstyles/stylus/assets/1310400/19fb84d2-6e6b-4494-bbd8-4fdd266be71d>improve popup layout for mobile and a wide min width option, e.g. arrange style finder results in 2-3 columns
+* add UI in `Publish` panel for sectioned styles to customize name/description/license/author/homepage
+* add `Show targets before code` option in sectioned editor, enabled by default as the list of targets is essentially an identifier of the section and it matches the layout for UserCSS<br>![editor](https://github.com/openstyles/stylus/assets/1310400/f633a27c-f1dc-4eb3-bc2f-47305ca28e26)
+* increase editor font for CSS code by 1 point
+* fix the install button in userstyles.org by requesting the code from uso-archive internally instead
+* fix import from a backup file picked via Google Drive app in Android
+* fix adoptedStyleSheets option
+
+**Full Changelog**: https://github.com/openstyles/stylus/compare/v1.5.41...v1.5.42
+
 ## Version 1.5.41
 
 * Update dependencies
