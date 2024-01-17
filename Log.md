@@ -1,5 +1,15 @@
 Showing Beta release dates
 
+## Version 1.5.43
+
+* Add Firefox beta link to readme
+* Improve styling & UI
+* Show # sections in compact mode
+* Update parser
+* Update locales
+
+**Full Changelog**: https://github.com/openstyles/stylus/compare/v1.5.42...v1.5.43
+
 ## Version 1.5.42
 
 * [Chrome/ium 86+] allow the user to install/watch local files by drag'n'dropping the file into an open Stylus page (or into the popup if you use a hotkey to open it while dragging the file), i.e. now you don't have to enable file access in chrome://extensions for Stylus
