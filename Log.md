@@ -1,5 +1,13 @@
 Showing Beta release dates
 
+## Version 1.5.44 & 1.5.45
+
+* Link to preprocessor playground in error box
+* Hide preview errors when empty
+* Parserlib: allow empty doc targets
+* Move icons into images
+* Update locales
+
 ## Version 1.5.43
 
 * Add Firefox beta link to readme
