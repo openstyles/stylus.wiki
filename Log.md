@@ -1,5 +1,13 @@
 Showing Beta release dates
 
+## Version 1.5.46
+
+* Fix show save & clip error text
+* Fix USW api issue
+* Restore sublime editor bookmarks correctly
+* Fix parser library
+* Update locales
+
 ## Version 1.5.44 & 1.5.45
 
 * Link to preprocessor playground in error box
