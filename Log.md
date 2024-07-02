@@ -1,6 +1,6 @@
 Showing Beta release dates
 
-## Version 1.5.47 - 1.5.48
+## Version 1.5.47 - 1.5.49
 
 * Fix sign-in to sync and userstyles.world in Vivaldi
 * Editor: right-click a ⏵collapsed section in the sidebar/header to temporarily open it
