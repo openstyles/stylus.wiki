@@ -1,5 +1,13 @@
 Showing Beta release dates
 
+## Version 1.5.50 - 1.5.51
+
+* Fix dialog height
+* Don't add date to new style name
+* Ignore unknown stylelint rules
+* Fix temporary flyout
+* Various bug fixes
+
 ## Version 1.5.47 - 1.5.49
 
 * Fix sign-in to sync and userstyles.world in Vivaldi
