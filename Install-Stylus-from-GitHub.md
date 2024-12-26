@@ -1,44 +1,29 @@
 This article describes the installation of Stylus **for testing purpose**. See [releases](https://github.com/openstyles/stylus#releases) on the main page for permanent installation.
-<br>**BACK UP YOUR STYLES before you begin or
-you may lose them.**
 
-## Contents:
-
-* [Download and Extract the Extension](#download-and-extract-the-extension).
+* **BACK UP YOUR STYLES before you begin or you may lose them.**
+* Download:
+  * [Nightly test builds](#nightly-test-builds) that may contain severe bugs
+  * [Released builds](https://github.com/openstyles/stylus/releases) that we upload to Chrome web store or Mozilla addons.
 * [Install in Chrome](#install-in-chrome).
-* [Install in Firefox](#install-in-firefox).
+* [Install in Firefox](#install-in-firefox):
   * [Temporary installation](#temporary-firefox-installation).
   * [Semi-permanent installation](#semi-permanent-firefox-installation).
 
-To test an unreleased update to our extension, you'll need to take a few extra steps to load it into the browser:
+## Nightly test builds
 
-## Download and Extract the Extension
+Downloading requires a github.com account.
 
-* Select the branch (1-2); make sure the clicked button (1) shows "Branch:" followed by the branch name to test.
-
-  ![](https://user-images.githubusercontent.com/136959/34463115-4840b7ac-ee18-11e7-959f-781204f0d2d7.png)
-
-* Click the "Clone or download" button (1) and then click "Download ZIP" (2).
-
-  ![](https://user-images.githubusercontent.com/136959/34463135-83d6b47e-ee18-11e7-98e9-06ffbb291b39.png)
-
-* Extract the ZIP folder in an easy to find location, like the desktop.
-  * Extracting a ZIP file is built-in to newer versions of Windows & Mac OS.
-  * For older versions, [search Google for "unzip"](https://www.google.com/search?q=unzip) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png). And install the necessary software.
+1. open https://github.com/openstyles/stylus/actions/workflows/ci.yml
+2. open an entry and download the build listed in `Artifacts` e.g. `stylus-chrome-mv3-3.0.7-fc0999b` is a ManifestV3 build for Chrome/Chromium 128 or newer, `fc0999b` is the commit hash.
 
 ## Install in Chrome
 
-* Open the following URL: `chrome://extensions/`.
-* Check the "Developer mode" checkbox at the top (1).
-* Click "Load unpacked extension..." (2).
+1. Open the menu -> Extensions -> Manage, which opens `chrome://extensions` page.
+2. Check the `Developer mode` checkbox at the top.
+3. In modern Chrome simply drag'n'drop the zip file into that page.
 
-  ![](https://user-images.githubusercontent.com/136959/34462865-973c22b6-ee12-11e7-9d83-344b88fb7730.png)
-
-* Select the extracted "stylus" folder (3) and click "OK" (4).
-
-  ![](https://user-images.githubusercontent.com/136959/34463016-caeb857c-ee15-11e7-940a-98e14fd946a4.png)
-
-* Don't forget to *disable any other versions of Stylus* that are already installed!
+   In some Chromium-based browsers and older Chrome you'll need to unpack the zip file first, click `Load unpacked` button, select the extracted folder (in newer Chrome it's shown as empty, which is fine), and click "OK".
+4. Disable any other versions of Stylus that are already installed!
 
 ## Install in Firefox
 
@@ -52,7 +37,7 @@ To test an unreleased update to our extension, you'll need to take a few extra s
 
   ![firefox developer tools](https://user-images.githubusercontent.com/136959/34463065-39a2de92-ee17-11e7-97fc-04985c34b87b.png)
 
-* Don't forget to *disable any other versions of Stylus* that are already installed!
+* If you already had a permanently installed Stylus from Mozilla addons, it'll be temporarily hidden and will be restored when you restart the browser. Don't remove the extension. Both extensions use the same data.
 * Also see [Mozilla's video](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Temporary_Installation_in_Firefox) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png).
 
 ### Semi-permanent Firefox installation
