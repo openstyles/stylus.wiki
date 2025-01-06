@@ -67,7 +67,7 @@ Open a UserCSS file or URL in the browser and click the `Install style` button i
 
 <details><summary>Screenshot</summary>
 
-![screenshot](.github/screenshots/installer.png)
+![screenshot](https://github.com/openstyles/stylus/blob/master/.github/screenshots/installer.png)
 
 </details>
 
