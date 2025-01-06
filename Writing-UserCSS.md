@@ -1,3 +1,5 @@
+<table><tr><td valign=top>
+
 # Overview
 
 It's a standard userstyle, optionally [self-hosted](#hosting-a-usercss), with metadata in a /* comment */ at the beginning, where you can enable various advanced features like [preprocessor](#preprocessor) and [user-customizable variables](#var), which can be switched on the fly in the built-in config UI, for example:
@@ -59,12 +61,36 @@ It's a standard userstyle, optionally [self-hosted](#hosting-a-usercss), with me
 ```
 </details>
 
----
+# Installation
+
+Open a UserCSS file or URL in the browser and click the `Install style` button in the Stylus' style installation page that should appear with the style contents and information, see the screenshot below. Optionally untick the `[x] Check for updates` to disable automatic updates for the style.
+
+<details><summary>Screenshot</summary>
+
+![screenshot](.github/screenshots/installer.png)
+
+</details>
+
+**Caveats:**
+
+* The contents must be [plain text](https://raw.githubusercontent.com/StylishThemes/GitHub-Dark/master/github-dark.user.css) and not a [web page](https://github.com/StylishThemes/GitHub-Dark/blob/master/github-dark.user.css).
+* The URL (or a local file name) must end with `.user.css`, `.user.styl`, or `.user.less`. It works on all sites by default, but you can limit it only to the [known](https://userstyles.world/explore) [style](https://uso.kkx.one/browse/styles) [galleries](https://greasyfork.org/) by disabling `Open installer when navigating to a .user.css URL` in the options of the extension.
+
+## Installing local files
+
+* In Firefox, drag'n'drop the file into a browser tab label area or open it using the standard <kbd>Ctrl</kbd><kbd>O</kbd> or <kbd>Cmd</kbd><kbd>O</kbd> shortcut. The installation page will be opened in an additional tab.
+
+* In Chrome/Chromium there are two methods:
+  1. Drag'n'drop the file into an open Stylus page like the manager or the popup. Note that automatic updates won't work, use the method 2 instead. You can assign a hotkey to activate the extension so you'd press it to open the popup while dragging the file and drop it inside. 
+  2. Grant Stylus read-only access to the entire file system and then simply drag'n'drop the file into a new browser tab or open using the standard <kbd>Ctrl</kbd><kbd>O</kbd> (<kbd>Cmd</kbd><kbd>O</kbd>) shortcut the same way it's done in Firefox.
+
+</td><td valign=top>
 
 # Table of Contents
 
 * [Installation](#installation)
-  * [Initial installation and live reload](#initial-installation-and-live-reload)
+  * [Installing local files](#installing-local-files)
+  * [Live reload (on-the-fly previewing)](#live-reload-on-the-fly-previewingwhen-developing-styles-locally-in-another-editoride)
   * [Reinstallation](#reinstallation)
 * [Managing](#managing)
 * [Configuring](#configuring)
@@ -75,7 +101,6 @@ It's a standard userstyle, optionally [self-hosted](#hosting-a-usercss), with me
   * [Linting](#linting)
   * [Applies to](#applies-to)
   * [Hosting a UserCSS](#hosting-a-usercss)
-    * [Special cases](#special-cases)
   * [Badges](#badges)
 * [Editing](#editing)
 * [UserCSS Metadata](#usercss-metadata)
@@ -97,26 +122,42 @@ It's a standard userstyle, optionally [self-hosted](#hosting-a-usercss), with me
     * [`type`](#type)
     * [`name`](#name-1)
     * [`label`](#label)
-    * [`default value`](#default-value)
+      * [`default value`](#default-value)
 * [xStyle compatibility](#xstyle-compatibility)
 * [More examples](#more-examples)
 
-## Installation
+</td></tr></table>
 
-### Initial installation and live reload
+Granting global file system access to an extension is scary, even though it's read-only, so generally you shouldn't be doing it unless you trust the extension after examining its source code and practices or enjoy the danger.
 
-With the Stylus extension enabled in your browser, open any `{name}.user.css` file (Firefox: <kbd>Ctrl</kbd> or <kbd>⌘</kbd> + <kbd>O</kbd>) and it will automatically open a new browser tab with the UserCSS ready for installation, along with a few options:
+1. Right-click the Stylus icon, click `Manage extension`.<br>
+   ...or open the browser menu -> Extensions > Stylus -> Details.
+2. Enable the `Allow access to file URLs` switch. 
 
-* An "Install" button will be available in the top left corner. Click to install the UserCSS.
-* A *checked* checkbox with "Install update from ..." will be shown. This indicates that when the extension checks for updates, it will use the URL provided to determine if an update is available.
-* A "Live reload" checkbox is shown if installing a UserCSS from a local source (`file:///...`) and also `localhost` in the upcoming version of Stylus.
-    * If checked, after installation, the style within the installation tab will update automatically when the local file is altered elsewhere.
-    * If you had Stylus' built-in editor opened for this style, which you don't need to use the live reload feature, a confirmation will be shown if the local file has been altered and the style is unsaved in the built-in editor. Normally you wouldn't need to open the editor when using live reload, so this warning is just there to prevent the loss of changes you may have made in the built-in editor.
-    * While editing a UserCSS locally, any issues within the UserCSS will be shown on the installation page; you may have to switch tabs to see these messages if the browser editor style isn't updating as expected.
-    * The live reload ability is lost when the installation page is closed.
-    * Note that you must give Stylus extra permission to make *live reload* work in Chrome: Extensions > Stylus Details > Enable "Allow access to file URLs".
+## Live reload (on-the-fly previewing)<br><sup>when developing styles locally in another editor/IDE</sup>
 
-### Reinstallation
+A `Live reload` checkbox is shown when installing a local file, i.e. a `file://` URL. Stylus 2 and newer also support `localhost` and `127.0.0.1`.
+
+Enabling the `Live reload` checkbox will automatically apply your edits in an external editor/IDE (when the file is saved or auto-saved) to the matching web pages while the installer tab is open. Note that if the style wasn't yet installed in Stylus, live reload will commence only after you click the `Install style` button.
+
+* While the feature is active, the errors will be shown at the top of this page, so if the style isn't applied as expected, either switch back to the installer tab or drag it into a separate window stacked beside the main one.
+
+* While the feature is active, there's no need to open this style in Stylus' own editor. If you did it anyway and accidentally forgot to save your edits before enabling live reload, the extension will show a confirmation in the editor.
+
+Chrome/Chromium requires additional setup to use one of the following methods:
+
+1. Drag'n'dropping the file into an open Stylus page. 
+
+   ⚠ Requires a modern browser. A one-time setup has to be performed manually: go to `chrome://flags` and enable `Experimental Web Platform features`. While the API is conceptually safe as it sensibly grants access to an _individual file_, not the entire file system, it's still in the final stages of testing and may cause unexpected compatibility problems for websites.
+
+2. Navigating the browser to `http://localhost/file.user.css` URL.
+
+   ⚠ Requires you to install a simple local http server.
+   ⚠ Requires Stylus 2 or newer.
+
+3. ️Enable access to the entire local file system as [explained above](#granting-access-to-local-files-in-chromechromium).
+
+## Reinstallation
 
 Opening a UserCSS a second time will reveal a "Reinstall" button. Click to reinstall the UserCSS.
 
@@ -124,7 +165,7 @@ A *disabled* checked checkbox with "Install update from ..." will be shown. This
 
 A warning will be displayed if the UserCSS is an older version of the one that is currently installed.
 
-## Managing
+# Managing
 
 On the Manage page ("Installed Styles") each UserCSS entry will include one or more of the following icons:
 
@@ -142,7 +183,7 @@ In order from left to right, they represent:
   * If the "Install update from ..." checkbox was left unchecked during installation, this icon will not be present.
 * UserCSS configuration (see the [next section](#configuring)).
 
-## Configuring
+# Configuring
 
 To configure a UserCSS, go to the Manage page and click on the "Configure" icon (Gear icon seen in the screenshot above) to open the dialog.
 
@@ -161,7 +202,7 @@ Make the desired changes and click:
 * "Reset" to reset the configuration to the default settings.
 * "Close" to close the popup.
 
-## Creating
+# Creating
 
 To create a UserCSS format style:
 
@@ -169,13 +210,13 @@ To create a UserCSS format style:
 * Click on the "Write new style" button.
 * A basic UserCSS template will then be available.
 
-### Change default template
+## Change default template
 
 * To change the default UserCSS template, create a UserCSS style as described above.
 * Within the default template, make any changes to the template to suit your needs.
 * Click `▼` inside the `Save` button to expand the dropdown menu, then select `Save as template`.
 
-### Metadata
+## Metadata
 
 All UserCSS styles **require** the following metadata entries:
 
@@ -196,11 +237,11 @@ The [`@preprocessor`](#preprocessor) setting will determine how the code will be
 
 Pure [SASS](http://sass-lang.com/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) syntax is currently not supported.
 
-### Linting
+## Linting
 
 If enabled, the CSS linter will automatically switch to use stylelint. This is because stylelint supports a ["sugarss" syntax](https://github.com/postcss/sugarss) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png), which closely approximates the Stylus language. However, stylelint does not correctly report all issues in the Stylus language format because of minor differences between the syntax.
 
-### Applies to
+## Applies to
 
 * Add additional entries by:
   * Typing any supported [`@-moz-document`](https://developer.mozilla.org/docs/Web/CSS/@document#Syntax) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) matching function within the editor.
@@ -211,7 +252,7 @@ If enabled, the CSS linter will automatically switch to use stylelint. This is b
 
 *Note*: The documentation for `@document` reports that it is currently [only supported in Firefox](https://developer.mozilla.org/docs/Web/CSS/@document#Browser_compatibility) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) and must include a `-moz` prefix. This is why we always refer to it as `@-moz-document` within this document.
 
-### Hosting a UserCSS
+## Hosting a UserCSS
 
 When linking to the .user.css file, you'll need to link to the "raw" version of the style.
 
@@ -224,7 +265,7 @@ Remove the `{REVISION-SHA}` to get the latest version.
 * [Dropbox](https://www.dropbox.com/): `https://dl.dropboxusercontent.com/s/{RANDOM}/{NAME}.user.css?dl=0`<br>
 Modify the public share link by changing the subdomain from `www` to `dl` and adding `?dl=0` to the end.
 
-#### Special case:
+### Special case:
 
 If the linked file doesn't end in `.user.css` or `.user.css?` with parameters you have to add a dummy parameter like `?dummy=.user.css` to the end of the URL:
 
@@ -250,13 +291,13 @@ Replace `MY.USER.CSS` with a direct link to your style in `user.css` format (e.g
 
 Don't forget that the file must end in `.user.css` otherwise Stylus won't recognize it as such.
 
-## Editing
+# Editing
 
 For general help on editing, see [[Writing styles]].
 
-## Usercss Metadata
+# Usercss Metadata
 
-### `@name`
+## `@name`
 
 The name of your UserCSS style. **Mandatory**.<br>
 The combination of `@name` and `@namespace` must be unique for each UserCSS.
@@ -267,7 +308,7 @@ Example:
 
     @name example site awesome dark
 
-### `@namespace`
+## `@namespace`
 
 The namespace of the UserCSS. **Mandatory**.<br>
 Helps to distinguish between styles with the same name. Usually, the author's nickname or homepage. Can contain spaces and special characters.
@@ -278,7 +319,7 @@ Example:
 
     @namespace https://github.com/octocat
 
-### `@version`
+## `@version`
 
 The version of your style. **Mandatory**.<br>
 This is used for the update check.
@@ -291,7 +332,7 @@ Example:
 
     @version 1.0.0
 
-### `@description`
+## `@description`
 
 A short significant description.
 
@@ -299,7 +340,7 @@ Example:
 
     @description A UserCSS style to make people happy
 
-### `@author`
+## `@author`
 
 Info about the author of the UserCSS style.
 
@@ -315,7 +356,7 @@ Example:
     @author My Name <my-email@my-site.com> (http://my-site.com)
 
 
-### `@homepageURL`
+## `@homepageURL`
 
 The project's homepage that is used in Stylus' Manage and Edit pages to link to UserCSS source.<br>
 This is not an update URL. The update path is the URL the UserCSS was installed from.
@@ -324,7 +365,7 @@ Example:
 
     @homepageURL https://github.com/octocat/Spoon-Knife
 
-### `@supportURL`
+## `@supportURL`
 
 The URL the user can report issues to the UserCSS author. Displayed as "Feedback" link in the style's UserCSS configuration popup.
 
@@ -332,7 +373,7 @@ Example:
 
     @supportURL https://github.com/octocat/Spoon-Knife/issues
 
-### `@updateURL`
+## `@updateURL`
 
 When defined, this URL is used when updating the style otherwise the style is updated from where it was installed.
 
@@ -340,7 +381,7 @@ Example:
 
     @updateURL https://github.com/octocat/Spoon-Knife/my-style.user.css
 
-### `@license`
+## `@license`
 
 Include a license based on the [SPDX license identifier](https://spdx.org/licenses/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png). **Essential**.
 
@@ -350,7 +391,7 @@ Example:
 
 If [no license](https://choosealicense.com/no-license/) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) is included, it will be assumed that no one can use, copy, distribute, or modify the work.
 
-### `@preprocessor`
+## `@preprocessor`
 
 Applies a CSS preprocessor.<br>
 The preprocessors listed below are supported.
@@ -411,7 +452,7 @@ will be compiled to a Stylus-lang definition
 which is then concatenated to the source code and compiled with Stylus-lang.
 
 
-### `@var`
+## `@var`
 
 Defines a live-switchable variable which will be compiled to valid CSS according to the preprocessor that is set.
 
@@ -534,7 +575,7 @@ Settings will be kept during updates if the option names / option keys don't cha
 
 Use backtick (`` ` ``) to enclose multi-line string.
 
-#### Variable examples
+### Variable examples
 
 ```styl
 /* ==UserStyle==
@@ -581,7 +622,7 @@ Use backtick (`` ` ``) to enclose multi-line string.
 }
 ```
 
-## xStyle compatibility
+# xStyle compatibility
 
 The [xStyle extension](https://github.com/FirefoxBar/xStyle) ![external link](https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png) also provides UserCSS metadata which differs slightly from our specification.
 
@@ -632,7 +673,7 @@ background-color: green; EOT;
 }
 ```
 
-## More examples
+# More examples
 
 The settings on userstyles.org allow users to choose a default image or set a custom image. To realize this in UserCSS, a tricky combination of select and text is used:
 
