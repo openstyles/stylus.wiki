@@ -128,7 +128,9 @@ Open a UserCSS file or URL in the browser and click the `Install style` button i
 
 </td></tr></table>
 
-Granting global file system access to an extension is scary, even though it's read-only, so generally you shouldn't be doing it unless you trust the extension after examining its source code and practices or enjoy the danger.
+#### Granting access to local files in Chrome/Chromium
+
+Even though it's read-only, generally you shouldn't be doing it unless you trust the extension after examining its source code and practices or enjoy the danger.
 
 1. Right-click the Stylus icon, click `Manage extension`.<br>
    ...or open the browser menu -> Extensions > Stylus -> Details.
@@ -148,11 +150,13 @@ Chrome/Chromium requires additional setup to use one of the following methods:
 
 1. Drag'n'dropping the file into an open Stylus page. 
 
-   ⚠ Requires a modern browser. A one-time setup has to be performed manually: go to `chrome://flags` and enable `Experimental Web Platform features`. While the API is conceptually safe as it sensibly grants access to an _individual file_, not the entire file system, it's still in the final stages of testing and may cause unexpected compatibility problems for websites.
+   ⚠ Requires a modern browser. A one-time setup has to be performed manually: go to `chrome://flags` and enable `Experimental Web Platform features`.
+
+   Note that although the file observation API itself is conceptually safe as it sensibly grants access to an _individual file_, not the entire file system, but the other experimental features enabled by the flag may cause unexpected compatibility problems for websites, in which case see if disabling the flag helps first.
 
 2. Navigating the browser to `http://localhost/file.user.css` URL.
 
-   ⚠ Requires you to install a simple local http server.
+   ⚠ Requires you to install a simple local http server.<br>
    ⚠ Requires Stylus 2 or newer.
 
 3. ️Enable access to the entire local file system as [explained above](#granting-access-to-local-files-in-chromechromium).
