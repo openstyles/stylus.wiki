@@ -140,7 +140,7 @@ A `Live reload` checkbox is shown when installing a local file, i.e. a `file://`
 
 Enabling the `Live reload` checkbox will automatically apply your edits in an external editor/IDE (when the file is saved or auto-saved) to the matching web pages while the installer tab is open. Note that if the style wasn't yet installed in Stylus, live reload will commence only after you click the `Install style` button.
 
-* While the feature is active, the errors will be shown at the top of this page, so if the style isn't applied as expected, either switch back to the installer tab or drag it into a separate window stacked beside the main one.
+* While the feature is active, the errors will be shown at the top of the installer page, so if the style isn't applied as expected, either switch back or drag the tab into a separate window stacked beside the main one.
 
 * While the feature is active, there's no need to open this style in Stylus' own editor. If you did it anyway and accidentally forgot to save your edits before enabling live reload, the extension will show a confirmation in the editor.
 
