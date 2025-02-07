@@ -150,9 +150,9 @@ Chrome/Chromium requires additional setup to use one of the following methods:
 
 1. Drag'n'dropping the file into an open Stylus page. 
 
-   ⚠ Requires a modern browser. A one-time setup has to be performed manually: go to `chrome://flags` and enable `Experimental Web Platform features`.
+   ⚠ Requires Chromium 133 or newer.
 
-   Note that although the file observation API itself is conceptually safe as it sensibly grants access to an _individual file_, not the entire file system, but the other experimental features enabled by the flag may cause unexpected compatibility problems for websites, in which case see if disabling the flag helps first.
+   ⚠ In Chromium 129-132 you can go to `chrome://flags` and enable `Experimental Web Platform features`. Note that although the file observation API itself is conceptually safe as it sensibly grants access to an _individual file_, not the entire file system, but the other experimental features enabled by the flag may cause unexpected compatibility problems for websites, in which case see if disabling the flag helps first.
 
 2. Navigating the browser to `http://localhost/file.user.css` URL.
 
