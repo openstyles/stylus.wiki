@@ -2,7 +2,13 @@
 
 # Overview
 
-It's a standard userstyle, optionally [self-hosted](#hosting-a-usercss), with metadata in a /* comment */ at the beginning, where you can enable various advanced features like [preprocessor](#preprocessor) and [user-customizable variables](#var), which can be switched on the fly in the built-in config UI, for example:
+* UserCSS styles may be [hosted on any server](#hosting-a-usercss) that provides a direct link.
+
+* **UserCSS styles are created when `[x] UserCSS` checkbox is enabled in Stylus,** i.e. not in a sectioned editor.
+
+   To convert an existing sectioned style, click the `Export` button in the editor, go to the manager or popup, enable the `UserCSS` checkbox, make a new style, paste the code at the end and adjust the metadata comment as explained below.
+
+* UserCSS styles must have metadata in a `/* ==UserStyle== ......... ==/UserStyle== */` comment (usually at the beginning), where you can enable various advanced features like [preprocessor](#preprocessor) and [user-customizable variables](#var), which can be switched on the fly in the built-in config UI, for example:
 
 ![Configuration screenshot of advanced UserCSS example](https://user-images.githubusercontent.com/1310400/34337378-d439e222-e96f-11e7-890a-b7e0c692ca6c.png)
 
