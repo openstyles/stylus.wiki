@@ -533,10 +533,10 @@ The default value for the variable. Having a default value is mandatory.
 * `select`
   * Use a JSON format for the values set in the select's options.
   * Each key:value pair represents an option.
-  * Default options can be indicated by adding an asterisk to the end of the key name (added in Stylus v1.4.23), e.g.
+  * Default option can be indicated by adding an asterisk to the end of the key string (since Stylus v1.4.23), e.g.
     * `["Arial", "Consolas*", "Times New Roman"]` ("Consolas" will be set as the default).
     * `"nearWhite*": "#ddd"` ("nearWhite" is set as the default).
-    * `"near_white*:Near White": "#ddd"` ("near_white" is set as the default).
+    * `"near_white:Near White*": "#ddd"` ("near_white" is set as the default).
   * The key is composed with `OPTION_NAME:OPTION_LABEL`. Option names must be unique from each other:
     ```
     @var select fontBkgd "Background" {
