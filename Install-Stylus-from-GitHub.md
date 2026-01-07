@@ -1,4 +1,5 @@
-This article describes the installation of Stylus **for testing purpose**. See [releases](https://github.com/openstyles/stylus#releases) on the main page for permanent installation.
+This article describes the installation of Stylus **for testing purpose**.  
+Use the addon galleries listed in our [releases](https://github.com/openstyles/stylus#releases) section for permanent installation.
 
 * **BACK UP YOUR STYLES before you begin or you may lose them.**
 * Download:
@@ -26,6 +27,10 @@ Downloading requires a github.com account.
 4. Disable any other versions of Stylus that are already installed!
 
 ## Install in Firefox
+
+### Permanent installation of .xpi file
+
+An `.xpi` file is signed by Mozilla and can be installed permanently in any Firefox channel by simply clicking it.
 
 ### Temporary Firefox installation
 
