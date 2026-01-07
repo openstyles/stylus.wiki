@@ -7,6 +7,7 @@ Use the addon galleries listed in our [releases](https://github.com/openstyles/s
   * [Released builds](https://github.com/openstyles/stylus/releases) that we upload to Chrome web store or Mozilla addons.
 * [Install in Chrome](#install-in-chrome).
 * [Install in Firefox](#install-in-firefox):
+  * [Permanent installation of .xpi file](#permanent-installation-of-xpi-file)
   * [Temporary installation](#temporary-firefox-installation).
   * [Semi-permanent installation](#semi-permanent-firefox-installation).
 
