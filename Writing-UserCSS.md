@@ -510,7 +510,7 @@ The name of the variable. Must match regular expression `/[\w-]+/` which means l
 
 #### `label`
 
-The label describing a variable shown in the configuration popup. Must be enclosed with quotes (`'` or `"`) if the string contains spaces or special characters.
+The label describing a variable shown in the configuration popup. Must be enclosed with quotes (`'` or `"`) if the string contains spaces or special characters. Tooltip may be embedded (in Stylus 2.3.22 and newer) via `\n` line break so the preceding text is shown in the label with a `(i)` icon afterwards that shows the remaining text as a tooltip e.g. `"Text for label \n text for tooltip"` (spaces around \n are ignored).
 
 #### `default value`
 
