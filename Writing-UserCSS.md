@@ -216,9 +216,8 @@ Make the desired changes and click:
 
 To create a UserCSS format style:
 
-* From the Manage page, check the "as UserCSS" checkbox next to the "Write new style" button.
-* Click on the "Write new style" button.
-* A basic UserCSS template will then be available.
+* Click "+" in the manager or in the popup.
+* In the editor make sure `[x] Write new style as UserCSS` is checked.
 
 ## Change default template
 
